@@ -424,6 +424,7 @@ def construir():
                 "s": nomes_sec.index(m_cat["secao"]) if m_cat.get("secao") in nomes_sec else 0,
                 "n": m_cat.get("natureza", ""), "m": img_cat,
                 "a": m_cat.get("imagem_alt", ""), "u": m_cat["url"],
+                "j": m_cat.get("jogo_url", ""),
                 "c": m_cat.get("imagem_credito", ""),
             })
 
@@ -611,6 +612,8 @@ def gerar_catalogo(cfg, CAT):
         for x in sorted(itens, key=lambda x: ordem[x["i"]]):
             e = {"i": x["i"], "n": ordem[x["i"]], "q": raridade(x["i"]), "t": x["t"],
                  "r": x["r"], "s": x["s"], "k": x["n"], "m": x["m"], "a": x["a"], "u": x["u"]}
+            if x.get("j"):
+                e["j"] = x["j"]
             if x["c"] != comum:
                 e["c"] = x["c"]
             # Figurinha em 3D/realidade aumentada: só quando o arquivo existe.

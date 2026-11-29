@@ -32,7 +32,7 @@
 
     {% if pagina.imagem %}
     <figure class="abertura">
-      <img src="{{ pagina.imagem }}" alt="{{ pagina.imagem_alt }}" width="1200" height="675">
+      <span class="capa-wm"><img src="{{ pagina.imagem }}" alt="{{ pagina.imagem_alt }}" width="1200" height="675"><img class="capa-marca" src="/g/vr/marca.png" alt="" aria-hidden="true" decoding="async"></span>
       {% if pagina.imagem_credito %}<figcaption class="legenda">Boreal Saga Play</figcaption>{% endif %}
     </figure>
     {% endif %}

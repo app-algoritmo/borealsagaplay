@@ -17,7 +17,7 @@
       rar: ['Comum', 'Rara', 'Épica', 'Lendária'],
       busca: 'Buscar história', todos: 'Todos', natureza: 'Natureza', raridade: 'Raridade', reino: 'Reino',
       nada: 'Nenhuma história encontrada com esses filtros.', limpar: 'Limpar filtros', mais: 'Mostrar mais',
-      mostrando: function (a, b) { return 'Mostrando ' + a + ' de ' + b; }, ler: 'Ler a história', fechar: 'Fechar',
+      mostrando: function (a, b) { return 'Mostrando ' + a + ' de ' + b; }, ler: 'Ler a história', jogar: 'Jogar', fechar: 'Fechar',
       ant: 'Anterior', prox: 'Próxima', num: 'Figurinha', tenho: 'Na sua coleção', ir_album: 'Abrir o álbum', ir_gal: 'Ver a galeria',
       figs: 'figurinhas coladas', pacotes: 'Pacotes', brasas: 'Brasas', abrir: 'Abrir pacote', sem_pacote: 'Sem pacotes agora',
       como: 'Como ganhar pacotes', como1: 'Um pacote grátis por dia (guarda até 3).', como2: 'Um pacote por jogo vencido, uma vez por jogo.', como3: 'Dez brasas na Fogueira viram um pacote.',
@@ -48,7 +48,7 @@
       rar: ['Common', 'Rare', 'Epic', 'Legendary'],
       busca: 'Search stories', todos: 'All', natureza: 'Nature', raridade: 'Rarity', reino: 'Realm',
       nada: 'No stories match these filters.', limpar: 'Clear filters', mais: 'Show more',
-      mostrando: function (a, b) { return 'Showing ' + a + ' of ' + b; }, ler: 'Read the story', fechar: 'Close',
+      mostrando: function (a, b) { return 'Showing ' + a + ' of ' + b; }, ler: 'Read the story', jogar: 'Play', fechar: 'Close',
       ant: 'Previous', prox: 'Next', num: 'Sticker', tenho: 'In your collection', ir_album: 'Open the album', ir_gal: 'See the gallery',
       figs: 'stickers stuck', pacotes: 'Packs', brasas: 'Embers', abrir: 'Open pack', sem_pacote: 'No packs right now',
       como: 'How to get packs', como1: 'One free pack a day (stores up to 3).', como2: 'One pack for each game you win, once per game.', como3: 'Ten embers in the Bonfire light a pack.',
@@ -79,7 +79,7 @@
       rar: ['Vanlig', 'Sjelden', 'Episk', 'Legendarisk'],
       busca: 'Søk i historier', todos: 'Alle', natureza: 'Art', raridade: 'Sjeldenhet', reino: 'Rike',
       nada: 'Ingen historier passer med disse filtrene.', limpar: 'Fjern filtre', mais: 'Vis flere',
-      mostrando: function (a, b) { return 'Viser ' + a + ' av ' + b; }, ler: 'Les historien', fechar: 'Lukk',
+      mostrando: function (a, b) { return 'Viser ' + a + ' av ' + b; }, ler: 'Les historien', jogar: 'Spill', fechar: 'Lukk',
       ant: 'Forrige', prox: 'Neste', num: 'Klistremerke', tenho: 'I samlingen din', ir_album: 'Åpne albumet', ir_gal: 'Se galleriet',
       figs: 'klistremerker limt inn', pacotes: 'Pakker', brasas: 'Glør', abrir: 'Åpne pakke', sem_pacote: 'Ingen pakker nå',
       como: 'Slik får du pakker', como1: 'En gratis pakke hver dag (du kan spare opptil 3).', como2: 'En pakke for hvert spill du vinner, én gang per spill.', como3: 'Ti glør i Bålet tenner en pakke.',
@@ -110,7 +110,7 @@
   TXT.es = Object.assign({}, TXT.en, {
     jg: 'Juegos', jogos: '/es/juegos/', galeria: '/es/galeria/', album: '/es/album/', home: '/es/',
     menu_g: 'Galería', menu_a: 'Álbum', volta_b: 'Volver', fs: 'Pantalla completa', fs_sair: 'Salir de pantalla completa',
-    completo: 'completo', vol: 'Volumen', conta_t: 'Cuenta'
+    completo: 'completo', vol: 'Volumen', conta_t: 'Cuenta', ler: 'Leer la historia', jogar: 'Jugar', fechar: 'Cerrar'
   });
   /* Realidade aumentada (3D) da figurinha */
   Object.assign(TXT.pt, { ar_ver: 'Ver em 3D e AR', ar_ilus: 'Ver a ilustração', ar_mesa: 'Ver na sua mesa', ar_dica: 'Gire com o dedo. Em celulares compatíveis, toque em "Ver na sua mesa" e aponte a câmera para uma superfície plana.', ar_erro: 'Não foi possível abrir o 3D agora.', ar_vr: 'Ver em VR' });
@@ -344,7 +344,7 @@
         '<h2 id="sg-v-t">' + esc(x.t) + '</h2><p class="sg-reino">' + esc(TX.reinos[x.s]) + (x.k ? ' · ' + esc(x.k) : '') + '</p>' +
         '<p class="sg-res">' + esc(x.r) + '</p>' +
         (x.ar ? '<p class="sg-ar-linha"><button type="button" class="sg-btn sg-ar-t">' + esc(TX.ar_ver) + '</button><a class="sg-btn" href="/g/vr/?l=' + L + '&h=' + encodeURIComponent(x.i) + '">' + esc(TX.ar_vr) + '</a></p>' : '') +
-        '<a class="sg-btn sg-btn-p" href="' + esc(x.u) + '">' + esc(TX.ler) + '</a>' +
+        '<p class="sg-acoes"><a class="sg-btn sg-btn-p" href="' + esc(x.u) + '">' + esc(TX.ler) + '</a>' + (x.j ? '<a class="sg-btn sg-btn-p" href="' + esc(x.j) + '">▶ ' + esc(TX.jogar) + '</a>' : '') + '</p>' +
         '<p class="sg-cred">Boreal Saga Play</p></div>' +
         (lista.length > 1 ? '<button type="button" class="sg-nav sg-nav-a" aria-label="' + esc(TX.ant) + '">‹</button><button type="button" class="sg-nav sg-nav-p" aria-label="' + esc(TX.prox) + '">›</button>' : '') +
         '</div>';
