@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Jarlshof på Shetland ble hus fra ulike tider bygd oppå hverandre. Blokktårnet er oppfunnet.",
     "h1": "Etasjer",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La torre de Jarlshof",
+    "sub": "Un bloque se desliza de un lado a otro. Toca (o pulsa Espacio) para soltarlo sobre la torre: la parte que sobresalga se corta, y el siguiente bloque es más estrecho. Si fallas por poco, el bloque encaja entero. Apila 10 pisos en 90 segundos sin perder el bloque entero.",
+    "perdeu": "El bloque cayó fuera de la torre o se acabó el tiempo",
+    "v1": "¡La torre está en pie!",
+    "v2": "En Jarlshof, en las Shetland, se construyeron casas de épocas distintas unas sobre otras. La torre de bloques es un invento del juego.",
+    "h1": "Pisos",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

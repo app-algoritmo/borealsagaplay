@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Vinteren 872–873 slo Den store hæren leir ved Torksey i Lincolnshire og etterlot mer enn 300 spillebrikker av bly. Rundene er oppfunnet.",
     "h1": "Runder",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La pieza diferente de Torksey",
+    "sub": "En cada ronda aparecen fichas de juego casi iguales: una de ellas tiene un tono algo distinto. Tócala antes de que se acabe el tiempo de la ronda. En cada ronda hay más fichas y la diferencia es menor. Completa 10 rondas con 2 errores como máximo. Fallar o dejar que se acabe el tiempo cuenta como error. (Teclado: las flechas mueven el cursor, Espacio elige.)",
+    "perdeu": "Demasiados errores",
+    "v1": "¡Viste todas las diferencias!",
+    "v2": "En el invierno de 872-873, el Gran Ejército acampó en Torksey, Lincolnshire, y dejó más de 300 fichas de juego de plomo. Las rondas son un invento del juego.",
+    "h1": "Rondas",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "For samene tok Máttaráhkká og døtrene Sáráhkká, Juoksáhkká og Uksáhkká seg av fødselen. Trommen og rytmen er oppfunnet.",
     "h1": "Slag",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El tambor de las Áhkká",
+    "sub": "Los anillos se encogen hacia el centro del tambor. Toca en cualquier lugar (o pulsa Espacio) en el instante en que el anillo llegue al centro. Los toques sin anillo cerca también cuentan como fallo. Acierta 20 golpes con 3 fallos como máximo.",
+    "perdeu": "Demasiados fallos en el ritmo",
+    "v1": "¡El ritmo está completo!",
+    "v2": "Para los sami, Máttaráhkká y sus hijas Sáráhkká, Juoksáhkká y Uksáhkká cuidaban del parto. El tambor y el ritmo son un invento del juego.",
+    "h1": "Golpes",
+    "h2": "Fallos"
   }
 },
   criar: function (api) {

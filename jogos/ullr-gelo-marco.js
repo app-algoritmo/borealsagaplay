@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Ullr har en hall av barlind og mange stedsnavn, men nesten ingen myte. Isen og merket er oppfunnet.",
     "h1": "Trekk",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El hielo de Ullr",
+    "sub": "Desliza el dedo (o usa las flechas) para que el esquiador resbale por el hielo: solo se detiene al chocar con una piedra o con el borde, y se para solo en el hito. Llega al hito dentro del límite de movimientos y de 75 segundos. Un toque en el tablero también indica la dirección, a partir del esquiador.",
+    "perdeu": "Sin movimientos o sin tiempo",
+    "v1": "¡Llegaste al hito!",
+    "v2": "Ullr tiene un salón de tejos y muchos topónimos, pero casi ningún mito. El hielo y el hito son un invento del juego.",
+    "h1": "Movimientos",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

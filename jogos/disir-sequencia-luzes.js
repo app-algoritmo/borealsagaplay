@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Dísene er kvinnelige ånder knyttet til skjebnen, og dísablót var en ofring til deres ære. Lysene er oppfunnet.",
     "h1": "Runde",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las luces de las dísir",
+    "sub": "Mira la secuencia de luces y repítela tocando las luces en el mismo orden. En cada ronda la secuencia se alarga una luz. Llega a la ronda 8 sin fallar, con 6 segundos por toque y 120 segundos en total. (Teclado: teclas del 1 al 4.)",
+    "perdeu": "Fallaste la secuencia o se acabó el tiempo",
+    "v1": "¡La secuencia está completa!",
+    "v2": "Las dísir son espíritus femeninos ligados al destino, y el dísablót era un sacrificio en su honor. Las luces son un invento del juego.",
+    "h1": "Ronda",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Codex Regius, fra omkring 1270, mistet åtte sider før 1643. Skyvepuslespillet er oppfunnet.",
     "h1": "Sider på plass",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las páginas del Codex",
+    "sub": "Toca una página junto al hueco vacío para deslizarla. Pon las páginas del 1 al 8 en orden, con el hueco vacío en la esquina de abajo a la derecha, en 150 segundos o menos. (Teclado: las flechas mueven una página hacia el hueco.)",
+    "perdeu": "Se acabó el tiempo",
+    "v1": "¡Las páginas están en orden!",
+    "v2": "El Codex Regius, de hacia 1270, perdió ocho páginas antes de 1643. El rompecabezas deslizante es un invento del juego.",
+    "h1": "Páginas en su sitio",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

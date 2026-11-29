@@ -501,6 +501,19 @@ pt:
     jogo_leao: jogo-as-runas-do-leao
     jogo_reykjavik: jogo-a-peneira-dos-achados
     jogo_tratado: jogo-pergaminho-selo-e-pena
+    jogo_knudlavard: jogo-knud-niels-ou-magnus
+    jogo_fotevik: jogo-o-escudo-de-fotevik
+    jogo_blodgildet: jogo-as-tacas-de-roskilde
+    jogo_svantevit: jogo-o-chifre-de-svantevit
+    jogo_valdemar1: jogo-a-corrida-de-valdemar
+    jogo_valdemarsmuren: jogo-a-muralha-de-valdemar
+    jogo_lyo: jogo-o-cesto-da-cacada
+    jogo_bornhoved: jogo-o-escudo-de-bornhoved
+    jogo_jyskelov: jogo-a-lei-de-vordingborg
+    jogo_plovpenning: jogo-os-arados-de-plovpenning
+    jogo_liber: jogo-o-pergaminho-do-escrevente
+    jogo_estonia1346: jogo-o-selo-da-venda
+    jogo_stralsund: jogo-os-barris-do-cais
     jogo_inga: jogo-a-prova-do-ferro-de-inga
     jogo_ribbung: jogo-fuga-pelas-florestas-de-viken
     jogo_sabina: jogo-o-papa-o-cardeal-ou-o-rei
@@ -1340,6 +1353,19 @@ en:
     jogo_leao: game-the-runes-of-the-lion
     jogo_reykjavik: game-the-sieve-of-finds
     jogo_tratado: game-scroll-seal-and-quill
+    jogo_knudlavard: game-canute-niels-or-magnus
+    jogo_fotevik: game-the-shield-of-fotevik
+    jogo_blodgildet: game-the-cups-of-roskilde
+    jogo_svantevit: game-svantevit-s-horn
+    jogo_valdemar1: game-valdemar-s-run
+    jogo_valdemarsmuren: game-valdemar-s-wall
+    jogo_lyo: game-the-hunting-basket
+    jogo_bornhoved: game-the-shield-of-bornhoved
+    jogo_jyskelov: game-the-law-of-vordingborg
+    jogo_plovpenning: game-plovpenning-s-ploughs
+    jogo_liber: game-the-scribe-s-parchment
+    jogo_estonia1346: game-the-seal-of-the-sale
+    jogo_stralsund: game-the-barrels-on-the-quay
     jogo_inga: game-inga-s-iron-ordeal
     jogo_ribbung: game-flight-through-the-forests-of-viken
     jogo_sabina: game-the-pope-the-cardinal-or-the-king
@@ -2179,6 +2205,19 @@ en:
     jogo_leao: spill-runene-pa-loven
     jogo_reykjavik: spill-sikten-med-funn
     jogo_tratado: spill-pergament-segl-og-fjaerpenn
+    jogo_knudlavard: spill-knud-niels-eller-magnus
+    jogo_fotevik: spill-skjoldet-ved-fotevik
+    jogo_blodgildet: spill-begrene-i-roskilde
+    jogo_svantevit: spill-svantevits-horn
+    jogo_valdemar1: spill-valdemars-lop
+    jogo_valdemarsmuren: spill-valdemarsmuren
+    jogo_lyo: spill-jaktkurven
+    jogo_bornhoved: spill-skjoldet-ved-bornhoved
+    jogo_jyskelov: spill-loven-fra-vordingborg
+    jogo_plovpenning: spill-plovpennings-plog
+    jogo_liber: spill-skriverens-pergament
+    jogo_estonia1346: spill-salgets-segl
+    jogo_stralsund: spill-tonnene-pa-kaia
     jogo_inga: spill-ingas-jernbyrd
     jogo_ribbung: spill-flukt-gjennom-skogene-i-viken
     jogo_sabina: spill-paven-kardinalen-eller-kongen
@@ -3128,6 +3167,32 @@ es:
     jogo_sigtuna: juego-el-taller-de-sigtuna
     jogo_spillings: juego-las-monedas-de-spillings
     jogo_stong: juego-los-bloques-de-turba
+    jogo_knudlavard: juego-canuto-niels-o-magnus
+    jogo_fotevik: juego-el-escudo-de-fotevik
+    jogo_blodgildet: juego-las-copas-de-roskilde
+    jogo_svantevit: juego-el-cuerno-de-svantevit
+    jogo_valdemar1: juego-la-carrera-de-valdemar
+    jogo_valdemarsmuren: juego-la-muralla-de-valdemar
+    jogo_lyo: juego-la-cesta-de-la-caceria
+    jogo_bornhoved: juego-el-escudo-de-bornhoved
+    jogo_jyskelov: juego-la-ley-de-vordingborg
+    jogo_plovpenning: juego-los-arados-de-plovpenning
+    jogo_liber: juego-el-pergamino-del-escribiente
+    jogo_estonia1346: juego-el-sello-de-la-venta
+    jogo_stralsund: juego-los-barriles-del-muelle
+    jogo_thorfinn: juego-los-espejos-de-thorfinn
+    jogo_torksey: juego-la-pieza-diferente-de-torksey
+    jogo_ullr: juego-el-hielo-de-ullr
+    jogo_vidarr: juego-el-zapato-de-vidarr
+    jogo_ahkka: juego-el-tambor-de-las-ahkka
+    jogo_anoes: juego-la-mina-de-los-enanos
+    jogo_codex: juego-las-paginas-del-codex
+    jogo_disir: juego-las-luces-de-las-disir
+    jogo_frigg-pares: juego-los-pares-de-frigg
+    jogo_haakon: juego-el-tablero-de-haakon
+    jogo_jarlshof: juego-la-torre-de-jarlshof
+    jogo_julbock: juego-el-codigo-del-cabron-de-paja
+    jogo_mastermyr: juego-las-herramientas-de-mastermyr
   curiosidades: []
   interface:
     capa: Portada

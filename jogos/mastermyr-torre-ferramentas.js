@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Mästermyr-kisten, funnet på Gotland i 1936, inneholdt mer enn 200 verktøy. Pinnetårnet er oppfunnet.",
     "h1": "Verktøy",
     "h2": "Trekk"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las herramientas de Mästermyr",
+    "sub": "Traslada las 4 herramientas de la primera clavija a la última, una cada vez: toca una clavija para coger la herramienta de arriba y toca otra para soltarla. Nunca pongas una herramienta mayor sobre una menor. Usa 28 movimientos y 150 segundos como máximo. (Teclado: teclas del 1 al 3.)",
+    "perdeu": "Los movimientos o el tiempo se acabaron",
+    "v1": "¡La pila se ha trasladado!",
+    "v2": "El baúl de Mästermyr, hallado en Gotland en 1936, tenía más de 200 herramientas. La torre de clavijas es un invento del juego.",
+    "h1": "Herramientas",
+    "h2": "Movimientos"
   }
 },
   criar: function (api) {

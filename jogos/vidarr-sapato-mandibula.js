@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Under Ragnarok trår Víðarr på kjeven til Fenrir med en sko laget av skinnrester. Markøren er oppfunnet.",
     "h1": "Treff",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El zapato de Víðarr",
+    "sub": "Toca (o pulsa Espacio) para parar el marcador dentro de la franja dorada. Cinco paradas correctas empujan la mandíbula de Fenrir. Tres paradas erróneas, o tres veces en que el marcador pase siete segundos sin pararse, y el lobo escapa. La franja se estrecha y el marcador se acelera con cada acierto.",
+    "perdeu": "Fenrir escapó",
+    "v1": "¡La mandíbula cedió!",
+    "v2": "En el Ragnarök, Víðarr pisa la mandíbula de Fenrir con un zapato hecho de retales de cuero. El marcador es un invento del juego.",
+    "h1": "Aciertos",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

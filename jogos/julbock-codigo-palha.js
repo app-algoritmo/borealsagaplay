@@ -40,6 +40,19 @@ BTJogo.registrar({
     "h1": "Forsøk",
     "h2": "Tid",
     "b1": "Send"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El código del cabrón de paja",
+    "sub": "Hay un código secreto de 4 gavillas, en 5 colores que pueden repetirse. Elige los colores y toca Enviar. Cada ficha negra indica que un color está bien colocado; cada ficha blanca, que el color existe pero está en otro sitio. Descubre el código en 8 intentos y 180 segundos. (Teclado: del 1 al 5 eligen, Borrar retrocede, Intro envía.)",
+    "perdeu": "Los intentos o el tiempo se acabaron",
+    "v1": "¡Se descubrió el código!",
+    "v2": "El julbock, el macho cabrío de Navidad escandinavo, ha tenido muchas formas, y el cabrón de paja sigue siendo habitual hoy. El código es un invento del juego.",
+    "h1": "Intento",
+    "h2": "Tiempo",
+    "b1": "Enviar"
   }
 },
   criar: function (api) {

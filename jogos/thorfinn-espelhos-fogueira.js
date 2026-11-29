@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Orknøyingenes saga gjør Torfinn Sigurdsson til en krigerjarl med land i Skottland. Speilene og bålene er oppfunnet.",
     "h1": "Vendinger",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los espejos de Thorfinn",
+    "sub": "La luz sale de la hoguera de la izquierda y avanza en línea recta hasta chocar con un espejo. Toca un espejo para girarlo (de / a \\ y viceversa). Haz que el rayo llegue a la otra hoguera, en el borde del tablero, girando espejos como máximo el número de veces indicado, en 75 segundos o menos. (Teclado: las flechas mueven el cursor, Espacio gira.)",
+    "perdeu": "Sin giros o sin tiempo",
+    "v1": "¡Las hogueras se encontraron!",
+    "v2": "La saga de las Órcadas hace de Thorfinn Sigurdsson un conde guerrero con tierras en Escocia. Los espejos y las hogueras son un invento del juego.",
+    "h1": "Giros",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

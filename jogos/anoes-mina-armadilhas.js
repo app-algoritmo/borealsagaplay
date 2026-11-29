@@ -43,6 +43,20 @@ BTJogo.registrar({
     "h2": "Feller",
     "b1": "Grav",
     "b2": "Merk"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La mina de los enanos",
+    "sub": "Toca una casilla para cavar. Cada número indica cuántas de las casillas vecinas esconden una trampa. Usa los números para hallar las casillas seguras y cávalas todas. Dos trampas pisadas o 180 segundos acaban el juego. Usa el botón para alternar entre cavar y marcar una casilla. (Teclado: las flechas mueven, Espacio cava, F marca.)",
+    "perdeu": "Demasiadas trampas o se acabó el tiempo",
+    "v1": "¡La mina está limpia!",
+    "v2": "En las fuentes nórdicas, los enanos son herreros de las joyas y las armas de los dioses. La mina y las trampas son un invento del juego.",
+    "h1": "Casillas libres",
+    "h2": "Trampas",
+    "b1": "Cavar",
+    "b2": "Marcar"
   }
 },
   criar: function (api) {

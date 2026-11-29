@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Frigg er Odins kone og bor i Fensalir. Parspillet er oppfunnet.",
     "h1": "Par",
     "h2": "Forsøk"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los pares de Frigg",
+    "sub": "Toca una ficha para darle la vuelta y toca otra para encontrar su pareja. Si son iguales, quedan descubiertas; si no, se vuelven a tapar. Encuentra los 8 pares en 20 intentos y 120 segundos como máximo. (Teclado: las flechas mueven, Espacio da la vuelta.)",
+    "perdeu": "Los intentos o el tiempo se acabaron",
+    "v1": "¡Se encontraron los ocho pares!",
+    "v2": "Frigg es la esposa de Odín y vive en Fensalir. El juego de pares es un invento.",
+    "h1": "Pares",
+    "h2": "Intentos"
   }
 },
   criar: function (api) {

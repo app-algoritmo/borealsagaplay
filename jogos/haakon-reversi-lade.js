@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Håkon Sigurdsson styrte Nord-Norge som jarl av Lade og døde omkring 995. Brettet er oppfunnet.",
     "h1": "Dine brikker",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El tablero de Haakon",
+    "sub": "Juegas con las fichas claras. Toca una casilla marcada para colocar una ficha: las fichas del rival que queden entre ella y otra tuya pasan a ser tuyas. Gana quien tenga más fichas cuando no queden más jugadas; el empate cuenta como derrota. Tienes 150 segundos. (Teclado: las flechas mueven, Espacio juega.)",
+    "perdeu": "El rival se quedó con más fichas o se acabó el tiempo",
+    "v1": "¡El tablero es tuyo!",
+    "v2": "Haakon Sigurdsson gobernó el norte de Noruega como jarl de Lade y murió hacia 995. El tablero es un invento del juego.",
+    "h1": "Tus fichas",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {
