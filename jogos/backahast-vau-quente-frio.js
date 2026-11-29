@@ -49,6 +49,22 @@ BTJogo.registrar({
     "c2": "Lunken",
     "c3": "Varm",
     "c4": "Kokende"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El vado del caballo del arroyo",
+    "sub": "El caballo del arroyo espera en un vado escondido en el río. Toca una piedra para pisarla: el color muestra si el vado está lejos o cerca (azul frío, amarillo templado, naranja caliente, rojo hirviendo). Encuentra el vado en un máximo de 7 intentos y 90 segundos. (Teclado: las flechas mueven el cursor, Espacio pisa.)",
+    "perdeu": "La niebla te tragó",
+    "v1": "¡Encontraste el vado!",
+    "v2": "En la tradición sueca, el caballo del arroyo espera junto al agua y quien se sube a él ya no baja. El vado escondido y las pistas son un invento.",
+    "h1": "Intentos",
+    "h2": "Tiempo",
+    "c1": "Frío",
+    "c2": "Templado",
+    "c3": "Caliente",
+    "c4": "Hirviendo"
   }
 },
   criar: function (api) {

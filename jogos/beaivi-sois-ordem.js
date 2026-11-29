@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Blant samene er sola også en guddom, knyttet til våren og reinen. De seksten nummererte solene er oppfunnet.",
     "h1": "Soler",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los soles de Beaivi",
+    "sub": "Dieciséis soles numerados aparecen desordenados. Tócalos en orden, del 1 al 16, lo más deprisa que puedas. Tocar un sol equivocado cuenta como error: al tercer error, o pasados 30 segundos, el sol se pone. (Teclado: las flechas mueven el cursor, Espacio toca.)",
+    "perdeu": "El sol se puso",
+    "v1": "¡El Sol salió entero!",
+    "v2": "Entre los sámi, el Sol es también una divinidad, ligada a la primavera y a los renos. Los dieciséis soles numerados son un invento.",
+    "h1": "Soles",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

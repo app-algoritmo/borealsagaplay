@@ -40,6 +40,19 @@ BTJogo.registrar({
     "h1": "Dine brikker",
     "h2": "Tid",
     "rv": "Motstander"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La cacería de Åsgårdsreia",
+    "sub": "Juegas con las piezas claras, que suben. Toca una pieza y después la casilla oscura de destino: las piezas avanzan una casilla en diagonal hacia delante. Para capturar, salta sobre una pieza del rival a la casilla vacía justo detrás; la captura es obligatoria. La pieza que llega a la última fila se convierte en reina y también anda hacia atrás. Deja al rival sin piezas o sin jugadas, en un máximo de 240 segundos. (Teclado: las flechas mueven el cursor, Espacio elige.)",
+    "perdeu": "La cacería terminó para ti",
+    "v1": "¡La banda del rival se dispersó!",
+    "v2": "Jinetes fantasma, perros y tormenta forman la Cacería Salvaje, en el Norte llamada Åsgårdsreia u Oskoreia. El tablero de capturas es un invento.",
+    "h1": "Tus piezas",
+    "h2": "Tiempo",
+    "rv": "Rival"
   }
 },
   criar: function (api) {

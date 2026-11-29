@@ -43,6 +43,20 @@ BTJogo.registrar({
     "h2": "Feil",
     "b1": "Stopp",
     "s": "Sum"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las monedas de Spillings",
+    "sub": "En cada ronda aparecen siete monedas con valores. Toca las monedas para sumarlas, intentando acercarte lo más posible a 21, sin pasarte. Cuando encuentres la mejor suma posible, toca Parar. Pasarse de 21 o parar en una suma que podía ser mayor cuenta como error. Haz 6 rondas con un máximo de 2 errores y en un máximo de 100 segundos. (Teclado: las flechas mueven el cursor, Espacio elige, Intro para.)",
+    "perdeu": "Errores o demasiado tiempo",
+    "v1": "¡El tesoro está contado!",
+    "v2": "En 1999, unos arqueólogos hallaron en Gotland más de 14.000 monedas y casi 500 brazaletes de plata. El juego de sumar hasta 21 es un invento.",
+    "h1": "Rondas",
+    "h2": "Errores",
+    "b1": "Parar",
+    "s": "Suma"
   }
 },
   criar: function (api) {

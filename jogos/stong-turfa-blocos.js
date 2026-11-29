@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I dalen Þjórsárdalur dekket aske fra Hekla middelalderske gårder. Spillet med å skjære torvblokker er oppfunnet.",
     "h1": "Blokker",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los bloques de turba",
+    "sub": "Toca un bloque: ese y todos los bloques por encima y a la derecha se cortan. Después juega el rival. Quien esté obligado a coger el bloque oscuro, en la esquina de abajo a la izquierda, pierde. Empiezas tú. Gana en un máximo de 120 segundos. (Teclado: las flechas mueven el cursor, Espacio corta.)",
+    "perdeu": "Te quedaste con el último bloque",
+    "v1": "¡El rival se quedó con el último bloque!",
+    "v2": "En el valle de Þjórsárdalur, la ceniza del Hekla cubrió granjas medievales. El juego de cortar bloques de turba es un invento.",
+    "h1": "Bloques",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

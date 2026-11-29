@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Blant samene var sieidien et sted for offer og respekt. Steinkastingen er diktet opp for spillet.",
     "h1": "Treff",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La piedra sagrada",
+    "sub": "Toca y arrastra desde la persona: la dirección da el ángulo y la distancia da la fuerza; suelta para lanzar (en el teclado, ↑↓ ángulo, ←→ fuerza, espacio lanza). Acierta la piedra sagrada 5 veces con 8 piedras, en un máximo de 150 segundos.",
+    "perdeu": "Las piedras o el tiempo se acabaron",
+    "v1": "¡La ofrenda fue aceptada!",
+    "v2": "Entre los sámi, el sieidi era un lugar de ofrenda y respeto. El lanzamiento de piedras es un invento del juego.",
+    "h1": "Aciertos",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

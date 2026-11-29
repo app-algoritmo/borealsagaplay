@@ -43,6 +43,20 @@ BTJogo.registrar({
     "h2": "Feil",
     "lm": "Mynter",
     "lp": "Kammer"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El taller de Sigtuna",
+    "sub": "Las piezas bajan por la cinta: las monedas redondas van a la izquierda y los peines de hueso van a la derecha. Toca el lado izquierdo o derecho de la pantalla (o usa ← →) para mandar la pieza de abajo. Separa 30 piezas correctas. Mandar al lado equivocado o dejar pasar una pieza cuenta como error: al tercer error, el taller se para.",
+    "perdeu": "El taller se paró",
+    "v1": "¡Las piezas están separadas!",
+    "v2": "Fundada hacia 980, Sigtuna acuñó las primeras monedas suecas. La clasificación de monedas y peines es un invento.",
+    "h1": "Piezas",
+    "h2": "Errores",
+    "lm": "Monedas",
+    "lp": "Peines"
   }
 },
   criar: function (api) {

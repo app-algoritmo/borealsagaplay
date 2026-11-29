@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Omkring 880 seilte Wulfstan fra Hedeby til Truso på sju dager og netter. Rutenettet og merkene er diktet opp for spillet.",
     "h1": "Ruter",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las marcas de la ruta",
+    "sub": "Toca una casilla vacía y después una de las cuatro marcas de abajo. Cada marca debe aparecer una sola vez en cada fila, en cada columna y en cada bloque de 2 por 2. Rellena toda la cuadrícula en un máximo de 150 segundos.",
+    "perdeu": "Se acabó el tiempo",
+    "v1": "¡La ruta está completa!",
+    "v2": "En h. 880, Wulfstan navegó de Hedeby a Truso en siete días y noches. La cuadrícula y las marcas son un invento del juego.",
+    "h1": "Casillas",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

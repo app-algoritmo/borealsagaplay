@@ -501,6 +501,19 @@ pt:
     jogo_leao: jogo-as-runas-do-leao
     jogo_reykjavik: jogo-a-peneira-dos-achados
     jogo_tratado: jogo-pergaminho-selo-e-pena
+    jogo_inga: jogo-a-prova-do-ferro-de-inga
+    jogo_ribbung: jogo-fuga-pelas-florestas-de-viken
+    jogo_sabina: jogo-o-papa-o-cardeal-ou-o-rei
+    jogo_urso: jogo-os-peixes-do-urso-branco
+    jogo_hakonshallen: jogo-as-pedras-do-grande-salao
+    jogo_gamli: jogo-o-rei-a-islandia-ou-a-duvida
+    jogo_hakonarsaga: jogo-a-pena-de-sturla
+    jogo_duggals: jogo-a-travessia-de-tnugdalus
+    jogo_tonsberg: jogo-as-moedas-do-arcebispo
+    jogo_jonraude: jogo-a-estrada-para-skara
+    jogo_maid: jogo-as-provisoes-da-donzela
+    jogo_akershus: jogo-as-muralhas-de-akershus
+    jogo_eirik2: jogo-os-navios-do-fiorde
     jogo_olafkyrre: jogo-a-igreja-sobre-o-tumulo
     jogo_magnuscego: jogo-os-golpes-do-escuro
     jogo_slembe: jogo-a-fuga-pela-floresta
@@ -1327,6 +1340,19 @@ en:
     jogo_leao: game-the-runes-of-the-lion
     jogo_reykjavik: game-the-sieve-of-finds
     jogo_tratado: game-scroll-seal-and-quill
+    jogo_inga: game-inga-s-iron-ordeal
+    jogo_ribbung: game-flight-through-the-forests-of-viken
+    jogo_sabina: game-the-pope-the-cardinal-or-the-king
+    jogo_urso: game-the-white-bear-s-fish
+    jogo_hakonshallen: game-the-stones-of-the-great-hall
+    jogo_gamli: game-the-king-iceland-or-the-doubt
+    jogo_hakonarsaga: game-sturla-s-quill
+    jogo_duggals: game-the-crossing-of-tnugdalus
+    jogo_tonsberg: game-the-archbishop-s-coins
+    jogo_jonraude: game-the-road-to-skara
+    jogo_maid: game-the-maid-s-provisions
+    jogo_akershus: game-the-walls-of-akershus
+    jogo_eirik2: game-the-ships-of-the-fjord
     jogo_olafkyrre: game-the-church-over-the-grave
     jogo_magnuscego: game-blows-from-the-dark
     jogo_slembe: game-the-flight-through-the-forest
@@ -2153,6 +2179,19 @@ en:
     jogo_leao: spill-runene-pa-loven
     jogo_reykjavik: spill-sikten-med-funn
     jogo_tratado: spill-pergament-segl-og-fjaerpenn
+    jogo_inga: spill-ingas-jernbyrd
+    jogo_ribbung: spill-flukt-gjennom-skogene-i-viken
+    jogo_sabina: spill-paven-kardinalen-eller-kongen
+    jogo_urso: spill-den-hvite-bjornens-fisk
+    jogo_hakonshallen: spill-steinene-i-storsalen
+    jogo_gamli: spill-kongen-island-eller-tvilen
+    jogo_hakonarsaga: spill-sturlas-fjaerpenn
+    jogo_duggals: spill-tnugdalus-reise
+    jogo_tonsberg: spill-erkebiskopens-mynter
+    jogo_jonraude: spill-veien-til-skara
+    jogo_maid: spill-jomfruens-proviant
+    jogo_akershus: spill-murene-pa-akershus
+    jogo_eirik2: spill-skipene-i-fjorden
     jogo_olafkyrre: spill-kirken-over-graven
     jogo_magnuscego: spill-slag-fra-morket
     jogo_slembe: spill-flukten-gjennom-skogen
@@ -3063,6 +3102,32 @@ es:
     jogo_midgard: juego-la-vuelta-sobre-midgard
     jogo_joukahainen: juego-el-duelo-de-cantos
     jogo_orlygsstadir: juego-el-campo-de-orlygsstadir
+    jogo_inga: juego-la-prueba-del-hierro-de-inga
+    jogo_ribbung: juego-huida-por-los-bosques-de-viken
+    jogo_sabina: juego-el-papa-el-cardenal-o-el-rey
+    jogo_urso: juego-los-peces-del-oso-blanco
+    jogo_hakonshallen: juego-las-piedras-del-gran-salon
+    jogo_gamli: juego-el-rey-islandia-o-la-duda
+    jogo_hakonarsaga: juego-la-pluma-de-sturla
+    jogo_duggals: juego-la-travesia-de-tnugdalus
+    jogo_tonsberg: juego-las-monedas-del-arzobispo
+    jogo_jonraude: juego-el-camino-a-skara
+    jogo_maid: juego-las-provisiones-de-la-doncella
+    jogo_akershus: juego-las-murallas-de-akershus
+    jogo_eirik2: juego-los-barcos-del-fiordo
+    jogo_andvari: juego-el-oro-de-andvari
+    jogo_rognvald: juego-la-catedral-de-kirkwall
+    jogo_sieidi: juego-la-piedra-sagrada
+    jogo_wulfstan: juego-las-marcas-de-la-ruta
+    jogo_asgardsreia: juego-la-caceria-de-asgardsreia
+    jogo_backahast: juego-el-vado-del-caballo-del-arroyo
+    jogo_beaivi: juego-los-soles-de-beaivi
+    jogo_hardrada: juego-el-zorro-y-las-ocas
+    jogo_landnamabok: juego-aterrizaje-en-la-playa
+    jogo_njordr: juego-los-dados-del-puerto
+    jogo_sigtuna: juego-el-taller-de-sigtuna
+    jogo_spillings: juego-las-monedas-de-spillings
+    jogo_stong: juego-los-bloques-de-turba
   curiosidades: []
   interface:
     capa: Portada

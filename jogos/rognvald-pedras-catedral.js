@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Byggingen av St. Magnus-katedralen i Kirkwall ble begynt i 1137 av Rögnvald Kali. Blokkpasningen er diktet opp.",
     "h1": "Rader",
     "h2": "Høyde"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La catedral de Kirkwall",
+    "sub": "Bajan bloques de arenisca. Toca a la izquierda o a la derecha del campo para mover, en el centro de arriba para girar y en el centro de abajo para soltar de golpe (flechas, espacio y ↑ en el teclado). Completa 10 filas antes de que la pila llegue arriba.",
+    "perdeu": "La pila llegó a lo alto",
+    "v1": "¡Los muros están en pie!",
+    "v2": "La catedral de San Magnus, en Kirkwall, fue iniciada en 1137 por Rögnvald Kali. El encaje de bloques es un invento.",
+    "h1": "Hileras",
+    "h2": "Altura"
   }
 },
   criar: function (api) {

@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Harald Hardråde tjenestegjorde i Kiev og i Konstantinopel og vendte hjem for å bli konge av Norge. Rev og gjess-spillet er oppfunnet.",
     "h1": "Gjess",
     "h2": "Spist"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El zorro y las ocas",
+    "sub": "Mueves las ocas: toca una oca y después una casilla libre a su lado. El zorro anda una casilla o salta sobre una oca si hay casilla libre detrás de ella. Atrapa al zorro, sin que se coma 7 ocas, en un máximo de 240 segundos. (Teclado: las flechas mueven el cursor, Espacio elige.)",
+    "perdeu": "El zorro escapó",
+    "v1": "¡El zorro está atrapado!",
+    "v2": "Harald Hardrada sirvió en Kiev y en Constantinopla y volvió para ser rey de Noruega. El zorro y las ocas son un invento.",
+    "h1": "Ocas",
+    "h2": "Comidas"
   }
 },
   criar: function (api) {

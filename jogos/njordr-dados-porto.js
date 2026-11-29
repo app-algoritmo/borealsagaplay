@@ -46,6 +46,21 @@ BTJogo.registrar({
     "b1": "Kast",
     "b2": "Lagre",
     "pl": "På båten"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los dados del puerto",
+    "sub": "Toca Lanzar para tirar el dado: cada resultado se suma a la ganancia del viaje en el barco. Si sale un 1, la ganancia del viaje se pierde y empieza otro viaje. Toca Guardar para llevar la ganancia al puerto. Guarda 50 puntos en un máximo de 14 viajes y 140 segundos. (Teclado: Espacio lanza, Intro guarda.)",
+    "perdeu": "Los viajes o el tiempo se acabaron",
+    "v1": "¡El puerto está lleno!",
+    "v2": "Entre los Vanir, Njörðr es el señor del viento, del mar y de la pesca. El juego de dados y el puerto son un invento.",
+    "h1": "Puerto",
+    "h2": "Viaje",
+    "b1": "Lanzar",
+    "b2": "Guardar",
+    "pl": "En el barco"
   }
 },
   criar: function (api) {

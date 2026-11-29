@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Landnámabók forteller hvem som kom til Island og hvor de slo seg ned. Landingen med begrenset drivstoff er oppfunnet.",
     "h1": "Drivstoff",
     "h2": "Fart"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Aterrizaje en la playa",
+    "sub": "El barco cae solo. Mantén el dedo en la pantalla (o la tecla Espacio) para activar el impulso, que gasta combustible, y arrastra el dedo (o usa ← →) para llevar el barco hasta la playa dorada. Posa sobre la playa con la suficiente lentitud: velocidad por debajo de la marca verde de la barra. Chocar o caer en la piedra y en el mar acaba el viaje.",
+    "perdeu": "El barco se perdió",
+    "v1": "¡El barco posó!",
+    "v2": "La Landnámabók cuenta quién llegó a Islandia y dónde se asentó. El aterrizaje con combustible limitado es un invento.",
+    "h1": "Combustible",
+    "h2": "Velocidad"
   }
 },
   criar: function (api) {

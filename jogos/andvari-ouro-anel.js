@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Reginsmál betaler gudene løsepengene for Otr med Andvaris gull, og ringen Andvaranaut bærer forbannelsen. Posen som fanger gull, er diktet opp.",
     "h1": "Gull",
     "h2": "Forbannelse"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El oro de Andvari",
+    "sub": "Arrastra el dedo (o usa ← →) para mover la bolsa y recoger las monedas de oro que caen. Deja pasar el anillo marcado en rojo: si cae en la bolsa, la maldición avanza. Reúne 20 monedas en un máximo de 70 segundos, con 2 anillos como mucho.",
+    "perdeu": "La maldición o el tiempo vencieron",
+    "v1": "¡El rescate está pagado!",
+    "v2": "En el Reginsmál, los dioses pagan el rescate de Otr con el oro de Andvari, y el anillo Andvaranaut lleva la maldición. La bolsa que recoge oro es un invento.",
+    "h1": "Oro",
+    "h2": "Maldición"
   }
 },
   criar: function (api) {
