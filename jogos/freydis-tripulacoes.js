@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Grønlendingenes saga inngår Freydís en avtale om å dele fortjenesten likt med de islandske brødrene Helgi og Finnbogi for en reise til Vinland, og tar i hemmelighet med flere menn enn avtalt; i Eirik Raudes saga dukker hun bare opp én gang, i angrepet fra skrælingene. Mannskapene som smelter sammen er oppfunnet.",
     "h1": "Størst",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las tripulaciones de Freydís",
+    "sub": "Cada casilla del cuadro de 4 por 4 lleva una tripulación con cierto número de hombres. Deslízalas todas con las flechas del teclado o arrastrando el dedo: dos tripulaciones iguales que se encuentran se convierten en una sola, con el doble de hombres, y en cada movimiento surge una tripulación nueva de 2 o 4. Forma una tripulación de 256 hombres antes de que el cuadro se llene sin movimientos posibles.",
+    "perdeu": "El cuadro se llenó sin movimientos posibles, o se acabó el tiempo",
+    "v1": "¡La tripulación de 256 está lista!",
+    "v2": "En la Saga de los groenlandeses, Freydís hace un pacto de beneficios iguales con los hermanos islandeses Helgi y Finnbogi para un viaje a Vinlandia y lleva en secreto más hombres de los acordados; en la Saga de Erico el Rojo, aparece una sola vez, en el ataque de los skrælingar. Las tripulaciones que se funden son un invento.",
+    "h1": "Mayor",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Völuspá oppdrar en gammel kvinne i Járnviðr, Jernskogen, Fenrirs ætt; forskerne identifiserer henne mest sannsynlig med Angrboða, mor til Fenrir, Midgardsormen og Hel i Gylfaginning. Flekken som sprer seg er oppfunnet.",
     "h1": "Trekk",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El Bosque de Hierro",
+    "sub": "En Járnviðr, la espesura se extiende desde una esquina. Toca un color de la paleta para pintar toda la mancha unida a la esquina superior izquierda; se traga las casillas vecinas que ya tenían ese color. Deja todo el terreno de un solo color en 16 movimientos como máximo. (Teclado: teclas del 1 al 5.)",
+    "perdeu": "Se acabaron los movimientos o el tiempo antes de que el bosque fuera de un solo color",
+    "v1": "¡El bosque es uno solo!",
+    "v2": "En la Völuspá, una vieja en Járnviðr, el Bosque de Hierro, cría a la prole de Fenrir; los estudiosos la identifican, como lo más probable, con Angrboða, madre de Fenrir, Jörmungandr y Hel en la Gylfaginning. La mancha que se extiende es un invento.",
+    "h1": "Movimientos",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

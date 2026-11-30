@@ -503,6 +503,19 @@ pt:
     jogo_leao: jogo-as-runas-do-leao
     jogo_reykjavik: jogo-a-peneira-dos-achados
     jogo_tratado: jogo-pergaminho-selo-e-pena
+    jogo_bakkabraedur: jogo-o-balde-de-sol-dos-irmaos
+    jogo_klaebersten: jogo-as-vasilhas-de-catpund
+    jogo_patins: jogo-o-lago-dos-patins-de-osso
+    jogo_torrfisk: jogo-o-bacalhau-da-costa
+    jogo_falcoes: jogo-os-falcoes-sadios
+    jogo_ninian: jogo-o-bau-de-prata
+    jogo_varnhem: jogo-achado-hipotese-ou-incerto
+    jogo_tartushi: jogo-o-canto-de-hedeby
+    jogo_hyllestad: jogo-as-mos-do-fiorde
+    jogo_tinturaria: jogo-o-fio-no-tacho-de-cor
+    jogo_onfim: jogo-as-letras-de-onfim
+    jogo_fuglefjell: jogo-a-borda-do-penhasco
+    jogo_svalbard: jogo-o-urso-de-1596
     jogo_tidrandi: jogo-as-nove-espadas-da-noite
     jogo_vapnfirdinga: jogo-na-saga-na-lacuna-ou-incerto
     jogo_langobardos: jogo-as-trancas-que-viram-barba
@@ -1344,6 +1357,19 @@ en:
     jogo_leao: game-the-runes-of-the-lion
     jogo_reykjavik: game-the-sieve-of-finds
     jogo_tratado: game-scroll-seal-and-quill
+    jogo_bakkabraedur: game-the-brothers-bucket-of-sunlight
+    jogo_klaebersten: game-the-vessels-of-catpund
+    jogo_patins: game-the-lake-of-the-bone-skates
+    jogo_torrfisk: game-the-cod-of-the-coast
+    jogo_falcoes: game-the-healthy-falcons
+    jogo_ninian: game-the-box-of-silver
+    jogo_varnhem: game-found-hypothesis-or-unknown
+    jogo_tartushi: game-the-singing-of-hedeby
+    jogo_hyllestad: game-the-millstones-of-the-fjord
+    jogo_tinturaria: game-the-yarn-in-the-vat-of-colour
+    jogo_onfim: game-onfim-s-letters
+    jogo_fuglefjell: game-the-cliff-edge
+    jogo_svalbard: game-the-bear-of-1596
     jogo_tidrandi: game-the-nine-swords-of-the-night
     jogo_vapnfirdinga: game-in-the-saga-in-the-gap-or-uncertain
     jogo_langobardos: game-the-braids-that-become-beards
@@ -2185,6 +2211,19 @@ en:
     jogo_leao: spill-runene-pa-loven
     jogo_reykjavik: spill-sikten-med-funn
     jogo_tratado: spill-pergament-segl-og-fjaerpenn
+    jogo_bakkabraedur: spill-brodrenes-botte-med-sollys
+    jogo_klaebersten: spill-karene-fra-catpund
+    jogo_patins: spill-innsjoen-med-beinskoytene
+    jogo_torrfisk: spill-torsken-ved-kysten
+    jogo_falcoes: spill-de-friske-falkene
+    jogo_ninian: spill-kista-med-solv
+    jogo_varnhem: spill-funn-hypotese-eller-uvisst
+    jogo_tartushi: spill-sangen-i-hedeby
+    jogo_hyllestad: spill-kvernsteinene-ved-fjorden
+    jogo_tinturaria: spill-garnet-i-fargekaret
+    jogo_onfim: spill-onfims-bokstaver
+    jogo_fuglefjell: spill-kanten-av-fuglefjellet
+    jogo_svalbard: spill-bjornen-i-1596
     jogo_tidrandi: spill-de-ni-sverdene-i-natta
     jogo_vapnfirdinga: spill-i-sagaen-i-hullet-eller-uvisst
     jogo_langobardos: spill-flettene-som-blir-skjegg
@@ -3136,6 +3175,32 @@ es:
     jogo_hermodr: juego-nueve-noches-de-hermodr
     jogo_islendingabok: juego-los-rollos-de-ari
     jogo_jonarnason: juego-los-hilos-de-los-cuentos-de-jon
+    jogo_bakkabraedur: juego-el-cubo-de-sol-de-los-hermanos
+    jogo_klaebersten: juego-las-vasijas-de-catpund
+    jogo_patins: juego-el-lago-de-los-patines-de-hueso
+    jogo_torrfisk: juego-el-bacalao-de-la-costa
+    jogo_falcoes: juego-los-halcones-sanos
+    jogo_ninian: juego-el-cofre-de-plata
+    jogo_varnhem: juego-hallazgo-hipotesis-o-incierto
+    jogo_tartushi: juego-el-canto-de-hedeby
+    jogo_hyllestad: juego-las-muelas-del-fiordo
+    jogo_tinturaria: juego-el-hilo-en-la-tina-de-color
+    jogo_onfim: juego-las-letras-de-onfim
+    jogo_fuglefjell: juego-el-borde-del-acantilado
+    jogo_svalbard: juego-el-oso-de-1596
+    jogo_lanse: juego-el-sondeo-en-l-anse-aux-meadows
+    jogo_mestermoy: juego-el-establo-de-la-mestermoy
+    jogo_nidhoggr: juego-las-raices-de-nidhoggr
+    jogo_glassberget: juego-la-subida-de-la-montana-de-cristal
+    jogo_angrboda: juego-el-bosque-de-hierro
+    jogo_borgring: juego-los-caminos-de-borgring
+    jogo_borre: juego-el-nudo-de-borre
+    jogo_freydis: juego-las-tripulaciones-de-freydis
+    jogo_heidarviga: juego-el-paramo-de-los-combates
+    jogo_heidrun: juego-el-hidromiel-de-heidrun
+    jogo_hiisi: juego-el-bosque-de-hiisi
+    jogo_hoenir: juego-el-rehen-y-los-intercambios
+    jogo_karitrestakk: juego-el-buey-y-las-cajas
   curiosidades: []
   interface:
     capa: Portada

@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Borgring, nær Køge på Sjælland, er en rund festning på rundt 145 meter på tvers, med en voll på 10 til 11 meter, kronet av en palisade. Utgravingene i 2014 datert den til 900-tallet og fant nord- og østporten der en trelleborg-planløsning ville forutsi dem. Stiene som vris er oppfunnet.",
     "h1": "Vridninger",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los caminos de Borgring",
+    "sub": "Cada casilla del tablero de 5 por 5 tiene tramos de camino. Toca una casilla para girarla un cuarto de vuelta. Une todas las casillas con el centro, donde está el anillo de la fortaleza: los caminos unidos al centro se vuelven dorados. Hazlo en 60 giros como máximo.",
+    "perdeu": "Se acabaron los giros o el tiempo antes de que todos los caminos llegaran al centro",
+    "v1": "¡Todos los caminos llegan al anillo!",
+    "v2": "Borgring, cerca de Køge, en Selandia, es un fuerte circular de unos 145 metros de ancho, con un muro de 10 a 11 metros coronado por una empalizada. Las excavaciones de 2014 lo datan en el siglo X y hallaron las puertas norte y este donde las preveía un trazado de tipo trelleborg. Los caminos que giran son un invento.",
+    "h1": "Giros",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

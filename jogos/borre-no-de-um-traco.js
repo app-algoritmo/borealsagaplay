@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Gravfeltet ved Borre i Vestfold i Norge har sju store hauger og 21 mindre. Borrestilen, knyttet til stedet, er kjent for dyre- og knuteornamenter, ofte brukt på seletøy. Knuten i én strek er oppfunnet.",
     "h1": "Tråder",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El nudo de Borre",
+    "sub": "Un nudo de hilos une los puntos del cuadro. Toca un punto para empezar y luego, uno a uno, los puntos vecinos para recorrer los hilos: cada hilo debe recorrerse una vez, ni más ni menos, sin levantar el dedo del trazo. Tocar un punto sin hilo libre hasta él, o quedarte atrapado en un punto sin hilo libre, es un error y el nudo se deshace. Tres errores ponen fin al juego.",
+    "perdeu": "Tres errores: el nudo se deshizo",
+    "v1": "¡El nudo está cerrado!",
+    "v2": "El cementerio de Borre, en Vestfold, en Noruega, tiene siete grandes túmulos y 21 menores. El estilo Borre, ligado al lugar, es conocido por adornos de animales y nudos, usados muchas veces en arreos. El nudo de un solo trazo es un invento.",
+    "h1": "Hilos",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

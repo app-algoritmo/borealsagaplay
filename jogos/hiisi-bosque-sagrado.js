@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "På estisk er hiis en hellig lund, vanligvis på høyt terreng; på finsk navnga hiisi først hellige steder og først senere mytiske vesener. I Kalevala lager Hiisi Lemminkäinens elg av råtten ved, pil og siv. Den nummererte lunden er oppfunnet.",
     "h1": "Trær",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El bosque de Hiisi",
+    "sub": "Un bosque sagrado tiene 16 claros y cuatro tipos de árbol, numerados del 1 al 4. Cada fila, cada columna y cada bloque de cuatro claros (los cuadrados de 2 por 2) tiene que llevar los cuatro árboles, sin repetir. Toca un claro vacío y luego el árbol que cabe en él. Tres plantaciones erróneas ponen fin al juego. (Teclado: las flechas mueven, las teclas del 1 al 4 plantan.)",
+    "perdeu": "Tres plantaciones erróneas: el bosque se cerró",
+    "v1": "¡El bosque está completo!",
+    "v2": "En estonio, hiis es un bosque sagrado, generalmente en terreno elevado; en finés, hiisi nombró primero lugares sagrados y solo después seres míticos. En el Kalevala, Hiisi hace el alce de Lemminkäinen con madera podrida, sauce y juncos. El bosque numerado es un invento.",
+    "h1": "Árboles",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Helge og Anne Stine Ingstad gravde ut L'Anse aux Meadows mellom 1961 og 1968. Det finnes rester av åtte bygninger, og en studie fra 2021 pekte på året 1021 som et år med norrøn aktivitet på stedet. Myrhullene er oppfunnet.",
     "h1": "Ruter",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El sondeo en L'Anse aux Meadows",
+    "sub": "El terreno está dividido en 49 casillas y esconde 6 charcas. Toca una casilla para sondearla. El número que aparece dice cuántos de los ocho vecinos esconden una charca. El primer toque siempre es seguro. Sondea todas las casillas sin charca; caer en una charca cuenta como un error, y el tercero pone fin al sondeo.",
+    "perdeu": "Las charcas se tragaron el sondeo",
+    "v1": "¡Se ha sondeado todo el terreno firme!",
+    "v2": "Helge y Anne Stine Ingstad excavaron L'Anse aux Meadows entre 1961 y 1968. Hay restos de ocho edificios, y un estudio de 2021 señaló el año 1021 como el de una actividad nórdica en el lugar. Las charcas son un invento.",
+    "h1": "Casillas",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

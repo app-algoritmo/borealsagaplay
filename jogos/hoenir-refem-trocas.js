@@ -52,6 +52,23 @@ BTJogo.registrar({
     "g2": "Du",
     "g3": "Partner",
     "g4": "Mål"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El rehén y los intercambios",
+    "sub": "Como Hœnir entre los vanir, haces intercambios con un compañero durante 10 rondas. En cada una, elige Entregar (repartir la oferta) o Guardar (quedártela). Los dos entregáis: 3 puntos para cada uno. Tú guardas y él entrega: 5 para ti y 0 para él. Tú entregas y él guarda: 0 para ti y 5 para él. Los dos guardáis: 1 punto para cada uno. El compañero empieza entregando y luego repite tu elección de la ronda anterior. Llega a 28 puntos. (Teclado: 1 entrega, 2 guarda.)",
+    "perdeu": "Se acabaron las rondas o el tiempo antes de los 28 puntos",
+    "v1": "¡Intercambios concluidos!",
+    "v2": "En la Ynglinga saga, tras la guerra entre los æsir y los vanir, Hœnir y Mímir son enviados a los vanir como rehenes; Hœnir es hecho jefe enseguida, pero depende de Mímir para decidir. Las rondas de intercambio son un invento.",
+    "h1": "Ronda",
+    "h2": "Tiempo",
+    "g0": "Entregar",
+    "g1": "Guardar",
+    "g2": "Tú",
+    "g3": "Compañero",
+    "g4": "Objetivo"
   }
 },
   criar: function (api) {

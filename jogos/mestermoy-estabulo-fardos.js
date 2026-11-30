@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Jørgen Moe skrev ned eventyret om Mestermøy, jenta som hjelper kongssønnen med kjempens oppgaver, etter fortelleren Anne Godlid, i Seljord, høsten 1842. Puslespillet er oppfunnet.",
     "h1": "Trekk",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El establo de la Mestermøy",
+    "sub": "Ocho fardos numerados están desordenados en el establo, que tiene un hueco vacío. Toca un fardo junto al hueco para empujarlo hasta allí. Pon los fardos en orden, del 1 al 8, con el hueco en la esquina de abajo a la derecha. Tienes 50 movimientos. (Teclado: flechas.)",
+    "perdeu": "Se acabaron los movimientos o el tiempo antes de que el establo quedara en orden",
+    "v1": "¡El establo está en orden!",
+    "v2": "Jørgen Moe anotó el cuento de la Mestermøy, la doncella que ayuda al hijo del rey en las tareas del gigante, de la narradora Anne Godlid, en Seljord, en el otoño de 1842. El rompecabezas es un invento.",
+    "h1": "Movimientos",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

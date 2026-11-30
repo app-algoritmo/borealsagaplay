@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Kari Trestakk av Asbjørnsen og Moe gir en gråbrun okse jenta mat og flykter med henne fra stemoren; i kobber-, sølv- og gullskogen kjemper han mot et troll i hver, og jenta tar med blader og et gulleple. Å skyve kasser er oppfunnet.",
     "h1": "Brett",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El buey y las cajas",
+    "sub": "El buey pardo empuja cajas hasta las marcas doradas del suelo. Usa las flechas del teclado, o toca junto al buey, en la dirección en que quieras andar. Solo empuja, nunca tira, y una caja cada vez; las cajas no pasan por paredes ni por otras cajas. El botón ↺ reinicia la fase. Son 3 fases.",
+    "perdeu": "Se acabó el tiempo antes de que las cajas llegaran a las marcas",
+    "v1": "¡Todas las cajas en su sitio!",
+    "v2": "En Kari Trestakk, de Asbjørnsen y Moe, un buey pardo da de comer a la niña y huye con ella de la madrastra; en los bosques de cobre, plata y oro lucha contra un troll en cada uno, y la niña se lleva hojas y una manzana de oro. Empujar cajas es un invento.",
+    "h1": "Fase",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

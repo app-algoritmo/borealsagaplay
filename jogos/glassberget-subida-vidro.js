@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I «Jomfruen på glassberget», samlet av Asbjørnsen og Moe, vokter den yngste sønnen enga på St. Hans-natten og får en hest; etter tre forsøk, i messing-, sølv- og gullrustning, rir han opp berget og tar prinsessens tre gulleple. Oppstigningen i felt er oppfunnet.",
     "h1": "Epler",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La subida de la montaña de cristal",
+    "sub": "El caballero sube la montaña de cristal por tres carriles. Toca el carril, o usa las flechas del teclado, para cambiar de sitio y esquivar las piedras que bajan. Recoge las tres manzanas de oro, que aparecen de una en una. Chocar con una piedra es un error, y tres errores ponen fin a la subida.",
+    "perdeu": "Tres piedras alcanzaron al caballero, o se acabó el tiempo",
+    "v1": "¡Las tres manzanas son tuyas!",
+    "v2": "En «La princesa en la montaña de cristal», recogida por Asbjørnsen y Moe, el hijo menor vigila el prado en la noche de San Juan y gana un caballo; tras tres intentos, con armadura de latón, de plata y de oro, sube la montaña y coge las tres manzanas de oro de la princesa. La subida por carriles es un invento.",
+    "h1": "Manzanas",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Gylfaginning gnager Níðhogg på én av de tre røttene til Yggdrasil, den som ligger over Niflheim. Rutenettet av knuter er oppfunnet.",
     "h1": "Trykk",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las raíces de Níðhöggr",
+    "sub": "Cada nudo de la raíz está entero (claro) o roído (oscuro). Al tocar un nudo, él y sus cuatro vecinos cambian de estado: el que estaba entero queda roído y el que estaba roído queda entero. Deja todos los nudos enteros en 18 toques como máximo.",
+    "perdeu": "Se acabaron los toques o el tiempo con la raíz aún roída",
+    "v1": "¡Todas las raíces están enteras!",
+    "v2": "En la Gylfaginning, Níðhöggr roe una de las tres raíces de Yggdrasill, la que está sobre Niflheimr. La cuadrícula de nudos es un invento.",
+    "h1": "Toques",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

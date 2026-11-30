@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Heiðarvíga saga, fortellingen om heidrapene, følger etterkommere av Egill Skallagrímsson i stridigheter som ender med drap på en hei. Den er dårlig bevart: tolv blad av det eneste manuskriptet brant i København i 1728. De skjulte gruppene er oppfunnet.",
     "h1": "Trykk",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El páramo de los combates",
+    "sub": "Cuatro grupos de hombres se esconden en el páramo: uno de 4 casillas, dos de 3 y uno de 2, en línea recta, en horizontal o en vertical, sin tocarse de lado. Toca una casilla para investigar: un punto gris es páramo vacío y un marcador rojo es un hombre encontrado. Cuando se hallan todas las casillas de un grupo, queda deshecho. Encuentra los cuatro grupos en 42 toques como máximo.",
+    "perdeu": "Se acabaron los toques o el tiempo antes de hallar todos los grupos",
+    "v1": "¡El páramo está limpio!",
+    "v2": "La Heiðarvíga saga, la historia de los combates del páramo, sigue a descendientes de Egill Skallagrímsson en disputas que terminan en muertes en un páramo. Llegó mal conservada: doce hojas del único manuscrito ardieron en Copenhague, en 1728. Los grupos escondidos son un invento.",
+    "h1": "Toques",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

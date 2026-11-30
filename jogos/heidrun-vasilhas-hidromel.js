@@ -43,6 +43,20 @@ BTJogo.registrar({
     "h2": "Tid",
     "g0": "Mål",
     "g1": "Trekk"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El hidromiel de Heiðrún",
+    "sub": "De la ubre de la cabra Heiðrún mana hidromiel sin parar. Tienes dos vasijas sin marcas, solo con la capacidad escrita en ellas. Usa +A y +B para llenar, −A y −B para vaciar, y A→B o B→A para trasvasar de una a otra, hasta vaciar la de origen o llenar la de destino. Deja una de las vasijas exactamente con la medida pedida. Son 5 medidas, cada una con un límite de movimientos. (Teclado: teclas del 1 al 6.)",
+    "perdeu": "Se acabaron los movimientos o el tiempo antes de alcanzar la medida",
+    "v1": "¡Todas las medidas servidas!",
+    "v2": "En la Grímnismál y en la Gylfaginning, la cabra Heiðrún está sobre el Valhalla, come las hojas del árbol Læraðr y de ella mana cada día hidromiel suficiente para emborrachar a todos los einherjar. Las vasijas y las medidas son un invento.",
+    "h1": "Medidas",
+    "h2": "Tiempo",
+    "g0": "Objetivo",
+    "g1": "Movimientos"
   }
 },
   criar: function (api) {
