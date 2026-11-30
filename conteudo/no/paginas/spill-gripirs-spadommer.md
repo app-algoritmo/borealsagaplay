@@ -12,7 +12,7 @@ card:
 ---
 
 <div class="jogo"><canvas id="jogo-gripir" aria-label="Grípirs spådommer" role="img"></canvas></div>
-<p class="jogo-nota">Trykk på spillet for å åpne det på hel skjerm. På datamaskin avslutter du med Esc; på mobil bruker du ✕-knappen.</p>
+<p class="jogo-nota">Trykk på spillet for å åpne det på hel skjerm. På datamaskin avslutter du med Esc; på mobil bruker du ✕-knappen. 🎮 Fungerer også med spillkontroller: koble den til og trykk på en knapp.</p>
 <noscript>Dette spillet krever JavaScript.</noscript>
 <script src="/g/tela.js?v=32" defer></script>
 <script src="/g/gripisspa-a-profecia-do-tio-gripir-as-runas.js?v=1" defer></script>

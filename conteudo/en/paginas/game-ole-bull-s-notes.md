@@ -12,7 +12,7 @@ card:
 ---
 
 <div class="jogo"><canvas id="jogo-bull" aria-label="Ole Bull's notes" role="img"></canvas></div>
-<p class="jogo-nota">Tap the game to open it fullscreen. On a computer, Esc exits; on a phone, use the ✕ button.</p>
+<p class="jogo-nota">Tap the game to open it fullscreen. On a computer, Esc exits; on a phone, use the ✕ button. 🎮 Also works with a game controller: connect it and press a button.</p>
 <noscript>This game needs JavaScript.</noscript>
 <script src="/g/tela.js?v=32" defer></script>
 <script src="/g/ole-bull-o-violinista-de-bergen-que-fundou-um-teatro-em-noruegues-e-uma-colonia-na-pensilvania-as-notas.js?v=1" defer></script>

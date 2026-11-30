@@ -12,7 +12,7 @@ card:
 ---
 
 <div class="jogo"><canvas id="jogo-oslo1161" aria-label="Natten i Oslo" role="img"></canvas></div>
-<p class="jogo-nota">Trykk på spillet for å åpne det på hel skjerm. På datamaskin avslutter du med Esc; på mobil bruker du ✕-knappen.</p>
+<p class="jogo-nota">Trykk på spillet for å åpne det på hel skjerm. På datamaskin avslutter du med Esc; på mobil bruker du ✕-knappen. 🎮 Fungerer også med spillkontroller: koble den til og trykk på en knapp.</p>
 <noscript>Dette spillet krever JavaScript.</noscript>
 <script src="/g/tela.js?v=32" defer></script>
 <script src="/g/batalha-de-oslo-1161-as-tochas-e-as-sentinelas.js?v=1" defer></script>

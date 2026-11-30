@@ -12,7 +12,7 @@ card:
 ---
 
 <div class="jogo"><canvas id="jogo-valdemar1" aria-label="Valdemar's run" role="img"></canvas></div>
-<p class="jogo-nota">Tap the game to open it fullscreen. On a computer, Esc exits; on a phone, use the ✕ button.</p>
+<p class="jogo-nota">Tap the game to open it fullscreen. On a computer, Esc exits; on a phone, use the ✕ button. 🎮 Also works with a game controller: connect it and press a button.</p>
 <noscript>This game needs JavaScript.</noscript>
 <script src="/g/tela.js?v=32" defer></script>
 <script src="/g/valdemar-o-grande-a-corrida-pela-fazenda-de-asser-rig.js?v=1" defer></script>

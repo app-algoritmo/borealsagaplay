@@ -12,7 +12,7 @@ card:
 ---
 
 <div class="jogo"><canvas id="jogo-franks" aria-label="Platene i skrinet" role="img"></canvas></div>
-<p class="jogo-nota">Trykk på spillet for å åpne det på hel skjerm. På datamaskin avslutter du med Esc; på mobil bruker du ✕-knappen.</p>
+<p class="jogo-nota">Trykk på spillet for å åpne det på hel skjerm. På datamaskin avslutter du med Esc; på mobil bruker du ✕-knappen. 🎮 Fungerer også med spillkontroller: koble den til og trykk på en knapp.</p>
 <noscript>Dette spillet krever JavaScript.</noscript>
 <script src="/g/tela.js?v=32" defer></script>
 <script src="/g/o-cofre-de-franks-o-cofre-de-osso-de-baleia-com-weland-e-runas-as-placas.js?v=1" defer></script>

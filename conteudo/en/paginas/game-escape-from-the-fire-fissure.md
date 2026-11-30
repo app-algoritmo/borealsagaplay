@@ -12,7 +12,7 @@ card:
 ---
 
 <div class="jogo"><canvas id="jogo-eldgja" aria-label="Escape from the fire fissure" role="img"></canvas></div>
-<p class="jogo-nota">Tap the game to open it fullscreen. On a computer, Esc exits; on a phone, use the ✕ button.</p>
+<p class="jogo-nota">Tap the game to open it fullscreen. On a computer, Esc exits; on a phone, use the ✕ button. 🎮 Also works with a game controller: connect it and press a button.</p>
 <noscript>This game needs JavaScript.</noscript>
 <script src="/g/tela.js?v=32" defer></script>
 <script src="/g/eldgja-a-fenda-de-fogo-de-939-na-islandia-as-ovelhas-e-a-lava.js?v=1" defer></script>

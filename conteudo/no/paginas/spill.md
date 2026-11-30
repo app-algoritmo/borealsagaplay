@@ -5,7 +5,7 @@ olho: Boreal Arcade
 template: arcade
 atualizado: november 2026
 ax:
-  lead: "Hvert eventyr er født av en historie utgitt på nettstedet. Fisk opp en slange med Tor, kryss isen med Leiv, smi sverd, rist runer og spill hnefatafl. Det åpner seg på hel skjerm på mobil, nettbrett eller datamaskin."
+  lead: "Hvert eventyr er født av en historie utgitt på nettstedet. Fisk opp en slange med Tor, kryss isen med Leiv, smi sverd, rist runer og spill hnefatafl. Det åpner seg på hel skjerm på mobil, nettbrett eller datamaskin. Det fungerer også med spillkontroller, i tillegg til berøring og tastatur."
   btn_sorteio: "Trekk et tilfeldig eventyr"
   btn_ver: "Se alle spillene"
   progresso: "Min fremgang"

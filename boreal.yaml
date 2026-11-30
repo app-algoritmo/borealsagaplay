@@ -849,7 +849,7 @@ pt:
     n_historias: histórias
     entrar: Entrar
     jogos_titulo: Jogue as histórias
-    jogos_texto: Cada história publicada aqui tem um jogo para jogar em tela cheia, no celular, no tablet ou no computador. Sem cadastro, sem coleta de dados.
+    jogos_texto: Cada história publicada aqui tem um jogo para jogar em tela cheia, no celular, no tablet ou no computador. Sem cadastro, sem coleta de dados. Funciona também com controle (joystick).
     jogos_botao: Abrir o Arcade
     jogos_n: jogos prontos para jogar
     assine_titulo: Receba as próximas histórias
@@ -1703,7 +1703,7 @@ en:
     n_historias: stories
     entrar: Enter
     jogos_titulo: Play the stories
-    jogos_texto: Every story published here has a game you can play fullscreen, on a phone, tablet or computer. No sign-up, no data collection.
+    jogos_texto: Every story published here has a game you can play fullscreen, on a phone, tablet or computer. No sign-up, no data collection. It also works with a game controller.
     jogos_botao: Open the Arcade
     jogos_n: games ready to play
     assine_titulo: Get the next stories
@@ -2557,7 +2557,7 @@ en:
     n_historias: historier
     entrar: Gå inn
     jogos_titulo: Spill historiene
-    jogos_texto: Til hver historie som utgis her finnes et spill du kan spille på hel skjerm, på mobil, nettbrett eller datamaskin. Uten registrering og uten datainnsamling.
+    jogos_texto: Til hver historie som utgis her finnes et spill du kan spille på hel skjerm, på mobil, nettbrett eller datamaskin. Uten registrering og uten datainnsamling. Det fungerer også med spillkontroller.
     jogos_botao: Åpne arkaden
     jogos_n: spill klare til å spilles
     assine_titulo: Få de neste historiene
@@ -3226,7 +3226,7 @@ es:
     n_historias: historias
     entrar: Entrar
     jogos_titulo: Juega las historias
-    jogos_texto: Cada historia publicada aquí tiene un juego que puedes jugar a pantalla completa, en el móvil, la tableta o el ordenador. Sin registro y sin recogida de datos.
+    jogos_texto: Cada historia publicada aquí tiene un juego que puedes jugar a pantalla completa, en el móvil, la tableta o el ordenador. Sin registro y sin recogida de datos. También funciona con mando.
     jogos_botao: Abrir la sala de juegos
     jogos_n: juegos listos para jugar
     assine_titulo: Recibe las próximas historias

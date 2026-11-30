@@ -12,7 +12,7 @@ card:
 ---
 
 <div class="jogo"><canvas id="jogo-dumbarton" aria-label="La roca de Alt Clut" role="img"></canvas></div>
-<p class="jogo-nota">Toca el juego para abrirlo a pantalla completa. En el ordenador, Esc sale; en el móvil, usa el botón ✕.</p>
+<p class="jogo-nota">Toca el juego para abrirlo a pantalla completa. En el ordenador, Esc sale; en el móvil, usa el botón ✕. 🎮 También funciona con mando: conéctalo y pulsa un botón.</p>
 <noscript>Este juego necesita JavaScript.</noscript>
 <script src="/g/tela.js?v=32" defer></script>
 <script src="/g/dumbarton-870-o-cerco-a-rocha-de-alt-clut-os-golpes.js?v=1" defer></script>

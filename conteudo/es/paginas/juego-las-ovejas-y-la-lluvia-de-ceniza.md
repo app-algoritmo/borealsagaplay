@@ -12,7 +12,7 @@ card:
 ---
 
 <div class="jogo"><canvas id="jogo-hekla" aria-label="Las ovejas y la lluvia de ceniza" role="img"></canvas></div>
-<p class="jogo-nota">Toca el juego para abrirlo a pantalla completa. En el ordenador, Esc sale; en el móvil, usa el botón ✕.</p>
+<p class="jogo-nota">Toca el juego para abrirlo a pantalla completa. En el ordenador, Esc sale; en el móvil, usa el botón ✕. 🎮 También funciona con mando: conéctalo y pulsa un botón.</p>
 <noscript>Este juego necesita JavaScript.</noscript>
 <script src="/g/tela.js?v=32" defer></script>
 <script src="/g/hekla-o-vulcao-islandes-que-a-idade-media-chamou-de-porta-do-inferno-as-ovelhas.js?v=1" defer></script>

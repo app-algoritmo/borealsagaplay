@@ -12,7 +12,7 @@ card:
 ---
 
 <div class="jogo"><canvas id="jogo-egill" aria-label="El banquete de los gigantes" role="img"></canvas></div>
-<p class="jogo-nota">Toca el juego para abrirlo a pantalla completa. En el ordenador, Esc sale; en el móvil, usa el botón ✕.</p>
+<p class="jogo-nota">Toca el juego para abrirlo a pantalla completa. En el ordenador, Esc sale; en el móvil, usa el botón ✕. 🎮 También funciona con mando: conéctalo y pulsa un botón.</p>
 <noscript>Este juego necesita JavaScript.</noscript>
 <script src="/g/tela.js?v=32" defer></script>
 <script src="/g/egils-saga-einhenda-o-casamento-dos-gigantes-os-golpes-dos-gigantes.js?v=1" defer></script>

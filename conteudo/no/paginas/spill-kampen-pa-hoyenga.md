@@ -12,7 +12,7 @@ card:
 ---
 
 <div class="jogo"><canvas id="jogo-vapnf" aria-label="Kampen på høyenga" role="img"></canvas></div>
-<p class="jogo-nota">Trykk på spillet for å åpne det på hel skjerm. På datamaskin avslutter du med Esc; på mobil bruker du ✕-knappen.</p>
+<p class="jogo-nota">Trykk på spillet for å åpne det på hel skjerm. På datamaskin avslutter du med Esc; på mobil bruker du ✕-knappen. 🎮 Fungerer også med spillkontroller: koble den til og trykk på en knapp.</p>
 <noscript>Dette spillet krever JavaScript.</noscript>
 <script src="/g/tela.js?v=32" defer></script>
 <script src="/g/vapnfirdinga-saga-a-luta-no-campo-de-feno.js?v=1" defer></script>

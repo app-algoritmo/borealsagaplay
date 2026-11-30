@@ -12,7 +12,7 @@ card:
 ---
 
 <div class="jogo"><canvas id="jogo-eikthyrnir" aria-label="As gotas de Hvergelmir" role="img"></canvas></div>
-<p class="jogo-nota">Toque no jogo para abrir em tela cheia. No computador, Esc sai; no celular, use o botão ✕.</p>
+<p class="jogo-nota">Toque no jogo para abrir em tela cheia. No computador, Esc sai; no celular, use o botão ✕. 🎮 Também funciona com controle: conecte e aperte um botão.</p>
 <noscript>Este jogo precisa de JavaScript.</noscript>
 <script src="/g/tela.js?v=32" defer></script>
 <script src="/g/eikthyrnir-o-cervo-do-valhalla-as-gotas-que-caem-em-hvergelmir.js?v=1" defer></script>
