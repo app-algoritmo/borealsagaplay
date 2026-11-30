@@ -118,6 +118,7 @@ pt:
       - { rotulo: Correções, url: /pt/correcoes/ }
       - { rotulo: Fale conosco, url: /pt/contato/ }
       - { rotulo: Novidades, url: /pt/novidades/ }
+      - { rotulo: Perguntas frequentes, url: /pt/perguntas-frequentes/ }
       - { rotulo: Apoie o site, url: /pt/apoie/ }
     links_legal:
       - { rotulo: Assinatura, url: /pt/assinatura/ }
@@ -141,6 +142,7 @@ pt:
     apoio: apoie
     jogos: jogos
     novidades: novidades
+    faq: perguntas-frequentes
     progresso: meu-progresso
     galeria: galeria
     album: album
@@ -977,6 +979,7 @@ en:
       - { rotulo: Corrections, url: /corrections/ }
       - { rotulo: Contact us, url: /contact/ }
       - { rotulo: News, url: /news/ }
+      - { rotulo: FAQ, url: /faq/ }
       - { rotulo: Support the site, url: /support/ }
     links_legal:
       - { rotulo: Subscription, url: /subscribe/ }
@@ -997,6 +1000,7 @@ en:
     apoio: support
     jogos: games
     novidades: news
+    faq: faq
     progresso: my-progress
     galeria: gallery
     album: album
@@ -1833,6 +1837,7 @@ en:
       - { rotulo: Rettelser, url: /no/rettelser/ }
       - { rotulo: Kontakt oss, url: /no/kontakt/ }
       - { rotulo: Nyheter, url: /no/nyheter/ }
+      - { rotulo: Spørsmål og svar, url: /no/sporsmal-og-svar/ }
       - { rotulo: Støtt nettstedet, url: /no/stott/ }
     links_legal:
       - { rotulo: Abonnement, url: /no/abonner/ }
@@ -1853,6 +1858,7 @@ en:
     apoio: stott
     jogos: spill
     novidades: nyheter
+    faq: sporsmal-og-svar
     progresso: min-fremgang
     galeria: galleri
     album: album
@@ -2689,6 +2695,7 @@ es:
       - { rotulo: Correcciones, url: /es/correcciones/ }
       - { rotulo: Contacto, url: /es/contacto/ }
       - { rotulo: Novedades, url: /es/novedades/ }
+      - { rotulo: Preguntas frecuentes, url: /es/preguntas-frecuentes/ }
       - { rotulo: Apoya el sitio, url: /es/apoya/ }
     links_legal:
       - { rotulo: Suscripción, url: /es/suscripcion/ }
@@ -2709,6 +2716,7 @@ es:
     apoio: apoya
     jogos: juegos
     novidades: novedades
+    faq: preguntas-frecuentes
     progresso: mi-progreso
     galeria: galeria
     album: album

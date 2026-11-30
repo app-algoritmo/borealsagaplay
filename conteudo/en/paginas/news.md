@@ -5,6 +5,14 @@ olho: Boreal Saga Play bulletin
 template: novidades
 atualizado: 30-11-2026
 itens:
+- id: faq
+  iso: '2026-11-30'
+  data: November 30, 2026
+  tag: Help
+  titulo: Frequently asked questions
+  texto: Quick answers about the games, the Sticker Album, the account, AR and VR, the shop and privacy, all on one page.
+  link: /faq/
+  rotulo: See the questions
 - id: conta
   iso: '2026-11-30'
   data: November 30, 2026

@@ -5,6 +5,14 @@ olho: Nytt fra Boreal Saga Play
 template: novidades
 atualizado: 30-11-2026
 itens:
+- id: faq
+  iso: '2026-11-30'
+  data: 30. november 2026
+  tag: Hjelp
+  titulo: Vanlige spørsmål
+  texto: Raske svar om spillene, klistremerkealbumet, kontoen, AR og VR, butikken og personvern, samlet på én side.
+  link: /no/sporsmal-og-svar/
+  rotulo: Se spørsmålene
 - id: conta
   iso: '2026-11-30'
   data: 30. november 2026

@@ -5,6 +5,14 @@ olho: Boletim do Boreal Saga Play
 template: novidades
 atualizado: 30-11-2026
 itens:
+- id: faq
+  iso: '2026-11-30'
+  data: 30 de novembro de 2026
+  tag: Ajuda
+  titulo: Perguntas frequentes
+  texto: Respostas rápidas sobre os jogos, o Álbum de figurinhas, a conta, AR e VR, a loja e a privacidade, em uma página só.
+  link: /pt/perguntas-frequentes/
+  rotulo: Ver as perguntas
 - id: conta
   iso: '2026-11-30'
   data: 30 de novembro de 2026

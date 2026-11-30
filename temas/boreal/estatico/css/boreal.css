@@ -801,3 +801,23 @@ main a.botao:hover,main a.botao:focus{background:#5e1717;color:#fff !important}
   .faixa-topo .topo-marca{gap:4px}
   .faixa-topo .env{letter-spacing:.03em}
 }
+/* faq + novidades em papiro */
+.faq{max-width:760px;margin:26px auto 0}
+.faq-grupo{margin:0 0 28px}
+.faq-grupo h2{margin:0 0 10px;font-family:var(--display);font-size:24px;line-height:1.2}
+.faq-item{border-top:1px solid rgba(74,47,23,.28)}
+.faq-item:last-child{border-bottom:1px solid rgba(74,47,23,.28)}
+.faq-item summary{cursor:pointer;list-style:none;padding:14px 34px 14px 2px;position:relative;font-family:var(--util);font-size:16px;font-weight:600;line-height:1.4}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:22px;font-weight:400;line-height:1;transition:transform .2s}
+.faq-item[open] summary::after{content:"\2212"}
+.faq-item summary:hover{opacity:.8}
+.faq-item summary:focus-visible{outline:2px solid #8a2f14;outline-offset:2px}
+.faq-r{padding:0 34px 16px 2px}
+.faq-r p{margin:0}
+.faq-r a{text-decoration:underline}
+body.pergaminho .faq-grupo h2,body.pergaminho .nv-item h2,body.pergaminho .nv-item h2 a{color:#2b1809}
+body.pergaminho .faq,body.pergaminho .novidades{color:#33200e}
+body.pergaminho .faq-r a,body.pergaminho .nv-link a,body.pergaminho .nv-rss a{color:#8a2f14}
+body.pergaminho .faq-item summary{color:#2b1809}
+body.pergaminho .nv-item{border-top-color:rgba(74,47,23,.28)}

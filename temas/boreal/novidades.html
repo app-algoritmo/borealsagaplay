@@ -2,6 +2,8 @@
 {% block titulo %}{{ pagina.titulo }} — {{ site.nome }}{% endblock %}
 {% block descricao %}{{ pagina.resumo|default(t.descricao) }}{% endblock %}
 
+{% block corpo_classe %}pergaminho{% endblock %}
+
 {% block conteudo %}
 <article class="materia">
   <div class="cabeca-materia">
