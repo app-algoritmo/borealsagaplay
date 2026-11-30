@@ -1,36 +1,108 @@
 ---
-titulo: "Novidades"
-resumo: "O que há de novo no Boreal Saga Play: jogos, histórias, idiomas e recursos. Atualizado a cada novidade."
-olho: "Boletim do Boreal Saga Play"
+titulo: Novidades
+resumo: 'O que há de novo no Boreal Saga Play: jogos, histórias, idiomas e recursos. Atualizado a cada novidade.'
+olho: Boletim do Boreal Saga Play
 template: novidades
-atualizado: "30-11-2026"
+atualizado: 30-11-2026
 itens:
-  - id: controle
-    iso: "2026-11-30"
-    data: "30 de novembro de 2026"
-    tag: "Recurso"
-    titulo: "Os jogos agora funcionam com controle"
-    texto: "Todos os jogos do Boreal Saga Play aceitam controle (joystick): conecte o seu, aperte um botão e jogue. O toque e o teclado continuam funcionando como antes."
-    link: "/pt/jogos/"
-    rotulo: "Ver os jogos"
-  - id: espanhol
-    iso: "2026-11-30"
-    data: "30 de novembro de 2026"
-    tag: "Idiomas"
-    titulo: "Mais histórias em espanhol"
-    texto: "Nas duas últimas semanas, 26 histórias antigas ganharam versão em espanhol da Espanha, junto com os jogos delas. Seguimos traduzindo o acervo aos poucos."
-  - id: toda-semana
-    iso: "2026-11-30"
-    data: "30 de novembro de 2026"
-    tag: "Histórias"
-    titulo: "Histórias e jogos novos toda semana"
-    texto: "Cada semana chegam 13 histórias novas, em português, inglês, norueguês e espanhol, e cada uma tem um jogo. Os mais recentes aparecem primeiro no Arcade."
-    link: "/pt/jogos/"
-    rotulo: "Abrir o Arcade"
-  - id: conta-e-trocas
-    iso: "2026-11-30"
-    data: "30 de novembro de 2026"
-    tag: "Em preparo"
-    titulo: "Conta opcional e troca de figurinhas"
-    texto: "Estamos preparando uma conta opcional, para levar seu álbum e seu progresso a outros aparelhos, e a troca de figurinhas repetidas entre jogadores. Ainda não há data. O site continua funcionando sem conta."
+- id: conta
+  iso: '2026-11-30'
+  data: 30 de novembro de 2026
+  tag: Recurso
+  titulo: Conta opcional para levar o álbum a outros aparelhos
+  texto: Agora você pode entrar com o seu e-mail, sem senha (um link chega à sua caixa de entrada), e levar o álbum e o progresso a outros aparelhos. É opcional, para pessoas com 13 anos ou mais, e dá para apagar tudo quando quiser.
+  link: /pt/album/#conta
+  rotulo: Abrir o Álbum
+- id: 3d-ar
+  iso: '2026-11-30'
+  data: 30 de novembro de 2026
+  tag: Recurso
+  titulo: Figurinhas em 3D e realidade aumentada
+  texto: 'Na Galeria e no Álbum, abra uma figurinha e toque em "Ver em 3D e AR": gire a figurinha com o dedo e, em celulares compatíveis, veja-a sobre a sua mesa. Os jogos do site também são em 3D.'
+  link: /pt/galeria/
+  rotulo: Ver a Galeria
+- id: vr
+  iso: '2026-11-30'
+  data: 30 de novembro de 2026
+  tag: Recurso
+  titulo: Cinema VR Boreal
+  texto: Assista às histórias numa tela gigante, com profundidade 3D e narração, no celular ou num óculos de celular.
+  link: /pt/vr/
+  rotulo: Entrar no cinema VR
+- id: reinos
+  iso: '2026-11-30'
+  data: 30 de novembro de 2026
+  tag: Página
+  titulo: Os Quatro Reinos
+  texto: 'Asgard, Jotunheim, Muspelheim e Niflheim: a história de cada reino, com o seu brasão.'
+  link: /pt/reinos/
+  rotulo: Ver os reinos
+- id: personagens
+  iso: '2026-11-30'
+  data: 30 de novembro de 2026
+  tag: Página
+  titulo: Personagens
+  texto: Deuses, gigantes, trolls, bruxas, anões, criaturas e heróis das histórias do Boreal Saga Play num só lugar.
+  link: /pt/personagens/
+  rotulo: Ver os personagens
+- id: glossario
+  iso: '2026-11-30'
+  data: 30 de novembro de 2026
+  tag: Página
+  titulo: Glossário
+  texto: 'As palavras do mundo nórdico explicadas de forma simples: deuses, lugares, seres e costumes.'
+  link: /pt/glossario/
+  rotulo: Abrir o glossário
+- id: progresso
+  iso: '2026-11-30'
+  data: 30 de novembro de 2026
+  tag: Página
+  titulo: Meu progresso
+  texto: Veja quantos jogos você já venceu, com medalhas por dificuldade. O progresso fica salvo neste aparelho e acompanha você se usar a conta do álbum.
+  link: /pt/meu-progresso/
+  rotulo: Ver meu progresso
+- id: loja
+  iso: '2026-11-30'
+  data: 30 de novembro de 2026
+  tag: Loja
+  titulo: A loja do Boreal Saga Play
+  texto: A loja online tem endereço próprio, shop.borealsagaplay.com. Você chega a ela pela sacola no topo do site ou pelo rodapé.
+  link: https://shop.borealsagaplay.com
+  rotulo: Visitar a loja
+- id: apoie
+  iso: '2026-11-30'
+  data: 30 de novembro de 2026
+  tag: Apoio
+  titulo: Apoie o site
+  texto: O Boreal Saga Play é gratuito. Se quiser ajudar, pode doar o quanto desejar.
+  link: /pt/apoie/
+  rotulo: Apoiar o site
+- id: controle
+  iso: '2026-11-30'
+  data: 30 de novembro de 2026
+  tag: Recurso
+  titulo: Os jogos agora funcionam com controle
+  texto: 'Todos os jogos do Boreal Saga Play aceitam controle (joystick): conecte o seu, aperte um botão e jogue. O toque e o teclado continuam funcionando como antes.'
+  link: /pt/jogos/
+  rotulo: Ver os jogos
+- id: espanhol
+  iso: '2026-11-30'
+  data: 30 de novembro de 2026
+  tag: Idiomas
+  titulo: Mais histórias em espanhol
+  texto: Nas duas últimas semanas, 26 histórias antigas ganharam versão em espanhol da Espanha, junto com os jogos delas. Seguimos traduzindo o acervo aos poucos.
+- id: toda-semana
+  iso: '2026-11-30'
+  data: 30 de novembro de 2026
+  tag: Histórias
+  titulo: Histórias e jogos novos toda semana
+  texto: Cada semana chegam 13 histórias novas, em português, inglês, norueguês e espanhol, e cada uma tem um jogo. Os mais recentes aparecem primeiro no Arcade.
+  link: /pt/jogos/
+  rotulo: Abrir o Arcade
+- id: trocas
+  iso: '2026-11-30'
+  data: 30 de novembro de 2026
+  tag: Em preparo
+  titulo: Troca de figurinhas repetidas
+  texto: Estamos preparando a troca de figurinhas repetidas entre jogadores. Ainda não há data. Por enquanto, as repetidas viram brasas.
 ---

@@ -1,36 +1,108 @@
 ---
-titulo: "News"
-resumo: "What is new at Boreal Saga Play: games, stories, languages and features. Updated with each piece of news."
-olho: "Boreal Saga Play bulletin"
+titulo: News
+resumo: 'What is new at Boreal Saga Play: games, stories, languages and features. Updated with each piece of news.'
+olho: Boreal Saga Play bulletin
 template: novidades
-atualizado: "30-11-2026"
+atualizado: 30-11-2026
 itens:
-  - id: controller
-    iso: "2026-11-30"
-    data: "November 30, 2026"
-    tag: "Feature"
-    titulo: "The games now work with a game controller"
-    texto: "Every game at Boreal Saga Play accepts a game controller (joystick): connect yours, press a button and play. Touch and keyboard keep working as before."
-    link: "/games/"
-    rotulo: "See the games"
-  - id: spanish
-    iso: "2026-11-30"
-    data: "November 30, 2026"
-    tag: "Languages"
-    titulo: "More stories in Spanish"
-    texto: "Over the last two weeks, 26 older stories gained a Spanish (Spain) version, together with their games. We keep translating the archive step by step."
-  - id: every-week
-    iso: "2026-11-30"
-    data: "November 30, 2026"
-    tag: "Stories"
-    titulo: "New stories and games every week"
-    texto: "Every week brings 13 new stories in Portuguese, English, Norwegian and Spanish, and each one has a game. The newest appear first in the Arcade."
-    link: "/games/"
-    rotulo: "Open the Arcade"
-  - id: account-and-swaps
-    iso: "2026-11-30"
-    data: "November 30, 2026"
-    tag: "In the works"
-    titulo: "Optional account and sticker swaps"
-    texto: "We are preparing an optional account, to take your album and progress to other devices, and swaps of duplicate stickers between players. There is no date yet. The site keeps working without an account."
+- id: conta
+  iso: '2026-11-30'
+  data: November 30, 2026
+  tag: Feature
+  titulo: Optional account to take your album to other devices
+  texto: You can now sign in with your email, no password (a link arrives in your inbox), and take your album and progress to other devices. It is optional, for people aged 13 or older, and you can delete everything whenever you like.
+  link: /album/#conta
+  rotulo: Open the Album
+- id: 3d-ar
+  iso: '2026-11-30'
+  data: November 30, 2026
+  tag: Feature
+  titulo: Stickers in 3D and augmented reality
+  texto: 'In the Gallery and the Album, open a sticker and tap "View in 3D and AR": turn it with your finger and, on supported phones, see it on your table. The games on the site are 3D too.'
+  link: /gallery/
+  rotulo: See the Gallery
+- id: vr
+  iso: '2026-11-30'
+  data: November 30, 2026
+  tag: Feature
+  titulo: Boreal VR Cinema
+  texto: Watch the stories on a giant screen, with 3D depth and narration, on your phone or in a phone headset.
+  link: /vr/
+  rotulo: Enter the VR cinema
+- id: reinos
+  iso: '2026-11-30'
+  data: November 30, 2026
+  tag: Page
+  titulo: The Four Realms
+  texto: 'Asgard, Jotunheim, Muspelheim and Niflheim: the story of each realm, with its crest.'
+  link: /realms/
+  rotulo: See the realms
+- id: personagens
+  iso: '2026-11-30'
+  data: November 30, 2026
+  tag: Page
+  titulo: Characters
+  texto: Gods, giants, trolls, witches, dwarfs, creatures and heroes from the Boreal Saga Play stories in one place.
+  link: /characters/
+  rotulo: See the characters
+- id: glossario
+  iso: '2026-11-30'
+  data: November 30, 2026
+  tag: Page
+  titulo: Glossary
+  texto: 'The words of the Norse world explained simply: gods, places, beings and customs.'
+  link: /glossary/
+  rotulo: Open the glossary
+- id: progresso
+  iso: '2026-11-30'
+  data: November 30, 2026
+  tag: Page
+  titulo: My progress
+  texto: See how many games you have won, with medals by difficulty. Your progress is saved on this device and goes with you if you use the album account.
+  link: /my-progress/
+  rotulo: See my progress
+- id: loja
+  iso: '2026-11-30'
+  data: November 30, 2026
+  tag: Shop
+  titulo: The Boreal Saga Play shop
+  texto: The online shop has its own address, shop.borealsagaplay.com. Reach it from the bag at the top of the site or from the footer.
+  link: https://shop.borealsagaplay.com
+  rotulo: Visit the shop
+- id: apoie
+  iso: '2026-11-30'
+  data: November 30, 2026
+  tag: Support
+  titulo: Support the site
+  texto: Boreal Saga Play is free. If you want to help, you can donate as much as you like.
+  link: /support/
+  rotulo: Support the site
+- id: controller
+  iso: '2026-11-30'
+  data: November 30, 2026
+  tag: Feature
+  titulo: The games now work with a game controller
+  texto: 'Every game at Boreal Saga Play accepts a game controller (joystick): connect yours, press a button and play. Touch and keyboard keep working as before.'
+  link: /games/
+  rotulo: See the games
+- id: spanish
+  iso: '2026-11-30'
+  data: November 30, 2026
+  tag: Languages
+  titulo: More stories in Spanish
+  texto: Over the last two weeks, 26 older stories gained a Spanish (Spain) version, together with their games. We keep translating the archive step by step.
+- id: every-week
+  iso: '2026-11-30'
+  data: November 30, 2026
+  tag: Stories
+  titulo: New stories and games every week
+  texto: Every week brings 13 new stories in Portuguese, English, Norwegian and Spanish, and each one has a game. The newest appear first in the Arcade.
+  link: /games/
+  rotulo: Open the Arcade
+- id: trocas
+  iso: '2026-11-30'
+  data: November 30, 2026
+  tag: In the works
+  titulo: Swapping duplicate stickers
+  texto: We are preparing swaps of duplicate stickers between players. There is no date yet. For now, duplicates turn into embers.
 ---
