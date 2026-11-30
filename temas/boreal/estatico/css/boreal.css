@@ -775,3 +775,7 @@ body.pergaminho.pergaminho-cinema main::before{
   background:url("/estatico/img/perg-cinema-friso.svg") center/auto 100% repeat-x;opacity:.6;
 }
 @media (max-width:600px){body.pergaminho.pergaminho-cinema::after{background-size:520px 520px;opacity:.11}}
+
+/* Botão de doação (página Apoie) */
+main a.botao,main a.botao:visited{display:inline-block;margin:.4rem 0 1rem;padding:.75rem 1.6rem;background:#7a1f1f;color:#fff8e8 !important;border-radius:6px;font-weight:700;text-decoration:none;box-shadow:0 2px 0 #4a1010}
+main a.botao:hover,main a.botao:focus{background:#5e1717;color:#fff !important}

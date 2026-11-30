@@ -31,3 +31,5 @@ Os jogos não gravam nem enviam dados. O formulário da newsletter só guarda o 
 O Google atua como controlador independente dos dados que coleta para publicidade e medição. O tratamento feito por ele segue as políticas do próprio Google, que a janela de consentimento apresenta no momento da escolha. Mais detalhes na [política de privacidade](/pt/privacidade/).
 
 A loja online (shop.borealsagaplay.com) fica em endereço separado e pode ter os próprios cookies, descritos nela.
+
+A página de doação fica no Stripe (donate.stripe.com), que pode usar os próprios cookies, descritos nele.

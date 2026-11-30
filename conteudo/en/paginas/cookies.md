@@ -31,3 +31,5 @@ The games neither store nor send data. The newsletter form keeps only what you t
 Google acts as an independent controller of the data it collects for advertising and measurement. Its processing follows Google's own policies, which the consent window presents at the time of choice. More in the [privacy policy](/privacy/).
 
 The online shop (shop.borealsagaplay.com) is at a separate address and may have its own cookies, described there.
+
+The donation page is hosted by Stripe (donate.stripe.com), which may use its own cookies, described there.

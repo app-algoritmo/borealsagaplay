@@ -50,6 +50,10 @@ Norsk rett gjelder. Ingenting i disse vilkårene fjerner de ufravikelige rettigh
 
 Nettbutikken til Boreal Saga Play ligger på [shop.borealsagaplay.com](https://shop.borealsagaplay.com/en-nok), en adresse atskilt fra dette nettstedet. Disse vilkårene gjelder nettstedet med historiene, spillene og nyhetsbrevet. Kjøp av produkter i butikken følger vilkårene som vises i selve butikken, når bestillingen gjøres.
 
-## 11. Kontakt
+## 11. Gaver
+
+Nettstedet tar imot frivillige gaver via siden [Støtt](/no/stott/). En gave har fritt beløp, er ikke et kjøp, låser ikke opp innhold og gir ikke rett til noe tilbake. Betalingen behandles av Stripe, etter Stripes egne vilkår.
+
+## 12. Kontakt
 
 post@borealsagaplay.com

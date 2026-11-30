@@ -26,6 +26,8 @@ O Boreal Saga Play foi criado por Paulo Fernando de Barros e é desenvolvido por
 
 **Loja online.** A loja online, em [shop.borealsagaplay.com](https://shop.borealsagaplay.com/en-nok), é um serviço à parte deste site. Quem compra informa os dados necessários ao pedido, ao pagamento e à entrega, e esses dados são tratados conforme a política de privacidade apresentada na própria loja. Este texto descreve o site de histórias, os jogos e a newsletter.
 
+**Doações.** Quem faz uma doação paga em página do Stripe. O Stripe trata os dados do pagamento como controlador próprio, conforme a [política de privacidade do Stripe](https://stripe.com/en-no/privacy); o Boreal Saga Play não vê nem guarda os dados do cartão e recebe apenas as informações do pagamento que o Stripe disponibiliza ao destinatário, como valor, data e, se informados, nome e e-mail.
+
 Não tratamos dados sensíveis e não vendemos dados pessoais.
 
 ## 3. Para que usamos e com que base legal

@@ -50,6 +50,10 @@ Aplica-se a lei norueguesa. Nada nestes termos afasta as proteções imperativas
 
 A loja online do Boreal Saga Play fica em [shop.borealsagaplay.com](https://shop.borealsagaplay.com/en-nok), um endereço separado deste site. Estes termos tratam do site de histórias, dos jogos e da newsletter. A compra de produtos na loja segue as condições apresentadas na própria loja, no momento do pedido.
 
-## 11. Contato
+## 11. Doações
+
+O site recebe doações voluntárias pela página [Apoie](/pt/apoie/). A doação é de valor livre, não é uma compra, não libera conteúdo e não dá direito a contrapartida. O pagamento é processado pelo Stripe, sob os termos do próprio Stripe.
+
+## 12. Contato
 
 post@borealsagaplay.com

@@ -114,6 +114,7 @@ pt:
       - { rotulo: Princípios editoriais, url: /pt/principios/ }
       - { rotulo: Correções, url: /pt/correcoes/ }
       - { rotulo: Fale conosco, url: /pt/contato/ }
+      - { rotulo: Apoie o site, url: /pt/apoie/ }
     links_legal:
       - { rotulo: Assinatura, url: /pt/assinatura/ }
       - { rotulo: Termos de uso, url: /pt/termos/ }
@@ -133,6 +134,7 @@ pt:
     termos: termos
     privacidade: privacidade
     cookies: cookies
+    apoio: apoie
     jogos: jogos
     progresso: meu-progresso
     galeria: galeria
@@ -501,45 +503,6 @@ pt:
     jogo_leao: jogo-as-runas-do-leao
     jogo_reykjavik: jogo-a-peneira-dos-achados
     jogo_tratado: jogo-pergaminho-selo-e-pena
-    jogo_erik: jogo-lenda-ossos-ou-incerto
-    jogo_henrik: jogo-o-gelo-do-lago
-    jogo_vastgota: jogo-os-pergaminhos-da-lei
-    jogo_ladulas: jogo-os-celeiros-de-ladulas
-    jogo_kopparberg: jogo-o-balde-de-cobre
-    jogo_noteborg: jogo-os-remos-de-noteborg
-    jogo_magnus4: jogo-a-corrida-do-rei-crianca
-    jogo_nykoping: jogo-cronica-castelo-ou-lenda
-    jogo_birgitta: jogo-as-folhas-das-visoes
-    jogo_brunkeberg: jogo-o-escudo-de-brunkeberg
-    jogo_georg: jogo-o-pedestal-do-santo
-    jogo_blodbad: jogo-a-pasta-de-arquivo
-    jogo_mora: jogo-o-prado-das-pedras
-    jogo_knudlavard: jogo-knud-niels-ou-magnus
-    jogo_fotevik: jogo-o-escudo-de-fotevik
-    jogo_blodgildet: jogo-as-tacas-de-roskilde
-    jogo_svantevit: jogo-o-chifre-de-svantevit
-    jogo_valdemar1: jogo-a-corrida-de-valdemar
-    jogo_valdemarsmuren: jogo-a-muralha-de-valdemar
-    jogo_lyo: jogo-o-cesto-da-cacada
-    jogo_bornhoved: jogo-o-escudo-de-bornhoved
-    jogo_jyskelov: jogo-a-lei-de-vordingborg
-    jogo_plovpenning: jogo-os-arados-de-plovpenning
-    jogo_liber: jogo-o-pergaminho-do-escrevente
-    jogo_estonia1346: jogo-o-selo-da-venda
-    jogo_stralsund: jogo-os-barris-do-cais
-    jogo_inga: jogo-a-prova-do-ferro-de-inga
-    jogo_ribbung: jogo-fuga-pelas-florestas-de-viken
-    jogo_sabina: jogo-o-papa-o-cardeal-ou-o-rei
-    jogo_urso: jogo-os-peixes-do-urso-branco
-    jogo_hakonshallen: jogo-as-pedras-do-grande-salao
-    jogo_gamli: jogo-o-rei-a-islandia-ou-a-duvida
-    jogo_hakonarsaga: jogo-a-pena-de-sturla
-    jogo_duggals: jogo-a-travessia-de-tnugdalus
-    jogo_tonsberg: jogo-as-moedas-do-arcebispo
-    jogo_jonraude: jogo-a-estrada-para-skara
-    jogo_maid: jogo-as-provisoes-da-donzela
-    jogo_akershus: jogo-as-muralhas-de-akershus
-    jogo_eirik2: jogo-os-navios-do-fiorde
     jogo_olafkyrre: jogo-a-igreja-sobre-o-tumulo
     jogo_magnuscego: jogo-os-golpes-do-escuro
     jogo_slembe: jogo-a-fuga-pela-floresta
@@ -982,6 +945,7 @@ en:
       - { rotulo: Editorial principles, url: /editorial-principles/ }
       - { rotulo: Corrections, url: /corrections/ }
       - { rotulo: Contact us, url: /contact/ }
+      - { rotulo: Support the site, url: /support/ }
     links_legal:
       - { rotulo: Subscription, url: /subscribe/ }
       - { rotulo: Terms of use, url: /terms/ }
@@ -998,6 +962,7 @@ en:
     termos: terms
     privacidade: privacy
     cookies: cookies
+    apoio: support
     jogos: games
     progresso: my-progress
     galeria: gallery
@@ -1366,45 +1331,6 @@ en:
     jogo_leao: game-the-runes-of-the-lion
     jogo_reykjavik: game-the-sieve-of-finds
     jogo_tratado: game-scroll-seal-and-quill
-    jogo_erik: game-legend-bones-or-uncertain
-    jogo_henrik: game-the-ice-of-the-lake
-    jogo_vastgota: game-the-parchments-of-the-law
-    jogo_ladulas: game-ladulas-s-barns
-    jogo_kopparberg: game-the-copper-bucket
-    jogo_noteborg: game-the-oars-of-noteborg
-    jogo_magnus4: game-the-child-king-s-run
-    jogo_nykoping: game-chronicle-castle-or-legend
-    jogo_birgitta: game-the-sheets-of-the-visions
-    jogo_brunkeberg: game-the-shield-of-brunkeberg
-    jogo_georg: game-the-saint-s-pedestal
-    jogo_blodbad: game-the-archive-folder
-    jogo_mora: game-the-meadow-of-the-stones
-    jogo_knudlavard: game-canute-niels-or-magnus
-    jogo_fotevik: game-the-shield-of-fotevik
-    jogo_blodgildet: game-the-cups-of-roskilde
-    jogo_svantevit: game-svantevit-s-horn
-    jogo_valdemar1: game-valdemar-s-run
-    jogo_valdemarsmuren: game-valdemar-s-wall
-    jogo_lyo: game-the-hunting-basket
-    jogo_bornhoved: game-the-shield-of-bornhoved
-    jogo_jyskelov: game-the-law-of-vordingborg
-    jogo_plovpenning: game-plovpenning-s-ploughs
-    jogo_liber: game-the-scribe-s-parchment
-    jogo_estonia1346: game-the-seal-of-the-sale
-    jogo_stralsund: game-the-barrels-on-the-quay
-    jogo_inga: game-inga-s-iron-ordeal
-    jogo_ribbung: game-flight-through-the-forests-of-viken
-    jogo_sabina: game-the-pope-the-cardinal-or-the-king
-    jogo_urso: game-the-white-bear-s-fish
-    jogo_hakonshallen: game-the-stones-of-the-great-hall
-    jogo_gamli: game-the-king-iceland-or-the-doubt
-    jogo_hakonarsaga: game-sturla-s-quill
-    jogo_duggals: game-the-crossing-of-tnugdalus
-    jogo_tonsberg: game-the-archbishop-s-coins
-    jogo_jonraude: game-the-road-to-skara
-    jogo_maid: game-the-maid-s-provisions
-    jogo_akershus: game-the-walls-of-akershus
-    jogo_eirik2: game-the-ships-of-the-fjord
     jogo_olafkyrre: game-the-church-over-the-grave
     jogo_magnuscego: game-blows-from-the-dark
     jogo_slembe: game-the-flight-through-the-forest
@@ -1847,6 +1773,7 @@ en:
       - { rotulo: Redaksjonelle prinsipper, url: /no/redaksjonelle-prinsipper/ }
       - { rotulo: Rettelser, url: /no/rettelser/ }
       - { rotulo: Kontakt oss, url: /no/kontakt/ }
+      - { rotulo: Støtt nettstedet, url: /no/stott/ }
     links_legal:
       - { rotulo: Abonnement, url: /no/abonner/ }
       - { rotulo: Bruksvilkår, url: /no/vilkar/ }
@@ -1863,6 +1790,7 @@ en:
     termos: vilkar
     privacidade: personvern
     cookies: informasjonskapsler
+    apoio: stott
     jogos: spill
     progresso: min-fremgang
     galeria: galleri
@@ -2231,45 +2159,6 @@ en:
     jogo_leao: spill-runene-pa-loven
     jogo_reykjavik: spill-sikten-med-funn
     jogo_tratado: spill-pergament-segl-og-fjaerpenn
-    jogo_erik: spill-legende-bein-eller-uvisst
-    jogo_henrik: spill-isen-pa-sjoen
-    jogo_vastgota: spill-lovens-pergamenter
-    jogo_ladulas: spill-ladulas-laver
-    jogo_kopparberg: spill-kobberbotta
-    jogo_noteborg: spill-arene-til-noteborg
-    jogo_magnus4: spill-barnekongens-lop
-    jogo_nykoping: spill-kronike-slott-eller-legende
-    jogo_birgitta: spill-visjonenes-ark
-    jogo_brunkeberg: spill-skjoldet-ved-brunkeberg
-    jogo_georg: spill-helgenens-sokkel
-    jogo_blodbad: spill-arkivmappen
-    jogo_mora: spill-engen-med-steinene
-    jogo_knudlavard: spill-knud-niels-eller-magnus
-    jogo_fotevik: spill-skjoldet-ved-fotevik
-    jogo_blodgildet: spill-begrene-i-roskilde
-    jogo_svantevit: spill-svantevits-horn
-    jogo_valdemar1: spill-valdemars-lop
-    jogo_valdemarsmuren: spill-valdemarsmuren
-    jogo_lyo: spill-jaktkurven
-    jogo_bornhoved: spill-skjoldet-ved-bornhoved
-    jogo_jyskelov: spill-loven-fra-vordingborg
-    jogo_plovpenning: spill-plovpennings-plog
-    jogo_liber: spill-skriverens-pergament
-    jogo_estonia1346: spill-salgets-segl
-    jogo_stralsund: spill-tonnene-pa-kaia
-    jogo_inga: spill-ingas-jernbyrd
-    jogo_ribbung: spill-flukt-gjennom-skogene-i-viken
-    jogo_sabina: spill-paven-kardinalen-eller-kongen
-    jogo_urso: spill-den-hvite-bjornens-fisk
-    jogo_hakonshallen: spill-steinene-i-storsalen
-    jogo_gamli: spill-kongen-island-eller-tvilen
-    jogo_hakonarsaga: spill-sturlas-fjaerpenn
-    jogo_duggals: spill-tnugdalus-reise
-    jogo_tonsberg: spill-erkebiskopens-mynter
-    jogo_jonraude: spill-veien-til-skara
-    jogo_maid: spill-jomfruens-proviant
-    jogo_akershus: spill-murene-pa-akershus
-    jogo_eirik2: spill-skipene-i-fjorden
     jogo_olafkyrre: spill-kirken-over-graven
     jogo_magnuscego: spill-slag-fra-morket
     jogo_slembe: spill-flukten-gjennom-skogen
@@ -2712,6 +2601,7 @@ es:
       - { rotulo: Principios editoriales, url: /es/principios-editoriales/ }
       - { rotulo: Correcciones, url: /es/correcciones/ }
       - { rotulo: Contacto, url: /es/contacto/ }
+      - { rotulo: Apoya el sitio, url: /es/apoya/ }
     links_legal:
       - { rotulo: Suscripción, url: /es/suscripcion/ }
       - { rotulo: Términos de uso, url: /es/terminos/ }
@@ -2728,6 +2618,7 @@ es:
     termos: terminos
     privacidade: privacidad
     cookies: cookies
+    apoio: apoya
     jogos: juegos
     progresso: mi-progreso
     galeria: galeria
@@ -3180,84 +3071,6 @@ es:
     jogo_midgard: juego-la-vuelta-sobre-midgard
     jogo_joukahainen: juego-el-duelo-de-cantos
     jogo_orlygsstadir: juego-el-campo-de-orlygsstadir
-    jogo_inga: juego-la-prueba-del-hierro-de-inga
-    jogo_ribbung: juego-huida-por-los-bosques-de-viken
-    jogo_sabina: juego-el-papa-el-cardenal-o-el-rey
-    jogo_urso: juego-los-peces-del-oso-blanco
-    jogo_hakonshallen: juego-las-piedras-del-gran-salon
-    jogo_gamli: juego-el-rey-islandia-o-la-duda
-    jogo_hakonarsaga: juego-la-pluma-de-sturla
-    jogo_duggals: juego-la-travesia-de-tnugdalus
-    jogo_tonsberg: juego-las-monedas-del-arzobispo
-    jogo_jonraude: juego-el-camino-a-skara
-    jogo_maid: juego-las-provisiones-de-la-doncella
-    jogo_akershus: juego-las-murallas-de-akershus
-    jogo_eirik2: juego-los-barcos-del-fiordo
-    jogo_andvari: juego-el-oro-de-andvari
-    jogo_rognvald: juego-la-catedral-de-kirkwall
-    jogo_sieidi: juego-la-piedra-sagrada
-    jogo_wulfstan: juego-las-marcas-de-la-ruta
-    jogo_asgardsreia: juego-la-caceria-de-asgardsreia
-    jogo_backahast: juego-el-vado-del-caballo-del-arroyo
-    jogo_beaivi: juego-los-soles-de-beaivi
-    jogo_hardrada: juego-el-zorro-y-las-ocas
-    jogo_landnamabok: juego-aterrizaje-en-la-playa
-    jogo_njordr: juego-los-dados-del-puerto
-    jogo_sigtuna: juego-el-taller-de-sigtuna
-    jogo_spillings: juego-las-monedas-de-spillings
-    jogo_stong: juego-los-bloques-de-turba
-    jogo_knudlavard: juego-canuto-niels-o-magnus
-    jogo_fotevik: juego-el-escudo-de-fotevik
-    jogo_blodgildet: juego-las-copas-de-roskilde
-    jogo_svantevit: juego-el-cuerno-de-svantevit
-    jogo_valdemar1: juego-la-carrera-de-valdemar
-    jogo_valdemarsmuren: juego-la-muralla-de-valdemar
-    jogo_lyo: juego-la-cesta-de-la-caceria
-    jogo_bornhoved: juego-el-escudo-de-bornhoved
-    jogo_jyskelov: juego-la-ley-de-vordingborg
-    jogo_plovpenning: juego-los-arados-de-plovpenning
-    jogo_liber: juego-el-pergamino-del-escribiente
-    jogo_estonia1346: juego-el-sello-de-la-venta
-    jogo_stralsund: juego-los-barriles-del-muelle
-    jogo_thorfinn: juego-los-espejos-de-thorfinn
-    jogo_torksey: juego-la-pieza-diferente-de-torksey
-    jogo_ullr: juego-el-hielo-de-ullr
-    jogo_vidarr: juego-el-zapato-de-vidarr
-    jogo_ahkka: juego-el-tambor-de-las-ahkka
-    jogo_anoes: juego-la-mina-de-los-enanos
-    jogo_codex: juego-las-paginas-del-codex
-    jogo_disir: juego-las-luces-de-las-disir
-    jogo_frigg-pares: juego-los-pares-de-frigg
-    jogo_haakon: juego-el-tablero-de-haakon
-    jogo_jarlshof: juego-la-torre-de-jarlshof
-    jogo_julbock: juego-el-codigo-del-cabron-de-paja
-    jogo_mastermyr: juego-las-herramientas-de-mastermyr
-    jogo_erik: juego-leyenda-huesos-o-incierto
-    jogo_henrik: juego-el-hielo-del-lago
-    jogo_vastgota: juego-los-pergaminos-de-la-ley
-    jogo_ladulas: juego-los-graneros-de-ladulas
-    jogo_kopparberg: juego-el-cubo-de-cobre
-    jogo_noteborg: juego-los-remos-de-noteborg
-    jogo_magnus4: juego-la-carrera-del-rey-nino
-    jogo_nykoping: juego-cronica-castillo-o-leyenda
-    jogo_birgitta: juego-las-hojas-de-las-visiones
-    jogo_brunkeberg: juego-el-escudo-de-brunkeberg
-    jogo_georg: juego-el-pedestal-del-santo
-    jogo_blodbad: juego-la-carpeta-de-archivo
-    jogo_mora: juego-el-prado-de-las-piedras
-    jogo_mylingen: juego-el-camino-de-los-mylingar
-    jogo_olavo: juego-los-remos-de-olaf
-    jogo_york: juego-las-monedas-del-valle-de-york
-    jogo_tyr: juego-los-eslabones-de-tyr
-    jogo_bragi: juego-las-runas-de-bragi
-    jogo_draugr: juego-las-semillas-del-tumulo
-    jogo_flatey: juego-las-hojas-de-la-flateyjarbok
-    jogo_gulating: juego-las-cuentas-del-gulating
-    jogo_heimskringla: juego-las-clavijas-del-orbe
-    jogo_jotnar: juego-dioses-y-jotnar-en-el-rio
-    jogo_morkinskinna: juego-los-pergaminos-de-la-morkinskinna
-    jogo_nerthus: juego-el-carro-de-nerthus
-    jogo_nuckelavee: juego-el-nuckelavee-en-el-brezal
   curiosidades: []
   interface:
     capa: Portada

@@ -31,3 +31,5 @@ Spillene lagrer eller sender ingen data. Skjemaet for nyhetsbrevet beholder bare
 Google er selvstendig behandlingsansvarlig for dataene selskapet samler inn til annonsering og måling. Behandlingen følger Googles egne retningslinjer, som samtykkevinduet viser i øyeblikket du velger. Mer i [personvernerklæringen](/no/personvern/).
 
 Nettbutikken (shop.borealsagaplay.com) ligger på en egen adresse og kan ha egne informasjonskapsler, beskrevet der.
+
+Gavesiden ligger hos Stripe (donate.stripe.com), som kan bruke egne informasjonskapsler, beskrevet der.

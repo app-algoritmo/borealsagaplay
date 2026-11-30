@@ -26,6 +26,8 @@ Boreal Saga Play ble skapt av Paulo Fernando de Barros og er utviklet av DS Norg
 
 **Nettbutikk.** Nettbutikken, på [shop.borealsagaplay.com](https://shop.borealsagaplay.com/en-nok), er en tjeneste atskilt fra dette nettstedet. Kjøpere oppgir opplysningene som trengs til bestilling, betaling og levering, og disse behandles etter personvernerklæringen som vises i selve butikken. Denne teksten beskriver nettstedet med historiene, spillene og nyhetsbrevet.
 
+**Gaver.** Givere betaler på en Stripe-side. Stripe behandler betalingsopplysningene som eget behandlingsansvarlig, etter [Stripes personvernerklæring](https://stripe.com/en-no/privacy); Boreal Saga Play ser eller lagrer ikke kortopplysninger og mottar bare betalingsinformasjonen Stripe gjør tilgjengelig for mottakeren, som beløp, dato og, hvis oppgitt, navn og e-post.
+
 Vi behandler ikke sensitive opplysninger, og vi selger ikke personopplysninger.
 
 ## 3. Hvorfor vi bruker dem og på hvilket rettslig grunnlag

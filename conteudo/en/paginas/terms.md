@@ -50,6 +50,10 @@ Norwegian law applies. Nothing in these terms removes the mandatory protections 
 
 The Boreal Saga Play online shop is at [shop.borealsagaplay.com](https://shop.borealsagaplay.com/en-nok), an address separate from this site. These terms cover the stories site, the games and the newsletter. Buying products in the shop follows the conditions shown in the shop itself, at the time of the order.
 
-## 11. Contact
+## 11. Donations
+
+The site accepts voluntary donations through the [Support](/support/) page. A donation is of free amount, is not a purchase, unlocks no content and gives no right to anything in return. Payment is processed by Stripe, under Stripe's own terms.
+
+## 12. Contact
 
 post@borealsagaplay.com
