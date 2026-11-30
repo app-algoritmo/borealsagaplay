@@ -44,7 +44,7 @@ Cuando estos términos cambien, cambiará también la fecha que aparece al princ
 
 ## 9. Ley aplicable y fuero
 
-Se aplica la ley noruega. Nada de lo dispuesto en estos términos elimina las protecciones imperativas de las que goza un consumidor en su país de residencia habitual; los consumidores de España y de Brasil conservan el derecho a acudir a los tribunales de su propio domicilio.
+Se aplica la ley noruega. Nada de lo dispuesto en estos términos elimina las protecciones imperativas de las que goza un consumidor en su país de residencia habitual; los consumidores conservan el derecho a acudir a los tribunales de su propio domicilio.
 
 ## 10. Tienda en línea
 

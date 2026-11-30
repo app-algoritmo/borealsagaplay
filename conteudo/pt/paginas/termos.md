@@ -44,7 +44,7 @@ Quando estes termos mudarem, a data no topo da página muda também. Mudanças q
 
 ## 9. Lei aplicável e foro
 
-Aplica-se a lei norueguesa. Nada nestes termos afasta as proteções imperativas que o consumidor tenha no seu país de residência habitual; o consumidor brasileiro conserva o direito de demandar no foro do seu domicílio.
+Aplica-se a lei norueguesa. Nada nestes termos afasta as proteções imperativas que o consumidor tenha no seu país de residência habitual; o consumidor conserva o direito de demandar no foro do seu domicílio.
 
 ## 10. Loja online
 

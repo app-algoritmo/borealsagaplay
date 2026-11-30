@@ -10,7 +10,7 @@ fundo: papiro
 
 Digital Solutions - De Barros, org. no. 996 041 468, a company registered in Norway and based in Larvik. It decides how data is processed and answers for it. Contact for any privacy matter: post@borealsagaplay.com.
 
-Boreal Saga Play was created by Paulo Fernando de Barros and is developed by DS Norge • Digital Solutions (post@borealsagaplay.com), a company that is also his. Because the controller is in Norway, the GDPR applies through Norwegian data protection law. For readers in Brazil the LGPD applies as well. Both laws apply in parallel, and we follow the more protective one on each point.
+Boreal Saga Play was created by Paulo Fernando de Barros and is developed by DS Norge • Digital Solutions (post@borealsagaplay.com), a company that is also his. Because the controller is in Norway, the GDPR applies through Norwegian data protection law.
 
 ## 2. What data we process
 
@@ -46,7 +46,7 @@ We do not hand the subscriber list to advertisers or to anyone else.
 
 ## 5. International transfers
 
-Some providers, such as Cloudflare and Google, may process data outside Norway, the European Economic Area and Brazil. In those cases we rely on standard contractual clauses and safeguards compatible with the GDPR and the LGPD.
+Some providers, such as Cloudflare and Google, may process data outside Norway and the European Economic Area. In those cases we rely on standard contractual clauses and safeguards compatible with the GDPR.
 
 ## 6. How long we keep it
 
@@ -56,7 +56,7 @@ Unconfirmed sign-ups are deleted within seven days. Confirmed subscribers stay o
 
 You can ask for access to your data, correction, erasure, restriction, objection, portability and withdrawal of consent. Write to post@borealsagaplay.com. We answer within thirty days.
 
-If you believe we have not respected your rights, you can complain to the Norwegian data protection authority (Datatilsynet) or, if you are in Brazil, to the ANPD.
+If you believe we have not respected your rights, you can complain to the Norwegian data protection authority (Datatilsynet).
 
 ## 8. Security
 

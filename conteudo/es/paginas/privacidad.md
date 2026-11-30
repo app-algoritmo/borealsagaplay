@@ -10,7 +10,7 @@ fundo: papiro
 
 Digital Solutions - De Barros, n.º de organización 996 041 468, empresa registrada en Noruega y con sede en Larvik. Decide cómo se tratan los datos y responde de ello. Contacto para cualquier asunto de privacidad: post@borealsagaplay.com.
 
-Boreal Saga Play fue creado por Paulo Fernando de Barros y está desarrollado por DS Norge • Digital Solutions (post@borealsagaplay.com), empresa que también es suya. Como el responsable está en Noruega, el RGPD se aplica a través de la legislación noruega de protección de datos. Para los lectores de Brasil se aplica además la LGPD. Ambas leyes se aplican en paralelo y en cada punto seguimos la más protectora.
+Boreal Saga Play fue creado por Paulo Fernando de Barros y está desarrollado por DS Norge • Digital Solutions (post@borealsagaplay.com), empresa que también es suya. Como el responsable está en Noruega, el RGPD se aplica a través de la legislación noruega de protección de datos.
 
 ## 2. Qué datos tratamos
 
@@ -46,7 +46,7 @@ No entregamos la lista de suscriptores a anunciantes ni a nadie más.
 
 ## 5. Transferencias internacionales
 
-Algunos proveedores, como Cloudflare y Google, pueden tratar datos fuera de Noruega, del Espacio Económico Europeo y de Brasil. En esos casos nos apoyamos en cláusulas contractuales tipo y en garantías compatibles con el RGPD y la LGPD.
+Algunos proveedores, como Cloudflare y Google, pueden tratar datos fuera de Noruega y del Espacio Económico Europeo. En esos casos nos apoyamos en cláusulas contractuales tipo y en garantías compatibles con el RGPD.
 
 ## 6. Cuánto tiempo los conservamos
 
@@ -56,7 +56,7 @@ Las altas sin confirmar se eliminan en siete días. Los suscriptores confirmados
 
 Puedes solicitar el acceso a tus datos, su rectificación, supresión, limitación, oposición, portabilidad y la retirada del consentimiento. Escribe a post@borealsagaplay.com. Respondemos en treinta días.
 
-Si crees que no hemos respetado tus derechos, puedes presentar una reclamación ante la autoridad noruega de protección de datos (Datatilsynet), ante la autoridad de tu país (en España, la Agencia Española de Protección de Datos, AEPD) o, si estás en Brasil, ante la ANPD.
+Si crees que no hemos respetado tus derechos, puedes presentar una reclamación ante la autoridad noruega de protección de datos (Datatilsynet), ante la autoridad de tu país (en España, la Agencia Española de Protección de Datos, AEPD).
 
 ## 8. Seguridad
 

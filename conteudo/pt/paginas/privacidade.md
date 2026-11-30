@@ -10,7 +10,7 @@ fundo: papiro
 
 Digital Solutions - De Barros, org.nr 996 041 468, empresa registrada na Noruega, com sede em Larvik. É ela quem decide como os dados são tratados e responde por eles. Contato para qualquer assunto de privacidade: post@borealsagaplay.com.
 
-O Boreal Saga Play foi criado por Paulo Fernando de Barros e é desenvolvido por DS Norge • Digital Solutions (post@borealsagaplay.com), empresa que também é dele. Como a responsável está na Noruega, vale o GDPR por meio da lei norueguesa de proteção de dados. Para leitores no Brasil vale também a LGPD. As duas leis se aplicam em paralelo, e seguimos a mais protetora em cada ponto.
+O Boreal Saga Play foi criado por Paulo Fernando de Barros e é desenvolvido por DS Norge • Digital Solutions (post@borealsagaplay.com), empresa que também é dele. Como a responsável está na Noruega, vale o GDPR por meio da lei norueguesa de proteção de dados.
 
 ## 2. Que dados tratamos
 
@@ -46,7 +46,7 @@ Não cedemos a lista de assinantes a anunciantes nem a terceiros.
 
 ## 5. Transferência internacional
 
-Alguns fornecedores, como Cloudflare e Google, podem tratar dados fora da Noruega, do Espaço Econômico Europeu e do Brasil. Nesses casos usamos cláusulas contratuais padrão e garantias compatíveis com o GDPR e com a LGPD.
+Alguns fornecedores, como Cloudflare e Google, podem tratar dados fora da Noruega e do Espaço Econômico Europeu. Nesses casos usamos cláusulas contratuais padrão e garantias compatíveis com o GDPR.
 
 ## 6. Por quanto tempo guardamos
 
@@ -56,7 +56,7 @@ Inscrições não confirmadas são apagadas em até sete dias. Assinantes confir
 
 Você pode pedir acesso aos seus dados, correção, eliminação, limitação, oposição, portabilidade e retirada do consentimento. Escreva para post@borealsagaplay.com. Respondemos em até trinta dias.
 
-Se achar que não respeitamos seus direitos, pode reclamar à autoridade norueguesa de proteção de dados (Datatilsynet) ou, se estiver no Brasil, à ANPD.
+Se achar que não respeitamos seus direitos, pode reclamar à autoridade norueguesa de proteção de dados (Datatilsynet).
 
 ## 8. Segurança
 

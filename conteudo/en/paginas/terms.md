@@ -44,7 +44,7 @@ When these terms change, the date at the top of the page changes too. Changes th
 
 ## 9. Governing law and venue
 
-Norwegian law applies. Nothing in these terms removes the mandatory protections a consumer has in their country of habitual residence; Brazilian consumers keep the right to sue in the courts of their own domicile.
+Norwegian law applies. Nothing in these terms removes the mandatory protections a consumer has in their country of habitual residence; consumers keep the right to sue in the courts of their own domicile.
 
 ## 10. Online shop
 

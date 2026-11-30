@@ -10,7 +10,7 @@ fundo: papiro
 
 Digital Solutions - De Barros, org.nr. 996 041 468, et selskap registrert i Norge med base i Larvik. Det bestemmer hvordan data behandles og står til ansvar for det. Kontakt for alle personvernspørsmål: post@borealsagaplay.com.
 
-Boreal Saga Play ble skapt av Paulo Fernando de Barros og er utviklet av DS Norge • Digital Solutions (post@borealsagaplay.com), et selskap som også er hans. Fordi den behandlingsansvarlige er i Norge, gjelder personvernforordningen (GDPR) gjennom norsk personvernlovgivning. For lesere i Brasil gjelder også LGPD. Begge lovene gjelder parallelt, og vi følger den som beskytter best på hvert punkt.
+Boreal Saga Play ble skapt av Paulo Fernando de Barros og er utviklet av DS Norge • Digital Solutions (post@borealsagaplay.com), et selskap som også er hans. Fordi den behandlingsansvarlige er i Norge, gjelder personvernforordningen (GDPR) gjennom norsk personvernlovgivning.
 
 ## 2. Hvilke data vi behandler
 
@@ -46,7 +46,7 @@ Vi gir ikke abonnentlisten videre til annonsører eller andre.
 
 ## 5. Overføringer til utlandet
 
-Noen leverandører, som Cloudflare og Google, kan behandle data utenfor Norge, Det europeiske økonomiske samarbeidsområdet og Brasil. I slike tilfeller støtter vi oss på standard avtalevilkår og garantier som er forenlige med GDPR og LGPD.
+Noen leverandører, som Cloudflare og Google, kan behandle data utenfor Norge og Det europeiske økonomiske samarbeidsområdet. I slike tilfeller støtter vi oss på standard avtalevilkår og garantier som er forenlige med GDPR.
 
 ## 6. Hvor lenge vi lagrer dem
 
@@ -56,7 +56,7 @@ Ubekreftede påmeldinger slettes innen sju dager. Bekreftede abonnenter står p�
 
 Du kan be om innsyn i dataene dine, retting, sletting, begrensning, innsigelse, dataportabilitet og tilbaketrekking av samtykke. Skriv til post@borealsagaplay.com. Vi svarer innen tretti dager.
 
-Hvis du mener at vi ikke har respektert rettighetene dine, kan du klage til Datatilsynet eller, hvis du er i Brasil, til ANPD.
+Hvis du mener at vi ikke har respektert rettighetene dine, kan du klage til Datatilsynet eller.
 
 ## 8. Sikkerhet
 

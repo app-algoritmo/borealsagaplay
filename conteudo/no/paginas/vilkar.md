@@ -44,7 +44,7 @@ Når disse vilkårene endres, endres også datoen øverst på siden. Endringer s
 
 ## 9. Lovvalg og verneting
 
-Norsk rett gjelder. Ingenting i disse vilkårene fjerner de ufravikelige rettighetene en forbruker har i sitt vanlige bostedsland; brasilianske forbrukere beholder retten til å saksøke ved domstolene i eget hjemsted.
+Norsk rett gjelder. Ingenting i disse vilkårene fjerner de ufravikelige rettighetene en forbruker har i sitt vanlige bostedsland; forbrukere beholder retten til å saksøke ved domstolene i eget hjemsted.
 
 ## 10. Nettbutikk
 
