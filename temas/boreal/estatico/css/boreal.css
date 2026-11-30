@@ -793,3 +793,11 @@ main a.botao:hover,main a.botao:focus{background:#5e1717;color:#fff !important}
 .nv-rss{max-width:760px;margin:10px auto 0;font-family:var(--util);font-size:12px}
 .nv-rss a{text-decoration:underline;opacity:.8}
 .conta-avatar{display:inline-flex;align-items:center;vertical-align:middle;margin-right:.7rem;color:inherit;line-height:1}.conta-avatar:hover{opacity:.75}.faixa-topo a.conta-avatar{color:#fff;border-bottom:0}.faixa-topo a.conta-avatar.on{color:#f4c542}
+/* ajuste-topo */
+.faixa-topo a.loja-sacola,.faixa-topo a.conta-avatar{margin-right:0}
+@media (max-width:640px){
+  .faixa-topo .env > span:last-child{gap:10px}
+  .faixa-topo .idiomas{gap:8px}
+  .faixa-topo .topo-marca{gap:4px}
+  .faixa-topo .env{letter-spacing:.03em}
+}
