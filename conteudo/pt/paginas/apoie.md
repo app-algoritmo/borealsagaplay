@@ -1,6 +1,6 @@
 ---
 titulo: Apoie o Boreal Saga Play
-resumo: Como contribuir, se quiser, com uma doação voluntária para manter o site no ar.
+resumo: O Boreal Saga Play é gratuito. Se quiser ajudar, doe o quanto desejar.
 olho: O site
 atualizado: novembro de 2026
 fundo: papiro

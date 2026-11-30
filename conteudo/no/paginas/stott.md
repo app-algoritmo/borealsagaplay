@@ -1,6 +1,6 @@
 ---
 titulo: Støtt Boreal Saga Play
-resumo: Slik gir du en frivillig gave, om du vil, for å holde nettstedet i drift.
+resumo: Boreal Saga Play er gratis. Hvis du vil hjelpe, gi så mye du ønsker.
 olho: Nettstedet
 atualizado: november 2026
 fundo: papiro
