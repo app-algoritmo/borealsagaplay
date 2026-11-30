@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Morkinskinna betyr «muggent pergament»: det er en kongesaga om Norge skrevet på Island omkring 1220, med rundt 270 strofer skaldekunst. Tallene er oppfunnet.",
     "h1": "Størst",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los pergaminos de la Morkinskinna",
+    "sub": "Desliza el dedo, o usa las flechas, para empujar todos los pergaminos hacia un lado. Dos con el mismo número se juntan en uno solo, con la suma. Llega al pergamino 128 antes de que la mesa se llene, en hasta 300 segundos. (Teclado: flechas.)",
+    "perdeu": "La mesa se llenó o se acabó el tiempo",
+    "v1": "¡El pergamino 128 está listo!",
+    "v2": "Morkinskinna significa «pergamino mohoso»: es una saga de reyes de Noruega escrita en Islandia hacia 1220, con unas 270 estrofas de poesía. Los números son un invento del juego.",
+    "h1": "Mayor",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I listen over jötnar som er brukt, står Bestla, Odins mor, Fárbauti, Lokes far, og Jörð, Tors mor, blant dem. Elva og båten er oppfunnet.",
     "h1": "Kryssinger",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Dioses y jötnar en el río",
+    "sub": "Lleva a los 3 dioses y a los 3 jötnar a la otra orilla en una barca de 2 plazas. Toca una figura de la orilla de la barca para embarcarla y después toca la barca para cruzar. En ninguna orilla donde haya dioses pueden los jötnar ser más numerosos que ellos. Hasta 3 errores y 180 segundos.",
+    "perdeu": "Demasiados errores o se acabó el tiempo",
+    "v1": "¡Todos llegaron a la otra orilla!",
+    "v2": "Según la lista de jötnar consultada, Bestla, madre de Odín, Fárbauti, padre de Loki, y Jörð, madre de Thor, están entre ellos. El río y la barca son un invento del juego.",
+    "h1": "Travesías",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Týr la hånden i munnen på Fenrir slik at ulven kunne bindes med Gleipne. Lysnettet er oppfunnet.",
     "h1": "Lys på",
     "h2": "Trykk"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los eslabones de Týr",
+    "sub": "Toca una luz para cambiar su estado y el de las cuatro vecinas: la encendida se apaga y la apagada se enciende. Apaga todas las luces de la red dentro del límite de toques y de 100 segundos. (Teclado: las flechas mueven, Espacio toca.)",
+    "perdeu": "Los toques o el tiempo se acabaron",
+    "v1": "¡Todas las luces se apagaron!",
+    "v2": "Týr metió la mano en la boca de Fenrir para atar al lobo con Gleipnir. La red de luces es un invento del juego.",
+    "h1": "Luces encendidas",
+    "h2": "Toques"
   }
 },
   criar: function (api) {

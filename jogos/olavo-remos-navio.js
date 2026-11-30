@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Olav Tryggvason var konge av Norge fra 995 til 1000 og forsvant ved Svolder. Løpet over årene er oppfunnet i spillet.",
     "h1": "Årer",
     "h2": "Fall"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los remos de Olaf",
+    "sub": "Los remos suben y bajan. Toca (o pulsa Espacio) para saltar al remo de delante, que debe estar alzado cuando llegues. Un remo que baja contigo encima también te tira. Cruza los 8 saltos con 3 caídas como máximo, en 80 segundos.",
+    "perdeu": "Demasiadas caídas o se acabó el tiempo",
+    "v1": "¡Cruzaste el barco!",
+    "v2": "Olaf Tryggvason fue rey de Noruega de 995 a 1000 y desapareció en Svolder. La carrera sobre los remos es un invento del juego.",
+    "h1": "Remos",
+    "h2": "Caídas"
   }
 },
   criar: function (api) {

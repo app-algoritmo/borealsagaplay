@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Nuckelaveen er et vesen fra Orknøyene i Skottland som ikke tåler rennende ferskvann, og et offer kan slippe unna ved å krysse en elv eller bekk; den viktigste tidlige skriftlige kilden er Walter Traill Dennison, mellom 1880 og 1894. Heia er oppfunnet.",
     "h1": "Skritt",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El nuckelavee en el brezal",
+    "sub": "Llega al río, en la columna de la derecha, antes de que el nuckelavee te alcance. Él da un paso tras de ti por cada paso tuyo y no entra en el agua. Toca una casilla vecina o usa las flechas. Las piedras cierran el paso a los dos. Hasta 30 pasos.",
+    "perdeu": "El nuckelavee te alcanzó",
+    "v1": "¡El agua corriente está entre vosotros!",
+    "v2": "El nuckelavee es una criatura de las Órcadas, escocesa, que no soporta el agua dulce corriente, y la víctima puede escapar cruzando un río o un arroyo; el registro escrito más antiguo viene de Walter Traill Dennison, entre 1880 y 1894. El brezal es un invento del juego.",
+    "h1": "Pasos",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

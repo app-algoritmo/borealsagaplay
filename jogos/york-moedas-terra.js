@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I 2007, nær Harrogate, fant en far og en sønn 617 nedgravde sølvmynter. Myntjakten er oppfunnet.",
     "h1": "Mynter",
     "h2": "Tapt"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las monedas del Valle de York",
+    "sub": "Monedas de plata surgen de los agujeros de la tierra y desaparecen enseguida. Toca una moneda para cogerla antes de que se hunda. Coge 25 monedas, sin dejar que desaparezcan más de 5, en 90 segundos como máximo. (Teclado: teclas del 1 al 9, como en un teclado numérico.)",
+    "perdeu": "Demasiadas monedas desaparecieron o se acabó el tiempo",
+    "v1": "¡Se halló el tesoro!",
+    "v2": "En 2007, cerca de Harrogate, un padre y un hijo hallaron 617 monedas de plata enterradas. La caza de monedas es un invento del juego.",
+    "h1": "Monedas",
+    "h2": "Perdidas"
   }
 },
   criar: function (api) {

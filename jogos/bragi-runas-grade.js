@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Sigrdrífumál ristes runer på mange ting, blant dem tungen til Bragi, diktningens gud. Rutenettet er oppfunnet.",
     "h1": "Felt",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las runas de Bragi",
+    "sub": "Rellena la cuadrícula de 4 por 4 con cuatro runas, sin repetir ninguna en cada fila, en cada columna ni en cada cuadrado de 2 por 2. Toca una casilla vacía y después una runa. Hasta 5 errores y 240 segundos. (Teclado: las flechas mueven, las teclas 1 a 4 ponen la runa.)",
+    "perdeu": "Demasiados errores o se acabó el tiempo",
+    "v1": "¡La cuadrícula está completa!",
+    "v2": "En el Sigrdrífumál se graban runas en varias cosas, entre ellas la lengua de Bragi, dios de la poesía. La cuadrícula es un invento del juego.",
+    "h1": "Casillas",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

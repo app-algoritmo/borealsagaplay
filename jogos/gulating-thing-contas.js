@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Gulating var en årlig forsamling på Vestlandet, fra omkring 900 til 1300, og eldre Gulatingslova er den eldste skriftlige norske loven. Brikkene er oppfunnet.",
     "h1": "Runder",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las cuentas del Gulating",
+    "sub": "Cada ronda pide una cantidad exacta. Toca las fichas para sumar hasta llegar a ella, y toca de nuevo una ficha para quitarla. Pasarte de la cantidad cuenta un error y devuelve las fichas. Gana 5 rondas con hasta 3 errores y en hasta 240 segundos.",
+    "perdeu": "Demasiados errores o se acabó el tiempo",
+    "v1": "¡Todas las cuentas cuadraron!",
+    "v2": "El Gulating fue una asamblea anual del oeste de Noruega, de hacia 900 a 1300, y la Gulatingslova más antigua es el registro más antiguo de ley noruega. Las fichas son un invento del juego.",
+    "h1": "Rondas",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

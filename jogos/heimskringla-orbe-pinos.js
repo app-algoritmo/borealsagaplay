@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Heimskringla, tilskrevet Snorre Sturluson omkring 1230, har navnet fra åpningsordene i Ynglinga saga, «jordens krets». Pinnene er oppfunnet.",
     "h1": "Pinner",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las clavijas del orbe",
+    "sub": "Hay 14 clavijas y un agujero. Toca una clavija y después el agujero al que debe saltar, por encima de una clavija vecina, que sale del tablero. Deja como máximo 2 clavijas antes de que se acaben las jugadas posibles, en hasta 240 segundos.",
+    "perdeu": "Quedaron demasiadas clavijas o se acabó el tiempo",
+    "v1": "¡Casi no quedó nada en el orbe!",
+    "v2": "La Heimskringla, atribuida a Snorri Sturluson hacia 1230, toma su nombre de las palabras iniciales de la Ynglinga saga, «el orbe de la Tierra». Las clavijas son un invento del juego.",
+    "h1": "Clavijas",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

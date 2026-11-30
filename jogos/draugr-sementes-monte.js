@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Grettis saga kalles Kárr den gamle en draug, og han ligger i en haug som stinker fælt. Frøspillet er oppfunnet.",
     "h1": "Lager",
     "h2": "Rival"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las semillas del túmulo",
+    "sub": "Toca uno de tus hoyos, abajo, para sembrar en sentido contrario a las agujas del reloj. Si la última semilla cae en tu depósito, a la derecha, vuelves a jugar. Si cae en un hoyo tuyo vacío, te llevas también lo que haya en el hoyo opuesto. Termina cuando un lado se queda vacío. Vence al draugr con más semillas en el depósito.",
+    "perdeu": "El draugr guardó más semillas",
+    "v1": "¡El túmulo quedó en silencio!",
+    "v2": "En la Grettis saga, Kárr el Viejo es llamado draugr y yace en un túmulo de olor horrible. El juego de semillas es un invento.",
+    "h1": "Depósito",
+    "h2": "Rival"
   }
 },
   criar: function (api) {

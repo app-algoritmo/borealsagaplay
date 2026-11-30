@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Flateyjarbók har 225 pergamentblad, skrevet mellom 1387 og 1394, og presten Magnús Þórhallsson tegnet også illustrasjonene. Bildet i spillet er oppfunnet.",
     "h1": "Felt",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las hojas de la Flateyjarbók",
+    "sub": "Los números junto a cada fila y encima de cada columna dicen cuántas casillas seguidas hay que pintar, en orden. Toca las casillas que deben pintarse, hasta revelar el dibujo. Cada casilla errónea cuenta un error; hasta 4 errores y 240 segundos. (Teclado: las flechas mueven, Espacio pinta.)",
+    "perdeu": "Demasiados errores o se acabó el tiempo",
+    "v1": "¡El dibujo de la hoja apareció!",
+    "v2": "La Flateyjarbók tiene 225 hojas de pergamino, escritas entre 1387 y 1394, y el sacerdote Magnús Þórhallsson dibujó también las ilustraciones. El dibujo del juego es un invento del juego.",
+    "h1": "Casillas",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

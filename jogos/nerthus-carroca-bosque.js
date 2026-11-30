@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Tacitus forteller at Nerthus reiste gjennom landet i en tildekket vogn trukket av kviger, og at freden rådde mens hun fór forbi. Lunden av brikker er oppfunnet.",
     "h1": "Trekk",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El carro de Nerthus",
+    "sub": "Arrastra las piezas hacia delante o hacia atrás, solo en la dirección en que están tumbadas o de pie. Abre camino hasta que el carro rojo salga por la derecha. Cada deslizamiento cuenta una jugada, y tienes hasta 24. (Teclado: Tab elige la pieza, las flechas mueven.)",
+    "perdeu": "Las jugadas o el tiempo se acabaron",
+    "v1": "¡El carro salió del bosque!",
+    "v2": "Tácito cuenta que Nerthus recorría la tierra en un carro cubierto, tirado por vacas, y que reinaba la paz mientras ella pasaba. El bosque de piezas es un invento del juego.",
+    "h1": "Jugadas",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

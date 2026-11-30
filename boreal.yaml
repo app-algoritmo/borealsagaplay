@@ -501,6 +501,19 @@ pt:
     jogo_leao: jogo-as-runas-do-leao
     jogo_reykjavik: jogo-a-peneira-dos-achados
     jogo_tratado: jogo-pergaminho-selo-e-pena
+    jogo_erik: jogo-lenda-ossos-ou-incerto
+    jogo_henrik: jogo-o-gelo-do-lago
+    jogo_vastgota: jogo-os-pergaminhos-da-lei
+    jogo_ladulas: jogo-os-celeiros-de-ladulas
+    jogo_kopparberg: jogo-o-balde-de-cobre
+    jogo_noteborg: jogo-os-remos-de-noteborg
+    jogo_magnus4: jogo-a-corrida-do-rei-crianca
+    jogo_nykoping: jogo-cronica-castelo-ou-lenda
+    jogo_birgitta: jogo-as-folhas-das-visoes
+    jogo_brunkeberg: jogo-o-escudo-de-brunkeberg
+    jogo_georg: jogo-o-pedestal-do-santo
+    jogo_blodbad: jogo-a-pasta-de-arquivo
+    jogo_mora: jogo-o-prado-das-pedras
     jogo_knudlavard: jogo-knud-niels-ou-magnus
     jogo_fotevik: jogo-o-escudo-de-fotevik
     jogo_blodgildet: jogo-as-tacas-de-roskilde
@@ -1353,6 +1366,19 @@ en:
     jogo_leao: game-the-runes-of-the-lion
     jogo_reykjavik: game-the-sieve-of-finds
     jogo_tratado: game-scroll-seal-and-quill
+    jogo_erik: game-legend-bones-or-uncertain
+    jogo_henrik: game-the-ice-of-the-lake
+    jogo_vastgota: game-the-parchments-of-the-law
+    jogo_ladulas: game-ladulas-s-barns
+    jogo_kopparberg: game-the-copper-bucket
+    jogo_noteborg: game-the-oars-of-noteborg
+    jogo_magnus4: game-the-child-king-s-run
+    jogo_nykoping: game-chronicle-castle-or-legend
+    jogo_birgitta: game-the-sheets-of-the-visions
+    jogo_brunkeberg: game-the-shield-of-brunkeberg
+    jogo_georg: game-the-saint-s-pedestal
+    jogo_blodbad: game-the-archive-folder
+    jogo_mora: game-the-meadow-of-the-stones
     jogo_knudlavard: game-canute-niels-or-magnus
     jogo_fotevik: game-the-shield-of-fotevik
     jogo_blodgildet: game-the-cups-of-roskilde
@@ -2205,6 +2231,19 @@ en:
     jogo_leao: spill-runene-pa-loven
     jogo_reykjavik: spill-sikten-med-funn
     jogo_tratado: spill-pergament-segl-og-fjaerpenn
+    jogo_erik: spill-legende-bein-eller-uvisst
+    jogo_henrik: spill-isen-pa-sjoen
+    jogo_vastgota: spill-lovens-pergamenter
+    jogo_ladulas: spill-ladulas-laver
+    jogo_kopparberg: spill-kobberbotta
+    jogo_noteborg: spill-arene-til-noteborg
+    jogo_magnus4: spill-barnekongens-lop
+    jogo_nykoping: spill-kronike-slott-eller-legende
+    jogo_birgitta: spill-visjonenes-ark
+    jogo_brunkeberg: spill-skjoldet-ved-brunkeberg
+    jogo_georg: spill-helgenens-sokkel
+    jogo_blodbad: spill-arkivmappen
+    jogo_mora: spill-engen-med-steinene
     jogo_knudlavard: spill-knud-niels-eller-magnus
     jogo_fotevik: spill-skjoldet-ved-fotevik
     jogo_blodgildet: spill-begrene-i-roskilde
@@ -3193,6 +3232,32 @@ es:
     jogo_jarlshof: juego-la-torre-de-jarlshof
     jogo_julbock: juego-el-codigo-del-cabron-de-paja
     jogo_mastermyr: juego-las-herramientas-de-mastermyr
+    jogo_erik: juego-leyenda-huesos-o-incierto
+    jogo_henrik: juego-el-hielo-del-lago
+    jogo_vastgota: juego-los-pergaminos-de-la-ley
+    jogo_ladulas: juego-los-graneros-de-ladulas
+    jogo_kopparberg: juego-el-cubo-de-cobre
+    jogo_noteborg: juego-los-remos-de-noteborg
+    jogo_magnus4: juego-la-carrera-del-rey-nino
+    jogo_nykoping: juego-cronica-castillo-o-leyenda
+    jogo_birgitta: juego-las-hojas-de-las-visiones
+    jogo_brunkeberg: juego-el-escudo-de-brunkeberg
+    jogo_georg: juego-el-pedestal-del-santo
+    jogo_blodbad: juego-la-carpeta-de-archivo
+    jogo_mora: juego-el-prado-de-las-piedras
+    jogo_mylingen: juego-el-camino-de-los-mylingar
+    jogo_olavo: juego-los-remos-de-olaf
+    jogo_york: juego-las-monedas-del-valle-de-york
+    jogo_tyr: juego-los-eslabones-de-tyr
+    jogo_bragi: juego-las-runas-de-bragi
+    jogo_draugr: juego-las-semillas-del-tumulo
+    jogo_flatey: juego-las-hojas-de-la-flateyjarbok
+    jogo_gulating: juego-las-cuentas-del-gulating
+    jogo_heimskringla: juego-las-clavijas-del-orbe
+    jogo_jotnar: juego-dioses-y-jotnar-en-el-rio
+    jogo_morkinskinna: juego-los-pergaminos-de-la-morkinskinna
+    jogo_nerthus: juego-el-carro-de-nerthus
+    jogo_nuckelavee: juego-el-nuckelavee-en-el-brezal
   curiosidades: []
   interface:
     capa: Portada

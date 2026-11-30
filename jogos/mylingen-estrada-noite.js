@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I skandinavisk folklore er mylingen sjelen til et barn som døde udøpt. Veien og løpet er oppfunnet.",
     "h1": "Distanse",
     "h2": "Støt"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El camino de los mylingar",
+    "sub": "Caminas solo por un camino de noche. Toca la mitad izquierda o derecha de la pantalla (o usa las flechas) para cambiar de carril y esquivar las almas que corren hacia ti. Llega al cementerio, a 300 metros, con 3 choques como máximo.",
+    "perdeu": "Demasiadas almas te alcanzaron",
+    "v1": "¡Llegaste al cementerio!",
+    "v2": "En el folclore escandinavo, el myling es el alma de un niño muerto sin bautizo. El camino y la carrera son un invento del juego.",
+    "h1": "Distancia",
+    "h2": "Choques"
   }
 },
   criar: function (api) {
