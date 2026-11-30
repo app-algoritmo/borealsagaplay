@@ -1,16 +1,11 @@
-# Domínio canônico: borealsagaplay.com. O domínio antigo (borealtimes.org) redireciona para ele.
-https://www.borealsagaplay.com/*  https://borealsagaplay.com/:splat  301
-https://borealtimes.org/*  https://borealsagaplay.com/:splat  301
-https://www.borealtimes.org/*  https://borealsagaplay.com/:splat  301
+# Redirecionamentos do Boreal Saga Play (Cloudflare Pages).
+# Regras ESTÁTICAS primeiro (limite de 2.000) e as com * ou : (dinâmicas, limite de 100) por último.
+# Se uma regra dinâmica vier antes, o Cloudflare passa a contar as seguintes como dinâmicas e descarta tudo acima de 100.
+# www e domínio antigo não podem ficar aqui (URL absoluta não é aceita): são redirecionados no painel do Cloudflare.
 
-# Atalhos
-/assine        /pt/assinatura/   301
-/circulo       /pt/assinatura/   301
-
-# Endereços antigos: o inglês passou para a raiz e o português para /pt/.
-/en/*          /:splat           301
-
-# Endereços antigos de matérias (com data) e de páginas em português.
+# Atalhos e endereços antigos de matérias (com data) e de páginas em português.
+/assine  /pt/assinatura/  301
+/circulo  /pt/assinatura/  301
 /2026/11/12/capacete-viking-chifres-gjermundbu/  /pt/capacete-viking-chifres-gjermundbu/  301
 /2026/11/12/egil-skallagrimsson-resgate-da-cabeca/  /pt/egil-skallagrimsson-resgate-da-cabeca/  301
 /2026/11/12/fenrir-lobo-corrente-gleipnir/  /pt/fenrir-lobo-corrente-gleipnir/  301
@@ -1603,4 +1598,5 @@ https://www.borealtimes.org/*  https://borealsagaplay.com/:splat  301
 /termos/  /pt/termos/  301
 /vikings/  /pt/vikings/  301
 
-# Nada de redirecionamento por país: o idioma é escolha do leitor.
+# Endereços antigos: o inglês passou para a raiz (dinâmica, deve ficar por último).
+/en/*  /:splat  301
