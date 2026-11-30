@@ -203,5 +203,30 @@
   }
 })();
 </script>
+<script>
+/* Aviso de privacidade e cookies da Google: continua no lugar (é por ele que a pessoa muda o consentimento),
+   só ganha o visual discreto do rodapé. A faixa fica num shadow DOM aberto, por isso o estilo entra por aqui. */
+(function () {
+  var CSS = '.ipr-container{background:transparent!important;border:0!important;box-shadow:none!important;padding:6px 0!important;text-align:left!important}' +
+    '.ipr-button{background:transparent!important;border:0!important;box-shadow:none!important;color:inherit!important;font:inherit!important;font-size:12px!important;letter-spacing:.04em!important;text-decoration:underline!important;padding:0!important;cursor:pointer}' +
+    '.ipr-info{display:none!important}';
+  function ajustar() {
+    var ds = document.querySelectorAll('footer div'), ok = false;
+    for (var i = 0; i < ds.length; i++) {
+      var r = ds[i].shadowRoot;
+      if (r && r.querySelector('.ipr-container')) {
+        ok = true;
+        if (!r.getElementById('bt-ipr')) { var st = document.createElement('style'); st.id = 'bt-ipr'; st.textContent = CSS; r.appendChild(st); }
+      }
+    }
+    return ok;
+  }
+  if (!window.MutationObserver) return;
+  var rodape = document.querySelector('footer'); if (!rodape) return;
+  new MutationObserver(ajustar).observe(rodape, { childList: true, subtree: true });
+  ajustar();
+  var n = 0, t = setInterval(function () { if (ajustar() || ++n > 20) clearInterval(t); }, 500);
+})();
+</script>
 </body>
 </html>

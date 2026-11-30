@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block titulo %}{{ pagina.titulo }} — {{ site.nome }}{% endblock %}
+{% block descricao %}{{ pagina.resumo|default(t.descricao) }}{% endblock %}
+
+{% block conteudo %}
+<article class="materia">
+  <div class="cabeca-materia">
+    {% if pagina.olho %}<span class="chapeu">{{ pagina.olho }}</span>{% endif %}
+    <h1>{{ pagina.titulo }}</h1>
+    {% if pagina.resumo %}<p class="linha-fina">{{ pagina.resumo }}</p>{% endif %}
+  </div>
+  {% if conteudo_html %}<div class="texto texto-editorial">{{ conteudo_html|safe }}</div>{% endif %}
+  <div class="novidades">
+    {% for it in pagina.itens|default([]) %}
+    <section class="nv-item" id="{{ it.id }}">
+      <p class="nv-data"><time datetime="{{ it.iso }}">{{ it.data }}</time>{% if it.get('tag') %} · <span class="nv-tag">{{ it.tag }}</span>{% endif %}</p>
+      <h2><a href="#{{ it.id }}">{{ it.titulo }}</a></h2>
+      <p>{{ it.texto }}</p>
+      {% if it.get('link') %}<p class="nv-link"><a href="{{ it.link }}">{{ it.get('rotulo', '→') }}</a></p>{% endif %}
+    </section>
+    {% endfor %}
+  </div>
+  <p class="nv-rss"><a href="{{ pagina.url }}feed.xml">RSS</a></p>
+</article>
+{% endblock %}

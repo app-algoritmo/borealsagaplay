@@ -779,3 +779,16 @@ body.pergaminho.pergaminho-cinema main::before{
 /* Botão de doação (página Apoie) */
 main a.botao,main a.botao:visited{display:inline-block;margin:.4rem 0 1rem;padding:.75rem 1.6rem;background:#7a1f1f;color:#fff8e8 !important;border-radius:6px;font-weight:700;text-decoration:none;box-shadow:0 2px 0 #4a1010}
 main a.botao:hover,main a.botao:focus{background:#5e1717;color:#fff !important}
+
+/* ── Novidades (blog) ───────────────────────────────────── */
+.novidades{max-width:760px;margin:26px auto 0}
+.nv-item{padding:22px 0;border-top:1px solid rgba(128,128,140,.35)}
+.nv-item:first-child{border-top:0}
+.nv-data{margin:0 0 4px;font-family:var(--util);font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.nv-tag{font-weight:600}
+.nv-item h2{margin:0 0 8px;font-family:var(--display);font-size:26px;line-height:1.2}
+.nv-item h2 a:hover{text-decoration:underline}
+.nv-item p{margin:0 0 8px}
+.nv-link a{font-family:var(--util);font-size:14px;font-weight:600;text-decoration:underline}
+.nv-rss{max-width:760px;margin:10px auto 0;font-family:var(--util);font-size:12px}
+.nv-rss a{text-decoration:underline;opacity:.8}

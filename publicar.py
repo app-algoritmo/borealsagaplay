@@ -531,6 +531,8 @@ def construir():
             escrever(raiz_saida / slug / "index.html",
                      env.get_template(modelo).render(**ctx))
             todas_urls.append(meta["url"])
+            if meta.get("template") == "novidades" and meta.get("itens"):
+                gerar_feed_novidades(site, t, idioma, meta, raiz_saida / slug)
 
         gerar_rss(site, t, idioma, lista, raiz_saida)
 
@@ -666,6 +668,32 @@ def gerar_rss(site, t, idioma, materias, raiz_saida):
 {chr(10).join(itens)}
 </channel></rss>"""
     escrever(raiz_saida / "rss.xml", xml)
+
+
+def gerar_feed_novidades(site, t, idioma, meta, pasta):
+    """Feed RSS da página Novidades (itens vêm do cabeçalho do arquivo)."""
+    from xml.sax.saxutils import escape
+    itens = []
+    for it in meta["itens"][:30]:
+        url = f"{site['url']}{meta['url']}#{it['id']}"
+        dt = date.fromisoformat(str(it["iso"]))
+        pub = dt.strftime("%a, %d %b %Y 12:00:00 +0000")
+        itens.append(f"""    <item>
+      <title>{escape(str(it['titulo']))}</title>
+      <link>{url}</link>
+      <guid>{url}</guid>
+      <pubDate>{pub}</pubDate>
+      <description>{escape(str(it['texto']))}</description>
+    </item>""")
+    xml = f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>{escape(str(meta['titulo']))} — {escape(site['nome'])}</title>
+  <link>{site['url']}{meta['url']}</link>
+  <description>{escape(str(meta.get('resumo', '')))}</description>
+  <language>{idioma['codigo']}</language>
+{chr(10).join(itens)}
+</channel></rss>"""
+    escrever(pasta / "feed.xml", xml)
 
 
 def gerar_sitemap(cfg, urls, mapa):
