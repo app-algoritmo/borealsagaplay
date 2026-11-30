@@ -3,6 +3,7 @@ titulo: "Boreal VR-kino"
 resumo: "Se historiene fra Boreal Saga Play på en gigantisk skjerm med 3D-dybde og fortelling, på mobilen eller i VR-briller for mobil."
 olho: "VR"
 atualizado: november 2026
+fundo: cinema
 ---
 
 Boreal VR gjør illustrasjonene i historiene våre om til en gigantisk, buet skjerm som fyller synsfeltet, med historien lest opp av mobilens egen stemme. Bildene har dybde: i VR-briller for mobil løfter figurene i forgrunnen seg fra bakgrunnen.

@@ -3,6 +3,7 @@ titulo: "Boreal VR cinema"
 resumo: "Watch Boreal Saga Play stories on a giant screen with 3D depth and narration, on your phone or in a phone headset."
 olho: "VR"
 atualizado: November 2026
+fundo: cinema
 ---
 
 Boreal VR turns the illustrations of our stories into a giant curved screen that fills your view, with the story read aloud by your phone's own voice. The pictures have depth: in a phone headset, the figures in the front stand out from the background.

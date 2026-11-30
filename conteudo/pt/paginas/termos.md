@@ -3,11 +3,12 @@ titulo: Termos de uso
 resumo: Condições para ler, jogar e usar o conteúdo do Boreal Saga Play.
 olho: Legal
 atualizado: novembro de 2026
+fundo: papiro
 ---
 
 ## 1. Quem somos
 
-O Boreal Saga Play é um site de histórias da Escandinávia e do mundo nórdico, desenvolvido por DS Norge • Digital Solutions (post@borealsagaplay.com). A titularidade e a representação legal são de Digital Solutions - De Barros, org.nr 996 041 468, empresa registrada na Noruega. Estes termos regem o acesso ao site, aos jogos e à newsletter.
+O Boreal Saga Play é um site de histórias da Escandinávia e do mundo nórdico, criado por Paulo Fernando de Barros e desenvolvido por DS Norge • Digital Solutions (post@borealsagaplay.com), empresa que também é dele. A titularidade e a representação legal são de Digital Solutions - De Barros, org.nr 996 041 468, empresa registrada na Noruega. Estes termos regem o acesso ao site, aos jogos e à newsletter.
 
 A leitura e os jogos são abertos a qualquer pessoa, sem cadastro e sem custo.
 
@@ -45,6 +46,10 @@ Quando estes termos mudarem, a data no topo da página muda também. Mudanças q
 
 Aplica-se a lei norueguesa. Nada nestes termos afasta as proteções imperativas que o consumidor tenha no seu país de residência habitual; o consumidor brasileiro conserva o direito de demandar no foro do seu domicílio.
 
-## 10. Contato
+## 10. Loja online
+
+A loja online do Boreal Saga Play fica em [shop.borealsagaplay.com](https://shop.borealsagaplay.com/en-nok), um endereço separado deste site. Estes termos tratam do site de histórias, dos jogos e da newsletter. A compra de produtos na loja segue as condições apresentadas na própria loja, no momento do pedido.
+
+## 11. Contato
 
 post@borealsagaplay.com

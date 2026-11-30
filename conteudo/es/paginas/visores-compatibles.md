@@ -2,6 +2,7 @@
 titulo: "Funciona con tu visor"
 resumo: "El cine VR de Boreal Saga Play funciona en el navegador del móvil y en cualquier visor de móvil con lentes ajustables. Qué buscar."
 olho: "VR"
+fundo: cinema
 ---
 
 El cine VR de Boreal Saga Play funciona directamente en el navegador del móvil, sin instalar apps, sin registro y sin cables. Solo necesitas un visor de móvil, de los que se coloca el teléfono delante de las lentes.

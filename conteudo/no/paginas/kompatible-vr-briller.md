@@ -2,6 +2,7 @@
 titulo: "Fungerer med VR-brillene dine"
 resumo: "VR-kinoen til Boreal Saga Play kjører i mobilens nettleser og i alle mobilbriller med justerbare linser. Slik velger du."
 olho: "VR"
+fundo: cinema
 ---
 
 VR-kinoen til Boreal Saga Play kjører rett i mobilens nettleser, uten app, uten registrering og uten kabler. Du trenger bare mobilbriller, av typen der telefonen settes inn foran linsene.

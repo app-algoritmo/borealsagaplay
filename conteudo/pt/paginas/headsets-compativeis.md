@@ -2,6 +2,7 @@
 titulo: "Funciona com o seu headset"
 resumo: "O cinema VR do Boreal Saga Play roda no navegador do celular e em qualquer óculos de celular com lentes ajustáveis. Veja o que procurar."
 olho: "VR"
+fundo: cinema
 ---
 
 O cinema VR do Boreal Saga Play roda direto no navegador do celular, sem instalar app, sem cadastro e sem cabos. Basta um óculos de celular, desses em que o aparelho encaixa na frente das lentes.

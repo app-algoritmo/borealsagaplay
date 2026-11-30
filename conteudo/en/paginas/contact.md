@@ -3,6 +3,7 @@ titulo: Contact us
 resumo: "Corrections, topic suggestions, partnerships and anything else, at one address."
 olho: The site
 atualizado: November 2026
+fundo: papiro
 ---
 
 For any matter, write to **post@borealsagaplay.com**.

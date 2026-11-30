@@ -3,13 +3,14 @@ titulo: Política de privacidad
 resumo: Qué datos tratamos, por qué, durante cuánto tiempo y cómo ejercer tus derechos.
 olho: Legal
 atualizado: noviembre de 2026
+fundo: papiro
 ---
 
 ## 1. Quién es el responsable
 
 Digital Solutions - De Barros, n.º de organización 996 041 468, empresa registrada en Noruega y con sede en Larvik. Decide cómo se tratan los datos y responde de ello. Contacto para cualquier asunto de privacidad: post@borealsagaplay.com.
 
-Boreal Saga Play está desarrollado por DS Norge • Digital Solutions (post@borealsagaplay.com). Como el responsable está en Noruega, el RGPD se aplica a través de la legislación noruega de protección de datos. Para los lectores de Brasil se aplica además la LGPD. Ambas leyes se aplican en paralelo y en cada punto seguimos la más protectora.
+Boreal Saga Play fue creado por Paulo Fernando de Barros y está desarrollado por DS Norge • Digital Solutions (post@borealsagaplay.com), empresa que también es suya. Como el responsable está en Noruega, el RGPD se aplica a través de la legislación noruega de protección de datos. Para los lectores de Brasil se aplica además la LGPD. Ambas leyes se aplican en paralelo y en cada punto seguimos la más protectora.
 
 ## 2. Qué datos tratamos
 
@@ -22,6 +23,8 @@ Boreal Saga Play está desarrollado por DS Norge • Digital Solutions (post@bor
 **Publicidad.** El sitio muestra anuncios de Google AdSense, que pueden guardar identificadores en tu navegador, según la elección que hagas en la ventana de consentimiento.
 
 **Mensajes.** Si escribes a post@borealsagaplay.com, usamos el mensaje y tu dirección solo para responder y, cuando corresponda, para corregir el contenido.
+
+**Tienda en línea.** La tienda en línea, en [shop.borealsagaplay.com](https://shop.borealsagaplay.com/en-nok), es un servicio aparte de este sitio. Quien compra facilita los datos necesarios para el pedido, el pago y la entrega, y esos datos se tratan conforme a la política de privacidad que muestra la propia tienda. Este texto describe el sitio de historias, los juegos y el boletín.
 
 No tratamos datos sensibles y no vendemos datos personales.
 

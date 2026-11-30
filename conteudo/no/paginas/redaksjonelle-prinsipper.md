@@ -3,6 +3,7 @@ titulo: Redaksjonelle prinsipper
 resumo: Standardene leserne har rett til å holde oss til.
 olho: Nettstedet
 atualizado: november 2026
+fundo: papiro
 ---
 
 ## Hva vi er, og hva vi ikke er
@@ -11,7 +12,7 @@ Vi er et nettsted med historier fra Norden: myter, sagaer, legender, eventyr og 
 
 ## Hvem som skriver
 
-Tekstene er fortalt av kunstig intelligens. Ansvarlig redaktør, Paulo Fernando de Barros, fastsetter temaer og regler og står til ansvar for publiseringen. Hver tekst leses av ham før den legges ut.
+Boreal Saga Play ble skapt av Paulo Fernando de Barros. Tekstene er fortalt av kunstig intelligens. Ansvarlig redaktør, Paulo Fernando de Barros, fastsetter temaer og regler og står til ansvar for publiseringen. Hver tekst leses av ham før den legges ut.
 
 KI-systemer gjør feil: de kan bytte om en dato, et navn eller en tilskrivning. Derfor oppgir hver tekst sine kilder, og enhver påpekt feil rettes åpent.
 

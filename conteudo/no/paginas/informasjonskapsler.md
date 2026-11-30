@@ -3,6 +3,7 @@ titulo: Informasjonskapsler
 resumo: Hva nettstedet lagrer i nettleseren din, hvem som lagrer det og hvordan du avslår.
 olho: Juridisk
 atualizado: november 2026
+fundo: papiro
 ---
 
 ## Slik fungerer valget
@@ -28,3 +29,5 @@ Spillene lagrer eller sender ingen data. Skjemaet for nyhetsbrevet beholder bare
 ## Tredjeparter
 
 Google er selvstendig behandlingsansvarlig for dataene selskapet samler inn til annonsering og måling. Behandlingen følger Googles egne retningslinjer, som samtykkevinduet viser i øyeblikket du velger. Mer i [personvernerklæringen](/no/personvern/).
+
+Nettbutikken (shop.borealsagaplay.com) ligger på en egen adresse og kan ha egne informasjonskapsler, beskrevet der.

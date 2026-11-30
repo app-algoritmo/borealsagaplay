@@ -3,6 +3,7 @@ titulo: Kontakt oss
 resumo: "Rettelser, temaforslag, samarbeid og alt annet, på én adresse."
 olho: Nettstedet
 atualizado: november 2026
+fundo: papiro
 ---
 
 For alle henvendelser, skriv til **post@borealsagaplay.com**.

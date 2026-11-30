@@ -3,13 +3,22 @@ titulo: Quem somos
 resumo: Histórias da Escandinávia e do mundo nórdico, em inglês, norueguês, português e espanhol.
 olho: O site
 atualizado: novembro de 2026
+fundo: papiro
 ---
 
 O Boreal Saga Play conta histórias do Norte: mitos, sagas, lendas, contos e história da Escandinávia e do mundo nórdico, da era viking aos nossos dias. Elas podem ser verdadeiras, lendárias ou inventadas, e cada texto diz de qual tipo é. O site sai em inglês, norueguês, português e espanhol.
 
+## Quem criou
+
+O Boreal Saga Play foi criado por Paulo Fernando de Barros, que também é o editor responsável.
+
 ## A casa
 
-O Boreal Saga Play é desenvolvido por [DS Norge • Digital Solutions](https://dsnorge.com) (post@borealsagaplay.com), empresa registrada na Noruega. O Boreal Saga Play não publica notícias.
+O Boreal Saga Play é desenvolvido pela [DS Norge • Digital Solutions](https://dsnorge.com) (post@borealsagaplay.com), empresa registrada na Noruega e também de propriedade de Paulo Fernando de Barros. O Boreal Saga Play não publica notícias.
+
+## A loja
+
+O Boreal Saga Play tem uma loja online, em [shop.borealsagaplay.com](https://shop.borealsagaplay.com/en-nok). Ela fica em endereço próprio, separada das histórias.
 
 ## Quem escreve
 
@@ -27,6 +36,6 @@ O site é aberto e integralmente gratuito. Quem quiser receber as próximas hist
 
 ## Responsabilidade
 
-Editor responsável: Paulo Fernando de Barros, que também responde pelo desenvolvimento da plataforma.
+Criador e editor responsável: Paulo Fernando de Barros, que também responde pelo desenvolvimento da plataforma.
 
 Representação legal e titularidade: Digital Solutions - De Barros, org.nr 996 041 468, registrada na Noruega.

@@ -3,11 +3,12 @@ titulo: Bruksvilkår
 resumo: Vilkår for å lese, spille og bruke innholdet i Boreal Saga Play.
 olho: Juridisk
 atualizado: november 2026
+fundo: papiro
 ---
 
 ## 1. Hvem vi er
 
-Boreal Saga Play er et nettsted med historier fra Skandinavia og Norden, utviklet av DS Norge • Digital Solutions (post@borealsagaplay.com). Eierskap og juridisk representasjon tilhører Digital Solutions - De Barros, org.nr. 996 041 468, et selskap registrert i Norge. Disse vilkårene regulerer tilgangen til nettstedet, spillene og nyhetsbrevet.
+Boreal Saga Play er et nettsted med historier fra Skandinavia og Norden, skapt av Paulo Fernando de Barros og utviklet av DS Norge • Digital Solutions (post@borealsagaplay.com), et selskap som også er hans. Eierskap og juridisk representasjon tilhører Digital Solutions - De Barros, org.nr. 996 041 468, et selskap registrert i Norge. Disse vilkårene regulerer tilgangen til nettstedet, spillene og nyhetsbrevet.
 
 Å lese og spille er åpent for alle, uten registrering og uten kostnad.
 
@@ -45,6 +46,10 @@ Når disse vilkårene endres, endres også datoen øverst på siden. Endringer s
 
 Norsk rett gjelder. Ingenting i disse vilkårene fjerner de ufravikelige rettighetene en forbruker har i sitt vanlige bostedsland; brasilianske forbrukere beholder retten til å saksøke ved domstolene i eget hjemsted.
 
-## 10. Kontakt
+## 10. Nettbutikk
+
+Nettbutikken til Boreal Saga Play ligger på [shop.borealsagaplay.com](https://shop.borealsagaplay.com/en-nok), en adresse atskilt fra dette nettstedet. Disse vilkårene gjelder nettstedet med historiene, spillene og nyhetsbrevet. Kjøp av produkter i butikken følger vilkårene som vises i selve butikken, når bestillingen gjøres.
+
+## 11. Kontakt
 
 post@borealsagaplay.com

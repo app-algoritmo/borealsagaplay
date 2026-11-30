@@ -3,6 +3,7 @@ titulo: Cookies
 resumo: What the site stores in your browser, who stores it and how to refuse.
 olho: Legal
 atualizado: November 2026
+fundo: papiro
 ---
 
 ## How the choice works
@@ -28,3 +29,5 @@ The games neither store nor send data. The newsletter form keeps only what you t
 ## Third parties
 
 Google acts as an independent controller of the data it collects for advertising and measurement. Its processing follows Google's own policies, which the consent window presents at the time of choice. More in the [privacy policy](/privacy/).
+
+The online shop (shop.borealsagaplay.com) is at a separate address and may have its own cookies, described there.

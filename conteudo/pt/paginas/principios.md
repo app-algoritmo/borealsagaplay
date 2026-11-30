@@ -3,6 +3,7 @@ titulo: Princípios editoriais
 resumo: As regras que o leitor pode cobrar de nós.
 olho: O site
 atualizado: novembro de 2026
+fundo: papiro
 ---
 
 ## O que somos e o que não somos
@@ -11,7 +12,7 @@ Somos um site de histórias do Norte: mitos, sagas, lendas, contos e história d
 
 ## Quem escreve
 
-Os textos são narrados por inteligência artificial. O editor responsável, Paulo Fernando de Barros, define temas e regras e responde pela publicação. Cada texto é lido por ele antes de ir ao ar.
+O Boreal Saga Play foi criado por Paulo Fernando de Barros. Os textos são narrados por inteligência artificial. O editor responsável, Paulo Fernando de Barros, define temas e regras e responde pela publicação. Cada texto é lido por ele antes de ir ao ar.
 
 Sistemas de IA erram: podem trocar uma data, um nome ou uma atribuição. Por isso cada texto lista suas fontes, e qualquer erro apontado é corrigido às claras.
 

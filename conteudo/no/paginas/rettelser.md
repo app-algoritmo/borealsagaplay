@@ -3,6 +3,7 @@ titulo: Rettelser
 resumo: Offentlig register over rettede feil.
 olho: Nettstedet
 atualizado: november 2026
+fundo: papiro
 ---
 
 Faktafeil rettes på den opprinnelige adressen, med en datert merknad nederst i teksten. Denne siden samler alle rettelser i kronologisk rekkefølge.

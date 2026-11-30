@@ -3,6 +3,7 @@ titulo: Fale conosco
 resumo: "Correções, sugestões de tema, parcerias e qualquer outro assunto, em um só endereço."
 olho: O site
 atualizado: novembro de 2026
+fundo: papiro
 ---
 
 Para qualquer assunto, escreva para **post@borealsagaplay.com**.

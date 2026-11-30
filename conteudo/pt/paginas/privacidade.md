@@ -3,13 +3,14 @@ titulo: Política de privacidade
 resumo: Que dados tratamos, para quê, por quanto tempo e como exercer seus direitos.
 olho: Legal
 atualizado: novembro de 2026
+fundo: papiro
 ---
 
 ## 1. Quem é o responsável
 
 Digital Solutions - De Barros, org.nr 996 041 468, empresa registrada na Noruega, com sede em Larvik. É ela quem decide como os dados são tratados e responde por eles. Contato para qualquer assunto de privacidade: post@borealsagaplay.com.
 
-O Boreal Saga Play é desenvolvido por DS Norge • Digital Solutions (post@borealsagaplay.com). Como a responsável está na Noruega, vale o GDPR por meio da lei norueguesa de proteção de dados. Para leitores no Brasil vale também a LGPD. As duas leis se aplicam em paralelo, e seguimos a mais protetora em cada ponto.
+O Boreal Saga Play foi criado por Paulo Fernando de Barros e é desenvolvido por DS Norge • Digital Solutions (post@borealsagaplay.com), empresa que também é dele. Como a responsável está na Noruega, vale o GDPR por meio da lei norueguesa de proteção de dados. Para leitores no Brasil vale também a LGPD. As duas leis se aplicam em paralelo, e seguimos a mais protetora em cada ponto.
 
 ## 2. Que dados tratamos
 
@@ -22,6 +23,8 @@ O Boreal Saga Play é desenvolvido por DS Norge • Digital Solutions (post@bore
 **Publicidade.** O site exibe anúncios do Google AdSense, que podem gravar identificadores no seu navegador, conforme a escolha que você faz na janela de consentimento.
 
 **Mensagens.** Se você escreve para post@borealsagaplay.com, usamos a mensagem e o seu endereço apenas para responder e, quando for o caso, corrigir o conteúdo.
+
+**Loja online.** A loja online, em [shop.borealsagaplay.com](https://shop.borealsagaplay.com/en-nok), é um serviço à parte deste site. Quem compra informa os dados necessários ao pedido, ao pagamento e à entrega, e esses dados são tratados conforme a política de privacidade apresentada na própria loja. Este texto descreve o site de histórias, os jogos e a newsletter.
 
 Não tratamos dados sensíveis e não vendemos dados pessoais.
 

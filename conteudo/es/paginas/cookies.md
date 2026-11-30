@@ -3,6 +3,7 @@ titulo: Cookies
 resumo: Qué guarda el sitio en tu navegador, quién lo guarda y cómo rechazarlo.
 olho: Legal
 atualizado: noviembre de 2026
+fundo: papiro
 ---
 
 ## Cómo funciona la elección
@@ -28,3 +29,5 @@ Los juegos no guardan ni envían datos. El formulario del boletín conserva solo
 ## Terceros
 
 Google actúa como responsable independiente de los datos que recoge para la publicidad y la medición. Su tratamiento sigue las políticas propias de Google, que la ventana de consentimiento presenta en el momento de la elección. Más información en la [política de privacidad](/es/privacidad/).
+
+La tienda en línea (shop.borealsagaplay.com) está en una dirección aparte y puede tener sus propias cookies, descritas allí.

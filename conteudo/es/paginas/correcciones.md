@@ -3,6 +3,7 @@ titulo: Correcciones
 resumo: Registro público de los errores corregidos.
 olho: El sitio
 atualizado: noviembre de 2026
+fundo: papiro
 ---
 
 Los errores de hecho se corrigen en la dirección original, con una nota fechada al pie del texto. Esta página reúne todas las correcciones en orden cronológico.

@@ -2,7 +2,7 @@
 {% block titulo %}{{ pagina.titulo }} — {{ site.nome }}{% endblock %}
 {% block descricao %}{{ pagina.resumo|default(t.descricao) }}{% endblock %}
 
-{% block corpo_classe %}{% if (pagina.olho|default('')) in ['Jogo','Game','Spill','Juego'] %}pergaminho{% endif %}{% endblock %}
+{% block corpo_classe %}{% if (pagina.olho|default('')) in ['Jogo','Game','Spill','Juego'] or (pagina.fundo|default('')) == 'papiro' %}pergaminho{% elif (pagina.fundo|default('')) == 'cinema' %}pergaminho pergaminho-cinema{% endif %}{% endblock %}
 
 {% block conteudo %}
 <article class="materia">

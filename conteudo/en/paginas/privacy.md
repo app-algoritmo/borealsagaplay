@@ -3,13 +3,14 @@ titulo: Privacy policy
 resumo: What data we process, why, for how long and how to exercise your rights.
 olho: Legal
 atualizado: November 2026
+fundo: papiro
 ---
 
 ## 1. Who is responsible
 
 Digital Solutions - De Barros, org. no. 996 041 468, a company registered in Norway and based in Larvik. It decides how data is processed and answers for it. Contact for any privacy matter: post@borealsagaplay.com.
 
-Boreal Saga Play is developed by DS Norge • Digital Solutions (post@borealsagaplay.com). Because the controller is in Norway, the GDPR applies through Norwegian data protection law. For readers in Brazil the LGPD applies as well. Both laws apply in parallel, and we follow the more protective one on each point.
+Boreal Saga Play was created by Paulo Fernando de Barros and is developed by DS Norge • Digital Solutions (post@borealsagaplay.com), a company that is also his. Because the controller is in Norway, the GDPR applies through Norwegian data protection law. For readers in Brazil the LGPD applies as well. Both laws apply in parallel, and we follow the more protective one on each point.
 
 ## 2. What data we process
 
@@ -22,6 +23,8 @@ Boreal Saga Play is developed by DS Norge • Digital Solutions (post@borealsaga
 **Advertising.** The site shows Google AdSense ads, which may store identifiers in your browser, depending on the choice you make in the consent window.
 
 **Messages.** If you write to post@borealsagaplay.com, we use the message and your address only to reply and, where relevant, to correct the content.
+
+**Online shop.** The online shop, at [shop.borealsagaplay.com](https://shop.borealsagaplay.com/en-nok), is a service separate from this site. Buyers provide the data needed for the order, payment and delivery, and that data is handled under the privacy policy shown in the shop itself. This text describes the stories site, the games and the newsletter.
 
 We do not process sensitive data and we do not sell personal data.
 

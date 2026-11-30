@@ -3,6 +3,7 @@ titulo: Editorial principles
 resumo: The standards readers are entitled to hold us to.
 olho: The site
 atualizado: November 2026
+fundo: papiro
 ---
 
 ## What we are, and what we are not
@@ -11,7 +12,7 @@ We are a site of stories from the North: myths, sagas, legends, tales and histor
 
 ## Who writes
 
-The texts are narrated by artificial intelligence. The responsible editor, Paulo Fernando de Barros, sets topics and rules and answers for publication. Every text is read by him before it goes online.
+Boreal Saga Play was created by Paulo Fernando de Barros. The texts are narrated by artificial intelligence. The responsible editor, Paulo Fernando de Barros, sets topics and rules and answers for publication. Every text is read by him before it goes online.
 
 AI systems make mistakes: they can swap a date, a name or an attribution. That is why each text lists its sources, and any error pointed out is corrected openly.
 

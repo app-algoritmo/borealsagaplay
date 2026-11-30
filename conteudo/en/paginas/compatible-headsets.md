@@ -2,6 +2,7 @@
 titulo: "Works with your headset"
 resumo: "The Boreal Saga Play VR cinema runs in your phone's browser and in any phone headset with adjustable lenses. Here is what to look for."
 olho: "VR"
+fundo: cinema
 ---
 
 The Boreal Saga Play VR cinema runs right in your phone's browser, with no app to install, no sign-up and no cables. All you need is a phone headset, the kind where the phone slots in front of the lenses.

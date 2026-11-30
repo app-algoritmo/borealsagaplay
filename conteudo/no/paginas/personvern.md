@@ -3,13 +3,14 @@ titulo: Personvernerklæring
 resumo: Hvilke data vi behandler, hvorfor, hvor lenge og hvordan du utøver rettighetene dine.
 olho: Juridisk
 atualizado: november 2026
+fundo: papiro
 ---
 
 ## 1. Hvem som er ansvarlig
 
 Digital Solutions - De Barros, org.nr. 996 041 468, et selskap registrert i Norge med base i Larvik. Det bestemmer hvordan data behandles og står til ansvar for det. Kontakt for alle personvernspørsmål: post@borealsagaplay.com.
 
-Boreal Saga Play er utviklet av DS Norge • Digital Solutions (post@borealsagaplay.com). Fordi den behandlingsansvarlige er i Norge, gjelder personvernforordningen (GDPR) gjennom norsk personvernlovgivning. For lesere i Brasil gjelder også LGPD. Begge lovene gjelder parallelt, og vi følger den som beskytter best på hvert punkt.
+Boreal Saga Play ble skapt av Paulo Fernando de Barros og er utviklet av DS Norge • Digital Solutions (post@borealsagaplay.com), et selskap som også er hans. Fordi den behandlingsansvarlige er i Norge, gjelder personvernforordningen (GDPR) gjennom norsk personvernlovgivning. For lesere i Brasil gjelder også LGPD. Begge lovene gjelder parallelt, og vi følger den som beskytter best på hvert punkt.
 
 ## 2. Hvilke data vi behandler
 
@@ -22,6 +23,8 @@ Boreal Saga Play er utviklet av DS Norge • Digital Solutions (post@borealsagap
 **Annonsering.** Nettstedet viser Google AdSense-annonser, som kan lagre identifikatorer i nettleseren din, avhengig av valget du tar i samtykkevinduet.
 
 **Meldinger.** Hvis du skriver til post@borealsagaplay.com, bruker vi meldingen og adressen din bare til å svare og, der det er relevant, til å rette innholdet.
+
+**Nettbutikk.** Nettbutikken, på [shop.borealsagaplay.com](https://shop.borealsagaplay.com/en-nok), er en tjeneste atskilt fra dette nettstedet. Kjøpere oppgir opplysningene som trengs til bestilling, betaling og levering, og disse behandles etter personvernerklæringen som vises i selve butikken. Denne teksten beskriver nettstedet med historiene, spillene og nyhetsbrevet.
 
 Vi behandler ikke sensitive opplysninger, og vi selger ikke personopplysninger.
 

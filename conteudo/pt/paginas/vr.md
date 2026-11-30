@@ -3,6 +3,7 @@ titulo: "Cinema VR Boreal"
 resumo: "Assista às histórias do Boreal Saga Play numa tela gigante, com profundidade 3D e narração, no celular ou num óculos de celular."
 olho: "VR"
 atualizado: novembro de 2026
+fundo: cinema
 ---
 
 O cinema VR Boreal transforma as ilustrações das nossas histórias numa tela curva gigante que ocupa todo o seu campo de visão, com a história narrada pela própria voz do seu celular. As imagens têm profundidade: num óculos de celular, as figuras da frente se destacam do fundo.

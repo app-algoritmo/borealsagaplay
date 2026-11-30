@@ -761,3 +761,17 @@ body.pergaminho .materia img{border-radius:3px;box-shadow:0 6px 22px rgba(70,40,
 body.pergaminho .chapeu,body.pergaminho .rotulo{color:#8a2f14;border-color:rgba(138,47,20,.45)}
 body.pergaminho .nav{border-bottom-color:rgba(74,47,23,.35)}
 @media (max-width:600px){body.pergaminho::after{background-size:520px 520px;opacity:.13}body.pergaminho main::before{height:36px;margin-top:10px}}
+
+/* ── Página do cinema VR: papiro com ícones de cinema ─────── */
+body.pergaminho.pergaminho-cinema::after{
+  background:url("/estatico/img/perg-cinema.svg") 0 0/760px 760px repeat;opacity:.14;
+}
+@media (min-width:1280px){
+  body.pergaminho.pergaminho-cinema::after{
+    background:url("/estatico/img/perg-cinema.svg") 0 0/760px 760px repeat;opacity:.14;
+  }
+}
+body.pergaminho.pergaminho-cinema main::before{
+  background:url("/estatico/img/perg-cinema-friso.svg") center/auto 100% repeat-x;opacity:.6;
+}
+@media (max-width:600px){body.pergaminho.pergaminho-cinema::after{background-size:520px 520px;opacity:.11}}
