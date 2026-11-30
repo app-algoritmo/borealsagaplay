@@ -16,7 +16,9 @@ Boreal Saga Play ble skapt av Paulo Fernando de Barros og er utviklet av DS Norg
 
 **Nyhetsbrev.** Hvis du abonnerer, lagrer vi e-postadressen din, språket du valgte, datoen for påmeldingen, datoen for bekreftelsen og versjonen av samtykketeksten du godtok. Vi lagrer ikke IP-adressen din sammen med påmeldingen, og vi ber ikke om navn, telefonnummer eller noe annet.
 
-**Lesing av nettstedet.** Å lese historiene og spille spillene krever ingen registrering. Spillene kjører i nettleseren din og verken lagrer eller sender data.
+**Lesing av nettstedet.** Å lese historiene og spille spillene krever ingen registrering. Spillene kjører i nettleseren din. Fremgangen i klistremerkealbumet lagres bare på enheten din (nettleserens lokale lagring), med mindre du oppretter den valgfrie kontoen som er beskrevet nedenfor.
+
+**Albumkonto (valgfri).** Hvis du logger inn med e-posten din for å ta albumet med til andre enheter, lagrer vi e-postadressen din, språket, datoen for opprettelsen, datoen for den siste tilgangslenken og albumfremgangen din (limte klistremerker, pakker, glør og lignende), i tillegg til tilgangskoder som bare lagres i hashet form. Det finnes ikke noe passord: tilgangen skjer via en lenke sendt til e-posten din, gyldig i 15 minutter. Kontoen er for personer som er 13 år eller eldre; er du under 18, bør du bruke den med vitende og vilje fra en forelder eller verge. Du kan logge ut når som helst og slette kontoen og alle dataene med knappen «Slett konto og data» på albumsiden.
 
 **Publikumsmåling.** Google Analytics teller besøk i samlede tall, og bare etter at du har samtykket.
 
@@ -34,11 +36,11 @@ Vi behandler ikke sensitive opplysninger, og vi selger ikke personopplysninger.
 
 Grunnlaget for påmelding til nyhetsbrevet er ditt **samtykke**: du krysser av i samtykkeboksen og bekrefter e-posten din gjennom lenken vi sender (dobbelt samtykke). Du kan trekke samtykket tilbake når som helst, med ett klikk, gjennom lenken nederst i hver e-post. Tilbaketrekkingen påvirker ikke det som er gjort før den.
 
-Publikumsmåling og tilpasset annonsering avhenger også av samtykket ditt. Tjenestens sikkerhet bygger på berettiget interesse. Oppbevaring av opptegnelser som kreves ved lov, bygger på rettslig forpliktelse.
+Albumkontoen, publikumsmåling og tilpasset annonsering avhenger også av samtykket ditt. Tjenestens sikkerhet bygger på berettiget interesse. Oppbevaring av opptegnelser som kreves ved lov, bygger på rettslig forpliktelse.
 
 ## 4. Hvor dataene ligger og hvem som håndterer dem
 
-Abonnentlisten ligger i en database i Norge, på en Domeneshop-server som Digital Solutions har avtale med. Meldingene sendes fra den samme infrastrukturen. Nettstedet leveres av Cloudflare. Disse leverandørene behandler data på våre vegne og i henhold til avtale.
+Abonnentlisten og albumkontoene ligger i en database i Norge, på en Domeneshop-server som Digital Solutions har avtale med. Meldingene sendes fra den samme infrastrukturen. Nettstedet leveres av Cloudflare. Disse leverandørene behandler data på våre vegne og i henhold til avtale.
 
 Google (Analytics og AdSense) er selvstendig behandlingsansvarlig for dataene selskapet samler inn i nettleseren din. Behandlingen følger Googles egne retningslinjer.
 
@@ -49,6 +51,8 @@ Vi gir ikke abonnentlisten videre til annonsører eller andre.
 Noen leverandører, som Cloudflare og Google, kan behandle data utenfor Norge og Det europeiske økonomiske samarbeidsområdet. I slike tilfeller støtter vi oss på standard avtalevilkår og garantier som er forenlige med GDPR.
 
 ## 6. Hvor lenge vi lagrer dem
+
+Albumkontoer blir liggende til du sletter dem. Når du sletter en konto, fjernes e-posten, fremgangen og tilgangskodene fra serveren umiddelbart. Tilgangslenker utløper etter 15 minutter og slettes deretter.
 
 Ubekreftede påmeldinger slettes innen sju dager. Bekreftede abonnenter står på listen til de melder seg av. Den som melder seg av, slutter å motta e-post og får adressen slettet innen tretti dager, med mindre vi må beholde registreringen av avmeldingen for å bevise at den ble etterkommet.
 

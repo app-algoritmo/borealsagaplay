@@ -37,7 +37,7 @@
       priv: 'Sem conta, seu álbum fica salvo só neste aparelho, no navegador, e nada é enviado. Use Exportar para levar a coleção a outro aparelho. Limpar os dados do navegador apaga tudo.',
       sem_storage: 'Este navegador não permite salvar dados. O álbum funciona só enquanto esta página estiver aberta.',
       jg: 'Jogos', jogos: '/pt/jogos/', galeria: '/pt/galeria/', album: '/pt/album/', conta_t: 'Conta',
-      c_txt: 'Entre com seu e-mail para levar o álbum a outros aparelhos. Sem senha: você recebe um link.', c_email: 'Seu e-mail', c_aceite: 'Aceito que o Boreal Saga Play guarde meu e-mail e o progresso do meu álbum para sincronizar entre aparelhos. Posso sair e apagar tudo quando quiser.',
+      c_txt: 'Entre com seu e-mail para levar o álbum a outros aparelhos. Sem senha: você recebe um link.', c_email: 'Seu e-mail', c_aceite: 'Tenho 13 anos ou mais e aceito que o Boreal Saga Play guarde meu e-mail e o progresso do meu álbum para sincronizar entre aparelhos. Posso sair e apagar tudo quando quiser.',
       c_enviar: 'Enviar link de acesso', c_enviado: 'Se o e-mail estiver correto, o link chegou. Ele vale por 15 minutos.', c_con: function (e) { return 'Conectado como ' + e; }, c_sync: 'Sincronizar agora', c_sync_ok: 'Álbum sincronizado.',
       c_sair: 'Sair da conta', c_apagar: 'Apagar conta e dados', c_apagou: 'Conta e dados apagados do servidor.', c_erro: 'Não foi possível falar com o servidor. Tente de novo mais tarde.', c_link_inv: 'Esse link venceu ou já foi usado. Peça outro.', c_ent: 'Você entrou. Seu álbum foi sincronizado.', c_email_inv: 'Confira o e-mail e marque o aceite.',
       volta_b: 'Voltar', fs: 'Tela cheia', fs_sair: 'Sair da tela cheia', menu_g: 'Galeria', menu_a: 'Álbum', home: '/pt/',
@@ -68,7 +68,7 @@
       priv: 'Without an account, your album is saved only on this device, in the browser, and nothing is sent. Use Export to take the collection to another device. Clearing browser data erases everything.',
       sem_storage: 'This browser does not allow saving data. The album works only while this page stays open.',
       jg: 'Games', jogos: '/games/', galeria: '/gallery/', album: '/album/', conta_t: 'Account',
-      c_txt: 'Sign in with your email to take the album to other devices. No password: you get a link.', c_email: 'Your email', c_aceite: 'I agree that Boreal Saga Play stores my email and my album progress to sync between devices. I can sign out and delete everything at any time.',
+      c_txt: 'Sign in with your email to take the album to other devices. No password: you get a link.', c_email: 'Your email', c_aceite: 'I am 13 or older and I agree that Boreal Saga Play stores my email and my album progress to sync between devices. I can sign out and delete everything at any time.',
       c_enviar: 'Send sign-in link', c_enviado: 'If the email is correct, the link has arrived. It is valid for 15 minutes.', c_con: function (e) { return 'Signed in as ' + e; }, c_sync: 'Sync now', c_sync_ok: 'Album synced.',
       c_sair: 'Sign out', c_apagar: 'Delete account and data', c_apagou: 'Account and data deleted from the server.', c_erro: 'Could not reach the server. Try again later.', c_link_inv: 'This link has expired or was already used. Ask for another.', c_ent: 'You are signed in. Your album was synced.', c_email_inv: 'Check the email and tick the agreement.',
       volta_b: 'Back', fs: 'Full screen', fs_sair: 'Exit full screen', menu_g: 'Gallery', menu_a: 'Album', home: '/',
@@ -99,7 +99,7 @@
       priv: 'Uten konto lagres albumet ditt bare på denne enheten, i nettleseren, og ingenting sendes. Bruk Eksporter for å ta samlingen med til en annen enhet. Hvis du sletter nettleserdata, forsvinner alt.',
       sem_storage: 'Denne nettleseren tillater ikke lagring av data. Albumet fungerer bare mens siden er åpen.',
       jg: 'Spill', jogos: '/no/spill/', galeria: '/no/galleri/', album: '/no/album/', conta_t: 'Konto',
-      c_txt: 'Logg inn med e-posten din for å ta albumet med til andre enheter. Uten passord: du får en lenke.', c_email: 'E-posten din', c_aceite: 'Jeg samtykker til at Boreal Saga Play lagrer e-posten min og albumfremgangen min for synkronisering mellom enheter. Jeg kan logge ut og slette alt når som helst.',
+      c_txt: 'Logg inn med e-posten din for å ta albumet med til andre enheter. Uten passord: du får en lenke.', c_email: 'E-posten din', c_aceite: 'Jeg er 13 år eller eldre og samtykker til at Boreal Saga Play lagrer e-posten min og albumfremgangen min for synkronisering mellom enheter. Jeg kan logge ut og slette alt når som helst.',
       c_enviar: 'Send innloggingslenke', c_enviado: 'Hvis e-posten er riktig, er lenken sendt. Den gjelder i 15 minutter.', c_con: function (e) { return 'Logget inn som ' + e; }, c_sync: 'Synkroniser nå', c_sync_ok: 'Albumet er synkronisert.',
       c_sair: 'Logg ut', c_apagar: 'Slett konto og data', c_apagou: 'Konto og data er slettet fra serveren.', c_erro: 'Kunne ikke nå serveren. Prøv igjen senere.', c_link_inv: 'Denne lenken er utløpt eller allerede brukt. Be om en ny.', c_ent: 'Du er logget inn. Albumet ditt er synkronisert.', c_email_inv: 'Sjekk e-posten og kryss av for samtykket.',
       volta_b: 'Tilbake', fs: 'Fullskjerm', fs_sair: 'Avslutt fullskjerm', menu_g: 'Galleri', menu_a: 'Album', home: '/no/',
@@ -110,7 +110,7 @@
   TXT.es = Object.assign({}, TXT.en, {
     jg: 'Juegos', jogos: '/es/juegos/', galeria: '/es/galeria/', album: '/es/album/', home: '/es/',
     menu_g: 'Galería', menu_a: 'Álbum', volta_b: 'Volver', fs: 'Pantalla completa', fs_sair: 'Salir de pantalla completa',
-    completo: 'completo', vol: 'Volumen', conta_t: 'Cuenta', ler: 'Leer la historia', jogar: 'Jugar', fechar: 'Cerrar'
+    completo: 'completo', vol: 'Volumen', conta_t: 'Cuenta', ler: 'Leer la historia', jogar: 'Jugar', fechar: 'Cerrar', c_txt: 'Entra con tu correo para llevar el álbum a otros dispositivos. Sin contraseña: recibes un enlace.', c_email: 'Tu correo', c_aceite: 'Tengo 13 años o más y acepto que Boreal Saga Play guarde mi correo y el progreso de mi álbum para sincronizar entre dispositivos. Puedo salir y borrar todo cuando quiera.', c_enviar: 'Enviar enlace de acceso', c_enviado: 'Si el correo es correcto, el enlace ya llegó. Vale 15 minutos.', c_con: function (e) { return 'Conectado como ' + e; }, c_sync: 'Sincronizar ahora', c_sync_ok: 'Álbum sincronizado.', c_sair: 'Cerrar sesión', c_apagar: 'Borrar cuenta y datos', c_apagou: 'Cuenta y datos borrados del servidor.', c_erro: 'No se pudo contactar con el servidor. Inténtalo más tarde.', c_link_inv: 'Ese enlace caducó o ya se usó. Pide otro.', c_ent: 'Has entrado. Tu álbum se sincronizó.', c_email_inv: 'Revisa el correo y marca la aceptación.'
   });
   /* Realidade aumentada (3D) da figurinha */
   Object.assign(TXT.pt, { ar_ver: 'Ver em 3D e AR', ar_ilus: 'Ver a ilustração', ar_mesa: 'Ver na sua mesa', ar_dica: 'Gire com o dedo. Em celulares compatíveis, toque em "Ver na sua mesa" e aponte a câmera para uma superfície plana.', ar_erro: 'Não foi possível abrir o 3D agora.', ar_vr: 'Ver em VR' });
@@ -525,8 +525,8 @@
     function desenharConta() {
       if (!API) return '';
       var c = conta();
-      if (c) return '<div class="sg-conta"><h2>👤 ' + esc(TX.conta_t) + '</h2><p>' + esc(TX.c_con(c.email)) + '</p><p><button type="button" class="sg-btn sg-c-sync">' + esc(TX.c_sync) + '</button> <button type="button" class="sg-btn sg-c-sair">' + esc(TX.c_sair) + '</button> <button type="button" class="sg-btn sg-c-apagar">' + esc(TX.c_apagar) + '</button></p></div>';
-      return '<form class="sg-conta" novalidate><h2>👤 ' + esc(TX.conta_t) + '</h2><p>' + esc(TX.c_txt) + '</p><p><input type="email" class="sg-busca sg-c-email" autocomplete="email" placeholder="' + esc(TX.c_email) + '" aria-label="' + esc(TX.c_email) + '" maxlength="190"></p>' +
+      if (c) return '<div class="sg-conta" id="conta"><h2>👤 ' + esc(TX.conta_t) + '</h2><p>' + esc(TX.c_con(c.email)) + '</p><p><button type="button" class="sg-btn sg-c-sync">' + esc(TX.c_sync) + '</button> <button type="button" class="sg-btn sg-c-sair">' + esc(TX.c_sair) + '</button> <button type="button" class="sg-btn sg-c-apagar">' + esc(TX.c_apagar) + '</button></p></div>';
+      return '<form class="sg-conta" id="conta" novalidate><h2>👤 ' + esc(TX.conta_t) + '</h2><p>' + esc(TX.c_txt) + '</p><p><input type="email" class="sg-busca sg-c-email" autocomplete="email" placeholder="' + esc(TX.c_email) + '" aria-label="' + esc(TX.c_email) + '" maxlength="190"></p>' +
         '<p><label class="sg-aceite"><input type="checkbox" class="sg-c-aceite"> <span>' + esc(TX.c_aceite) + '</span></label></p><p><button type="submit" class="sg-btn sg-btn-p">' + esc(TX.c_enviar) + '</button></p></form>';
     }
     function ligarConta() {
@@ -663,6 +663,7 @@
     tudo();
     if (ganhos) aviso(TX.ganhou(ganhos));
     entrarPorLink(); if (API && conta()) sincronizar();
+    if (location.hash === '#conta') setTimeout(function () { var c = document.getElementById('conta'); if (c) c.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 500);
   }
 
   /* ---------- partida ---------- */

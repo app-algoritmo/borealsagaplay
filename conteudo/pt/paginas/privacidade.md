@@ -16,7 +16,9 @@ O Boreal Saga Play foi criado por Paulo Fernando de Barros e é desenvolvido por
 
 **Newsletter.** Se você se inscreve, guardamos o seu e-mail, o idioma escolhido, a data da inscrição, a data da confirmação e a versão do texto de consentimento que você aceitou. Não guardamos o seu endereço IP no cadastro e não pedimos nome, telefone nem qualquer outro dado.
 
-**Leitura do site.** Ler as histórias e jogar os jogos não exige cadastro. Os jogos funcionam no seu navegador e não gravam nem enviam dados.
+**Leitura do site.** Ler as histórias e jogar os jogos não exige cadastro. Os jogos funcionam no seu navegador. O progresso do álbum de figurinhas fica salvo só no seu aparelho (armazenamento local do navegador), a menos que você crie a conta opcional descrita abaixo.
+
+**Conta do álbum (opcional).** Se você entra com o seu e-mail para levar o álbum a outros aparelhos, guardamos o seu e-mail, o idioma, a data de criação, a data do último link de acesso e o progresso do álbum (figurinhas coladas, pacotes, brasas e dados semelhantes), além de códigos de acesso guardados apenas em forma de hash. Não há senha: o acesso é por um link enviado ao seu e-mail, válido por 15 minutos. A conta é para pessoas com 13 anos ou mais; quem tem menos de 18 deve usá-la com o conhecimento de um responsável. Você pode sair a qualquer momento e apagar a conta e todos os dados pelo botão "Apagar conta e dados" na página do Álbum.
 
 **Medição de audiência.** O Google Analytics conta visitas de forma agregada, e só depois do seu consentimento.
 
@@ -34,11 +36,11 @@ Não tratamos dados sensíveis e não vendemos dados pessoais.
 
 A base do cadastro na newsletter é o seu **consentimento**: você marca a caixa de aceite e confirma o e-mail pelo link que enviamos (confirmação em duas etapas). Você pode retirar o consentimento quando quiser, em um clique, pelo link no fim de cada e-mail. A retirada não afeta o que foi feito antes dela.
 
-A medição de audiência e a publicidade personalizada também dependem do seu consentimento. A segurança do serviço se apoia em interesse legítimo. A guarda de registros que a lei exige se apoia em obrigação legal.
+A conta do álbum, a medição de audiência e a publicidade personalizada também dependem do seu consentimento. A segurança do serviço se apoia em interesse legítimo. A guarda de registros que a lei exige se apoia em obrigação legal.
 
 ## 4. Onde ficam os dados e quem os trata
 
-A lista de assinantes fica em um banco de dados na Noruega, em servidor da Domeneshop contratado pela Digital Solutions. O envio das mensagens parte dessa mesma estrutura. O site é entregue pela Cloudflare. Esses fornecedores tratam dados em nosso nome e sob contrato.
+A lista de assinantes e as contas do álbum ficam em um banco de dados na Noruega, em servidor da Domeneshop contratado pela Digital Solutions. O envio das mensagens parte dessa mesma estrutura. O site é entregue pela Cloudflare. Esses fornecedores tratam dados em nosso nome e sob contrato.
 
 O Google (Analytics e AdSense) atua como controlador independente dos dados que coleta no seu navegador. O tratamento feito por ele segue as políticas do próprio Google.
 
@@ -49,6 +51,8 @@ Não cedemos a lista de assinantes a anunciantes nem a terceiros.
 Alguns fornecedores, como Cloudflare e Google, podem tratar dados fora da Noruega e do Espaço Econômico Europeu. Nesses casos usamos cláusulas contratuais padrão e garantias compatíveis com o GDPR.
 
 ## 6. Por quanto tempo guardamos
+
+Contas do álbum ficam até você apagá-las. Ao apagar a conta, o e-mail, o progresso e os códigos de acesso saem do servidor na hora. Links de acesso vencem em 15 minutos e são apagados em seguida.
 
 Inscrições não confirmadas são apagadas em até sete dias. Assinantes confirmados ficam na lista enquanto não cancelarem. Quem cancela deixa de receber e tem o e-mail apagado em até trinta dias, exceto se precisarmos guardar o registro do cancelamento para provar que ele foi respeitado.
 

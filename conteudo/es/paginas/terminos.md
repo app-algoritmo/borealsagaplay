@@ -20,7 +20,7 @@ Tampoco es el contenido un consejo de ningún tipo: financiero, jurídico, médi
 
 ## 3. Juegos
 
-Los juegos están inspirados en las historias y hechos para entretener. Cuando un juego inventa algo, su página indica qué es inventado. Los juegos se ejecutan en tu navegador y no recogen datos.
+Los juegos están inspirados en las historias y hechos para entretener. Cuando un juego inventa algo, su página indica qué es inventado. Los juegos se ejecutan en tu navegador y no recogen datos. El álbum de cromos solo envía datos al servidor si creas la cuenta opcional descrita en la Política de privacidad; la cuenta es para personas de 13 años o más y puede borrarse en cualquier momento. Los cromos son objetos del juego, sin valor monetario.
 
 ## 4. Boletín
 

@@ -60,6 +60,9 @@ assinatura:
 # ------------------------------------------------------------
 # Idiomas
 # ------------------------------------------------------------
+album:
+  api: "https://api.dsnorge.com/boreal"
+
 idiomas:
   - codigo: nb
     curto: "no"

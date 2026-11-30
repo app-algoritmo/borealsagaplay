@@ -20,7 +20,7 @@ Innholdet er heller ikke råd av noe slag: økonomisk, juridisk, medisinsk, reli
 
 ## 3. Spill
 
-Spillene er inspirert av historiene og laget for underholdning. Når et spill dikter opp noe, sier siden at det er diktet opp. Spillene kjører i nettleseren din og samler ikke inn data.
+Spillene er inspirert av historiene og laget for underholdning. Når et spill dikter opp noe, sier siden at det er diktet opp. Spillene kjører i nettleseren din og samler ikke inn data. Klistremerkealbumet sender bare data til serveren hvis du oppretter den valgfrie kontoen som er beskrevet i personvernerklæringen; kontoen er for personer som er 13 år eller eldre og kan slettes når som helst. Klistremerkene er gjenstander i spillet uten pengeverdi.
 
 ## 4. Nyhetsbrev
 

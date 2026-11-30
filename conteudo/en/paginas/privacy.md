@@ -16,7 +16,9 @@ Boreal Saga Play was created by Paulo Fernando de Barros and is developed by DS 
 
 **Newsletter.** If you subscribe, we keep your email address, the language you chose, the date of sign-up, the date of confirmation and the version of the consent text you accepted. We do not store your IP address with the sign-up, and we do not ask for a name, a phone number or anything else.
 
-**Reading the site.** Reading the stories and playing the games needs no sign-up. The games run in your browser and neither store nor send data.
+**Reading the site.** Reading the stories and playing the games needs no sign-up. The games run in your browser. The progress of the sticker album is stored only on your device (the browser's local storage) unless you create the optional account described below.
+
+**Album account (optional).** If you sign in with your email to take the album to other devices, we keep your email address, the language, the date of creation, the date of the last access link and your album progress (stuck stickers, packs, embers and similar), plus access codes stored only in hashed form. There is no password: access is through a link sent to your email, valid for 15 minutes. The account is for people aged 13 or older; if you are under 18, use it with the knowledge of a parent or guardian. You can sign out at any time and delete the account and all its data with the "Delete account and data" button on the Album page.
 
 **Audience measurement.** Google Analytics counts visits in aggregate, and only after you consent.
 
@@ -34,11 +36,11 @@ We do not process sensitive data and we do not sell personal data.
 
 The basis for newsletter sign-up is your **consent**: you tick the consent box and confirm your email through the link we send (double opt-in). You can withdraw consent at any time, in one click, through the link at the bottom of every email. Withdrawal does not affect what was done before it.
 
-Audience measurement and personalised advertising also depend on your consent. Service security rests on legitimate interest. Record keeping required by law rests on legal obligation.
+The album account, audience measurement and personalised advertising also depend on your consent. Service security rests on legitimate interest. Record keeping required by law rests on legal obligation.
 
 ## 4. Where the data lives and who handles it
 
-The subscriber list is held in a database in Norway, on a Domeneshop server contracted by Digital Solutions. Messages are sent from that same infrastructure. The site is delivered by Cloudflare. These providers process data on our behalf and under contract.
+The subscriber list and the album accounts are held in a database in Norway, on a Domeneshop server contracted by Digital Solutions. Messages are sent from that same infrastructure. The site is delivered by Cloudflare. These providers process data on our behalf and under contract.
 
 Google (Analytics and AdSense) acts as an independent controller of the data it collects in your browser. Its processing follows Google's own policies.
 
@@ -49,6 +51,8 @@ We do not hand the subscriber list to advertisers or to anyone else.
 Some providers, such as Cloudflare and Google, may process data outside Norway and the European Economic Area. In those cases we rely on standard contractual clauses and safeguards compatible with the GDPR.
 
 ## 6. How long we keep it
+
+Album accounts stay until you delete them. When you delete an account, the email, the progress and the access codes are removed from the server immediately. Access links expire after 15 minutes and are then deleted.
 
 Unconfirmed sign-ups are deleted within seven days. Confirmed subscribers stay on the list until they unsubscribe. Anyone who unsubscribes stops receiving mail and has their address deleted within thirty days, unless we need to keep the record of the unsubscription to prove it was honoured.
 

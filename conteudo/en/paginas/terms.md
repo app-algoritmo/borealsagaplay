@@ -20,7 +20,7 @@ The content is also not advice of any kind: financial, legal, medical, religious
 
 ## 3. Games
 
-The games are inspired by the stories and made for entertainment. When a game invents something, its page says what is invented. The games run in your browser and collect no data.
+The games are inspired by the stories and made for entertainment. When a game invents something, its page says what is invented. The games run in your browser and collect no data. The sticker album only sends data to the server if you create the optional account described in the Privacy policy; the account is for people aged 13 or older and can be deleted at any time. Stickers are in-game items with no monetary value.
 
 ## 4. Newsletter
 

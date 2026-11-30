@@ -792,3 +792,4 @@ main a.botao:hover,main a.botao:focus{background:#5e1717;color:#fff !important}
 .nv-link a{font-family:var(--util);font-size:14px;font-weight:600;text-decoration:underline}
 .nv-rss{max-width:760px;margin:10px auto 0;font-family:var(--util);font-size:12px}
 .nv-rss a{text-decoration:underline;opacity:.8}
+.conta-avatar{display:inline-flex;align-items:center;vertical-align:middle;margin-right:.7rem;color:inherit;line-height:1}.conta-avatar:hover{opacity:.75}.faixa-topo a.conta-avatar{color:#fff;border-bottom:0}.faixa-topo a.conta-avatar.on{color:#f4c542}

@@ -16,7 +16,9 @@ Boreal Saga Play fue creado por Paulo Fernando de Barros y está desarrollado po
 
 **Boletín.** Si te suscribes, conservamos tu dirección de correo, el idioma que elegiste, la fecha de alta, la fecha de confirmación y la versión del texto de consentimiento que aceptaste. No guardamos tu dirección IP junto con el alta y no pedimos nombre, teléfono ni nada más.
 
-**Lectura del sitio.** Leer las historias y jugar a los juegos no requiere registro. Los juegos se ejecutan en tu navegador y no guardan ni envían datos.
+**Lectura del sitio.** Leer las historias y jugar a los juegos no requiere registro. Los juegos se ejecutan en tu navegador. El progreso del álbum de cromos se guarda solo en tu dispositivo (el almacenamiento local del navegador), salvo que crees la cuenta opcional descrita a continuación.
+
+**Cuenta del álbum (opcional).** Si entras con tu correo para llevar el álbum a otros dispositivos, guardamos tu dirección de correo, el idioma, la fecha de creación, la fecha del último enlace de acceso y el progreso de tu álbum (cromos pegados, sobres, brasas y datos similares), además de códigos de acceso guardados solo en forma de hash. No hay contraseña: el acceso es mediante un enlace enviado a tu correo, válido durante 15 minutos. La cuenta es para personas de 13 años o más; si tienes menos de 18, úsala con el conocimiento de un padre, madre o tutor. Puedes salir en cualquier momento y borrar la cuenta y todos sus datos con el botón «Borrar cuenta y datos» de la página del Álbum.
 
 **Medición de audiencia.** Google Analytics cuenta las visitas de forma agregada, y solo después de que des tu consentimiento.
 
@@ -34,11 +36,11 @@ No tratamos datos sensibles y no vendemos datos personales.
 
 La base del alta en el boletín es tu **consentimiento**: marcas la casilla y confirmas tu correo mediante el enlace que enviamos (doble confirmación). Puedes retirar el consentimiento en cualquier momento, con un solo clic, mediante el enlace que aparece al pie de cada correo. La retirada no afecta a lo hecho antes de ella.
 
-La medición de audiencia y la publicidad personalizada también dependen de tu consentimiento. La seguridad del servicio se basa en el interés legítimo. La conservación de registros exigida por la ley se basa en una obligación legal.
+La cuenta del álbum, la medición de audiencia y la publicidad personalizada también dependen de tu consentimiento. La seguridad del servicio se basa en el interés legítimo. La conservación de registros exigida por la ley se basa en una obligación legal.
 
 ## 4. Dónde se guardan los datos y quién los trata
 
-La lista de suscriptores se guarda en una base de datos en Noruega, en un servidor de Domeneshop contratado por Digital Solutions. Los mensajes se envían desde esa misma infraestructura. El sitio se entrega a través de Cloudflare. Estos proveedores tratan datos por cuenta nuestra y bajo contrato.
+La lista de suscriptores y las cuentas del álbum se guardan en una base de datos en Noruega, en un servidor de Domeneshop contratado por Digital Solutions. Los mensajes se envían desde esa misma infraestructura. El sitio se entrega a través de Cloudflare. Estos proveedores tratan datos por cuenta nuestra y bajo contrato.
 
 Google (Analytics y AdSense) actúa como responsable independiente de los datos que recoge en tu navegador. Su tratamiento sigue las políticas propias de Google.
 
@@ -49,6 +51,8 @@ No entregamos la lista de suscriptores a anunciantes ni a nadie más.
 Algunos proveedores, como Cloudflare y Google, pueden tratar datos fuera de Noruega y del Espacio Económico Europeo. En esos casos nos apoyamos en cláusulas contractuales tipo y en garantías compatibles con el RGPD.
 
 ## 6. Cuánto tiempo los conservamos
+
+Las cuentas del álbum se conservan hasta que las borres. Al borrar la cuenta, el correo, el progreso y los códigos de acceso desaparecen del servidor al instante. Los enlaces de acceso caducan a los 15 minutos y luego se borran.
 
 Las altas sin confirmar se eliminan en siete días. Los suscriptores confirmados permanecen en la lista hasta que se dan de baja. Quien se da de baja deja de recibir correo y su dirección se elimina en treinta días, salvo que necesitemos conservar el registro de la baja para demostrar que se respetó.
 

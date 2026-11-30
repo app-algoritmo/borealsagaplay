@@ -20,7 +20,7 @@ O conteúdo também não constitui aconselhamento de nenhuma natureza: financeir
 
 ## 3. Jogos
 
-Os jogos são inspirados nas histórias e feitos para entretenimento. Quando um jogo inventa algo, a página dele diz o que é invenção. Os jogos rodam no seu navegador e não coletam dados.
+Os jogos são inspirados nas histórias e feitos para entretenimento. Quando um jogo inventa algo, a página dele diz o que é invenção. Os jogos rodam no seu navegador e não coletam dados. O álbum de figurinhas só envia dados ao servidor se você criar a conta opcional, descrita na Política de privacidade; a conta é para maiores de 13 anos e pode ser apagada a qualquer momento. As figurinhas são itens do jogo, sem valor em dinheiro.
 
 ## 4. Newsletter
 
