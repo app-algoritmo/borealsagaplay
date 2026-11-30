@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Gylfaginning rir Hermóð Odins Sleipnir i ni netter, forbi Gjallarbrua og hopper over porten til Hel. Stien med markører er oppfunnet.",
     "h1": "Netter",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Nueve noches de Hermóðr",
+    "sub": "Hermóðr cabalga a Sleipnir rumbo a Hel. En cada noche, una marca corre de un lado a otro del sendero. Toca (o usa la barra espaciadora) cuando la marca esté dentro de la franja dorada. Cada noche la franja es más estrecha y la marca más veloz. Atraviesa las nueve noches con 2 errores como máximo; el tercer error termina la cabalgada.",
+    "perdeu": "Hermóðr falló el salto demasiadas veces y la cabalgada terminó",
+    "v1": "¡Hermóðr llegó a la puerta de Hel!",
+    "v2": "En la Gylfaginning, Hermóðr cabalga a Sleipnir, el caballo de Odín, durante nueve noches, pasa por el puente de Gjöll y salta la puerta de Hel. El sendero de marcas es un invento.",
+    "h1": "Noches",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

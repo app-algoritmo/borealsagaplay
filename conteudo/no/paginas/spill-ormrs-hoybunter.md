@@ -14,7 +14,7 @@ card:
 <div class="jogo"><canvas id="jogo-orm" aria-label="Ormrs høybunter" role="img"></canvas></div>
 <p class="jogo-nota">Trykk på spillet for å åpne det på hel skjerm. På datamaskin avslutter du med Esc; på mobil bruker du ✕-knappen.</p>
 <noscript>Dette spillet krever JavaScript.</noscript>
-<script src="/g/tela.js?v=31" defer></script>
+<script src="/g/tela.js?v=32" defer></script>
 <script src="/g/orms-thattr-storolfssonar-os-fardos-de-feno-de-ormr.js?v=1" defer></script>
 
 ## Slik spiller du

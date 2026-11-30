@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Gylfaginning sier Snorre at Forsete bor i salen Glitnir og at den som bringer en strid til ham, går derfra forlikt. Den skjulte dommen er oppfunnet.",
     "h1": "Gjetninger",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La sentencia de Forseti",
+    "sub": "Forseti guardó una sentencia de cuatro símbolos de colores, que pueden repetirse. Toca los colores para montar tu intento. Después de cada intento, un punto dorado marca un color correcto en el lugar correcto, y un punto claro marca un color correcto en el lugar equivocado. Descubre la sentencia en 8 intentos como máximo. (Teclado: teclas 1 a 6, Retroceso borra.)",
+    "perdeu": "Se acabaron los intentos o el tiempo antes de que se revelara la sentencia",
+    "v1": "¡Sentencia descubierta!",
+    "v2": "En la Gylfaginning, Snorri dice que Forseti vive en el salón de Glitnir y que quien le lleva una disputa sale de allí reconciliado. La sentencia escondida es un invento.",
+    "h1": "Intentos",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

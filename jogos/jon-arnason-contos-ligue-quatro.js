@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Jón Árnason (1819–1888) var den første bibliotekaren i det som ble Islands nasjonalbibliotek. Samlingen hans, Íslenzkar þjóðsögur og æfintýri, kom ut i to bind, i 1862 og 1864. Spillet er oppfunnet.",
     "h1": "Trekk",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los hilos de los cuentos de Jón",
+    "sub": "En un tablero de 7 columnas por 6 filas, tú y el adversario dejáis caer fichas, una cada vez, y cada ficha baja hasta el punto más bajo de la columna. Quien conecte cuatro fichas de su propio color, en línea recta o en diagonal, gana. Juegas primero, con las fichas doradas. Toca una columna para soltar la tuya.",
+    "perdeu": "El adversario conectó cuatro, el tablero se llenó o se acabó el tiempo",
+    "v1": "¡Cuatro fichas conectadas!",
+    "v2": "Jón Árnason (1819–1888) fue el primer bibliotecario de lo que sería la Biblioteca Nacional de Islandia. Su colección Íslenzkar þjóðsögur og æfintýri salió en dos volúmenes, en 1862 y 1864. El juego es un invento.",
+    "h1": "Movimientos",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

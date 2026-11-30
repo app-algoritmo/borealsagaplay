@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I september 2014 fant metalldetektoristen Derek McLennan den første gjenstanden i Galloway-skatten. Skottlands nasjonalmuseum kjøpte den i 2017 for 1,98 millioner pund. Spillet er oppfunnet.",
     "h1": "Trekk",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El tesoro de Galloway",
+    "sub": "Seis cofres guardan piezas de cuatro materiales mezclados. Toca un cofre para coger la pieza de arriba y toca otro para soltarla: solo cabe en un cofre vacío o sobre una pieza del mismo material, y cada cofre admite hasta 4 piezas. Deja cada material en un solo cofre, en 35 movimientos como máximo. (Teclado: 1 a 6.)",
+    "perdeu": "Se acabaron los movimientos o el tiempo con las piezas aún mezcladas",
+    "v1": "¡Cada material está en su cofre!",
+    "v2": "En septiembre de 2014, el detectorista Derek McLennan halló el primer objeto del tesoro de Galloway. El Museo Nacional de Escocia lo compró en 2017 por 1,98 millones de libras. El juego es un invento.",
+    "h1": "Movimientos",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

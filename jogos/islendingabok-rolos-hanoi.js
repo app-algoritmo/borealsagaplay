@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Íslendingabók ble skrevet av presten Ari Þorgilsson, mellom 1122 og 1133, ut fra dateringen som kan utledes av biskopene i prologen. Middelalderkopien er tapt, og teksten bygger på kopier fra 1600-tallet. Spillet er oppfunnet.",
     "h1": "Trekk",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los rollos de Ari",
+    "sub": "Cuatro rollos de tamaños distintos están apilados en el primer soporte. Lleva la pila entera al tercer soporte. Toca un soporte para coger el rollo de arriba y toca otro para soltarlo. Nunca pongas un rollo mayor sobre uno menor. Tienes 25 movimientos. (Teclado: 1, 2 y 3.)",
+    "perdeu": "Se acabaron los movimientos o el tiempo antes de que la pila llegara al tercer soporte",
+    "v1": "¡La pila llegó al tercer soporte!",
+    "v2": "La Íslendingabók la escribió el sacerdote Ari Þorgilsson, entre 1122 y 1133, según la fecha deducida de los obispos citados en el prólogo. La copia medieval se perdió, y el texto procede de copias del siglo XVII. El juego es un invento.",
+    "h1": "Movimientos",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

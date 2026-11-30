@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "En trell (þræll) var en slavebundet person i vikingtiden, under karlen, den frie mannen, og jarlen, ifølge diktet Rígsþula; ordet kommer fra en germansk rot som betyr «løper». Krukkene er oppfunnet.",
     "h1": "Helling",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las jarras del thrall",
+    "sub": "Tres jarras guardan 8, 5 y 3 medidas, y solo la mayor empieza llena. Toca una jarra y después otra para verter hasta vaciar la primera o llenar la segunda. Deja exactamente 4 medidas en la jarra de 8 y 4 en la de 5, en 14 vertidos y 240 segundos como máximo.",
+    "perdeu": "Se acabaron los vertidos o el tiempo",
+    "v1": "¡Cuatro y cuatro, sin sobrante!",
+    "v2": "Thrall (þræll) era el esclavizado de la Era Vikinga, por debajo del karl, el hombre libre, y del jarl, según el poema Rígsþula; la palabra viene de una raíz germánica que significa «corredor». Las jarras son un invento.",
+    "h1": "Vertidos",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

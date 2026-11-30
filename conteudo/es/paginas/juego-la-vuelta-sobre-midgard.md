@@ -14,7 +14,7 @@ card:
 <div class="jogo"><canvas id="jogo-midgard" aria-label="La vuelta sobre Midgard" role="img"></canvas></div>
 <p class="jogo-nota">Toca el juego para abrirlo a pantalla completa. En el ordenador, Esc sale; en el móvil, usa el botón ✕.</p>
 <noscript>Este juego necesita JavaScript.</noscript>
-<script src="/g/tela.js?v=31" defer></script>
+<script src="/g/tela.js?v=32" defer></script>
 <script src="/g/huginn-voo-midgard.js?v=2" defer></script>
 
 ## Cómo jugar

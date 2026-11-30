@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Valravnen er en overnaturlig ravn i dansk folketro, og den eldste visa «Valravnen» står i Jens Billes håndskrevne notater fra 1555 til 1559. Brettet er oppfunnet.",
     "h1": "Ruter",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El cuervo caballero",
+    "sub": "Pasa por las 25 casillas del tablero, una sola vez cada una, moviéndote como el caballo del ajedrez: dos casillas en una dirección y una de lado. Toca una casilla marcada para ir hasta ella, y toca la casilla en la que estás para volver un paso. Hasta 300 segundos.",
+    "perdeu": "Se acabó el tiempo",
+    "v1": "¡El cuervo cubrió todo el tablero!",
+    "v2": "El valravn es un cuervo sobrenatural del folclore danés, y la balada «Valravnen» más antigua está en las notas manuscritas de Jens Bille, de 1555 a 1559. El tablero es un invento.",
+    "h1": "Casillas",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Fagrskinna ble skrevet omkring 1220 og forteller Norges historie fra Halvdan Svarte til slaget ved Re i 1177. Forfatteren er ikke kjent. Seglene er oppfunnet.",
     "h1": "Par",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los sellos de la Fagrskinna",
+    "sub": "Dieciséis hojas de pergamino están boca abajo, cada una con un sello que aparece en dos de ellas. Toca dos hojas cada vez: si los sellos son iguales, el par queda a la vista; si no, se vuelven a girar y cuenta un error. Encuentra los 8 pares con 9 errores como máximo; el décimo error termina el juego.",
+    "perdeu": "Los errores pasaron del límite antes de hallar todos los pares",
+    "v1": "¡Se encontraron todos los pares!",
+    "v2": "La Fagrskinna se escribió hacia 1220 y narra la historia de Noruega desde Halfdan el Negro hasta la batalla de Re, en 1177. No se conoce al autor. Los sellos son un invento.",
+    "h1": "Pares",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

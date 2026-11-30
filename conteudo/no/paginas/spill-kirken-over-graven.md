@@ -14,7 +14,7 @@ card:
 <div class="jogo"><canvas id="jogo-olafkyrre" aria-label="Kirken over graven" role="img"></canvas></div>
 <p class="jogo-nota">Trykk på spillet for å åpne det på hel skjerm. På datamaskin avslutter du med Esc; på mobil bruker du ✕-knappen.</p>
 <noscript>Dette spillet krever JavaScript.</noscript>
-<script src="/g/tela.js?v=31" defer></script>
+<script src="/g/tela.js?v=32" defer></script>
 <script src="/g/olavo-kyrre-a-igreja-de-nidaros-as-pedras-sobre-o-tumulo.js?v=1" defer></script>
 
 ## Slik spiller du

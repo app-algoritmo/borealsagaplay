@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Hauksbók ble satt sammen av Haukr Erlendsson, omkring 1302 til 1310 ifølge studiet av håndskriften, og samler Landnámabók, Eiríks saga rauða, Völuspá og en matematikkdel, Algorismus. Spillet er oppfunnet.",
     "h1": "Runder",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El algorismo de Haukr",
+    "sub": "En cada ronda recibes cuatro números y tienes que llegar a 24. Toca un número, después una operación (+, − o ×), después otro número: los dos se convierten en el resultado. Repite hasta que quede uno solo. Si no sale 24, la ronda se reinicia y cuenta un error. El botón de deshacer reinicia la ronda sin error. Gana 5 rondas con 2 errores como máximo.",
+    "perdeu": "Los errores pasaron del límite antes de terminar las rondas",
+    "v1": "¡Cinco rondas resueltas!",
+    "v2": "La Hauksbók la organizó Haukr Erlendsson, hacia 1302 a 1310 según el estudio de la escritura, y reúne la Landnámabók, la Eiríks saga rauða, la Völuspá y una sección de matemáticas, el Algorismus. El juego es un invento.",
+    "h1": "Rondas",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

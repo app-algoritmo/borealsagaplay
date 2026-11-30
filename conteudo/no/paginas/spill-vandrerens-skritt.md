@@ -14,7 +14,7 @@ card:
 <div class="jogo"><canvas id="jogo-gongu" aria-label="Vandrerens skritt" role="img"></canvas></div>
 <p class="jogo-nota">Trykk på spillet for å åpne det på hel skjerm. På datamaskin avslutter du med Esc; på mobil bruker du ✕-knappen.</p>
 <noscript>Dette spillet krever JavaScript.</noscript>
-<script src="/g/tela.js?v=31" defer></script>
+<script src="/g/tela.js?v=32" defer></script>
 <script src="/g/gongu-hrolfs-saga-a-pe-por-gardariki-o-passo-do-caminhante.js?v=1" defer></script>
 
 ## Slik spiller du

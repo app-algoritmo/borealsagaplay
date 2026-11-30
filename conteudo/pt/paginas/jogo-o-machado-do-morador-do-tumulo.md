@@ -14,7 +14,7 @@ card:
 <div class="jogo"><canvas id="jogo-kumlbua" aria-label="O machado do morador do túmulo" role="img"></canvas></div>
 <p class="jogo-nota">Toque no jogo para abrir em tela cheia. No computador, Esc sai; no celular, use o botão ✕.</p>
 <noscript>Este jogo precisa de JavaScript.</noscript>
-<script src="/g/tela.js?v=31" defer></script>
+<script src="/g/tela.js?v=32" defer></script>
 <script src="/g/kumlbua-thattr-o-machado-do-morador-do-tumulo-os-golpes.js?v=1" defer></script>
 
 ## Como jogar

@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "De fem byene var Leicester, Nottingham, Derby, Stamford og Lincoln. Ordet Danelagen dukker først opp tidlig på 1000-tallet, i den gammelengelske formen Dena lage. Spillet er oppfunnet.",
     "h1": "Brikker",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los Cinco Burgos",
+    "sub": "Cinco burgos tienen 1, 2, 3, 4 y 5 fichas. Juegas primero, y después el adversario. En tu turno, toca una ficha de un burgo: ella y todas las que están encima salen. Quien retire la última ficha de todas gana. El adversario no siempre juega bien, pero a veces sí.",
+    "perdeu": "El adversario se quedó con la última ficha, o se acabó el tiempo",
+    "v1": "¡La última ficha fue tuya!",
+    "v2": "Los Cinco Burgos eran Leicester, Nottingham, Derby, Stamford y Lincoln. El término Danelaw solo aparece a principios del siglo XI, en la forma Dena lage, en inglés antiguo. El juego es un invento.",
+    "h1": "Fichas",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

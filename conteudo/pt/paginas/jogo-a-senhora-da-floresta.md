@@ -14,7 +14,7 @@ card:
 <div class="jogo"><canvas id="jogo-skogsra" aria-label="A senhora da floresta" role="img"></canvas></div>
 <p class="jogo-nota">Toque no jogo para abrir em tela cheia. No computador, Esc sai; no celular, use o botão ✕.</p>
 <noscript>Este jogo precisa de JavaScript.</noscript>
-<script src="/g/tela.js?v=31" defer></script>
+<script src="/g/tela.js?v=32" defer></script>
 <script src="/g/skogsra-quiz.js?v=2" defer></script>
 
 ## Como jogar

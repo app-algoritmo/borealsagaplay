@@ -14,8 +14,8 @@ card:
 <div class="jogo"><canvas id="jogo-forseti" aria-label="Forsetes dom" role="img"></canvas></div>
 <p class="jogo-nota">Trykk på spillet for å åpne det på hel skjerm. På datamaskin avslutter du med Esc; på mobil bruker du ✕-knappen.</p>
 <noscript>Dette spillet krever JavaScript.</noscript>
-<script src="/g/tela.js?v=31" defer></script>
-<script src="/g/forseti-sentenca-glitnir.js?v=1" defer></script>
+<script src="/g/tela.js?v=32" defer></script>
+<script src="/g/forseti-sentenca-glitnir.js?v=2" defer></script>
 
 ## Slik spiller du
 

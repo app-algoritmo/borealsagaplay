@@ -14,7 +14,7 @@ card:
 <div class="jogo"><canvas id="jogo-knudlavard" aria-label="Knud, Niels ou Magnus" role="img"></canvas></div>
 <p class="jogo-nota">Toque no jogo para abrir em tela cheia. No computador, Esc sai; no celular, use o botão ✕.</p>
 <noscript>Este jogo precisa de JavaScript.</noscript>
-<script src="/g/tela.js?v=31" defer></script>
+<script src="/g/tela.js?v=32" defer></script>
 <script src="/g/knud-lavard-haraldsted-1131-cada-frase-a-quem-pertence.js?v=1" defer></script>
 
 ## Como jogar

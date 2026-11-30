@@ -14,7 +14,7 @@ card:
 <div class="jogo"><canvas id="jogo-tilberi" aria-label="O sinal da cruz no estábulo" role="img"></canvas></div>
 <p class="jogo-nota">Toque no jogo para abrir em tela cheia. No computador, Esc sai; no celular, use o botão ✕.</p>
 <noscript>Este jogo precisa de JavaScript.</noscript>
-<script src="/g/tela.js?v=31" defer></script>
+<script src="/g/tela.js?v=32" defer></script>
 <script src="/g/tilberi-a-criatura-que-rouba-leite-o-sinal-da-cruz.js?v=1" defer></script>
 
 ## Como jogar

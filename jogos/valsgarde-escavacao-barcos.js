@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Valsgärde ligger omkring 3 km nord for Gamla Uppsala. Uppsala universitet gravde ut åtte båtgraver i 1928–1936 og de seks siste i 1946–1952. Rutenettet er oppfunnet.",
     "h1": "Båter",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La excavación de Valsgärde",
+    "sub": "Hay 3 barcos enterrados en la cuadrícula, rectos y sin tocarse. Los números de los bordes dicen cuántas casillas de barco hay en cada fila y columna. Toca una casilla para excavar. Hasta 10 casillas de tierra vacía y 300 segundos.",
+    "perdeu": "Hubo demasiada tierra o se acabó el tiempo",
+    "v1": "¡Se hallaron los tres barcos!",
+    "v2": "Valsgärde está a unos 3 km al norte de Gamla Uppsala. La Universidad de Uppsala excavó ocho túmulos de barco en 1928–1936 y los seis restantes en 1946–1952. La cuadrícula es un invento.",
+    "h1": "Barcos",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

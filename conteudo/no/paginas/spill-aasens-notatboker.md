@@ -14,7 +14,7 @@ card:
 <div class="jogo"><canvas id="jogo-aasen" aria-label="Aasens notatbøker" role="img"></canvas></div>
 <p class="jogo-nota">Trykk på spillet for å åpne det på hel skjerm. På datamaskin avslutter du med Esc; på mobil bruker du ✕-knappen.</p>
 <noscript>Dette spillet krever JavaScript.</noscript>
-<script src="/g/tela.js?v=31" defer></script>
+<script src="/g/tela.js?v=32" defer></script>
 <script src="/g/ivar-aasen-o-filho-de-camponeses-que-percorreu-a-noruega-colhendo-dialetos-e-criou-o-landsmal-os-cadernos.js?v=1" defer></script>
 
 ## Slik spiller du

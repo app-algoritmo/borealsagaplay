@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Völuspá vender Garms hyl foran Gnipahelleren tilbake som et refreng og varsler ragnarok. Ekkospillet er oppfunnet.",
     "h1": "Hyl",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los aullidos de Garmr",
+    "sub": "Cuatro piedras resuenan en la boca de la cueva, cada una con un sonido y un color. Observa la secuencia y repítela tocando las piedras en el mismo orden. En cada ronda la secuencia crece un aullido. Llega a 8 aullidos con 2 errores como máximo; el tercer error termina el juego. (Teclado: teclas 1 a 4.)",
+    "perdeu": "La secuencia se perdió en la cueva",
+    "v1": "¡Garmr se calló: se repitió toda la secuencia!",
+    "v2": "En la Völuspá, el aullido de Garmr ante Gnipahellir se repite como un estribillo y anuncia el Ragnarök. El juego de eco es un invento.",
+    "h1": "Aullidos",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

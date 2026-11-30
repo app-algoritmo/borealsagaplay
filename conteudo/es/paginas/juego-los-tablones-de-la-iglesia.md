@@ -14,7 +14,7 @@ card:
 <div class="jogo"><canvas id="jogo-borgund" aria-label="Los tablones de la iglesia" role="img"></canvas></div>
 <p class="jogo-nota">Toca el juego para abrirlo a pantalla completa. En el ordenador, Esc sale; en el móvil, usa el botón ✕.</p>
 <noscript>Este juego necesita JavaScript.</noscript>
-<script src="/g/tela.js?v=31" defer></script>
+<script src="/g/tela.js?v=32" defer></script>
 <script src="/g/borgund-a-igreja-de-madeira-de-cerca-de-1200-com-cabecas-de-dragao-as-tabuas.js?v=1" defer></script>
 
 ## Cómo jugar

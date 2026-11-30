@@ -14,7 +14,7 @@ card:
 <div class="jogo"><canvas id="jogo-husdrapa" aria-label="Den malte hallen" role="img"></canvas></div>
 <p class="jogo-nota">Trykk på spillet for å åpne det på hel skjerm. På datamaskin avslutter du med Esc; på mobil bruker du ✕-knappen.</p>
 <noscript>Dette spillet krever JavaScript.</noscript>
-<script src="/g/tela.js?v=31" defer></script>
+<script src="/g/tela.js?v=32" defer></script>
 <script src="/g/husdrapa-o-salao-de-hjardarholt.js?v=1" defer></script>
 
 ## Slik spiller du

@@ -14,7 +14,7 @@ card:
 <div class="jogo"><canvas id="jogo-stortebeker" aria-label="Los golpes del abordaje" role="img"></canvas></div>
 <p class="jogo-nota">Toca el juego para abrirlo a pantalla completa. En el ordenador, Esc sale; en el móvil, usa el botón ✕.</p>
 <noscript>Este juego necesita JavaScript.</noscript>
-<script src="/g/tela.js?v=31" defer></script>
+<script src="/g/tela.js?v=32" defer></script>
 <script src="/g/stortebeker-o-pirata-do-baltico-e-do-mar-do-norte-executado-em-hamburgo-a-abordagem.js?v=1" defer></script>
 
 ## Cómo jugar

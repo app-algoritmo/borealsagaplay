@@ -14,7 +14,7 @@ card:
 <div class="jogo"><canvas id="jogo-knudlavard" aria-label="Canute, Niels or Magnus" role="img"></canvas></div>
 <p class="jogo-nota">Tap the game to open it fullscreen. On a computer, Esc exits; on a phone, use the ✕ button.</p>
 <noscript>This game needs JavaScript.</noscript>
-<script src="/g/tela.js?v=31" defer></script>
+<script src="/g/tela.js?v=32" defer></script>
 <script src="/g/knud-lavard-haraldsted-1131-cada-frase-a-quem-pertence.js?v=1" defer></script>
 
 ## How to play

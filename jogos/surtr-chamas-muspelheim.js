@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Völuspá kommer Surt fra sør med ild og et svært skinnende sverd ved ragnarok, og verden brenner. Fargefeltet er oppfunnet.",
     "h1": "Trekk",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La llama de Surtr",
+    "sub": "El fuego empieza en la esquina de arriba, a la izquierda. Toca un color para que toda la mancha de fuego se vuelva de ese color y se trague las casillas vecinas del mismo color. Pinta todo el campo de un solo color en 22 jugadas como máximo. (Teclado: teclas 1 a 5.)",
+    "perdeu": "Se acabaron las jugadas antes de que el campo fuera de un solo color",
+    "v1": "¡Todo el campo está en llamas!",
+    "v2": "En la Völuspá, Surtr llega del sur con fuego y una espada muy brillante en el Ragnarök, y el mundo arde. El campo de colores es un invento.",
+    "h1": "Jugadas",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

@@ -503,6 +503,19 @@ pt:
     jogo_leao: jogo-as-runas-do-leao
     jogo_reykjavik: jogo-a-peneira-dos-achados
     jogo_tratado: jogo-pergaminho-selo-e-pena
+    jogo_tidrandi: jogo-as-nove-espadas-da-noite
+    jogo_vapnfirdinga: jogo-na-saga-na-lacuna-ou-incerto
+    jogo_langobardos: jogo-as-trancas-que-viram-barba
+    jogo_kivik: jogo-as-lajes-de-kivik
+    jogo_tollund: jogo-tollund-grauballe-ou-os-dois
+    jogo_dyle: jogo-a-marcha-ate-a-palicada
+    jogo_ringmere: jogo-a-charneca-de-ringmere
+    jogo_piteas: jogo-o-ambar-de-piteas
+    jogo_egtved: jogo-a-saia-de-cordoes
+    jogo_tanum: jogo-os-barcos-de-tanum
+    jogo_hjortspring: jogo-as-cinco-pranchas-de-tilia
+    jogo_eidsborg: jogo-a-trilha-de-eidsborg
+    jogo_dynna: jogo-a-laje-de-dynna
     jogo_olafkyrre: jogo-a-igreja-sobre-o-tumulo
     jogo_magnuscego: jogo-os-golpes-do-escuro
     jogo_slembe: jogo-a-fuga-pela-floresta
@@ -1331,6 +1344,19 @@ en:
     jogo_leao: game-the-runes-of-the-lion
     jogo_reykjavik: game-the-sieve-of-finds
     jogo_tratado: game-scroll-seal-and-quill
+    jogo_tidrandi: game-the-nine-swords-of-the-night
+    jogo_vapnfirdinga: game-in-the-saga-in-the-gap-or-uncertain
+    jogo_langobardos: game-the-braids-that-become-beards
+    jogo_kivik: game-the-slabs-of-kivik
+    jogo_tollund: game-tollund-grauballe-or-both
+    jogo_dyle: game-the-march-to-the-palisade
+    jogo_ringmere: game-the-heath-of-ringmere
+    jogo_piteas: game-the-amber-of-pytheas
+    jogo_egtved: game-the-string-skirt
+    jogo_tanum: game-the-boats-of-tanum
+    jogo_hjortspring: game-the-five-lime-planks
+    jogo_eidsborg: game-the-eidsborg-trail
+    jogo_dynna: game-the-dynna-slab
     jogo_olafkyrre: game-the-church-over-the-grave
     jogo_magnuscego: game-blows-from-the-dark
     jogo_slembe: game-the-flight-through-the-forest
@@ -2159,6 +2185,19 @@ en:
     jogo_leao: spill-runene-pa-loven
     jogo_reykjavik: spill-sikten-med-funn
     jogo_tratado: spill-pergament-segl-og-fjaerpenn
+    jogo_tidrandi: spill-de-ni-sverdene-i-natta
+    jogo_vapnfirdinga: spill-i-sagaen-i-hullet-eller-uvisst
+    jogo_langobardos: spill-flettene-som-blir-skjegg
+    jogo_kivik: spill-heller-i-kivik
+    jogo_tollund: spill-tollund-grauballe-eller-begge
+    jogo_dyle: spill-marsjen-til-palisaden
+    jogo_ringmere: spill-heia-ved-ringmere
+    jogo_piteas: spill-pytheas-rav
+    jogo_egtved: spill-snorekjolen
+    jogo_tanum: spill-batene-i-tanum
+    jogo_hjortspring: spill-de-fem-lindeplankene
+    jogo_eidsborg: spill-stien-i-eidsborg
+    jogo_dynna: spill-dynna-hellen
     jogo_olafkyrre: spill-kirken-over-graven
     jogo_magnuscego: spill-slag-fra-morket
     jogo_slembe: spill-flukten-gjennom-skogen
@@ -3071,6 +3110,32 @@ es:
     jogo_midgard: juego-la-vuelta-sobre-midgard
     jogo_joukahainen: juego-el-duelo-de-cantos
     jogo_orlygsstadir: juego-el-campo-de-orlygsstadir
+    jogo_tidrandi: juego-las-nueve-espadas-de-la-noche
+    jogo_vapnfirdinga: juego-en-la-saga-en-la-laguna-o-incierto
+    jogo_langobardos: juego-las-trenzas-que-se-hacen-barba
+    jogo_kivik: juego-las-losas-de-kivik
+    jogo_tollund: juego-tollund-grauballe-o-los
+    jogo_dyle: juego-la-marcha-hasta-la-empalizada
+    jogo_ringmere: juego-el-brezal-de-ringmere
+    jogo_piteas: juego-el-ambar-de-piteas
+    jogo_egtved: juego-la-falda-de-cordones
+    jogo_tanum: juego-los-barcos-de-tanum
+    jogo_hjortspring: juego-las-cinco-tablas-de-tilo
+    jogo_eidsborg: juego-el-sendero-de-eidsborg
+    jogo_dynna: juego-la-losa-de-dynna
+    jogo_surtr: juego-la-llama-de-surtr
+    jogo_thralls: juego-las-jarras-del-thrall
+    jogo_valravn: juego-el-cuervo-caballero
+    jogo_valsgarde: juego-la-excavacion-de-valsgarde
+    jogo_danelaw: juego-los-cinco-burgos
+    jogo_fagrskinna: juego-los-sellos-de-la-fagrskinna
+    jogo_forseti: juego-la-sentencia-de-forseti
+    jogo_galloway: juego-el-tesoro-de-galloway
+    jogo_garmr: juego-los-aullidos-de-garmr
+    jogo_hauksbok: juego-el-algorismo-de-haukr
+    jogo_hermodr: juego-nueve-noches-de-hermodr
+    jogo_islendingabok: juego-los-rollos-de-ari
+    jogo_jonarnason: juego-los-hilos-de-los-cuentos-de-jon
   curiosidades: []
   interface:
     capa: Portada

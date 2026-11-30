@@ -14,7 +14,7 @@ card:
 <div class="jogo"><canvas id="jogo-freddy" aria-label="The fiddle that makes them dance" role="img"></canvas></div>
 <p class="jogo-nota">Tap the game to open it fullscreen. On a computer, Esc exits; on a phone, use the ✕ button.</p>
 <noscript>This game needs JavaScript.</noscript>
-<script src="/g/tela.js?v=31" defer></script>
+<script src="/g/tela.js?v=32" defer></script>
 <script src="/g/freddy-o-violino-que-faz-dancar.js?v=1" defer></script>
 
 ## How to play

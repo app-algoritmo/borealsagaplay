@@ -14,7 +14,7 @@ card:
 <div class="jogo"><canvas id="jogo-skelkr" aria-label="Hvem sa det, hvem gjorde det" role="img"></canvas></div>
 <p class="jogo-nota">Trykk på spillet for å åpne det på hel skjerm. På datamaskin avslutter du med Esc; på mobil bruker du ✕-knappen.</p>
 <noscript>Dette spillet krever JavaScript.</noscript>
-<script src="/g/tela.js?v=31" defer></script>
+<script src="/g/tela.js?v=32" defer></script>
 <script src="/g/thorsteins-thattr-skelks-quem-disse-e-quem-fez.js?v=1" defer></script>
 
 ## Slik spiller du

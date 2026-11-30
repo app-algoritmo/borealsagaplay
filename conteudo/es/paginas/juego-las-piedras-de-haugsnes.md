@@ -14,7 +14,7 @@ card:
 <div class="jogo"><canvas id="jogo-haugsnes" aria-label="Las piedras de Haugsnes" role="img"></canvas></div>
 <p class="jogo-nota">Toca el juego para abrirlo a pantalla completa. En el ordenador, Esc sale; en el móvil, usa el botón ✕.</p>
 <noscript>Este juego necesita JavaScript.</noscript>
-<script src="/g/tela.js?v=31" defer></script>
+<script src="/g/tela.js?v=32" defer></script>
 <script src="/g/haugsnes-1246-a-maior-batalha-da-islandia-as-pedras-do-memorial.js?v=1" defer></script>
 
 ## Cómo jugar

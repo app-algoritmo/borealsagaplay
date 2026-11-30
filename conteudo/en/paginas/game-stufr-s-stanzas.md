@@ -14,7 +14,7 @@ card:
 <div class="jogo"><canvas id="jogo-stufr" aria-label="Stúfr's stanzas" role="img"></canvas></div>
 <p class="jogo-nota">Tap the game to open it fullscreen. On a computer, Esc exits; on a phone, use the ✕ button.</p>
 <noscript>This game needs JavaScript.</noscript>
-<script src="/g/tela.js?v=31" defer></script>
+<script src="/g/tela.js?v=32" defer></script>
 <script src="/g/stufs-thattr-o-poeta-cego-e-o-rei-haraldr-as-estrofes-ao-rei.js?v=1" defer></script>
 
 ## How to play
