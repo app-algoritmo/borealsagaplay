@@ -5,6 +5,14 @@ olho: Boletín de Boreal Saga Play
 template: novidades
 atualizado: 30-11-2026
 itens:
+- id: trocas2
+  iso: '2026-12-01'
+  data: 1 de diciembre de 2026
+  tag: Función
+  titulo: Intercambio de cromos entre jugadores
+  texto: 'El Álbum ya tiene Intercambios: publica una oferta en el Tablón con tus repetidos y acepta ofertas de otros jugadores. El valor sigue la rareza, solo hay mensajes prediseñados y ningún cromo vale dinero. Requiere cuenta.'
+  link: /es/album/
+  rotulo: Abrir el Álbum
 - id: mercador
   iso: '2026-12-01'
   data: 30 de noviembre de 2026
@@ -115,10 +123,4 @@ itens:
   texto: Cada semana llegan 13 historias nuevas, en portugués, inglés, noruego y español, y cada una tiene un juego. Las más recientes aparecen primero en el Arcade.
   link: /es/juegos/
   rotulo: Abrir el Arcade
-- id: trocas
-  iso: '2026-11-30'
-  data: 30 de noviembre de 2026
-  tag: En preparación
-  titulo: Intercambio de cromos repetidos
-  texto: Estamos preparando el intercambio entre jugadores. Todavía no hay fecha. Por ahora, puedes quemar los repetidos en brasas y usar el Mercader.
 ---

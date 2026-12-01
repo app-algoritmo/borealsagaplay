@@ -20,6 +20,8 @@ Boreal Saga Play ble skapt av Paulo Fernando de Barros og er utviklet av DS Norg
 
 **Albumkonto (valgfri).** Hvis du logger inn med e-posten din for å ta albumet med til andre enheter, lagrer vi e-postadressen din, språket, datoen for opprettelsen, datoen for den siste tilgangslenken og albumfremgangen din (limte klistremerker, pakker, glør og lignende), i tillegg til tilgangskoder som bare lagres i hashet form. Det finnes ikke noe passord: tilgangen skjer via en lenke sendt til e-posten din, gyldig i 15 minutter. Kontoen er for personer som er 13 år eller eldre; er du under 18, bør du bruke den med vitende og vilje fra en forelder eller verge. Du kan logge ut når som helst og slette kontoen og alle dataene med knappen «Slett konto og data» på albumsiden.
 
+**Bytte av klistremerker (valgfritt).** Hvis du vil bytte dubletter med andre spillere, velger du et kallenavn fra ferdige lister (for eksempel «Silent Orca 5117»); det finnes ingen fri tekst, og kallenavnet viser verken navnet eller e-posten din. Vi lagrer kallenavnet, tilbudene du publiserer (tilbudte og ønskede klistremerker, én ferdig melding) og resultatet av byttene, knyttet til kontoen din. Kallenavnet og åpne tilbud vises på tavla for andre innloggede spillere som oppfyller kravene for bytte. Det er ingen fri chat mellom spillere. Når du sletter kontoen, fjernes kallenavnet og tilbudene fra serveren med en gang.
+
 **Publikumsmåling.** Google Analytics teller besøk i samlede tall, og bare etter at du har samtykket.
 
 **Annonsering.** Nettstedet viser Google AdSense-annonser, som kan lagre identifikatorer i nettleseren din, avhengig av valget du tar i samtykkevinduet.
@@ -52,7 +54,7 @@ Noen leverandører, som Cloudflare og Google, kan behandle data utenfor Norge og
 
 ## 6. Hvor lenge vi lagrer dem
 
-Albumkontoer blir liggende til du sletter dem. Når du sletter en konto, fjernes e-posten, fremgangen og tilgangskodene fra serveren umiddelbart. Tilgangslenker utløper etter 15 minutter og slettes deretter.
+Albumkontoer, kallenavn og bytte-tilbud blir liggende til du sletter kontoen. Når du sletter en konto, fjernes e-posten, fremgangen og tilgangskodene fra serveren umiddelbart. Tilgangslenker utløper etter 15 minutter og slettes deretter.
 
 Ubekreftede påmeldinger slettes innen sju dager. Bekreftede abonnenter står på listen til de melder seg av. Den som melder seg av, slutter å motta e-post og får adressen slettet innen tretti dager, med mindre vi må beholde registreringen av avmeldingen for å bevise at den ble etterkommet.
 

@@ -21,7 +21,7 @@ grupos:
   - p: What happens to duplicate stickers?
     r: They go to the Duplicates pile in the Album. You can burn them into embers (common 1, rare 2, epic 4 and legendary 8) or keep them. Every 10 embers, the Bonfire lights a new pack, and the Merchant trades embers for a sticker you are missing.
   - p: Can I swap stickers with other players?
-    r: Not yet. Swapping between players is in the works, with no date. For now, you can burn duplicates into embers and use the Merchant.
+    r: 'Yes, on the Offer Board, in the Trades section of the <a href="/album/">Album</a>. You need an account, a nickname picked from a ready-made list, at least 3 days of account age and 30 stickers pasted. You publish an offer (up to 4 of your duplicates, and up to 4 stickers you want, specific ones or "any" of a rarity) and whoever accepts sees both sides before confirming. Value follows rarity: common 1, rare 2, epic 4, legendary 8; only one legendary a week can leave you. There is no free chat, only ready-made messages, and stickers have no cash value and cannot be sold.'
   - p: Do I need an account?
     r: No. Without an account, the album and your progress are saved only on this device and in this browser. The account is optional and lets you take the album to other devices.
   - p: How do I sign in?

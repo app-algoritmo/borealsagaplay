@@ -5,6 +5,14 @@ olho: Boreal Saga Play bulletin
 template: novidades
 atualizado: 30-11-2026
 itens:
+- id: trocas2
+  iso: '2026-12-01'
+  data: December 1, 2026
+  tag: Feature
+  titulo: Sticker trading between players
+  texto: 'The Album now has Trades: publish an offer on the Board with your duplicates and accept offers from other players. Value follows rarity, there are only ready-made messages, and no sticker has cash value. Requires an account.'
+  link: /album/
+  rotulo: Open the Album
 - id: mercador
   iso: '2026-12-01'
   data: November 30, 2026
@@ -115,10 +123,4 @@ itens:
   texto: Every week brings 13 new stories in Portuguese, English, Norwegian and Spanish, and each one has a game. The newest appear first in the Arcade.
   link: /games/
   rotulo: Open the Arcade
-- id: trocas
-  iso: '2026-11-30'
-  data: November 30, 2026
-  tag: In the works
-  titulo: Swapping duplicate stickers
-  texto: We are preparing swaps between players. There is no date yet. For now, you can burn duplicates into embers and use the Merchant.
 ---

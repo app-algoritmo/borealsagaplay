@@ -3,6 +3,7 @@
 // e sincronização do progresso entre aparelhos.
 define('BT', 1);
 require __DIR__ . '/comum.php';
+require __DIR__ . '/trocas.php';
 cors();
 if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') json(['ok' => false, 'erro' => 'metodo'], 405);
 
@@ -72,9 +73,9 @@ try {
   $id = sessao_conta($db);
 
   if ($acao === 'obter') {
-    $st = $db->prepare('SELECT dados FROM boreal_album_progresso WHERE conta_id=?'); $st->execute([$id]);
-    $d = $st->fetchColumn();
-    json(['ok' => true, 'dados' => $d ? json_decode($d, true) : null]);
+    $b = t_blob_ler($db, $id);
+    $st = $db->prepare('SELECT 1 FROM boreal_album_progresso WHERE conta_id=?'); $st->execute([$id]);
+    json(['ok' => true, 'dados' => $st->fetch() ? $b : null, 'rev' => $b['rev']]);
   }
 
   if ($acao === 'salvar') {
@@ -95,11 +96,23 @@ try {
     $limpo['lend'] = preg_match('/^\d{4}-\d{2}-\d{2}$/', (string)($d['lend'] ?? '')) ? $d['lend'] : '';
     foreach (['dpk', 'wpk', 'ember', 'opened'] as $k) $limpo[$k] = max(0, min(99999, (int)($d[$k] ?? 0)));
     $limpo['day'] = preg_match('/^\d{4}-\d{2}-\d{2}$/', $d['day'] ?? '') ? $d['day'] : '';
-    $js = json_encode($limpo);
-    $st = $db->prepare('SELECT 1 FROM boreal_album_progresso WHERE conta_id=?'); $st->execute([$id]);
-    if ($st->fetch()) $db->prepare('UPDATE boreal_album_progresso SET dados=?, atualizado_em=? WHERE conta_id=?')->execute([$js, agora(), $id]);
-    else $db->prepare('INSERT INTO boreal_album_progresso (conta_id, dados, atualizado_em) VALUES (?,?,?)')->execute([$id, $js, agora()]);
-    json(['ok' => true]);
+    $limpo['dup'] = (object)$limpo['dup'];
+    // Controle de versão: se o servidor mudou (outro aparelho ou uma troca), o aparelho refaz a conta em cima do que o servidor tem.
+    $base = isset($_POST['base_rev']) ? (int)$_POST['base_rev'] : -1;
+    $db->beginTransaction();
+    try {
+      t_bloquear($db, [$id]);
+      $atual = t_blob_ler($db, $id);
+      if ($base !== $atual['rev']) {
+        $db->rollBack();
+        $st = $db->prepare('SELECT 1 FROM boreal_album_progresso WHERE conta_id=?'); $st->execute([$id]);
+        json(['ok' => false, 'erro' => 'conflito', 'dados' => $st->fetch() ? $atual : null, 'rev' => $atual['rev']], 409);
+      }
+      $limpo['rev'] = $atual['rev'];
+      $novo = t_blob_gravar($db, $id, $limpo);
+      $db->commit();
+    } catch (Throwable $e) { if ($db->inTransaction()) $db->rollBack(); throw $e; }
+    json(['ok' => true, 'rev' => $novo['rev']]);
   }
 
   if ($acao === 'sair') {
@@ -107,7 +120,12 @@ try {
     json(['ok' => true]);
   }
 
+  if (strpos($acao, 'troca_') === 0) trocas_tratar($acao, $db, $id);
+
   if ($acao === 'apagar') { // direito de apagar (LGPD/GDPR): some tudo da conta
+    $db->prepare('DELETE FROM boreal_album_ofertas WHERE conta_id=?')->execute([$id]);
+    $db->prepare('UPDATE boreal_album_ofertas SET aceita_por=NULL WHERE aceita_por=?')->execute([$id]);
+    $db->prepare('DELETE FROM boreal_album_apelidos WHERE conta_id=?')->execute([$id]);
     $db->prepare('DELETE FROM boreal_album_progresso WHERE conta_id=?')->execute([$id]);
     $db->prepare('DELETE FROM boreal_album_tokens WHERE conta_id=?')->execute([$id]);
     $db->prepare('DELETE FROM boreal_album_contas WHERE id=?')->execute([$id]);

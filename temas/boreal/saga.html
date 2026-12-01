@@ -3,7 +3,7 @@
 {% block descricao %}{{ pagina.resumo|default(t.descricao) }}{% endblock %}
 
 {% block conteudo %}
-<link rel="stylesheet" href="/g/album.css?v=4">
+<link rel="stylesheet" href="/g/album.css?v=5">
 <div class="sg" id="saga" data-modo="{{ pagina.modo }}" data-lang="{{ idioma.curto }}">
   <header class="sg-cab">
     {% if pagina.olho %}<p class="sg-olho">{{ pagina.olho }}</p>{% endif %}
@@ -14,5 +14,5 @@
 </div>
 <script src="/g/catalogo-{{ idioma.curto }}.js?v={{ css_v }}" defer></script>
 <script src="/g/progresso-dados.js?v=1" defer></script>
-<script src="/g/album.js?v=6" defer></script>
+<script src="/g/album.js?v=7" defer></script>
 {% endblock %}

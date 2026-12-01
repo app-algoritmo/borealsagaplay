@@ -24,3 +24,13 @@ E-mail, idioma, versão do consentimento, progresso do álbum (lista de figurinh
 ## Antes de ligar: página de privacidade
 
 A página de privacidade ainda não descreve esta conta. Ela precisa de um parágrafo (controlador, e-mail e progresso guardados, finalidade de sincronizar, base legal = consentimento, prazo = até a pessoa apagar, direito de apagar pelo Álbum). Quem decide o texto é o editor responsável.
+
+## Trocas entre jogadores (etapa 2)
+
+1. No phpMyAdmin, rode `banco-trocas.sql` (2 tabelas novas: `boreal_album_apelidos` e `boreal_album_ofertas`).
+2. Envie `album.php` e o novo `trocas.php` para a mesma pasta (o `comum.php` e o `config.php` não mudam).
+3. Só depois publique o site (o `album.js` novo exige o servidor novo).
+
+O servidor descobre a raridade de cada figurinha lendo o catálogo público do próprio site (`/g/catalogo-pt.js`) e guarda uma cópia por 6 horas, então não precisa de nada novo a cada lote. Opcional no `config.php`: `troca_min_dias` (padrão 3), `troca_min_figs` (padrão 30), `troca_max_abertas` (padrão 5), `troca_max_dia` (padrão 10), `catalogo_url`, `catalogo_cache`.
+
+Regras no servidor: figurinhas oferecidas ficam em custódia (saem do monte de repetidas até alguém aceitar ou a oferta ser cancelada); a troca é atômica; uma lendária por semana por pessoa; só mensagens prontas; apelido escolhido de listas.

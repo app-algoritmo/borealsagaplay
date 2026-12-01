@@ -22,6 +22,8 @@ O conteúdo também não constitui aconselhamento de nenhuma natureza: financeir
 
 Os jogos são inspirados nas histórias e feitos para entretenimento. Quando um jogo inventa algo, a página dele diz o que é invenção. Os jogos rodam no seu navegador e não coletam dados. O álbum de figurinhas só envia dados ao servidor se você criar a conta opcional, descrita na Política de privacidade; a conta é para maiores de 13 anos e pode ser apagada a qualquer momento. As figurinhas são itens do jogo, sem valor em dinheiro.
 
+**Trocas de figurinhas.** As figurinhas do álbum são digitais, gratuitas e não têm valor em dinheiro. É proibido vendê-las, comprá-las ou negociá-las por dinheiro ou por qualquer vantagem fora do site. As trocas acontecem só pelo Mural, com mensagens prontas, e valem as regras mostradas na tela (por exemplo, o limite de uma lendária por semana). Podemos limitar, cancelar ou desfazer trocas e suspender o acesso de quem tentar burlar as regras ou abusar do serviço. As trocas são para quem tem 13 anos ou mais; quem tem menos de 18 deve usá-las com o conhecimento de um responsável.
+
 ## 4. Newsletter
 
 A newsletter é gratuita e exige o seu consentimento, confirmado por e-mail. Você pode cancelar quando quiser, em um clique, pelo link no fim de cada mensagem. Os dados tratados e os seus direitos estão na [política de privacidade](/pt/privacidade/).

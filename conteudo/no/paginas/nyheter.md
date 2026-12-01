@@ -5,6 +5,14 @@ olho: Nytt fra Boreal Saga Play
 template: novidades
 atualizado: 30-11-2026
 itens:
+- id: trocas2
+  iso: '2026-12-01'
+  data: 1. desember 2026
+  tag: Funksjon
+  titulo: Bytte av klistremerker mellom spillere
+  texto: 'Albumet har nå Bytter: publiser et tilbud på tavla med dublettene dine og godta tilbud fra andre spillere. Verdien følger sjeldenheten, det finnes bare ferdige meldinger, og ingen klistremerker har pengeverdi. Krever konto.'
+  link: /no/album/
+  rotulo: Åpne albumet
 - id: mercador
   iso: '2026-12-01'
   data: 30. november 2026
@@ -115,10 +123,4 @@ itens:
   texto: Hver uke kommer 13 nye historier på portugisisk, engelsk, norsk og spansk, og hver av dem har et spill. De nyeste vises først i Arcade.
   link: /no/spill/
   rotulo: Åpne Arcade
-- id: trocas
-  iso: '2026-11-30'
-  data: 30. november 2026
-  tag: Under arbeid
-  titulo: Bytte av dobbelte klistremerker
-  texto: Vi forbereder bytte mellom spillere. Det finnes ingen dato ennå. Foreløpig kan du brenne dubletter til glør og bruke Kjøpmannen.
 ---

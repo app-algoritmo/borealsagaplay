@@ -22,6 +22,8 @@ Innholdet er heller ikke råd av noe slag: økonomisk, juridisk, medisinsk, reli
 
 Spillene er inspirert av historiene og laget for underholdning. Når et spill dikter opp noe, sier siden at det er diktet opp. Spillene kjører i nettleseren din og samler ikke inn data. Klistremerkealbumet sender bare data til serveren hvis du oppretter den valgfrie kontoen som er beskrevet i personvernerklæringen; kontoen er for personer som er 13 år eller eldre og kan slettes når som helst. Klistremerkene er gjenstander i spillet uten pengeverdi.
 
+**Bytte av klistremerker.** Klistremerkene i albumet er digitale, gratis og har ingen pengeverdi. Det er forbudt å selge, kjøpe eller bytte dem mot penger eller andre fordeler utenfor nettstedet. Bytter skjer bare på tavla, med ferdige meldinger, og reglene som vises på skjermen gjelder (for eksempel grensen på én legendarisk i uka). Vi kan begrense, avbryte eller reversere bytter og stenge tilgangen for den som prøver å omgå reglene eller misbruke tjenesten. Bytte er for personer fra 13 år; er du under 18, bør du bruke det med en forelders eller verges viten.
+
 ## 4. Nyhetsbrev
 
 Nyhetsbrevet er gratis og krever ditt samtykke, bekreftet per e-post. Du kan melde deg av når som helst, med ett klikk, gjennom lenken nederst i hver melding. Dataene som behandles, og rettighetene dine, står i [personvernerklæringen](/no/personvern/).

@@ -22,6 +22,8 @@ The content is also not advice of any kind: financial, legal, medical, religious
 
 The games are inspired by the stories and made for entertainment. When a game invents something, its page says what is invented. The games run in your browser and collect no data. The sticker album only sends data to the server if you create the optional account described in the Privacy policy; the account is for people aged 13 or older and can be deleted at any time. Stickers are in-game items with no monetary value.
 
+**Sticker trading.** The album stickers are digital, free and have no cash value. Selling, buying or trading them for money or for any benefit outside the site is forbidden. Trades happen only on the Board, with ready-made messages, and the rules shown on screen apply (for example, the limit of one legendary a week). We may limit, cancel or reverse trades and suspend access for anyone who tries to get around the rules or abuse the service. Trading is for people aged 13 or over; anyone under 18 should use it with a parent or guardian's knowledge.
+
 ## 4. Newsletter
 
 The newsletter is free and requires your consent, confirmed by email. You can unsubscribe at any time, in one click, through the link at the bottom of each message. The data processed and your rights are set out in the [privacy policy](/privacy/).

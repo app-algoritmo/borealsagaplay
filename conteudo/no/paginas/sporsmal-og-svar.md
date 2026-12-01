@@ -21,7 +21,7 @@ grupos:
   - p: Hva skjer med dobbelte klistremerker?
     r: De havner i dublettbunken i albumet. Du kan brenne dem til glør (vanlig 1, sjelden 2, episk 4 og legendarisk 8) eller beholde dem. For hver 10. glør tenner Bålet en ny pakke, og Kjøpmannen bytter glør mot et klistremerke du mangler.
   - p: Kan jeg bytte klistremerker med andre spillere?
-    r: Ikke ennå. Bytte mellom spillere er under arbeid, uten dato. Foreløpig kan du brenne dubletter til glør og bruke Kjøpmannen.
+    r: 'Ja, på tilbudstavla, i Bytter-delen av <a href="/no/album/">albumet</a>. Du trenger en konto, et kallenavn valgt fra en ferdig liste, minst 3 dagers kontoalder og 30 innlimte klistremerker. Du publiserer et tilbud (opptil 4 av dublettene dine, og opptil 4 klistremerker du vil ha, bestemte eller «hvilken som helst» av en sjeldenhet), og den som godtar ser begge sider før bekreftelse. Verdien følger sjeldenheten: vanlig 1, sjelden 2, episk 4, legendarisk 8; bare én legendarisk i uka kan forlate deg. Det er ingen fri chat, bare ferdige meldinger, og klistremerkene har ingen pengeverdi og kan ikke selges.'
   - p: Trenger jeg en konto?
     r: Nei. Uten konto lagres albumet og fremgangen bare på denne enheten og i denne nettleseren. Kontoen er valgfri og lar deg ta albumet med til andre enheter.
   - p: Hvordan logger jeg inn?

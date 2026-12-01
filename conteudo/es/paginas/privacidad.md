@@ -20,6 +20,8 @@ Boreal Saga Play fue creado por Paulo Fernando de Barros y está desarrollado po
 
 **Cuenta del álbum (opcional).** Si entras con tu correo para llevar el álbum a otros dispositivos, guardamos tu dirección de correo, el idioma, la fecha de creación, la fecha del último enlace de acceso y el progreso de tu álbum (cromos pegados, sobres, brasas y datos similares), además de códigos de acceso guardados solo en forma de hash. No hay contraseña: el acceso es mediante un enlace enviado a tu correo, válido durante 15 minutos. La cuenta es para personas de 13 años o más; si tienes menos de 18, úsala con el conocimiento de un padre, madre o tutor. Puedes salir en cualquier momento y borrar la cuenta y todos sus datos con el botón «Borrar cuenta y datos» de la página del Álbum.
 
+**Intercambio de cromos (opcional).** Si quieres intercambiar cromos repetidos con otros jugadores, eliges un apodo de listas prediseñadas (por ejemplo, «Silent Orca 5117»); no hay texto libre, y el apodo no muestra tu nombre ni tu correo. Guardamos el apodo, las ofertas que publicas (cromos ofrecidos y pedidos, un mensaje prediseñado) y el resultado de los intercambios, vinculados a tu cuenta. El apodo y las ofertas abiertas se muestran en el Tablón a otros jugadores con cuenta que cumplen los requisitos de intercambio. No hay chat libre entre jugadores. Al borrar la cuenta, el apodo y las ofertas se eliminan del servidor al instante.
+
 **Medición de audiencia.** Google Analytics cuenta las visitas de forma agregada, y solo después de que des tu consentimiento.
 
 **Publicidad.** El sitio muestra anuncios de Google AdSense, que pueden guardar identificadores en tu navegador, según la elección que hagas en la ventana de consentimiento.
@@ -52,7 +54,7 @@ Algunos proveedores, como Cloudflare y Google, pueden tratar datos fuera de Noru
 
 ## 6. Cuánto tiempo los conservamos
 
-Las cuentas del álbum se conservan hasta que las borres. Al borrar la cuenta, el correo, el progreso y los códigos de acceso desaparecen del servidor al instante. Los enlaces de acceso caducan a los 15 minutos y luego se borran.
+Las cuentas del álbum, los apodos y las ofertas de intercambio se conservan hasta que borres la cuenta. Al borrar la cuenta, el correo, el progreso y los códigos de acceso desaparecen del servidor al instante. Los enlaces de acceso caducan a los 15 minutos y luego se borran.
 
 Las altas sin confirmar se eliminan en siete días. Los suscriptores confirmados permanecen en la lista hasta que se dan de baja. Quien se da de baja deja de recibir correo y su dirección se elimina en treinta días, salvo que necesitemos conservar el registro de la baja para demostrar que se respetó.
 

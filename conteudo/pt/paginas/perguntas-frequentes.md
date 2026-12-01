@@ -21,7 +21,7 @@ grupos:
   - p: O que acontece com as figurinhas repetidas?
     r: Elas vão para a pilha Repetidas, no Álbum. Você pode queimá-las em brasas (comum 1, rara 2, épica 4 e lendária 8) ou guardá-las. A cada 10 brasas, a Fogueira acende um pacote novo, e o Mercador troca brasas por uma figurinha que falta.
   - p: Posso trocar figurinhas com outros jogadores?
-    r: Ainda não. A troca entre jogadores está em preparo, sem data. Por enquanto, você pode queimar as repetidas em brasas e usar o Mercador.
+    r: 'Sim, pelo Mural de ofertas, na seção Trocas do <a href="/pt/album/">Álbum</a>. Você precisa de uma conta, de um apelido escolhido numa lista pronta, de pelo menos 3 dias de conta e de 30 figurinhas coladas. Você publica uma oferta (até 4 repetidas suas, e até 4 figurinhas que quer, específicas ou "qualquer" de uma raridade) e quem aceita vê os dois lados antes de confirmar. O valor segue a raridade: comum 1, rara 2, épica 4, lendária 8; só uma lendária por semana pode sair de você. Não há conversa livre, só mensagens prontas, e as figurinhas não valem dinheiro e não podem ser vendidas.'
   - p: Preciso de uma conta?
     r: Não. Sem conta, o álbum e o progresso ficam salvos só neste aparelho e neste navegador. A conta é opcional e serve para levar o álbum a outros aparelhos.
   - p: Como entro na conta?

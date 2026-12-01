@@ -20,6 +20,8 @@ O Boreal Saga Play foi criado por Paulo Fernando de Barros e é desenvolvido por
 
 **Conta do álbum (opcional).** Se você entra com o seu e-mail para levar o álbum a outros aparelhos, guardamos o seu e-mail, o idioma, a data de criação, a data do último link de acesso e o progresso do álbum (figurinhas coladas, pacotes, brasas e dados semelhantes), além de códigos de acesso guardados apenas em forma de hash. Não há senha: o acesso é por um link enviado ao seu e-mail, válido por 15 minutos. A conta é para pessoas com 13 anos ou mais; quem tem menos de 18 deve usá-la com o conhecimento de um responsável. Você pode sair a qualquer momento e apagar a conta e todos os dados pelo botão "Apagar conta e dados" na página do Álbum.
 
+**Trocas de figurinhas (opcional).** Quem quiser trocar figurinhas repetidas com outros jogadores escolhe um apelido a partir de listas prontas (por exemplo, "Silent Orca 5117"); não há texto livre, e o apelido não mostra seu nome nem seu e-mail. Guardamos o apelido, as ofertas que você publica (figurinhas oferecidas e pedidas, uma mensagem pronta) e o resultado das trocas, ligados à sua conta. O apelido e as ofertas abertas aparecem no Mural para outros jogadores com conta que cumprem os requisitos de troca. Não há conversa livre entre jogadores. Ao apagar a conta, o apelido e as ofertas saem do servidor na hora.
+
 **Medição de audiência.** O Google Analytics conta visitas de forma agregada, e só depois do seu consentimento.
 
 **Publicidade.** O site exibe anúncios do Google AdSense, que podem gravar identificadores no seu navegador, conforme a escolha que você faz na janela de consentimento.
@@ -52,7 +54,7 @@ Alguns fornecedores, como Cloudflare e Google, podem tratar dados fora da Norueg
 
 ## 6. Por quanto tempo guardamos
 
-Contas do álbum ficam até você apagá-las. Ao apagar a conta, o e-mail, o progresso e os códigos de acesso saem do servidor na hora. Links de acesso vencem em 15 minutos e são apagados em seguida.
+Contas do álbum, apelidos e ofertas de troca ficam até você apagar a conta. Ao apagar a conta, o e-mail, o progresso e os códigos de acesso saem do servidor na hora. Links de acesso vencem em 15 minutos e são apagados em seguida.
 
 Inscrições não confirmadas são apagadas em até sete dias. Assinantes confirmados ficam na lista enquanto não cancelarem. Quem cancela deixa de receber e tem o e-mail apagado em até trinta dias, exceto se precisarmos guardar o registro do cancelamento para provar que ele foi respeitado.
 

@@ -21,7 +21,7 @@ grupos:
   - p: ¿Qué pasa con los cromos repetidos?
     r: Van a la pila de Repetidos del Álbum. Puedes quemarlos en brasas (común 1, rara 2, épica 4 y legendaria 8) o guardarlos. Cada 10 brasas, la Hoguera enciende un sobre nuevo, y el Mercader cambia brasas por un cromo que te falta.
   - p: ¿Puedo intercambiar cromos con otros jugadores?
-    r: Todavía no. El intercambio entre jugadores está en preparación, sin fecha. Por ahora, puedes quemar los repetidos en brasas y usar el Mercader.
+    r: 'Sí, en el Tablón de ofertas, en la sección Intercambios del <a href="/es/album/">Álbum</a>. Necesitas una cuenta, un apodo elegido de una lista prediseñada, al menos 3 días de cuenta y 30 cromos pegados. Publicas una oferta (hasta 4 de tus repetidos, y hasta 4 cromos que quieres, concretos o «cualquiera» de una rareza) y quien acepta ve los dos lados antes de confirmar. El valor sigue la rareza: común 1, rara 2, épica 4, legendaria 8; solo una legendaria por semana puede salir de ti. No hay chat libre, solo mensajes prediseñados, y los cromos no tienen valor en dinero y no se pueden vender.'
   - p: ¿Necesito una cuenta?
     r: No. Sin cuenta, el álbum y el progreso se guardan solo en este dispositivo y en este navegador. La cuenta es opcional y sirve para llevar el álbum a otros dispositivos.
   - p: ¿Cómo entro en la cuenta?

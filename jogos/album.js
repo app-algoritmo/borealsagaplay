@@ -41,7 +41,7 @@
       c_enviar: 'Enviar link de acesso', c_enviado: 'Se o e-mail estiver correto, o link chegou. Ele vale por 15 minutos.', c_con: function (e) { return 'Conectado como ' + e; }, c_sync: 'Sincronizar agora', c_sync_ok: 'Álbum sincronizado.',
       c_sair: 'Sair da conta', c_apagar: 'Apagar conta e dados', c_apagou: 'Conta e dados apagados do servidor.', c_erro: 'Não foi possível falar com o servidor. Tente de novo mais tarde.', c_link_inv: 'Esse link venceu ou já foi usado. Peça outro.', c_ent: 'Você entrou. Seu álbum foi sincronizado.', c_email_inv: 'Confira o e-mail e marque o aceite.',
       volta_b: 'Voltar', fs: 'Tela cheia', fs_sair: 'Sair da tela cheia', menu_g: 'Galeria', menu_a: 'Álbum', home: '/pt/',
-      rep_t: 'Repetidas', rep_txt: 'As figurinhas que você já tem ficam aqui. Queime-as em brasas (comum 1, rara 2, épica 4, lendária 8) ou guarde-as: em breve você poderá trocá-las com outros jogadores.', rep_vazio: 'Nenhuma repetida por enquanto. Elas aparecem aqui quando você abre pacotes.', rep_vai: 'vai para Repetidas', queimar1: 'Queimar 1', queimar_t: function (g) { return 'Queimar todas (+' + g + ' brasas)'; }, queimou: function (g) { return 'Queimadas! +' + g + ' brasas.'; }, merc: 'Mercador', merc_btn: '🧙 Abrir o Mercador', merc_txt: function (p) { return 'Troque brasas por uma figurinha que falta. Preços: comum ' + p[0] + ', rara ' + p[1] + ', épica ' + p[2] + ', lendária ' + p[3] + ' (uma lendária por semana).'; }, merc_tem: function (n) { return 'Suas brasas: ' + n; }, merc_comprar: function (n, p) { return 'Comprar ' + n + ' por ' + p + ' brasas'; }, merc_ok: function (n) { return 'Figurinha ' + n + ' na sua bolsa!'; }, merc_sem: 'Brasas insuficientes.', merc_lend: 'Você já comprou uma lendária nos últimos 7 dias.', merc_nada: 'Você já tem todas desta raridade.', merc_mais: 'Mostrar mais', merc_escolha: 'Toque numa figurinha para escolher.',
+      rep_t: 'Repetidas', rep_txt: 'As figurinhas que você já tem ficam aqui. Queime-as em brasas (comum 1, rara 2, épica 4, lendária 8) ou guarde-as para trocar com outros jogadores (veja Trocas, logo abaixo).', rep_vazio: 'Nenhuma repetida por enquanto. Elas aparecem aqui quando você abre pacotes.', rep_vai: 'vai para Repetidas', queimar1: 'Queimar 1', queimar_t: function (g) { return 'Queimar todas (+' + g + ' brasas)'; }, queimou: function (g) { return 'Queimadas! +' + g + ' brasas.'; }, merc: 'Mercador', merc_btn: '🧙 Abrir o Mercador', merc_txt: function (p) { return 'Troque brasas por uma figurinha que falta. Preços: comum ' + p[0] + ', rara ' + p[1] + ', épica ' + p[2] + ', lendária ' + p[3] + ' (uma lendária por semana).'; }, merc_tem: function (n) { return 'Suas brasas: ' + n; }, merc_comprar: function (n, p) { return 'Comprar ' + n + ' por ' + p + ' brasas'; }, merc_ok: function (n) { return 'Figurinha ' + n + ' na sua bolsa!'; }, merc_sem: 'Brasas insuficientes.', merc_lend: 'Você já comprou uma lendária nos últimos 7 dias.', merc_nada: 'Você já tem todas desta raridade.', merc_mais: 'Mostrar mais', merc_escolha: 'Toque numa figurinha para escolher.',
       completo: 'completo', vol: 'Volume'
     },
     en: {
@@ -73,7 +73,7 @@
       c_enviar: 'Send sign-in link', c_enviado: 'If the email is correct, the link has arrived. It is valid for 15 minutes.', c_con: function (e) { return 'Signed in as ' + e; }, c_sync: 'Sync now', c_sync_ok: 'Album synced.',
       c_sair: 'Sign out', c_apagar: 'Delete account and data', c_apagou: 'Account and data deleted from the server.', c_erro: 'Could not reach the server. Try again later.', c_link_inv: 'This link has expired or was already used. Ask for another.', c_ent: 'You are signed in. Your album was synced.', c_email_inv: 'Check the email and tick the agreement.',
       volta_b: 'Back', fs: 'Full screen', fs_sair: 'Exit full screen', menu_g: 'Gallery', menu_a: 'Album', home: '/',
-      rep_t: 'Duplicates', rep_txt: 'The stickers you already own land here. Burn them into embers (common 1, rare 2, epic 4, legendary 8) or keep them: soon you will be able to swap them with other players.', rep_vazio: 'No duplicates yet. They show up here when you open packs.', rep_vai: 'goes to Duplicates', queimar1: 'Burn 1', queimar_t: function (g) { return 'Burn all (+' + g + ' embers)'; }, queimou: function (g) { return 'Burned! +' + g + ' embers.'; }, merc: 'The Merchant', merc_btn: '🧙 Open the Merchant', merc_txt: function (p) { return 'Trade embers for a sticker you are missing. Prices: common ' + p[0] + ', rare ' + p[1] + ', epic ' + p[2] + ', legendary ' + p[3] + ' (one legendary per week).'; }, merc_tem: function (n) { return 'Your embers: ' + n; }, merc_comprar: function (n, p) { return 'Buy ' + n + ' for ' + p + ' embers'; }, merc_ok: function (n) { return 'Sticker ' + n + ' is in your bag!'; }, merc_sem: 'Not enough embers.', merc_lend: 'You already bought a legendary in the last 7 days.', merc_nada: 'You already have every sticker of this rarity.', merc_mais: 'Show more', merc_escolha: 'Tap a sticker to choose it.',
+      rep_t: 'Duplicates', rep_txt: 'The stickers you already own land here. Burn them into embers (common 1, rare 2, epic 4, legendary 8) or keep them to swap with other players (see Trades, just below).', rep_vazio: 'No duplicates yet. They show up here when you open packs.', rep_vai: 'goes to Duplicates', queimar1: 'Burn 1', queimar_t: function (g) { return 'Burn all (+' + g + ' embers)'; }, queimou: function (g) { return 'Burned! +' + g + ' embers.'; }, merc: 'The Merchant', merc_btn: '🧙 Open the Merchant', merc_txt: function (p) { return 'Trade embers for a sticker you are missing. Prices: common ' + p[0] + ', rare ' + p[1] + ', epic ' + p[2] + ', legendary ' + p[3] + ' (one legendary per week).'; }, merc_tem: function (n) { return 'Your embers: ' + n; }, merc_comprar: function (n, p) { return 'Buy ' + n + ' for ' + p + ' embers'; }, merc_ok: function (n) { return 'Sticker ' + n + ' is in your bag!'; }, merc_sem: 'Not enough embers.', merc_lend: 'You already bought a legendary in the last 7 days.', merc_nada: 'You already have every sticker of this rarity.', merc_mais: 'Show more', merc_escolha: 'Tap a sticker to choose it.',
       completo: 'complete', vol: 'Volume'
     },
     no: {
@@ -105,7 +105,7 @@
       c_enviar: 'Send innloggingslenke', c_enviado: 'Hvis e-posten er riktig, er lenken sendt. Den gjelder i 15 minutter.', c_con: function (e) { return 'Logget inn som ' + e; }, c_sync: 'Synkroniser nå', c_sync_ok: 'Albumet er synkronisert.',
       c_sair: 'Logg ut', c_apagar: 'Slett konto og data', c_apagou: 'Konto og data er slettet fra serveren.', c_erro: 'Kunne ikke nå serveren. Prøv igjen senere.', c_link_inv: 'Denne lenken er utløpt eller allerede brukt. Be om en ny.', c_ent: 'Du er logget inn. Albumet ditt er synkronisert.', c_email_inv: 'Sjekk e-posten og kryss av for samtykket.',
       volta_b: 'Tilbake', fs: 'Fullskjerm', fs_sair: 'Avslutt fullskjerm', menu_g: 'Galleri', menu_a: 'Album', home: '/no/',
-      rep_t: 'Dubletter', rep_txt: 'Klistremerkene du allerede har havner her. Brenn dem til glør (vanlig 1, sjelden 2, episk 4, legendarisk 8) eller behold dem: snart kan du bytte dem med andre spillere.', rep_vazio: 'Ingen dubletter ennå. De dukker opp her når du åpner pakker.', rep_vai: 'går til Dubletter', queimar1: 'Brenn 1', queimar_t: function (g) { return 'Brenn alle (+' + g + ' glør)'; }, queimou: function (g) { return 'Brent! +' + g + ' glør.'; }, merc: 'Kjøpmannen', merc_btn: '🧙 Åpne kjøpmannen', merc_txt: function (p) { return 'Bytt glør mot et klistremerke du mangler. Priser: vanlig ' + p[0] + ', sjelden ' + p[1] + ', episk ' + p[2] + ', legendarisk ' + p[3] + ' (ett legendarisk per uke).'; }, merc_tem: function (n) { return 'Dine glør: ' + n; }, merc_comprar: function (n, p) { return 'Kjøp ' + n + ' for ' + p + ' glør'; }, merc_ok: function (n) { return 'Klistremerke ' + n + ' er i posen din!'; }, merc_sem: 'For lite glør.', merc_lend: 'Du har allerede kjøpt et legendarisk de siste 7 dagene.', merc_nada: 'Du har allerede alle i denne sjeldenheten.', merc_mais: 'Vis flere', merc_escolha: 'Trykk på et klistremerke for å velge.',
+      rep_t: 'Dubletter', rep_txt: 'Klistremerkene du allerede har havner her. Brenn dem til glør (vanlig 1, sjelden 2, episk 4, legendarisk 8) eller behold dem for å bytte med andre spillere (se Bytter, rett under).', rep_vazio: 'Ingen dubletter ennå. De dukker opp her når du åpner pakker.', rep_vai: 'går til Dubletter', queimar1: 'Brenn 1', queimar_t: function (g) { return 'Brenn alle (+' + g + ' glør)'; }, queimou: function (g) { return 'Brent! +' + g + ' glør.'; }, merc: 'Kjøpmannen', merc_btn: '🧙 Åpne kjøpmannen', merc_txt: function (p) { return 'Bytt glør mot et klistremerke du mangler. Priser: vanlig ' + p[0] + ', sjelden ' + p[1] + ', episk ' + p[2] + ', legendarisk ' + p[3] + ' (ett legendarisk per uke).'; }, merc_tem: function (n) { return 'Dine glør: ' + n; }, merc_comprar: function (n, p) { return 'Kjøp ' + n + ' for ' + p + ' glør'; }, merc_ok: function (n) { return 'Klistremerke ' + n + ' er i posen din!'; }, merc_sem: 'For lite glør.', merc_lend: 'Du har allerede kjøpt et legendarisk de siste 7 dagene.', merc_nada: 'Du har allerede alle i denne sjeldenheten.', merc_mais: 'Vis flere', merc_escolha: 'Trykk på et klistremerke for å velge.',
       completo: 'komplett', vol: 'Bind'
     }
   };
@@ -113,13 +113,90 @@
   TXT.es = Object.assign({}, TXT.en, {
     jg: 'Juegos', jogos: '/es/juegos/', galeria: '/es/galeria/', album: '/es/album/', home: '/es/',
     menu_g: 'Galería', menu_a: 'Álbum', volta_b: 'Volver', fs: 'Pantalla completa', fs_sair: 'Salir de pantalla completa',
-    completo: 'completo', vol: 'Volumen', rep_t: 'Repetidos', rep_txt: 'Los cromos que ya tienes quedan aquí. Quémalos en brasas (común 1, rara 2, épica 4, legendaria 8) o guárdalos: pronto podrás intercambiarlos con otros jugadores.', rep_vazio: 'Todavía no hay repetidos. Aparecen aquí cuando abres sobres.', rep_vai: 'va a Repetidos', queimar1: 'Quemar 1', queimar_t: function (g) { return 'Quemar todos (+' + g + ' brasas)'; }, queimou: function (g) { return '¡Quemados! +' + g + ' brasas.'; }, merc: 'El Mercader', merc_btn: '🧙 Abrir el Mercader', merc_txt: function (p) { return 'Cambia brasas por un cromo que te falta. Precios: común ' + p[0] + ', rara ' + p[1] + ', épica ' + p[2] + ', legendaria ' + p[3] + ' (una legendaria por semana).'; }, merc_tem: function (n) { return 'Tus brasas: ' + n; }, merc_comprar: function (n, p) { return 'Comprar el ' + n + ' por ' + p + ' brasas'; }, merc_ok: function (n) { return '¡El cromo ' + n + ' está en tu bolsa!'; }, merc_sem: 'Brasas insuficientes.', merc_lend: 'Ya compraste una legendaria en los últimos 7 días.', merc_nada: 'Ya tienes todos los de esta rareza.', merc_mais: 'Mostrar más', merc_escolha: 'Toca un cromo para elegirlo.', fog_txt: 'Al quemar cromos repetidos ganas brasas: común 1, rara 2, épica 4, legendaria 8. Cada 10 brasas encienden un sobre nuevo.', repetida: 'Repetido', conta_t: 'Cuenta', ler: 'Leer la historia', jogar: 'Jugar', fechar: 'Cerrar', c_txt: 'Entra con tu correo para llevar el álbum a otros dispositivos. Sin contraseña: recibes un enlace.', c_email: 'Tu correo', c_aceite: 'Tengo 13 años o más y acepto que Boreal Saga Play guarde mi correo y el progreso de mi álbum para sincronizar entre dispositivos. Puedo salir y borrar todo cuando quiera.', c_enviar: 'Enviar enlace de acceso', c_enviado: 'Si el correo es correcto, el enlace ya llegó. Vale 15 minutos.', c_con: function (e) { return 'Conectado como ' + e; }, c_sync: 'Sincronizar ahora', c_sync_ok: 'Álbum sincronizado.', c_sair: 'Cerrar sesión', c_apagar: 'Borrar cuenta y datos', c_apagou: 'Cuenta y datos borrados del servidor.', c_erro: 'No se pudo contactar con el servidor. Inténtalo más tarde.', c_link_inv: 'Ese enlace caducó o ya se usó. Pide otro.', c_ent: 'Has entrado. Tu álbum se sincronizó.', c_email_inv: 'Revisa el correo y marca la aceptación.'
+    completo: 'completo', vol: 'Volumen', rep_t: 'Repetidos', rep_txt: 'Los cromos que ya tienes quedan aquí. Quémalos en brasas (común 1, rara 2, épica 4, legendaria 8) o guárdalos para intercambiarlos con otros jugadores (mira Intercambios, justo debajo).', rep_vazio: 'Todavía no hay repetidos. Aparecen aquí cuando abres sobres.', rep_vai: 'va a Repetidos', queimar1: 'Quemar 1', queimar_t: function (g) { return 'Quemar todos (+' + g + ' brasas)'; }, queimou: function (g) { return '¡Quemados! +' + g + ' brasas.'; }, merc: 'El Mercader', merc_btn: '🧙 Abrir el Mercader', merc_txt: function (p) { return 'Cambia brasas por un cromo que te falta. Precios: común ' + p[0] + ', rara ' + p[1] + ', épica ' + p[2] + ', legendaria ' + p[3] + ' (una legendaria por semana).'; }, merc_tem: function (n) { return 'Tus brasas: ' + n; }, merc_comprar: function (n, p) { return 'Comprar el ' + n + ' por ' + p + ' brasas'; }, merc_ok: function (n) { return '¡El cromo ' + n + ' está en tu bolsa!'; }, merc_sem: 'Brasas insuficientes.', merc_lend: 'Ya compraste una legendaria en los últimos 7 días.', merc_nada: 'Ya tienes todos los de esta rareza.', merc_mais: 'Mostrar más', merc_escolha: 'Toca un cromo para elegirlo.', fog_txt: 'Al quemar cromos repetidos ganas brasas: común 1, rara 2, épica 4, legendaria 8. Cada 10 brasas encienden un sobre nuevo.', repetida: 'Repetido', conta_t: 'Cuenta', ler: 'Leer la historia', jogar: 'Jugar', fechar: 'Cerrar', c_txt: 'Entra con tu correo para llevar el álbum a otros dispositivos. Sin contraseña: recibes un enlace.', c_email: 'Tu correo', c_aceite: 'Tengo 13 años o más y acepto que Boreal Saga Play guarde mi correo y el progreso de mi álbum para sincronizar entre dispositivos. Puedo salir y borrar todo cuando quiera.', c_enviar: 'Enviar enlace de acceso', c_enviado: 'Si el correo es correcto, el enlace ya llegó. Vale 15 minutos.', c_con: function (e) { return 'Conectado como ' + e; }, c_sync: 'Sincronizar ahora', c_sync_ok: 'Álbum sincronizado.', c_sair: 'Cerrar sesión', c_apagar: 'Borrar cuenta y datos', c_apagou: 'Cuenta y datos borrados del servidor.', c_erro: 'No se pudo contactar con el servidor. Inténtalo más tarde.', c_link_inv: 'Ese enlace caducó o ya se usó. Pide otro.', c_ent: 'Has entrado. Tu álbum se sincronizó.', c_email_inv: 'Revisa el correo y marca la aceptación.'
   });
   /* Realidade aumentada (3D) da figurinha */
   Object.assign(TXT.pt, { ar_ver: 'Ver em 3D e AR', ar_ilus: 'Ver a ilustração', ar_mesa: 'Ver na sua mesa', ar_dica: 'Gire com o dedo. Em celulares compatíveis, toque em "Ver na sua mesa" e aponte a câmera para uma superfície plana.', ar_erro: 'Não foi possível abrir o 3D agora.', ar_vr: 'Ver em VR' });
   Object.assign(TXT.en, { ar_ver: 'View in 3D and AR', ar_ilus: 'View the illustration', ar_mesa: 'View on your table', ar_dica: 'Rotate with your finger. On supported phones, tap "View on your table" and point the camera at a flat surface.', ar_erro: 'Could not open the 3D view right now.', ar_vr: 'View in VR' });
   Object.assign(TXT.no, { ar_ver: 'Se i 3D og AR', ar_ilus: 'Se illustrasjonen', ar_mesa: 'Se på bordet ditt', ar_dica: 'Roter med fingeren. På støttede mobiler trykker du «Se på bordet ditt» og peker kameraet mot en flat flate.', ar_erro: 'Kunne ikke åpne 3D-visningen akkurat nå.', ar_vr: 'Se i VR' });
   Object.assign(TXT.es, { ar_ver: 'Ver en 3D y RA', ar_ilus: 'Ver la ilustración', ar_mesa: 'Verlo en tu mesa', ar_dica: 'Gira con el dedo. En móviles compatibles, toca «Verlo en tu mesa» y apunta la cámara a una superficie plana.', ar_erro: 'No se pudo abrir la vista 3D ahora.', ar_vr: 'Ver en VR' });
+  /* Trocas entre jogadores */
+  Object.assign(TXT.pt, {
+    tr_t: 'Trocas', tr_btn: '🤝 Abrir Trocas', tr_txt: 'Troque suas repetidas com outros jogadores pelo Mural de ofertas. Sem conversa livre, só mensagens prontas. Figurinhas não valem dinheiro e não podem ser vendidas.',
+    tr_login: 'Entre com seu e-mail, na seção Conta logo abaixo, para trocar figurinhas com outros jogadores.',
+    tr_regras: 'Valor por raridade: comum 1, rara 2, épica 4, lendária 8. Quem aceita vê os dois lados antes de confirmar. Só uma lendária por semana pode sair de você.',
+    tr_carregando: 'Carregando…', tr_fechar: 'Fechar',
+    tr_req_t: 'Para liberar as trocas faltam:', tr_req_ap: 'escolher seu apelido', tr_req_dias: function (n) { return 'esperar mais ' + n + (n === 1 ? ' dia' : ' dias') + ' de conta'; }, tr_req_figs: function (n) { return 'colar mais ' + n + ' figurinhas no álbum'; },
+    tr_ap_t: 'Escolha seu apelido', tr_ap_txt: 'Este é o nome que os outros jogadores veem no Mural. Ele não revela quem você é e não pode ser trocado depois, a não ser apagando a conta.', tr_ap_novas: 'Outras opções', tr_ap_ok: function (a) { return 'Seu apelido é ' + a + '.'; },
+    tr_mural: 'Mural', tr_minhas: 'Minhas ofertas', tr_criar: 'Criar oferta', tr_so_posso: 'Só as que posso aceitar',
+    tr_vazio_mural: 'Nenhuma oferta no momento. Crie a primeira!', tr_vazio_minhas: 'Você não tem ofertas abertas nem trocas recentes.',
+    tr_da: 'Oferece', tr_quer: 'Quer', tr_valor: function (n) { return 'valor ' + n; }, tr_qualquer: 'qualquer',
+    tr_aceitar: 'Aceitar', tr_nao_posso: 'Você não tem as repetidas pedidas', tr_cancelar: 'Cancelar oferta', tr_publicar: 'Publicar oferta',
+    tr_confirma_t: 'Confirmar troca com', tr_voce_da: 'Você dá', tr_voce_recebe: 'Você recebe', tr_confirmar: 'Confirmar troca', tr_voltar: 'Voltar',
+    tr_ofer_ok: 'Oferta publicada. Suas figurinhas ficam guardadas até alguém aceitar ou você cancelar.', tr_aceit_ok: 'Troca feita! As figurinhas novas estão na sua bolsa.', tr_cancel_ok: 'Oferta cancelada. As figurinhas voltaram às suas repetidas.',
+    tr_esc_da: 'O que você oferece (até 4, das suas repetidas)', tr_esc_quer: 'O que você quer (até 4)', tr_sem_rep: 'Você não tem repetidas para oferecer ainda.', tr_qualquer_q: function (n) { return 'Qualquer ' + n.toLowerCase(); },
+    tr_esp: 'Escolher uma específica', tr_esp_t: 'Figurinhas que faltam', tr_msg: 'Mensagem pronta', tr_tira: 'Remover', tr_por: function (a) { return 'de ' + a; },
+    tr_aceita_por: function (a) { return 'Aceita por ' + a; }, tr_aberta: 'Aberta', tr_resumo: function (a, b) { return 'Você oferece valor ' + a + ' e pede valor ' + b + '.'; },
+    tr_msgs: ['Boa troca!', 'Faltam poucas para completar meu álbum!', 'Troco com prazer.', 'Procuro esta figurinha há tempos.', 'Obrigado por trocar!', 'Vamos completar os álbuns!'],
+    tr_e: { sem_figurinha: 'Alguma figurinha dessa troca já não está nas suas repetidas.', limite_abertas: 'Você já tem o máximo de ofertas abertas.', limite_dia: 'Limite diário de trocas atingido. Volte amanhã.', limite_lendaria: 'Só uma lendária por semana pode sair de você em trocas.', inelegivel: 'Você ainda não cumpre os requisitos para trocar.', indisponivel: 'Esta oferta não está mais disponível.', catalogo: 'As trocas estão indisponíveis agora. Tente mais tarde.', apelido_uso: 'Esse apelido acabou de ser escolhido por outra pessoa. Escolha outro.', dados: 'Algo nessa troca não confere. Atualize e tente de novo.', apelido: 'Apelido inválido.' }
+  });
+  Object.assign(TXT.en, {
+    tr_t: 'Trades', tr_btn: '🤝 Open Trades', tr_txt: 'Swap your duplicates with other players on the Offer Board. No free chat, only ready-made messages. Stickers have no cash value and cannot be sold.',
+    tr_login: 'Sign in with your email, in the Account section just below, to trade stickers with other players.',
+    tr_regras: 'Value by rarity: common 1, rare 2, epic 4, legendary 8. Whoever accepts sees both sides before confirming. Only one legendary a week can leave you.',
+    tr_carregando: 'Loading…', tr_fechar: 'Close',
+    tr_req_t: 'To unlock trading you still need to:', tr_req_ap: 'choose your nickname', tr_req_dias: function (n) { return 'wait ' + n + (n === 1 ? ' more day' : ' more days') + ' of account age'; }, tr_req_figs: function (n) { return 'paste ' + n + ' more stickers in the album'; },
+    tr_ap_t: 'Choose your nickname', tr_ap_txt: 'This is the name other players see on the board. It does not reveal who you are and cannot be changed later, except by deleting the account.', tr_ap_novas: 'More options', tr_ap_ok: function (a) { return 'Your nickname is ' + a + '.'; },
+    tr_mural: 'Board', tr_minhas: 'My offers', tr_criar: 'Create offer', tr_so_posso: 'Only those I can accept',
+    tr_vazio_mural: 'No offers right now. Create the first one!', tr_vazio_minhas: 'You have no open offers or recent trades.',
+    tr_da: 'Offers', tr_quer: 'Wants', tr_valor: function (n) { return 'value ' + n; }, tr_qualquer: 'any',
+    tr_aceitar: 'Accept', tr_nao_posso: 'You do not have the duplicates asked for', tr_cancelar: 'Cancel offer', tr_publicar: 'Publish offer',
+    tr_confirma_t: 'Confirm trade with', tr_voce_da: 'You give', tr_voce_recebe: 'You receive', tr_confirmar: 'Confirm trade', tr_voltar: 'Back',
+    tr_ofer_ok: 'Offer published. Your stickers are held until someone accepts or you cancel.', tr_aceit_ok: 'Trade done! The new stickers are in your bag.', tr_cancel_ok: 'Offer cancelled. The stickers are back in your duplicates.',
+    tr_esc_da: 'What you offer (up to 4, from your duplicates)', tr_esc_quer: 'What you want (up to 4)', tr_sem_rep: 'You have no duplicates to offer yet.', tr_qualquer_q: function (n) { return 'Any ' + n.toLowerCase(); },
+    tr_esp: 'Pick a specific one', tr_esp_t: 'Stickers you are missing', tr_msg: 'Ready-made message', tr_tira: 'Remove', tr_por: function (a) { return 'from ' + a; },
+    tr_aceita_por: function (a) { return 'Accepted by ' + a; }, tr_aberta: 'Open', tr_resumo: function (a, b) { return 'You offer value ' + a + ' and ask for value ' + b + '.'; },
+    tr_msgs: ['Good trade!', 'I only need a few more to finish my album!', 'Happy to trade.', 'I have been looking for this sticker for ages.', 'Thanks for trading!', 'Let us complete our albums!'],
+    tr_e: { sem_figurinha: 'A sticker in this trade is no longer in your duplicates.', limite_abertas: 'You already have the maximum number of open offers.', limite_dia: 'Daily trade limit reached. Come back tomorrow.', limite_lendaria: 'Only one legendary a week can leave you in trades.', inelegivel: 'You do not meet the requirements to trade yet.', indisponivel: 'This offer is no longer available.', catalogo: 'Trading is unavailable right now. Try again later.', apelido_uso: 'Someone just picked that nickname. Choose another.', dados: 'Something in this trade does not match. Refresh and try again.', apelido: 'Invalid nickname.' }
+  });
+  Object.assign(TXT.no, {
+    tr_t: 'Bytter', tr_btn: '🤝 Åpne Bytter', tr_txt: 'Bytt dubletter med andre spillere på Tilbudstavla. Ingen fri chat, bare ferdige meldinger. Klistremerker har ingen pengeverdi og kan ikke selges.',
+    tr_login: 'Logg inn med e-posten din, i Konto-delen rett under, for å bytte klistremerker med andre spillere.',
+    tr_regras: 'Verdi etter sjeldenhet: vanlig 1, sjelden 2, episk 4, legendarisk 8. Den som godtar ser begge sider før bekreftelse. Bare én legendarisk i uka kan forlate deg.',
+    tr_carregando: 'Laster…', tr_fechar: 'Lukk',
+    tr_req_t: 'For å låse opp bytter mangler du:', tr_req_ap: 'å velge kallenavn', tr_req_dias: function (n) { return 'å vente ' + n + (n === 1 ? ' dag til' : ' dager til') + ' på kontoalder'; }, tr_req_figs: function (n) { return 'å lime inn ' + n + ' klistremerker til i albumet'; },
+    tr_ap_t: 'Velg kallenavn', tr_ap_txt: 'Dette er navnet de andre spillerne ser på tavla. Det avslører ikke hvem du er og kan ikke endres senere, bortsett fra ved å slette kontoen.', tr_ap_novas: 'Flere forslag', tr_ap_ok: function (a) { return 'Kallenavnet ditt er ' + a + '.'; },
+    tr_mural: 'Tavle', tr_minhas: 'Mine tilbud', tr_criar: 'Lag tilbud', tr_so_posso: 'Bare de jeg kan godta',
+    tr_vazio_mural: 'Ingen tilbud akkurat nå. Lag det første!', tr_vazio_minhas: 'Du har ingen åpne tilbud eller nylige bytter.',
+    tr_da: 'Tilbyr', tr_quer: 'Vil ha', tr_valor: function (n) { return 'verdi ' + n; }, tr_qualquer: 'hvilken som helst',
+    tr_aceitar: 'Godta', tr_nao_posso: 'Du har ikke dublettene som etterspørres', tr_cancelar: 'Avbryt tilbud', tr_publicar: 'Publiser tilbud',
+    tr_confirma_t: 'Bekreft bytte med', tr_voce_da: 'Du gir', tr_voce_recebe: 'Du får', tr_confirmar: 'Bekreft bytte', tr_voltar: 'Tilbake',
+    tr_ofer_ok: 'Tilbudet er publisert. Klistremerkene dine holdes til noen godtar eller du avbryter.', tr_aceit_ok: 'Byttet er gjort! De nye klistremerkene ligger i posen din.', tr_cancel_ok: 'Tilbudet er avbrutt. Klistremerkene er tilbake blant dublettene dine.',
+    tr_esc_da: 'Det du tilbyr (opptil 4, fra dublettene dine)', tr_esc_quer: 'Det du vil ha (opptil 4)', tr_sem_rep: 'Du har ingen dubletter å tilby ennå.', tr_qualquer_q: function (n) { return 'Hvilken som helst ' + n.toLowerCase(); },
+    tr_esp: 'Velg et bestemt', tr_esp_t: 'Klistremerker du mangler', tr_msg: 'Ferdig melding', tr_tira: 'Fjern', tr_por: function (a) { return 'fra ' + a; },
+    tr_aceita_por: function (a) { return 'Godtatt av ' + a; }, tr_aberta: 'Åpen', tr_resumo: function (a, b) { return 'Du tilbyr verdi ' + a + ' og ber om verdi ' + b + '.'; },
+    tr_msgs: ['Fint bytte!', 'Jeg mangler bare noen få for å fullføre albumet!', 'Bytter gjerne.', 'Jeg har lett etter dette klistremerket lenge.', 'Takk for byttet!', 'La oss fullføre albumene!'],
+    tr_e: { sem_figurinha: 'Et klistremerke i dette byttet ligger ikke lenger blant dublettene dine.', limite_abertas: 'Du har allerede maks antall åpne tilbud.', limite_dia: 'Daglig bytte-grense nådd. Kom tilbake i morgen.', limite_lendaria: 'Bare én legendarisk i uka kan forlate deg i bytter.', inelegivel: 'Du oppfyller ikke kravene for å bytte ennå.', indisponivel: 'Dette tilbudet er ikke lenger tilgjengelig.', catalogo: 'Bytter er utilgjengelige akkurat nå. Prøv igjen senere.', apelido_uso: 'Noen valgte akkurat det kallenavnet. Velg et annet.', dados: 'Noe i dette byttet stemmer ikke. Oppdater og prøv igjen.', apelido: 'Ugyldig kallenavn.' }
+  });
+  Object.assign(TXT.es, {
+    tr_t: 'Intercambios', tr_btn: '🤝 Abrir Intercambios', tr_txt: 'Cambia tus repetidos con otros jugadores en el Tablón de ofertas. Sin chat libre, solo mensajes prediseñados. Los cromos no tienen valor en dinero y no se pueden vender.',
+    tr_login: 'Entra con tu correo, en la sección Cuenta justo debajo, para intercambiar cromos con otros jugadores.',
+    tr_regras: 'Valor por rareza: común 1, rara 2, épica 4, legendaria 8. Quien acepta ve los dos lados antes de confirmar. Solo una legendaria por semana puede salir de ti.',
+    tr_carregando: 'Cargando…', tr_fechar: 'Cerrar',
+    tr_req_t: 'Para activar los intercambios te falta:', tr_req_ap: 'elegir tu apodo', tr_req_dias: function (n) { return 'esperar ' + n + (n === 1 ? ' día más' : ' días más') + ' de antigüedad de la cuenta'; }, tr_req_figs: function (n) { return 'pegar ' + n + ' cromos más en el álbum'; },
+    tr_ap_t: 'Elige tu apodo', tr_ap_txt: 'Es el nombre que ven los demás jugadores en el tablón. No revela quién eres y no se puede cambiar después, salvo borrando la cuenta.', tr_ap_novas: 'Más opciones', tr_ap_ok: function (a) { return 'Tu apodo es ' + a + '.'; },
+    tr_mural: 'Tablón', tr_minhas: 'Mis ofertas', tr_criar: 'Crear oferta', tr_so_posso: 'Solo las que puedo aceptar',
+    tr_vazio_mural: 'No hay ofertas ahora. ¡Crea la primera!', tr_vazio_minhas: 'No tienes ofertas abiertas ni intercambios recientes.',
+    tr_da: 'Ofrece', tr_quer: 'Quiere', tr_valor: function (n) { return 'valor ' + n; }, tr_qualquer: 'cualquiera',
+    tr_aceitar: 'Aceptar', tr_nao_posso: 'No tienes los repetidos que piden', tr_cancelar: 'Cancelar oferta', tr_publicar: 'Publicar oferta',
+    tr_confirma_t: 'Confirmar intercambio con', tr_voce_da: 'Tú das', tr_voce_recebe: 'Tú recibes', tr_confirmar: 'Confirmar intercambio', tr_voltar: 'Volver',
+    tr_ofer_ok: 'Oferta publicada. Tus cromos quedan guardados hasta que alguien acepte o canceles.', tr_aceit_ok: '¡Intercambio hecho! Los cromos nuevos están en tu bolsa.', tr_cancel_ok: 'Oferta cancelada. Los cromos volvieron a tus repetidos.',
+    tr_esc_da: 'Lo que ofreces (hasta 4, de tus repetidos)', tr_esc_quer: 'Lo que quieres (hasta 4)', tr_sem_rep: 'Todavía no tienes repetidos para ofrecer.', tr_qualquer_q: function (n) { return 'Cualquier ' + n.toLowerCase(); },
+    tr_esp: 'Elegir uno concreto', tr_esp_t: 'Cromos que te faltan', tr_msg: 'Mensaje prediseñado', tr_tira: 'Quitar', tr_por: function (a) { return 'de ' + a; },
+    tr_aceita_por: function (a) { return 'Aceptada por ' + a; }, tr_aberta: 'Abierta', tr_resumo: function (a, b) { return 'Ofreces valor ' + a + ' y pides valor ' + b + '.'; },
+    tr_msgs: ['¡Buen intercambio!', '¡Me faltan pocos cromos para completar mi álbum!', 'Intercambio con gusto.', 'Llevo mucho tiempo buscando este cromo.', '¡Gracias por intercambiar!', '¡Completemos los álbumes!'],
+    tr_e: { sem_figurinha: 'Un cromo de este intercambio ya no está en tus repetidos.', limite_abertas: 'Ya tienes el máximo de ofertas abiertas.', limite_dia: 'Límite diario de intercambios alcanzado. Vuelve mañana.', limite_lendaria: 'Solo una legendaria por semana puede salir de ti en intercambios.', inelegivel: 'Todavía no cumples los requisitos para intercambiar.', indisponivel: 'Esta oferta ya no está disponible.', catalogo: 'Los intercambios no están disponibles ahora. Inténtalo más tarde.', apelido_uso: 'Alguien acaba de elegir ese apodo. Elige otro.', dados: 'Algo de este intercambio no coincide. Actualiza e inténtalo de nuevo.', apelido: 'Apodo no válido.' }
+  });
   var TX = TXT[L] || TXT.en;
   var NATS = []; ITENS.forEach(function (x) { if (x.k && NATS.indexOf(x.k) < 0) NATS.push(x.k); });
 
@@ -181,7 +258,7 @@
 
   /* ---------- estado ---------- */
   var KEY = 'bt_alb_v1', CAP_DIA = 3, CUSTO_FOG = 10, BRASA = [1, 2, 4, 8], PESO = [60, 25, 11, 4];
-  function vazio() { return { v: 1, stuck: {}, bag: {}, dup: {}, dpk: 0, wpk: 0, day: '', won: {}, ember: 0, opened: 0, seals: {}, lend: '', t: 0 }; }
+  function vazio() { return { v: 1, stuck: {}, bag: {}, dup: {}, dpk: 0, wpk: 0, day: '', won: {}, ember: 0, opened: 0, seals: {}, lend: '', t: 0, rev: 0, dd: {} }; }
   var PRECO = [8, 16, 32, 64], LEND_DIAS = 7, MAX_DUP = 99;
   function idOk(id) { return typeof id === 'string' && id.length > 0 && id.length <= 200 && /^[A-Za-z0-9_\-.]+$/.test(id); }
   function limpa(s) {
@@ -196,6 +273,9 @@
     o.dpk = Math.min(o.dpk, CAP_DIA);
     var dd = s.dup || {};
     Object.keys(dd).forEach(function (id) { var n = parseInt(dd[id], 10); if (idOk(id) && n > 0) o.dup[id] = Math.min(n, MAX_DUP); });
+    var rv = parseInt(s.rev, 10); o.rev = rv > 0 ? rv : 0;
+    var d2 = s.dd || {};
+    Object.keys(d2).forEach(function (id) { var n = parseInt(d2[id], 10); if (idOk(id) && n && Math.abs(n) <= 9999) o.dd[id] = n; });
     o.lend = typeof s.lend === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s.lend) ? s.lend : '';
     o.day = typeof s.day === 'string' ? s.day.slice(0, 10) : '';
     return o;
@@ -206,10 +286,10 @@
   function salvar() { S.t = Date.now(); if (!lsSet(KEY, JSON.stringify(S))) SEM_SALVAR = true; if (aoSalvar) aoSalvar(); }
   function paraObj() { return { app: 'boreal-album', v: 1, stuck: Object.keys(S.stuck), bag: Object.keys(S.bag), won: Object.keys(S.won), dpk: S.dpk, wpk: S.wpk, ember: S.ember, day: S.day, opened: S.opened, dup: S.dup, lend: S.lend }; }
   /* Junta dados de outro aparelho (ou arquivo) aos daqui: nunca perde figurinha. */
-  function mesclar(o) {
+  function mesclar(o, semDup) {
     (o.stuck || []).forEach(function (id) { if (idOk(id)) { S.stuck[id] = 1; delete S.bag[id]; } });
     (o.bag || []).forEach(function (id) { if (idOk(id) && !S.stuck[id]) S.bag[id] = 1; });
-    var od = o.dup || {};
+    var od = semDup ? {} : (o.dup || {});
     Object.keys(od).forEach(function (id) { var n = Math.min(MAX_DUP, parseInt(od[id], 10) || 0); if (idOk(id) && n > (S.dup[id] || 0)) S.dup[id] = n; });
     if (typeof o.lend === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(o.lend) && o.lend > S.lend) S.lend = o.lend;
     (o.won || []).forEach(function (id) { if (typeof id === 'string' && id.length < 80) S.won[id] = 1; });
@@ -218,6 +298,25 @@
     S.ember = Math.max(S.ember, Math.min(9999, parseInt(o.ember, 10) || 0));
     if (typeof o.day === 'string' && o.day > S.day) S.day = o.day.slice(0, 10);
     S.opened = Math.max(S.opened, parseInt(o.opened, 10) || 0);
+  }
+  /* Controle das repetidas entre aparelhos e trocas: o servidor manda no monte de repetidas;
+     o aparelho guarda só o que mudou desde a última sincronização (dd) e refaz a conta em cima. */
+  function ddMais(id, n) { var v = (S.dd[id] || 0) + n; if (v) S.dd[id] = v; else delete S.dd[id]; }
+  function adotar(dados, rev) {
+    rev = parseInt(rev, 10) || 0;
+    if (dados) {
+      if (!S.rev) mesclar(dados);
+      else if (rev !== S.rev) {
+        mesclar(dados, true);
+        var sd = dados.dup || {}, novo = {};
+        Object.keys(sd).concat(Object.keys(S.dd)).forEach(function (id) {
+          if (!idOk(id) || novo[id] != null) return;
+          novo[id] = Math.max(0, Math.min(MAX_DUP, (parseInt(sd[id], 10) || 0) + (S.dd[id] || 0)));
+        });
+        S.dup = {}; Object.keys(novo).forEach(function (id) { if (novo[id] > 0) S.dup[id] = novo[id]; });
+      }
+    }
+    S.rev = rev;
   }
   function hoje() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
   function diasEntre(a, b) { var p = a.split('-'), q = b.split('-'); return Math.round((Date.UTC(+q[0], +q[1] - 1, +q[2]) - Date.UTC(+p[0], +p[1] - 1, +p[2])) / 864e5); }
@@ -272,7 +371,7 @@
       var nova = !possui(x.i) && !novos[x.i];
       if (nova) { novos[x.i] = 1; S.bag[x.i] = 1; }
       else if ((S.dup[x.i] || 0) >= MAX_DUP) { S.ember += BRASA[x.q]; }
-      else { S.dup[x.i] = (S.dup[x.i] || 0) + 1; }
+      else { S.dup[x.i] = (S.dup[x.i] || 0) + 1; ddMais(x.i, 1); }
       cartas.push({ x: x, nova: nova });
     }
     S.opened++; salvar();
@@ -282,6 +381,7 @@
     var x = POR[id], t = S.dup[id] || 0; n = Math.min(n, t);
     if (!x || n < 1) return 0;
     if (t - n > 0) S.dup[id] = t - n; else delete S.dup[id];
+    ddMais(id, -n);
     var g = n * BRASA[x.q]; S.ember += g; salvar(); return g;
   }
   function queimarTodas() {
@@ -533,22 +633,33 @@
       rodape.querySelector('.sg-apagar').onclick = apagar;
       ligarConta();
     }
-    var API = CAT.api || '', SK = 'bt_alb_conta', ocupado = false, tsync;
+    var API = CAT.api || '', SK = 'bt_alb_conta', tsync;
     function conta() { try { return JSON.parse(lsGet(SK) || 'null'); } catch (e) { return null; } }
     function post(acao, d) {
       var f = new URLSearchParams(); f.set('acao', acao); Object.keys(d || {}).forEach(function (k) { f.set(k, d[k]); });
       return fetch(API.replace(/\/$/, '') + '/album.php', { method: 'POST', body: f }).then(function (r) { return r.json(); });
     }
+    var pSync = null;
     function sincronizar(msg) {
-      var c = conta(); if (!c || ocupado) return Promise.resolve();
-      ocupado = true;
-      return post('obter', { sessao: c.s }).then(function (r) {
+      var c = conta(); if (!c) return Promise.resolve(false);
+      if (pSync) return pSync;
+      var tent = 0;
+      function guardar() { aoSalvar = null; salvar(); aoSalvar = agendar; }
+      function enviar() {
+        var env = JSON.parse(JSON.stringify(S.dd));
+        return post('salvar', { sessao: c.s, dados: JSON.stringify(paraObj()), base_rev: S.rev }).then(function (r) {
+          if (r.ok) { S.rev = r.rev; Object.keys(env).forEach(function (id) { ddMais(id, -env[id]); }); guardar(); return true; }
+          if (r.erro === 'conflito' && tent++ < 2) { adotar(r.dados, r.rev); guardar(); return enviar(); }
+          throw 0;
+        });
+      }
+      pSync = post('obter', { sessao: c.s }).then(function (r) {
         if (!r.ok) { if (r.erro === 'sessao') lsDel(SK); throw 0; }
-        if (r.dados) mesclar(r.dados);
-        aoSalvar = null; salvar(); aoSalvar = agendar;
-        return post('salvar', { sessao: c.s, dados: JSON.stringify(paraObj()) });
-      }).then(function () { ocupado = false; if (msg) aviso(msg); tudo(); })
-        .catch(function () { ocupado = false; if (msg) aviso(TX.c_erro); tudo(); });
+        adotar(r.dados, r.rev); guardar();
+        return enviar();
+      }).then(function () { pSync = null; if (msg) aviso(msg); tudo(); return true; })
+        .catch(function () { pSync = null; if (msg) aviso(TX.c_erro); tudo(); return false; });
+      return pSync;
     }
     function agendar() { if (!API || !conta()) return; clearTimeout(tsync); tsync = setTimeout(function () { sincronizar(); }, 2500); }
     if (API) aoSalvar = agendar;
@@ -569,11 +680,11 @@
       };
       var q = function (s) { return rodape.querySelector(s); };
       if (q('.sg-c-sync')) q('.sg-c-sync').onclick = function () { sincronizar(TX.c_sync_ok); };
-      if (q('.sg-c-sair')) q('.sg-c-sair').onclick = function () { var c = conta(); lsDel(SK); if (c) post('sair', { sessao: c.s }).catch(function () {}); tudo(); };
+      if (q('.sg-c-sair')) q('.sg-c-sair').onclick = function () { var c = conta(); lsDel(SK); S.rev = 0; S.dd = {}; salvar(); if (c) post('sair', { sessao: c.s }).catch(function () {}); tudo(); };
       if (q('.sg-c-apagar')) q('.sg-c-apagar').onclick = function () {
         var b = q('.sg-c-apagar');
         if (!b.classList.contains('conf')) { b.classList.add('conf'); b.textContent = TX.confirma; return; }
-        var c = conta(); lsDel(SK);
+        var c = conta(); lsDel(SK); S.rev = 0; S.dd = {}; salvar();
         post('apagar', { sessao: c.s }).then(function () { aviso(TX.c_apagou); }).catch(function () { aviso(TX.c_erro); }); tudo();
       };
     }
@@ -641,7 +752,191 @@
       desenhar();
       abrirDialogo(dlg, function () { tudo(); }, inner.querySelector('.sg-x'));
     }
-    function tudo() { desenharTopo(); desenharBolsa(); desenharTabs(); desenharPagina(); desenharRep(); desenharRodape(); }
+    /* --- Trocas entre jogadores (mural de ofertas; o servidor confere e entrega) --- */
+    var trSec = el('section', 'sg-tr'); root.insertBefore(trSec, rodape);
+    var TR = { e: null };
+    function trErro(r) { return (r && r.erro && TX.tr_e[r.erro]) || TX.c_erro; }
+    function trPost(acao, d) {
+      var c = conta(); if (!c) return Promise.reject(new Error('sessao'));
+      return sincronizar().then(function () { d = d || {}; d.sessao = c.s; return post(acao, d); });
+    }
+    function trAdotar(r) { if (r && r.ok && r.dados) { adotar(r.dados, r.rev); aoSalvar = null; salvar(); aoSalvar = agendar; tudo(); } }
+    function figChip(id, q) {
+      var x = POR[id]; q = x ? x.q : (q || 0);
+      return '<span class="sg-tr-f q' + q + '"' + (x ? ' title="' + esc(x.t) + '"' : '') + '>' + (x ? img(x, 'sg-img') + '<span class="sg-n">' + pad(x.n) + '</span>' : '<span class="sg-semimg" aria-hidden="true">ᚠ</span>') + '</span>';
+    }
+    function queroChip(t) {
+      return t.i ? figChip(t.i, t.q) : '<span class="sg-tr-f sg-tr-any q' + t.q + '"><b>' + esc(TX.rar[t.q]) + '</b><small>' + esc(TX.tr_qualquer) + '</small></span>';
+    }
+    function valorLista(arr) { var v = 0; arr.forEach(function (q) { v += BRASA[q] || 0; }); return v; }
+    /* Quais das minhas repetidas cobrem o que a oferta pede? (null se não dá) */
+    function minhasParaOferta(o) {
+      var uso = {}, dou = [];
+      function livre(id) { return (S.dup[id] || 0) - (uso[id] || 0); }
+      for (var k = 0; k < o.quer.length; k++) {
+        var t = o.quer[k], id = null;
+        if (t.i) { if (livre(t.i) > 0) id = t.i; }
+        else {
+          var melhor = null;
+          Object.keys(S.dup).forEach(function (i) {
+            var x = POR[i]; if (!x || x.q !== t.q || livre(i) < 1) return;
+            if (!melhor || livre(i) > livre(melhor) || (livre(i) === livre(melhor) && x.n < POR[melhor].n)) melhor = i;
+          });
+          id = melhor;
+        }
+        if (!id) return null;
+        uso[id] = (uso[id] || 0) + 1; dou.push(id);
+      }
+      return dou;
+    }
+    function desenharTr() {
+      if (!API) { trSec.hidden = true; return; }
+      trSec.hidden = false;
+      trSec.innerHTML = '<h2>🤝 ' + esc(TX.tr_t) + '</h2><p class="sg-rep-t">' + esc(TX.tr_txt) + '</p>' +
+        (conta() ? '<p class="sg-rep-m"><button type="button" class="sg-btn sg-btn-p sg-tr-b">' + esc(TX.tr_btn) + '</button></p>' : '<p class="sg-rep-t"><a href="#conta" class="sg-tr-l">' + esc(TX.tr_login) + '</a></p>');
+      var b = trSec.querySelector('.sg-tr-b'); if (b) b.onclick = trocas;
+      var l = trSec.querySelector('.sg-tr-l'); if (l) l.onclick = function (e) { e.preventDefault(); var c = document.getElementById('conta'); if (c) c.scrollIntoView({ behavior: 'smooth', block: 'center' }); };
+    }
+    function trocas() {
+      var aba = 'mural', soPosso = false, ops = null, carreg = true, conf = null;
+      var cr = { da: [], quer: [], msg: 0, esp: false, eq: 0, mostrar: 24 };
+      var dlg = el('div', 'sg-dlg sg-tr-d');  dlg.setAttribute('role', 'dialog'); dlg.setAttribute('aria-modal', 'true'); dlg.setAttribute('aria-label', TX.tr_t);
+      var inner = el('div', 'sg-merc-in sg-tr-in'); inner.setAttribute('tabindex', '-1'); dlg.appendChild(inner);
+      function carregar() {
+        carreg = true; desenhar();
+        trPost('troca_estado').then(function (r) {
+          carreg = false;
+          if (!r.ok) { aviso(trErro(r)); fecharDialogo(); return; }
+          TR.e = r; adotar(r.dados, r.rev); aoSalvar = null; salvar(); aoSalvar = agendar; tudo();
+          if (!r.apelido && !ops) return trPost('troca_apelido_opcoes').then(function (o) { ops = o.ok ? o.opcoes : []; desenhar(); });
+          desenhar();
+        }).catch(function () { aviso(TX.c_erro); fecharDialogo(); });
+      }
+      function cabeca() {
+        return '<button type="button" class="sg-x" data-f="x" aria-label="' + esc(TX.tr_fechar) + '">×</button><h2>🤝 ' + esc(TX.tr_t) + '</h2>';
+      }
+      function vApelido() {
+        return '<h3>' + esc(TX.tr_ap_t) + '</h3><p class="sg-merc-t">' + esc(TX.tr_ap_txt) + '</p><div class="sg-chips">' +
+          (ops || []).map(function (a, i) { return '<button type="button" data-f="ap' + i + '" data-ap="' + esc(a) + '">' + esc(a.replace(/-/g, ' ')) + '</button>'; }).join('') +
+          '</div><p><button type="button" class="sg-btn" data-f="novas" data-acao="novas">' + esc(TX.tr_ap_novas) + '</button></p>';
+      }
+      function vReq(e) {
+        var f = e.elegivel.falta, li = [];
+        if (f.indexOf('apelido') >= 0) li.push(TX.tr_req_ap);
+        if (f.indexOf('dias') >= 0) li.push(TX.tr_req_dias(e.elegivel.dias));
+        if (f.indexOf('figs') >= 0) li.push(TX.tr_req_figs(e.elegivel.figs));
+        return '<p class="sg-merc-t"><b>' + esc(TX.tr_req_t) + '</b></p><ul class="sg-tr-req">' + li.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul><p class="sg-merc-t">' + esc(TX.tr_regras) + '</p>';
+      }
+      function cartaoOferta(o, mina) {
+        var dv = valorLista(o.dq), qv = valorLista(o.quer.map(function (t) { return t.q; }));
+        return '<li class="sg-tr-o"><p class="sg-tr-ap">' + (mina ? (o.status === 'aceita' ? '✔ ' + esc(TX.tr_aceita_por(o.por || '?')) : esc(TX.tr_aberta)) : '<b>' + esc(o.ap.replace(/-/g, ' ')) + '</b>') + (o.msg >= 0 && TX.tr_msgs[o.msg] ? ' · <i>“' + esc(TX.tr_msgs[o.msg]) + '”</i>' : '') + '</p>' +
+          '<div class="sg-tr-lado"><span class="sg-tr-rot">' + esc(TX.tr_da) + ' <small>' + esc(TX.tr_valor(dv)) + '</small></span><span class="sg-tr-fs">' + o.da.map(function (id, i) { return figChip(id, o.dq[i]); }).join('') + '</span></div>' +
+          '<div class="sg-tr-lado"><span class="sg-tr-rot">' + esc(TX.tr_quer) + ' <small>' + esc(TX.tr_valor(qv)) + '</small></span><span class="sg-tr-fs">' + o.quer.map(queroChip).join('') + '</span></div>' +
+          (o.status === 'aceita' && o.entregue ? '<div class="sg-tr-lado"><span class="sg-tr-rot">' + esc(TX.tr_voce_recebe) + '</span><span class="sg-tr-fs">' + o.entregue.map(function (id, i) { return figChip(id, (o.eq || [])[i]); }).join('') + '</span></div>' : '') +
+          (mina ? (o.status === 'aberta' ? '<button type="button" class="sg-btn" data-f="c' + o.id + '" data-cancelar="' + o.id + '">' + esc(TX.tr_cancelar) + '</button>' : '') :
+            (minhasParaOferta(o) ? '<button type="button" class="sg-btn sg-btn-p" data-f="a' + o.id + '" data-aceitar="' + o.id + '">' + esc(TX.tr_aceitar) + '</button>' : '<span class="sg-tr-nao">' + esc(TX.tr_nao_posso) + '</span>')) + '</li>';
+      }
+      function vMural() {
+        var l = TR.e.mural.filter(function (o) { return !soPosso || minhasParaOferta(o); });
+        return '<div class="sg-chips"><button type="button" data-f="sp" data-acao="sp" aria-pressed="' + soPosso + '">' + esc(TX.tr_so_posso) + '</button></div>' +
+          (l.length ? '<ul class="sg-tr-l2">' + l.map(function (o) { return cartaoOferta(o, false); }).join('') + '</ul>' : '<p class="sg-vazia-b">' + esc(TX.tr_vazio_mural) + '</p>');
+      }
+      function vMinhas() {
+        var l = TR.e.minhas;
+        return l.length ? '<ul class="sg-tr-l2">' + l.map(function (o) { return cartaoOferta(o, true); }).join('') + '</ul>' : '<p class="sg-vazia-b">' + esc(TX.tr_vazio_minhas) + '</p>';
+      }
+      function repLivres() {
+        var uso = {}; cr.da.forEach(function (i) { uso[i] = (uso[i] || 0) + 1; });
+        return Object.keys(S.dup).filter(function (i) { return POR[i]; }).sort(function (a, b) { return POR[a].n - POR[b].n; }).map(function (i) { return { i: i, livre: S.dup[i] - (uso[i] || 0) }; });
+      }
+      function vCriar() {
+        var rep = repLivres(), dv = valorLista(cr.da.map(function (i) { return POR[i].q; })), qv = valorLista(cr.quer.map(function (t) { return t.i ? POR[t.i].q : t.q; }));
+        var h = '<p class="sg-merc-t">' + esc(TX.tr_regras) + '</p><h3>' + esc(TX.tr_esc_da) + '</h3>';
+        h += rep.length ? '<ul class="sg-tr-pick">' + rep.map(function (r) {
+          return '<li><button type="button" class="sg-tr-pk q' + POR[r.i].q + '" data-f="d' + esc(r.i) + '" data-da="' + esc(r.i) + '"' + (r.livre < 1 || cr.da.length >= 4 ? ' disabled' : '') + ' aria-label="' + esc(POR[r.i].t) + '">' + img(POR[r.i], 'sg-img') + '<span class="sg-n">' + pad(POR[r.i].n) + '</span><b class="sg-rep-c">×' + r.livre + '</b></button></li>';
+        }).join('') + '</ul>' : '<p class="sg-vazia-b">' + esc(TX.tr_sem_rep) + '</p>';
+        h += '<p class="sg-tr-sel">' + cr.da.map(function (id, k) { return '<button type="button" class="sg-tr-x" data-f="rd' + k + '" data-rd="' + k + '" aria-label="' + esc(TX.tr_tira) + '">' + figChip(id) + '<i>×</i></button>'; }).join('') + '</p>';
+        h += '<h3>' + esc(TX.tr_esc_quer) + '</h3><div class="sg-chips">' + TX.rar.map(function (n, q) { return '<button type="button" data-f="q' + q + '" data-qq="' + q + '"' + (cr.quer.length >= 4 ? ' disabled' : '') + '>' + esc(TX.tr_qualquer_q(n)) + ' · ' + BRASA[q] + '</button>'; }).join('') +
+          '<button type="button" data-f="esp" data-acao="esp" aria-pressed="' + cr.esp + '">' + esc(TX.tr_esp) + '</button></div>';
+        if (cr.esp) {
+          var lst = ITENS.filter(function (x) { return x.q === cr.eq && !possui(x.i); }).sort(function (a, b) { return a.n - b.n; });
+          h += '<p class="sg-merc-t">' + esc(TX.tr_esp_t) + '</p><div class="sg-chips">' + TX.rar.map(function (n, q) { return '<button type="button" data-f="eq' + q + '" data-eq="' + q + '" aria-pressed="' + (cr.eq === q) + '">' + esc(n) + '</button>'; }).join('') + '</div>' +
+            '<ul class="sg-tr-pick">' + lst.slice(0, cr.mostrar).map(function (x) { return '<li><button type="button" class="sg-tr-pk q' + x.q + '" data-f="e' + esc(x.i) + '" data-esp="' + esc(x.i) + '"' + (cr.quer.length >= 4 ? ' disabled' : '') + ' aria-label="' + esc(x.t) + '">' + img(x, 'sg-img') + '<span class="sg-n">' + pad(x.n) + '</span></button></li>'; }).join('') + '</ul>' +
+            (lst.length > cr.mostrar ? '<p><button type="button" class="sg-btn" data-f="mais" data-acao="mais">' + esc(TX.merc_mais) + '</button></p>' : '');
+        }
+        h += '<p class="sg-tr-sel">' + cr.quer.map(function (t, k) { return '<button type="button" class="sg-tr-x" data-f="rq' + k + '" data-rq="' + k + '" aria-label="' + esc(TX.tr_tira) + '">' + queroChip(t.i ? { i: t.i, q: POR[t.i].q } : t) + '<i>×</i></button>'; }).join('') + '</p>';
+        h += '<p><label>' + esc(TX.tr_msg) + ' <select class="sg-busca" data-f="msg" data-msg>' + TX.tr_msgs.map(function (m, i) { return '<option value="' + i + '"' + (cr.msg === i ? ' selected' : '') + '>' + esc(m) + '</option>'; }).join('') + '</select></label></p>';
+        h += '<p class="sg-merc-acao">' + (cr.da.length && cr.quer.length ? '<span>' + esc(TX.tr_resumo(dv, qv)) + '</span><br><button type="button" class="sg-btn sg-btn-p" data-f="pub" data-acao="pub">' + esc(TX.tr_publicar) + '</button>' : '') + '</p>';
+        return h;
+      }
+      function vConfirma() {
+        var o = conf.o;
+        return '<h3>' + esc(TX.tr_confirma_t) + ' ' + esc(o.ap.replace(/-/g, ' ')) + '</h3>' +
+          '<div class="sg-tr-lado"><span class="sg-tr-rot">' + esc(TX.tr_voce_da) + '</span><span class="sg-tr-fs">' + conf.dou.map(function (id) { return figChip(id); }).join('') + '</span></div>' +
+          '<div class="sg-tr-lado"><span class="sg-tr-rot">' + esc(TX.tr_voce_recebe) + '</span><span class="sg-tr-fs">' + o.da.map(function (id, i) { return figChip(id, o.dq[i]); }).join('') + '</span></div>' +
+          '<p class="sg-merc-acao"><button type="button" class="sg-btn" data-f="vl" data-acao="vl">' + esc(TX.tr_voltar) + '</button> <button type="button" class="sg-btn sg-btn-p" data-f="cf" data-acao="cf">' + esc(TX.tr_confirmar) + '</button></p>';
+      }
+      function desenhar() {
+        var foco0 = document.activeElement && document.activeElement.getAttribute ? document.activeElement.getAttribute('data-f') : null, st = inner.scrollTop;
+        var h = cabeca(), e = TR.e;
+        if (carreg || !e) h += '<p class="sg-merc-t">' + esc(TX.tr_carregando) + '</p>';
+        else if (!e.apelido) h += vApelido();
+        else if (!e.elegivel.ok) h += vReq(e);
+        else if (conf) h += vConfirma();
+        else {
+          h += '<div class="sg-chips sg-tr-abas" role="group">' + [['mural', TX.tr_mural], ['minhas', TX.tr_minhas], ['criar', TX.tr_criar]].map(function (a) { return '<button type="button" data-f="t' + a[0] + '" data-aba="' + a[0] + '" aria-pressed="' + (aba === a[0]) + '">' + esc(a[1]) + '</button>'; }).join('') + '</div>' +
+            (aba === 'mural' ? vMural() : aba === 'minhas' ? vMinhas() : vCriar());
+        }
+        inner.innerHTML = h; inner.scrollTop = st;
+        if (foco0) { var f = inner.querySelector('[data-f="' + foco0.replace(/"/g, '') + '"]'); if (f && !f.disabled) f.focus(); }
+      }
+      function aposAcao(r, ok) {
+        if (r.ok) { trAdotar(r); if (ok) aviso(ok); return true; }
+        aviso(trErro(r)); return false;
+      }
+      inner.addEventListener('change', function (e) { if (e.target.hasAttribute('data-msg')) cr.msg = +e.target.value; });
+      inner.addEventListener('click', function (e) {
+        var b = e.target.closest('button'); if (!b || b.disabled) return;
+        if (b.classList.contains('sg-x')) { fecharDialogo(); return; }
+        if (b.hasAttribute('data-ap')) {
+          trPost('troca_apelido', { apelido: b.getAttribute('data-ap') }).then(function (r) { if (r.ok) { aviso(TX.tr_ap_ok(r.apelido.replace(/-/g, ' '))); ops = null; carregar(); } else { aviso(trErro(r)); if (r.erro === 'apelido_uso') { ops = null; carregar(); } } }).catch(function () { aviso(TX.c_erro); }); return;
+        }
+        var ac = b.getAttribute('data-acao');
+        if (ac === 'novas') { ops = null; carreg = true; desenhar(); trPost('troca_apelido_opcoes').then(function (o) { carreg = false; ops = o.ok ? o.opcoes : []; desenhar(); }).catch(function () { aviso(TX.c_erro); }); return; }
+        if (b.hasAttribute('data-aba')) { aba = b.getAttribute('data-aba'); desenhar(); return; }
+        if (ac === 'sp') { soPosso = !soPosso; desenhar(); return; }
+        if (b.hasAttribute('data-da')) { var id = b.getAttribute('data-da'); if (cr.da.length < 4) cr.da.push(id); desenhar(); return; }
+        if (b.hasAttribute('data-rd')) { cr.da.splice(+b.getAttribute('data-rd'), 1); desenhar(); return; }
+        if (b.hasAttribute('data-qq')) { if (cr.quer.length < 4) cr.quer.push({ q: +b.getAttribute('data-qq') }); desenhar(); return; }
+        if (ac === 'esp') { cr.esp = !cr.esp; desenhar(); return; }
+        if (b.hasAttribute('data-eq')) { cr.eq = +b.getAttribute('data-eq'); cr.mostrar = 24; desenhar(); return; }
+        if (ac === 'mais') { cr.mostrar += 24; desenhar(); return; }
+        if (b.hasAttribute('data-esp')) { var ie = b.getAttribute('data-esp'); if (cr.quer.length < 4) cr.quer.push({ i: ie }); desenhar(); return; }
+        if (b.hasAttribute('data-rq')) { cr.quer.splice(+b.getAttribute('data-rq'), 1); desenhar(); return; }
+        if (ac === 'pub') {
+          trPost('troca_ofertar', { da: JSON.stringify(cr.da), quer: JSON.stringify(cr.quer.map(function (t) { return t.i ? { i: t.i } : { q: t.q }; })), msg: cr.msg }).then(function (r) {
+            if (aposAcao(r, TX.tr_ofer_ok)) { cr.da = []; cr.quer = []; cr.esp = false; aba = 'minhas'; carregar(); } else carregar();
+          }).catch(function () { aviso(TX.c_erro); }); return;
+        }
+        if (b.hasAttribute('data-cancelar')) {
+          trPost('troca_cancelar', { id: b.getAttribute('data-cancelar') }).then(function (r) { aposAcao(r, TX.tr_cancel_ok); carregar(); }).catch(function () { aviso(TX.c_erro); }); return;
+        }
+        if (b.hasAttribute('data-aceitar')) {
+          var oid = +b.getAttribute('data-aceitar'), o = TR.e.mural.filter(function (x) { return x.id === oid; })[0], dou = o && minhasParaOferta(o);
+          if (!dou) { aviso(TX.tr_nao_posso); return; }
+          conf = { o: o, dou: dou }; desenhar(); return;
+        }
+        if (ac === 'vl') { conf = null; desenhar(); return; }
+        if (ac === 'cf') {
+          var c0 = conf; b.disabled = true;
+          trPost('troca_aceitar', { id: c0.o.id, da: JSON.stringify(c0.dou) }).then(function (r) { conf = null; aposAcao(r, TX.tr_aceit_ok); carregar(); }).catch(function () { conf = null; aviso(TX.c_erro); carregar(); }); return;
+        }
+      });
+      dlg.addEventListener('click', function (e) { if (e.target === dlg) fecharDialogo(); });
+      abrirDialogo(dlg, null, inner);
+      carregar();
+    }
+    function tudo() { desenharTopo(); desenharBolsa(); desenharTabs(); desenharPagina(); desenharRep(); desenharTr(); desenharRodape(); }
 
     /* --- pacote --- */
     function onAbrir() {

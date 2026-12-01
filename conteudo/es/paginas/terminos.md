@@ -22,6 +22,8 @@ Tampoco es el contenido un consejo de ningún tipo: financiero, jurídico, médi
 
 Los juegos están inspirados en las historias y hechos para entretener. Cuando un juego inventa algo, su página indica qué es inventado. Los juegos se ejecutan en tu navegador y no recogen datos. El álbum de cromos solo envía datos al servidor si creas la cuenta opcional descrita en la Política de privacidad; la cuenta es para personas de 13 años o más y puede borrarse en cualquier momento. Los cromos son objetos del juego, sin valor monetario.
 
+**Intercambio de cromos.** Los cromos del álbum son digitales, gratuitos y no tienen valor en dinero. Está prohibido venderlos, comprarlos o canjearlos por dinero o por cualquier ventaja fuera del sitio. Los intercambios se hacen solo en el Tablón, con mensajes prediseñados, y valen las reglas que se muestran en pantalla (por ejemplo, el límite de una legendaria por semana). Podemos limitar, cancelar o revertir intercambios y suspender el acceso de quien intente eludir las reglas o abusar del servicio. El intercambio es para personas de 13 años o más; quien tenga menos de 18 debe usarlo con el conocimiento de un responsable.
+
 ## 4. Boletín
 
 El boletín es gratuito y requiere tu consentimiento, confirmado por correo. Puedes darte de baja en cualquier momento, con un solo clic, mediante el enlace que aparece al pie de cada mensaje. Los datos tratados y tus derechos se detallan en la [política de privacidad](/es/privacidad/).

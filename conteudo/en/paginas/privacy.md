@@ -20,6 +20,8 @@ Boreal Saga Play was created by Paulo Fernando de Barros and is developed by DS 
 
 **Album account (optional).** If you sign in with your email to take the album to other devices, we keep your email address, the language, the date of creation, the date of the last access link and your album progress (stuck stickers, packs, embers and similar), plus access codes stored only in hashed form. There is no password: access is through a link sent to your email, valid for 15 minutes. The account is for people aged 13 or older; if you are under 18, use it with the knowledge of a parent or guardian. You can sign out at any time and delete the account and all its data with the "Delete account and data" button on the Album page.
 
+**Sticker trading (optional).** If you want to swap duplicate stickers with other players, you pick a nickname from ready-made lists (for example, "Silent Orca 5117"); there is no free text, and the nickname shows neither your name nor your email. We keep the nickname, the offers you publish (stickers offered and wanted, one ready-made message) and the outcome of trades, linked to your account. The nickname and open offers are shown on the Board to other signed-in players who meet the trading requirements. There is no free chat between players. When you delete the account, the nickname and offers are removed from the server immediately.
+
 **Audience measurement.** Google Analytics counts visits in aggregate, and only after you consent.
 
 **Advertising.** The site shows Google AdSense ads, which may store identifiers in your browser, depending on the choice you make in the consent window.
@@ -52,7 +54,7 @@ Some providers, such as Cloudflare and Google, may process data outside Norway a
 
 ## 6. How long we keep it
 
-Album accounts stay until you delete them. When you delete an account, the email, the progress and the access codes are removed from the server immediately. Access links expire after 15 minutes and are then deleted.
+Album accounts, nicknames and trade offers stay until you delete the account. When you delete an account, the email, the progress and the access codes are removed from the server immediately. Access links expire after 15 minutes and are then deleted.
 
 Unconfirmed sign-ups are deleted within seven days. Confirmed subscribers stay on the list until they unsubscribe. Anyone who unsubscribes stops receiving mail and has their address deleted within thirty days, unless we need to keep the record of the unsubscription to prove it was honoured.
 

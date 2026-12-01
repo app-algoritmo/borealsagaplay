@@ -5,6 +5,14 @@ olho: Boletim do Boreal Saga Play
 template: novidades
 atualizado: 30-11-2026
 itens:
+- id: trocas2
+  iso: '2026-12-01'
+  data: 1 de dezembro de 2026
+  tag: Recurso
+  titulo: Troca de figurinhas entre jogadores
+  texto: 'O Álbum agora tem Trocas: publique uma oferta no Mural com suas repetidas e aceite ofertas de outros jogadores. O valor segue a raridade, só há mensagens prontas e nenhuma figurinha vale dinheiro. Exige conta.'
+  link: /pt/album/
+  rotulo: Abrir o Álbum
 - id: mercador
   iso: '2026-12-01'
   data: 30 de novembro de 2026
@@ -115,10 +123,4 @@ itens:
   texto: Cada semana chegam 13 histórias novas, em português, inglês, norueguês e espanhol, e cada uma tem um jogo. Os mais recentes aparecem primeiro no Arcade.
   link: /pt/jogos/
   rotulo: Abrir o Arcade
-- id: trocas
-  iso: '2026-11-30'
-  data: 30 de novembro de 2026
-  tag: Em preparo
-  titulo: Troca de figurinhas repetidas
-  texto: Estamos preparando a troca entre jogadores. Ainda não há data. Por enquanto, você pode queimar as repetidas em brasas e usar o Mercador.
 ---
