@@ -144,6 +144,7 @@ pt:
     novidades: novidades
     faq: perguntas-frequentes
     progresso: meu-progresso
+    minha: minha-pagina
     galeria: galeria
     album: album
     vr: vr
@@ -1002,6 +1003,7 @@ en:
     novidades: news
     faq: faq
     progresso: my-progress
+    minha: my-page
     galeria: gallery
     album: album
     vr: vr
@@ -1860,6 +1862,7 @@ en:
     novidades: nyheter
     faq: sporsmal-og-svar
     progresso: min-fremgang
+    minha: min-side
     galeria: galleri
     album: album
     vr: vr
@@ -2718,6 +2721,7 @@ es:
     novidades: novedades
     faq: preguntas-frecuentes
     progresso: mi-progreso
+    minha: mi-pagina
     galeria: galeria
     album: album
     vr: vr

@@ -5,6 +5,14 @@ olho: Boreal Saga Play bulletin
 template: novidades
 atualizado: 30-11-2026
 itens:
+- id: minha-pagina
+  iso: '2026-12-01'
+  data: December 1, 2026
+  tag: Feature
+  titulo: My Page
+  texto: 'There is now a page just for you: sign in with your email and pick the Album, My Progress and, soon, the Club and the affiliate programme. The person icon at the top takes you there.'
+  link: /my-page/
+  rotulo: Open My Page
 - id: trocas2
   iso: '2026-12-01'
   data: December 1, 2026

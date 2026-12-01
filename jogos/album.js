@@ -122,6 +122,7 @@
   Object.assign(TXT.es, { ar_ver: 'Ver en 3D y RA', ar_ilus: 'Ver la ilustración', ar_mesa: 'Verlo en tu mesa', ar_dica: 'Gira con el dedo. En móviles compatibles, toca «Verlo en tu mesa» y apunta la cámara a una superficie plana.', ar_erro: 'No se pudo abrir la vista 3D ahora.', ar_vr: 'Ver en VR' });
   /* Trocas entre jogadores */
   Object.assign(TXT.pt, {
+    minha: '/pt/minha-pagina/',
     tr_t: 'Trocas', tr_btn: '🤝 Abrir Trocas', tr_txt: 'Troque suas repetidas com outros jogadores pelo Mural de ofertas. Sem conversa livre, só mensagens prontas. Figurinhas não valem dinheiro e não podem ser vendidas.',
     tr_login: 'Entre com seu e-mail, na seção Conta logo abaixo, para trocar figurinhas com outros jogadores.',
     tr_regras: 'Valor por raridade: comum 1, rara 2, épica 4, lendária 8. Quem aceita vê os dois lados antes de confirmar. Só uma lendária por semana pode sair de você.',
@@ -141,6 +142,7 @@
     tr_e: { sem_figurinha: 'Alguma figurinha dessa troca já não está nas suas repetidas.', limite_abertas: 'Você já tem o máximo de ofertas abertas.', limite_dia: 'Limite diário de trocas atingido. Volte amanhã.', limite_lendaria: 'Só uma lendária por semana pode sair de você em trocas.', inelegivel: 'Você ainda não cumpre os requisitos para trocar.', indisponivel: 'Esta oferta não está mais disponível.', catalogo: 'As trocas estão indisponíveis agora. Tente mais tarde.', apelido_uso: 'Esse apelido acabou de ser escolhido por outra pessoa. Escolha outro.', dados: 'Algo nessa troca não confere. Atualize e tente de novo.', apelido: 'Apelido inválido.' }
   });
   Object.assign(TXT.en, {
+    minha: '/my-page/',
     tr_t: 'Trades', tr_btn: '🤝 Open Trades', tr_txt: 'Swap your duplicates with other players on the Offer Board. No free chat, only ready-made messages. Stickers have no cash value and cannot be sold.',
     tr_login: 'Sign in with your email, in the Account section just below, to trade stickers with other players.',
     tr_regras: 'Value by rarity: common 1, rare 2, epic 4, legendary 8. Whoever accepts sees both sides before confirming. Only one legendary a week can leave you.',
@@ -160,6 +162,7 @@
     tr_e: { sem_figurinha: 'A sticker in this trade is no longer in your duplicates.', limite_abertas: 'You already have the maximum number of open offers.', limite_dia: 'Daily trade limit reached. Come back tomorrow.', limite_lendaria: 'Only one legendary a week can leave you in trades.', inelegivel: 'You do not meet the requirements to trade yet.', indisponivel: 'This offer is no longer available.', catalogo: 'Trading is unavailable right now. Try again later.', apelido_uso: 'Someone just picked that nickname. Choose another.', dados: 'Something in this trade does not match. Refresh and try again.', apelido: 'Invalid nickname.' }
   });
   Object.assign(TXT.no, {
+    minha: '/no/min-side/',
     tr_t: 'Bytter', tr_btn: '🤝 Åpne Bytter', tr_txt: 'Bytt dubletter med andre spillere på Tilbudstavla. Ingen fri chat, bare ferdige meldinger. Klistremerker har ingen pengeverdi og kan ikke selges.',
     tr_login: 'Logg inn med e-posten din, i Konto-delen rett under, for å bytte klistremerker med andre spillere.',
     tr_regras: 'Verdi etter sjeldenhet: vanlig 1, sjelden 2, episk 4, legendarisk 8. Den som godtar ser begge sider før bekreftelse. Bare én legendarisk i uka kan forlate deg.',
@@ -179,6 +182,7 @@
     tr_e: { sem_figurinha: 'Et klistremerke i dette byttet ligger ikke lenger blant dublettene dine.', limite_abertas: 'Du har allerede maks antall åpne tilbud.', limite_dia: 'Daglig bytte-grense nådd. Kom tilbake i morgen.', limite_lendaria: 'Bare én legendarisk i uka kan forlate deg i bytter.', inelegivel: 'Du oppfyller ikke kravene for å bytte ennå.', indisponivel: 'Dette tilbudet er ikke lenger tilgjengelig.', catalogo: 'Bytter er utilgjengelige akkurat nå. Prøv igjen senere.', apelido_uso: 'Noen valgte akkurat det kallenavnet. Velg et annet.', dados: 'Noe i dette byttet stemmer ikke. Oppdater og prøv igjen.', apelido: 'Ugyldig kallenavn.' }
   });
   Object.assign(TXT.es, {
+    minha: '/es/mi-pagina/',
     tr_t: 'Intercambios', tr_btn: '🤝 Abrir Intercambios', tr_txt: 'Cambia tus repetidos con otros jugadores en el Tablón de ofertas. Sin chat libre, solo mensajes prediseñados. Los cromos no tienen valor en dinero y no se pueden vender.',
     tr_login: 'Entra con tu correo, en la sección Cuenta justo debajo, para intercambiar cromos con otros jugadores.',
     tr_regras: 'Valor por rareza: común 1, rara 2, épica 4, legendaria 8. Quien acepta ve los dos lados antes de confirmar. Solo una legendaria por semana puede salir de ti.',
@@ -694,7 +698,7 @@
       post('trocar', { token: m[1] }).then(function (r) {
         if (!r.ok) { aviso(TX.c_link_inv); return; }
         lsSet(SK, JSON.stringify({ s: r.sessao, email: r.email }));
-        sincronizar(TX.c_ent);
+        sincronizar(TX.c_ent).then(function () { location.href = TX.minha; });
       }).catch(function () { aviso(TX.c_erro); });
     }
     var confQ = false, tQ;
@@ -753,7 +757,7 @@
       abrirDialogo(dlg, function () { tudo(); }, inner.querySelector('.sg-x'));
     }
     /* --- Trocas entre jogadores (mural de ofertas; o servidor confere e entrega) --- */
-    var trSec = el('section', 'sg-tr'); root.insertBefore(trSec, rodape);
+    var trSec = el('section', 'sg-tr'); trSec.id = 'trocas'; root.insertBefore(trSec, rodape);
     var TR = { e: null };
     function trErro(r) { return (r && r.erro && TX.tr_e[r.erro]) || TX.c_erro; }
     function trPost(acao, d) {

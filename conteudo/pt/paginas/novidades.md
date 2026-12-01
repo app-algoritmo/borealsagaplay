@@ -5,6 +5,14 @@ olho: Boletim do Boreal Saga Play
 template: novidades
 atualizado: 30-11-2026
 itens:
+- id: minha-pagina
+  iso: '2026-12-01'
+  data: 1 de dezembro de 2026
+  tag: Recurso
+  titulo: Minha Página
+  texto: 'Agora há uma página só sua: entre com o e-mail e escolha entre o Álbum, o Meu Progresso e, em breve, o Clube e o programa de afiliados. O ícone de pessoa no topo leva até ela.'
+  link: /pt/minha-pagina/
+  rotulo: Abrir a Minha Página
 - id: trocas2
   iso: '2026-12-01'
   data: 1 de dezembro de 2026

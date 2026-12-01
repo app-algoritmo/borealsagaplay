@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block titulo %}{{ pagina.titulo }} — {{ site.nome }}{% endblock %}
+{% block descricao %}{{ pagina.resumo|default(t.descricao) }}{% endblock %}
+{% block corpo_classe %}pergaminho{% endblock %}
+
+{% block conteudo %}
+<article class="materia">
+  <div class="cabeca-materia">
+    {% if pagina.olho %}<span class="chapeu">{{ pagina.olho }}</span>{% endif %}
+    <h1>{{ pagina.titulo }}</h1>
+    {% if pagina.resumo %}<p class="linha-fina">{{ pagina.resumo }}</p>{% endif %}
+  </div>
+  <div id="minha" class="mp" data-lang="{{ idioma.curto }}" data-album="{{ idioma.prefixo }}/{{ t.paginas.album }}/" data-prog="{{ idioma.prefixo }}/{{ t.paginas.progresso }}/">
+    <noscript><p>{{ conteudo_html|striptags }}</p></noscript>
+  </div>
+</article>
+<script src="/g/catalogo-{{ idioma.curto }}.js?v={{ css_v }}" defer></script>
+<script src="/g/minha.js?v=1" defer></script>
+{% endblock %}

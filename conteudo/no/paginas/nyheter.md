@@ -5,6 +5,14 @@ olho: Nytt fra Boreal Saga Play
 template: novidades
 atualizado: 30-11-2026
 itens:
+- id: minha-pagina
+  iso: '2026-12-01'
+  data: 1. desember 2026
+  tag: Funksjon
+  titulo: Min side
+  texto: 'Nå finnes det en side bare for deg: logg inn med e-posten din og velg mellom albumet, Min fremgang og, snart, klubben og affiliate-programmet. Personikonet øverst tar deg dit.'
+  link: /no/min-side/
+  rotulo: Åpne Min side
 - id: trocas2
   iso: '2026-12-01'
   data: 1. desember 2026

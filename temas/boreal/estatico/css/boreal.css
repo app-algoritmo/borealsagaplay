@@ -821,3 +821,28 @@ body.pergaminho .faq,body.pergaminho .novidades{color:#33200e}
 body.pergaminho .faq-r a,body.pergaminho .nv-link a,body.pergaminho .nv-rss a{color:#8a2f14}
 body.pergaminho .faq-item summary{color:#2b1809}
 body.pergaminho .nv-item{border-top-color:rgba(74,47,23,.28)}
+
+/* minha página */
+.mp{max-width:760px;margin:26px auto 0;color:#33200e}
+.mp-box{margin:0 0 18px;padding:16px 18px;border:1px solid rgba(74,47,23,.28);border-radius:10px;background:rgba(255,248,232,.45)}
+.mp-box h2{margin:0 0 6px;font-family:var(--display);font-size:22px;color:#2b1809}
+.mp-box p{margin:0 0 10px}
+.mp-ola{font-family:var(--util)}
+.mp-msg{min-height:1.4em;margin:0 0 10px;font-family:var(--util);font-size:14px;color:#8a2f14}
+.mp-email{width:100%;max-width:420px;padding:10px 12px;border:1px solid rgba(74,47,23,.45);border-radius:6px;font-size:16px;background:#fffdf6;color:#2b1809}
+.mp-aceite{display:flex;gap:8px;align-items:flex-start;font-size:14px;line-height:1.45}
+.mp-aceite input{margin-top:3px}
+.mp-btn{padding:9px 18px;border:1px solid rgba(74,47,23,.5);border-radius:6px;background:transparent;color:#2b1809;font-family:var(--util);font-weight:600;font-size:15px;cursor:pointer}
+.mp-btn-p{background:#7a1f1f;border-color:#7a1f1f;color:#fff8e8}
+.mp-btn:hover{opacity:.85}
+.mp-prog{font-family:var(--util)}
+.mp-barra{height:8px;border-radius:999px;background:rgba(74,47,23,.18);overflow:hidden}
+.mp-barra i{display:block;height:100%;background:#8a2f14}
+.mp-cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.mp-card{display:flex;flex-direction:column;gap:6px;height:100%;padding:16px 18px;border:1px solid rgba(74,47,23,.35);border-radius:10px;background:rgba(255,248,232,.55);color:#33200e;text-decoration:none}
+a.mp-card:hover,a.mp-card:focus-visible{border-color:#8a2f14;background:rgba(255,248,232,.85)}
+.mp-card h2{margin:0;font-family:var(--display);font-size:21px;line-height:1.2;color:#2b1809}
+.mp-card p{margin:0;font-size:15px;line-height:1.45}
+.mp-go{margin-top:auto;font-family:var(--util);font-size:14px;font-weight:700;color:#8a2f14}
+.mp-breve{opacity:.7;border-style:dashed}
+.mp-breve .mp-go{color:#5a4630}
