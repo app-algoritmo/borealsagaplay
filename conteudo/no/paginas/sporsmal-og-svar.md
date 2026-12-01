@@ -19,9 +19,9 @@ grupos:
   - p: Hvordan fungerer klistremerkealbumet?
     r: Hver publiserte historie har et klistremerke. Du får én pakke om dagen (nettstedet sparer opptil 3) og én pakke for hvert spill du vinner, én gang per spill. Åpne pakken, snu kortene og lim klistremerkene i <a href="/no/album/">albumet</a>.
   - p: Hva skjer med dobbelte klistremerker?
-    r: 'De blir til glør: vanlig 1, sjelden 2, episk 4 og legendarisk 8. For hver 10. glør tenner Bålet en ny pakke.'
+    r: De havner i dublettbunken i albumet. Du kan brenne dem til glør (vanlig 1, sjelden 2, episk 4 og legendarisk 8) eller beholde dem. For hver 10. glør tenner Bålet en ny pakke, og Kjøpmannen bytter glør mot et klistremerke du mangler.
   - p: Kan jeg bytte klistremerker med andre spillere?
-    r: Ikke ennå. Bytte av dobbelte er under arbeid, uten dato. Foreløpig blir de dobbelte til glør.
+    r: Ikke ennå. Bytte mellom spillere er under arbeid, uten dato. Foreløpig kan du brenne dubletter til glør og bruke Kjøpmannen.
   - p: Trenger jeg en konto?
     r: Nei. Uten konto lagres albumet og fremgangen bare på denne enheten og i denne nettleseren. Kontoen er valgfri og lar deg ta albumet med til andre enheter.
   - p: Hvordan logger jeg inn?

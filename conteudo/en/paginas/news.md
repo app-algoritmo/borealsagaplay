@@ -5,6 +5,14 @@ olho: Boreal Saga Play bulletin
 template: novidades
 atualizado: 30-11-2026
 itens:
+- id: mercador
+  iso: '2026-12-01'
+  data: November 30, 2026
+  tag: Feature
+  titulo: Duplicates and the Merchant in the Album
+  texto: 'Duplicate stickers now go to a pile: burn them into embers or keep them. The Merchant trades embers for a sticker you are missing (one legendary per week).'
+  link: /album/
+  rotulo: Open the Album
 - id: faq
   iso: '2026-11-30'
   data: November 30, 2026
@@ -112,5 +120,5 @@ itens:
   data: November 30, 2026
   tag: In the works
   titulo: Swapping duplicate stickers
-  texto: We are preparing swaps of duplicate stickers between players. There is no date yet. For now, duplicates turn into embers.
+  texto: We are preparing swaps between players. There is no date yet. For now, you can burn duplicates into embers and use the Merchant.
 ---

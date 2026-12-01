@@ -5,6 +5,14 @@ olho: Boletín de Boreal Saga Play
 template: novidades
 atualizado: 30-11-2026
 itens:
+- id: mercador
+  iso: '2026-12-01'
+  data: 30 de noviembre de 2026
+  tag: Función
+  titulo: Repetidos y el Mercader en el Álbum
+  texto: 'Los cromos repetidos van ahora a una pila: quémalos en brasas o guárdalos. El Mercader cambia brasas por un cromo que te falta (una legendaria por semana).'
+  link: /es/album/
+  rotulo: Abrir el Álbum
 - id: faq
   iso: '2026-11-30'
   data: 30 de noviembre de 2026
@@ -112,5 +120,5 @@ itens:
   data: 30 de noviembre de 2026
   tag: En preparación
   titulo: Intercambio de cromos repetidos
-  texto: Estamos preparando el intercambio de cromos repetidos entre jugadores. Todavía no hay fecha. Por ahora, los repetidos se convierten en brasas.
+  texto: Estamos preparando el intercambio entre jugadores. Todavía no hay fecha. Por ahora, puedes quemar los repetidos en brasas y usar el Mercader.
 ---

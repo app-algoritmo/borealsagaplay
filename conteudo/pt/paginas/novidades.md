@@ -5,6 +5,14 @@ olho: Boletim do Boreal Saga Play
 template: novidades
 atualizado: 30-11-2026
 itens:
+- id: mercador
+  iso: '2026-12-01'
+  data: 30 de novembro de 2026
+  tag: Recurso
+  titulo: Repetidas e Mercador no Álbum
+  texto: 'As figurinhas repetidas agora ficam numa pilha: queime-as em brasas ou guarde-as. O Mercador troca brasas por uma figurinha que falta (uma lendária por semana).'
+  link: /pt/album/
+  rotulo: Abrir o Álbum
 - id: faq
   iso: '2026-11-30'
   data: 30 de novembro de 2026
@@ -112,5 +120,5 @@ itens:
   data: 30 de novembro de 2026
   tag: Em preparo
   titulo: Troca de figurinhas repetidas
-  texto: Estamos preparando a troca de figurinhas repetidas entre jogadores. Ainda não há data. Por enquanto, as repetidas viram brasas.
+  texto: Estamos preparando a troca entre jogadores. Ainda não há data. Por enquanto, você pode queimar as repetidas em brasas e usar o Mercador.
 ---

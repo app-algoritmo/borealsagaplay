@@ -19,9 +19,9 @@ grupos:
   - p: Como funciona o Álbum de figurinhas?
     r: Cada história publicada tem uma figurinha. Você ganha um pacote por dia (o site guarda até 3) e um pacote por jogo vencido, uma vez por jogo. Abra o pacote, vire as cartas e cole as figurinhas no <a href="/pt/album/">Álbum</a>.
   - p: O que acontece com as figurinhas repetidas?
-    r: 'Elas viram brasas: comum 1, rara 2, épica 4 e lendária 8. A cada 10 brasas, a Fogueira acende um pacote novo.'
+    r: Elas vão para a pilha Repetidas, no Álbum. Você pode queimá-las em brasas (comum 1, rara 2, épica 4 e lendária 8) ou guardá-las. A cada 10 brasas, a Fogueira acende um pacote novo, e o Mercador troca brasas por uma figurinha que falta.
   - p: Posso trocar figurinhas com outros jogadores?
-    r: Ainda não. A troca de repetidas está em preparo, sem data. Por enquanto, as repetidas viram brasas.
+    r: Ainda não. A troca entre jogadores está em preparo, sem data. Por enquanto, você pode queimar as repetidas em brasas e usar o Mercador.
   - p: Preciso de uma conta?
     r: Não. Sem conta, o álbum e o progresso ficam salvos só neste aparelho e neste navegador. A conta é opcional e serve para levar o álbum a outros aparelhos.
   - p: Como entro na conta?

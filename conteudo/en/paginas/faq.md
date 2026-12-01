@@ -19,9 +19,9 @@ grupos:
   - p: How does the Sticker Album work?
     r: Every published story has a sticker. You get one pack a day (the site keeps up to 3) and one pack for each game you win, once per game. Open the pack, flip the cards and stick the stickers in the <a href="/album/">Album</a>.
   - p: What happens to duplicate stickers?
-    r: 'They turn into embers: common 1, rare 2, epic 4 and legendary 8. Every 10 embers, the Bonfire lights a new pack.'
+    r: They go to the Duplicates pile in the Album. You can burn them into embers (common 1, rare 2, epic 4 and legendary 8) or keep them. Every 10 embers, the Bonfire lights a new pack, and the Merchant trades embers for a sticker you are missing.
   - p: Can I swap stickers with other players?
-    r: Not yet. Swapping duplicates is in the works, with no date. For now, duplicates turn into embers.
+    r: Not yet. Swapping between players is in the works, with no date. For now, you can burn duplicates into embers and use the Merchant.
   - p: Do I need an account?
     r: No. Without an account, the album and your progress are saved only on this device and in this browser. The account is optional and lets you take the album to other devices.
   - p: How do I sign in?

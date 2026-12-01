@@ -9,7 +9,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') json(['ok' => false, 'erro' =
 $c = cfg();
 $acao = $_POST['acao'] ?? '';
 $db = db();
-$LINK_MIN = 15; $SESSAO_DIAS = 60; $MAX_BYTES = 30000;
+$LINK_MIN = 15; $SESSAO_DIAS = 60; $MAX_BYTES = 300000;
 
 function h($t) { return hash('sha256', $t); }
 function mais($seg) { return gmdate('Y-m-d H:i:s', time() + $seg); }
@@ -85,8 +85,14 @@ try {
     $limpo = ['app' => 'boreal-album', 'v' => 1];
     foreach (['stuck', 'bag', 'won'] as $k) {
       $limpo[$k] = [];
-      foreach ((array)($d[$k] ?? []) as $x) if (is_string($x) && strlen($x) <= 120 && preg_match('/^[A-Za-z0-9_\-.]+$/', $x)) $limpo[$k][] = $x;
+      foreach ((array)($d[$k] ?? []) as $x) if (is_string($x) && strlen($x) <= 200 && preg_match('/^[A-Za-z0-9_\-.]+$/', $x)) $limpo[$k][] = $x;
     }
+    $limpo['dup'] = [];
+    foreach ((array)($d['dup'] ?? []) as $x => $n) {
+      $x = (string)$x; $n = (int)$n;
+      if ($n > 0 && strlen($x) <= 200 && preg_match('/^[A-Za-z0-9_\-.]+$/', $x) && count($limpo['dup']) < 2000) $limpo['dup'][$x] = min(99, $n);
+    }
+    $limpo['lend'] = preg_match('/^\d{4}-\d{2}-\d{2}$/', (string)($d['lend'] ?? '')) ? $d['lend'] : '';
     foreach (['dpk', 'wpk', 'ember', 'opened'] as $k) $limpo[$k] = max(0, min(99999, (int)($d[$k] ?? 0)));
     $limpo['day'] = preg_match('/^\d{4}-\d{2}-\d{2}$/', $d['day'] ?? '') ? $d['day'] : '';
     $js = json_encode($limpo);

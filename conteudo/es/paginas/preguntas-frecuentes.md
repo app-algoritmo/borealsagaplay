@@ -19,9 +19,9 @@ grupos:
   - p: ¿Cómo funciona el Álbum de cromos?
     r: Cada historia publicada tiene un cromo. Recibes un sobre al día (el sitio guarda hasta 3) y un sobre por cada juego que ganes, una vez por juego. Abre el sobre, da la vuelta a las cartas y pega los cromos en el <a href="/es/album/">Álbum</a>.
   - p: ¿Qué pasa con los cromos repetidos?
-    r: 'Se convierten en brasas: común 1, rara 2, épica 4 y legendaria 8. Cada 10 brasas, la Hoguera enciende un sobre nuevo.'
+    r: Van a la pila de Repetidos del Álbum. Puedes quemarlos en brasas (común 1, rara 2, épica 4 y legendaria 8) o guardarlos. Cada 10 brasas, la Hoguera enciende un sobre nuevo, y el Mercader cambia brasas por un cromo que te falta.
   - p: ¿Puedo intercambiar cromos con otros jugadores?
-    r: Todavía no. El intercambio de repetidos está en preparación, sin fecha. Por ahora, los repetidos se convierten en brasas.
+    r: Todavía no. El intercambio entre jugadores está en preparación, sin fecha. Por ahora, puedes quemar los repetidos en brasas y usar el Mercader.
   - p: ¿Necesito una cuenta?
     r: No. Sin cuenta, el álbum y el progreso se guardan solo en este dispositivo y en este navegador. La cuenta es opcional y sirve para llevar el álbum a otros dispositivos.
   - p: ¿Cómo entro en la cuenta?

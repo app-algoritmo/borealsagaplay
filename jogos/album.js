@@ -26,7 +26,7 @@
       dica_sel: function (n) { return 'Figurinha ' + n + ' escolhida. Toque no espaço marcado do álbum, ou arraste.'; },
       dica_bolsa: 'Toque numa figurinha da bolsa e depois no espaço dela, ou arraste até lá.',
       espaco: 'Espaço', vazio: 'vazio', colada: 'colada', errado: 'Esse não é o espaço dessa figurinha.',
-      fogueira: 'Fogueira', fog_txt: 'Figurinhas repetidas viram brasas: comum 1, rara 2, épica 4, lendária 8. Cada 10 brasas acendem um pacote novo.',
+      fogueira: 'Fogueira', fog_txt: 'Ao queimar figurinhas repetidas você ganha brasas: comum 1, rara 2, épica 4, lendária 8. Cada 10 brasas acendem um pacote novo.',
       forjar: 'Acender pacote (10 brasas)', forjou: 'A Fogueira acendeu um pacote novo.',
       nova: 'Nova', repetida: 'Repetida', revelar: 'Revelar tudo', continuar: 'Guardar na bolsa', pacote_t: 'Seu pacote',
       toque_virar: 'Toque para virar', vol_ok: function (v) { return 'Volume completo: ' + v + '!'; },
@@ -41,6 +41,7 @@
       c_enviar: 'Enviar link de acesso', c_enviado: 'Se o e-mail estiver correto, o link chegou. Ele vale por 15 minutos.', c_con: function (e) { return 'Conectado como ' + e; }, c_sync: 'Sincronizar agora', c_sync_ok: 'Álbum sincronizado.',
       c_sair: 'Sair da conta', c_apagar: 'Apagar conta e dados', c_apagou: 'Conta e dados apagados do servidor.', c_erro: 'Não foi possível falar com o servidor. Tente de novo mais tarde.', c_link_inv: 'Esse link venceu ou já foi usado. Peça outro.', c_ent: 'Você entrou. Seu álbum foi sincronizado.', c_email_inv: 'Confira o e-mail e marque o aceite.',
       volta_b: 'Voltar', fs: 'Tela cheia', fs_sair: 'Sair da tela cheia', menu_g: 'Galeria', menu_a: 'Álbum', home: '/pt/',
+      rep_t: 'Repetidas', rep_txt: 'As figurinhas que você já tem ficam aqui. Queime-as em brasas (comum 1, rara 2, épica 4, lendária 8) ou guarde-as: em breve você poderá trocá-las com outros jogadores.', rep_vazio: 'Nenhuma repetida por enquanto. Elas aparecem aqui quando você abre pacotes.', rep_vai: 'vai para Repetidas', queimar1: 'Queimar 1', queimar_t: function (g) { return 'Queimar todas (+' + g + ' brasas)'; }, queimou: function (g) { return 'Queimadas! +' + g + ' brasas.'; }, merc: 'Mercador', merc_btn: '🧙 Abrir o Mercador', merc_txt: function (p) { return 'Troque brasas por uma figurinha que falta. Preços: comum ' + p[0] + ', rara ' + p[1] + ', épica ' + p[2] + ', lendária ' + p[3] + ' (uma lendária por semana).'; }, merc_tem: function (n) { return 'Suas brasas: ' + n; }, merc_comprar: function (n, p) { return 'Comprar ' + n + ' por ' + p + ' brasas'; }, merc_ok: function (n) { return 'Figurinha ' + n + ' na sua bolsa!'; }, merc_sem: 'Brasas insuficientes.', merc_lend: 'Você já comprou uma lendária nos últimos 7 dias.', merc_nada: 'Você já tem todas desta raridade.', merc_mais: 'Mostrar mais', merc_escolha: 'Toque numa figurinha para escolher.',
       completo: 'completo', vol: 'Volume'
     },
     en: {
@@ -57,7 +58,7 @@
       dica_sel: function (n) { return 'Sticker ' + n + ' selected. Tap the highlighted space in the album, or drag it there.'; },
       dica_bolsa: 'Tap a sticker in the bag and then its space, or drag it there.',
       espaco: 'Space', vazio: 'empty', colada: 'stuck', errado: 'That is not the space for this sticker.',
-      fogueira: 'Bonfire', fog_txt: 'Duplicate stickers turn into embers: common 1, rare 2, epic 4, legendary 8. Every 10 embers light a new pack.',
+      fogueira: 'Bonfire', fog_txt: 'Burning duplicate stickers gives embers: common 1, rare 2, epic 4, legendary 8. Every 10 embers light a new pack.',
       forjar: 'Light a pack (10 embers)', forjou: 'The Bonfire lit a new pack.',
       nova: 'New', repetida: 'Duplicate', revelar: 'Reveal all', continuar: 'Put in the bag', pacote_t: 'Your pack',
       toque_virar: 'Tap to flip', vol_ok: function (v) { return 'Volume complete: ' + v + '!'; },
@@ -72,6 +73,7 @@
       c_enviar: 'Send sign-in link', c_enviado: 'If the email is correct, the link has arrived. It is valid for 15 minutes.', c_con: function (e) { return 'Signed in as ' + e; }, c_sync: 'Sync now', c_sync_ok: 'Album synced.',
       c_sair: 'Sign out', c_apagar: 'Delete account and data', c_apagou: 'Account and data deleted from the server.', c_erro: 'Could not reach the server. Try again later.', c_link_inv: 'This link has expired or was already used. Ask for another.', c_ent: 'You are signed in. Your album was synced.', c_email_inv: 'Check the email and tick the agreement.',
       volta_b: 'Back', fs: 'Full screen', fs_sair: 'Exit full screen', menu_g: 'Gallery', menu_a: 'Album', home: '/',
+      rep_t: 'Duplicates', rep_txt: 'The stickers you already own land here. Burn them into embers (common 1, rare 2, epic 4, legendary 8) or keep them: soon you will be able to swap them with other players.', rep_vazio: 'No duplicates yet. They show up here when you open packs.', rep_vai: 'goes to Duplicates', queimar1: 'Burn 1', queimar_t: function (g) { return 'Burn all (+' + g + ' embers)'; }, queimou: function (g) { return 'Burned! +' + g + ' embers.'; }, merc: 'The Merchant', merc_btn: '🧙 Open the Merchant', merc_txt: function (p) { return 'Trade embers for a sticker you are missing. Prices: common ' + p[0] + ', rare ' + p[1] + ', epic ' + p[2] + ', legendary ' + p[3] + ' (one legendary per week).'; }, merc_tem: function (n) { return 'Your embers: ' + n; }, merc_comprar: function (n, p) { return 'Buy ' + n + ' for ' + p + ' embers'; }, merc_ok: function (n) { return 'Sticker ' + n + ' is in your bag!'; }, merc_sem: 'Not enough embers.', merc_lend: 'You already bought a legendary in the last 7 days.', merc_nada: 'You already have every sticker of this rarity.', merc_mais: 'Show more', merc_escolha: 'Tap a sticker to choose it.',
       completo: 'complete', vol: 'Volume'
     },
     no: {
@@ -88,7 +90,7 @@
       dica_sel: function (n) { return 'Klistremerke ' + n + ' valgt. Trykk på det markerte feltet i albumet, eller dra det dit.'; },
       dica_bolsa: 'Trykk på et klistremerke i posen og deretter på feltet, eller dra det dit.',
       espaco: 'Felt', vazio: 'tomt', colada: 'limt inn', errado: 'Dette er ikke feltet til dette klistremerket.',
-      fogueira: 'Bålet', fog_txt: 'Duplikater blir til glør: vanlig 1, sjelden 2, episk 4, legendarisk 8. Hver 10. glør tenner en ny pakke.',
+      fogueira: 'Bålet', fog_txt: 'Å brenne dubletter gir glør: vanlig 1, sjelden 2, episk 4, legendarisk 8. Hver 10. glør tenner en ny pakke.',
       forjar: 'Tenn en pakke (10 glør)', forjou: 'Bålet tente en ny pakke.',
       nova: 'Ny', repetida: 'Duplikat', revelar: 'Avslør alle', continuar: 'Legg i posen', pacote_t: 'Pakken din',
       toque_virar: 'Trykk for å snu', vol_ok: function (v) { return 'Bind ferdig: ' + v + '!'; },
@@ -103,6 +105,7 @@
       c_enviar: 'Send innloggingslenke', c_enviado: 'Hvis e-posten er riktig, er lenken sendt. Den gjelder i 15 minutter.', c_con: function (e) { return 'Logget inn som ' + e; }, c_sync: 'Synkroniser nå', c_sync_ok: 'Albumet er synkronisert.',
       c_sair: 'Logg ut', c_apagar: 'Slett konto og data', c_apagou: 'Konto og data er slettet fra serveren.', c_erro: 'Kunne ikke nå serveren. Prøv igjen senere.', c_link_inv: 'Denne lenken er utløpt eller allerede brukt. Be om en ny.', c_ent: 'Du er logget inn. Albumet ditt er synkronisert.', c_email_inv: 'Sjekk e-posten og kryss av for samtykket.',
       volta_b: 'Tilbake', fs: 'Fullskjerm', fs_sair: 'Avslutt fullskjerm', menu_g: 'Galleri', menu_a: 'Album', home: '/no/',
+      rep_t: 'Dubletter', rep_txt: 'Klistremerkene du allerede har havner her. Brenn dem til glør (vanlig 1, sjelden 2, episk 4, legendarisk 8) eller behold dem: snart kan du bytte dem med andre spillere.', rep_vazio: 'Ingen dubletter ennå. De dukker opp her når du åpner pakker.', rep_vai: 'går til Dubletter', queimar1: 'Brenn 1', queimar_t: function (g) { return 'Brenn alle (+' + g + ' glør)'; }, queimou: function (g) { return 'Brent! +' + g + ' glør.'; }, merc: 'Kjøpmannen', merc_btn: '🧙 Åpne kjøpmannen', merc_txt: function (p) { return 'Bytt glør mot et klistremerke du mangler. Priser: vanlig ' + p[0] + ', sjelden ' + p[1] + ', episk ' + p[2] + ', legendarisk ' + p[3] + ' (ett legendarisk per uke).'; }, merc_tem: function (n) { return 'Dine glør: ' + n; }, merc_comprar: function (n, p) { return 'Kjøp ' + n + ' for ' + p + ' glør'; }, merc_ok: function (n) { return 'Klistremerke ' + n + ' er i posen din!'; }, merc_sem: 'For lite glør.', merc_lend: 'Du har allerede kjøpt et legendarisk de siste 7 dagene.', merc_nada: 'Du har allerede alle i denne sjeldenheten.', merc_mais: 'Vis flere', merc_escolha: 'Trykk på et klistremerke for å velge.',
       completo: 'komplett', vol: 'Bind'
     }
   };
@@ -110,7 +113,7 @@
   TXT.es = Object.assign({}, TXT.en, {
     jg: 'Juegos', jogos: '/es/juegos/', galeria: '/es/galeria/', album: '/es/album/', home: '/es/',
     menu_g: 'Galería', menu_a: 'Álbum', volta_b: 'Volver', fs: 'Pantalla completa', fs_sair: 'Salir de pantalla completa',
-    completo: 'completo', vol: 'Volumen', conta_t: 'Cuenta', ler: 'Leer la historia', jogar: 'Jugar', fechar: 'Cerrar', c_txt: 'Entra con tu correo para llevar el álbum a otros dispositivos. Sin contraseña: recibes un enlace.', c_email: 'Tu correo', c_aceite: 'Tengo 13 años o más y acepto que Boreal Saga Play guarde mi correo y el progreso de mi álbum para sincronizar entre dispositivos. Puedo salir y borrar todo cuando quiera.', c_enviar: 'Enviar enlace de acceso', c_enviado: 'Si el correo es correcto, el enlace ya llegó. Vale 15 minutos.', c_con: function (e) { return 'Conectado como ' + e; }, c_sync: 'Sincronizar ahora', c_sync_ok: 'Álbum sincronizado.', c_sair: 'Cerrar sesión', c_apagar: 'Borrar cuenta y datos', c_apagou: 'Cuenta y datos borrados del servidor.', c_erro: 'No se pudo contactar con el servidor. Inténtalo más tarde.', c_link_inv: 'Ese enlace caducó o ya se usó. Pide otro.', c_ent: 'Has entrado. Tu álbum se sincronizó.', c_email_inv: 'Revisa el correo y marca la aceptación.'
+    completo: 'completo', vol: 'Volumen', rep_t: 'Repetidos', rep_txt: 'Los cromos que ya tienes quedan aquí. Quémalos en brasas (común 1, rara 2, épica 4, legendaria 8) o guárdalos: pronto podrás intercambiarlos con otros jugadores.', rep_vazio: 'Todavía no hay repetidos. Aparecen aquí cuando abres sobres.', rep_vai: 'va a Repetidos', queimar1: 'Quemar 1', queimar_t: function (g) { return 'Quemar todos (+' + g + ' brasas)'; }, queimou: function (g) { return '¡Quemados! +' + g + ' brasas.'; }, merc: 'El Mercader', merc_btn: '🧙 Abrir el Mercader', merc_txt: function (p) { return 'Cambia brasas por un cromo que te falta. Precios: común ' + p[0] + ', rara ' + p[1] + ', épica ' + p[2] + ', legendaria ' + p[3] + ' (una legendaria por semana).'; }, merc_tem: function (n) { return 'Tus brasas: ' + n; }, merc_comprar: function (n, p) { return 'Comprar el ' + n + ' por ' + p + ' brasas'; }, merc_ok: function (n) { return '¡El cromo ' + n + ' está en tu bolsa!'; }, merc_sem: 'Brasas insuficientes.', merc_lend: 'Ya compraste una legendaria en los últimos 7 días.', merc_nada: 'Ya tienes todos los de esta rareza.', merc_mais: 'Mostrar más', merc_escolha: 'Toca un cromo para elegirlo.', fog_txt: 'Al quemar cromos repetidos ganas brasas: común 1, rara 2, épica 4, legendaria 8. Cada 10 brasas encienden un sobre nuevo.', repetida: 'Repetido', conta_t: 'Cuenta', ler: 'Leer la historia', jogar: 'Jugar', fechar: 'Cerrar', c_txt: 'Entra con tu correo para llevar el álbum a otros dispositivos. Sin contraseña: recibes un enlace.', c_email: 'Tu correo', c_aceite: 'Tengo 13 años o más y acepto que Boreal Saga Play guarde mi correo y el progreso de mi álbum para sincronizar entre dispositivos. Puedo salir y borrar todo cuando quiera.', c_enviar: 'Enviar enlace de acceso', c_enviado: 'Si el correo es correcto, el enlace ya llegó. Vale 15 minutos.', c_con: function (e) { return 'Conectado como ' + e; }, c_sync: 'Sincronizar ahora', c_sync_ok: 'Álbum sincronizado.', c_sair: 'Cerrar sesión', c_apagar: 'Borrar cuenta y datos', c_apagou: 'Cuenta y datos borrados del servidor.', c_erro: 'No se pudo contactar con el servidor. Inténtalo más tarde.', c_link_inv: 'Ese enlace caducó o ya se usó. Pide otro.', c_ent: 'Has entrado. Tu álbum se sincronizó.', c_email_inv: 'Revisa el correo y marca la aceptación.'
   });
   /* Realidade aumentada (3D) da figurinha */
   Object.assign(TXT.pt, { ar_ver: 'Ver em 3D e AR', ar_ilus: 'Ver a ilustração', ar_mesa: 'Ver na sua mesa', ar_dica: 'Gire com o dedo. Em celulares compatíveis, toque em "Ver na sua mesa" e aponte a câmera para uma superfície plana.', ar_erro: 'Não foi possível abrir o 3D agora.', ar_vr: 'Ver em VR' });
@@ -178,17 +181,22 @@
 
   /* ---------- estado ---------- */
   var KEY = 'bt_alb_v1', CAP_DIA = 3, CUSTO_FOG = 10, BRASA = [1, 2, 4, 8], PESO = [60, 25, 11, 4];
-  function vazio() { return { v: 1, stuck: {}, bag: {}, dpk: 0, wpk: 0, day: '', won: {}, ember: 0, opened: 0, seals: {}, t: 0 }; }
+  function vazio() { return { v: 1, stuck: {}, bag: {}, dup: {}, dpk: 0, wpk: 0, day: '', won: {}, ember: 0, opened: 0, seals: {}, lend: '', t: 0 }; }
+  var PRECO = [8, 16, 32, 64], LEND_DIAS = 7, MAX_DUP = 99;
+  function idOk(id) { return typeof id === 'string' && id.length > 0 && id.length <= 200 && /^[A-Za-z0-9_\-.]+$/.test(id); }
   function limpa(s) {
     var o = vazio();
     if (!s || s.v !== 1) return o;
     ['stuck', 'bag', 'won', 'seals'].forEach(function (k) {
       var src = s[k] || {};
-      Object.keys(src).forEach(function (id) { if (k === 'won' || k === 'seals' || POR[id]) o[k][id] = 1; });
+      Object.keys(src).forEach(function (id) { if (k === 'won' || k === 'seals' || idOk(id)) o[k][id] = 1; });
     });
     Object.keys(o.stuck).forEach(function (id) { delete o.bag[id]; });
     ['dpk', 'wpk', 'ember', 'opened', 't'].forEach(function (k) { var n = parseInt(s[k], 10); o[k] = n > 0 ? n : 0; });
     o.dpk = Math.min(o.dpk, CAP_DIA);
+    var dd = s.dup || {};
+    Object.keys(dd).forEach(function (id) { var n = parseInt(dd[id], 10); if (idOk(id) && n > 0) o.dup[id] = Math.min(n, MAX_DUP); });
+    o.lend = typeof s.lend === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s.lend) ? s.lend : '';
     o.day = typeof s.day === 'string' ? s.day.slice(0, 10) : '';
     return o;
   }
@@ -196,11 +204,14 @@
   try { S = limpa(JSON.parse(lsGet(KEY) || 'null')); } catch (e) { S = vazio(); }
   var SEM_SALVAR = false, aoSalvar = null;
   function salvar() { S.t = Date.now(); if (!lsSet(KEY, JSON.stringify(S))) SEM_SALVAR = true; if (aoSalvar) aoSalvar(); }
-  function paraObj() { return { app: 'boreal-album', v: 1, stuck: Object.keys(S.stuck), bag: Object.keys(S.bag), won: Object.keys(S.won), dpk: S.dpk, wpk: S.wpk, ember: S.ember, day: S.day, opened: S.opened }; }
+  function paraObj() { return { app: 'boreal-album', v: 1, stuck: Object.keys(S.stuck), bag: Object.keys(S.bag), won: Object.keys(S.won), dpk: S.dpk, wpk: S.wpk, ember: S.ember, day: S.day, opened: S.opened, dup: S.dup, lend: S.lend }; }
   /* Junta dados de outro aparelho (ou arquivo) aos daqui: nunca perde figurinha. */
   function mesclar(o) {
-    (o.stuck || []).forEach(function (id) { if (POR[id]) { S.stuck[id] = 1; delete S.bag[id]; } });
-    (o.bag || []).forEach(function (id) { if (POR[id] && !S.stuck[id]) S.bag[id] = 1; });
+    (o.stuck || []).forEach(function (id) { if (idOk(id)) { S.stuck[id] = 1; delete S.bag[id]; } });
+    (o.bag || []).forEach(function (id) { if (idOk(id) && !S.stuck[id]) S.bag[id] = 1; });
+    var od = o.dup || {};
+    Object.keys(od).forEach(function (id) { var n = Math.min(MAX_DUP, parseInt(od[id], 10) || 0); if (idOk(id) && n > (S.dup[id] || 0)) S.dup[id] = n; });
+    if (typeof o.lend === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(o.lend) && o.lend > S.lend) S.lend = o.lend;
     (o.won || []).forEach(function (id) { if (typeof id === 'string' && id.length < 80) S.won[id] = 1; });
     S.wpk = Math.max(S.wpk, Math.min(999, parseInt(o.wpk, 10) || 0));
     S.dpk = Math.max(S.dpk, Math.min(CAP_DIA, parseInt(o.dpk, 10) || 0));
@@ -210,7 +221,7 @@
   }
   function hoje() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
   function diasEntre(a, b) { var p = a.split('-'), q = b.split('-'); return Math.round((Date.UTC(+q[0], +q[1] - 1, +q[2]) - Date.UTC(+p[0], +p[1] - 1, +p[2])) / 864e5); }
-  function qtdColadas() { return Object.keys(S.stuck).length; }
+  function qtdColadas() { return Object.keys(S.stuck).filter(function (i) { return POR[i]; }).length; }
   function possui(id) { return !!(S.stuck[id] || S.bag[id]); }
   function pacotes() { return S.dpk + S.wpk; }
 
@@ -259,11 +270,29 @@
     for (var k = 0; k < 3; k++) {
       var x = sortear(faltam && (k === 0 || rnd() < 0.5), novos);
       var nova = !possui(x.i) && !novos[x.i];
-      if (nova) { novos[x.i] = 1; S.bag[x.i] = 1; } else { S.ember += BRASA[x.q]; }
-      cartas.push({ x: x, nova: nova, brasas: nova ? 0 : BRASA[x.q] });
+      if (nova) { novos[x.i] = 1; S.bag[x.i] = 1; }
+      else if ((S.dup[x.i] || 0) >= MAX_DUP) { S.ember += BRASA[x.q]; }
+      else { S.dup[x.i] = (S.dup[x.i] || 0) + 1; }
+      cartas.push({ x: x, nova: nova });
     }
     S.opened++; salvar();
     return cartas;
+  }
+  function queimar(id, n) {
+    var x = POR[id], t = S.dup[id] || 0; n = Math.min(n, t);
+    if (!x || n < 1) return 0;
+    if (t - n > 0) S.dup[id] = t - n; else delete S.dup[id];
+    var g = n * BRASA[x.q]; S.ember += g; salvar(); return g;
+  }
+  function queimarTodas() {
+    var g = 0; Object.keys(S.dup).forEach(function (id) { if (POR[id]) g += queimar(id, S.dup[id]); }); return g;
+  }
+  function podeLend() { return !S.lend || diasEntre(S.lend, hoje()) >= LEND_DIAS; }
+  function comprar(id) {
+    var x = POR[id]; if (!x || possui(id)) return 'tem';
+    if (x.q === 3 && !podeLend()) return 'lend';
+    if (S.ember < PRECO[x.q]) return 'brasas';
+    S.ember -= PRECO[x.q]; S.bag[id] = 1; if (x.q === 3) S.lend = hoje(); salvar(); return true;
   }
   function acenderFogueira() {
     if (S.ember < CUSTO_FOG) return false;
@@ -446,8 +475,9 @@
     var tabs = el('div', 'sg-tabs'); tabs.setAttribute('role', 'group'); tabs.setAttribute('aria-label', TX.vol);
     var pagina = el('ol', 'sg-slots');
     var dica = el('p', 'sg-dica'); dica.setAttribute('aria-live', 'polite');
+    var repSec = el('section', 'sg-rep');
     var rodape = el('section', 'sg-rodape');
-    root.appendChild(topo); root.appendChild(bolsaSec); root.appendChild(dica); root.appendChild(tabs); root.appendChild(pagina); root.appendChild(rodape);
+    root.appendChild(topo); root.appendChild(bolsaSec); root.appendChild(dica); root.appendChild(tabs); root.appendChild(pagina); root.appendChild(repSec); root.appendChild(rodape);
 
     function desenharTopo() {
       var n = qtdColadas(), pct = TOTAL ? Math.round(n * 100 / TOTAL) : 0, pk = pacotes();
@@ -556,7 +586,62 @@
         sincronizar(TX.c_ent);
       }).catch(function () { aviso(TX.c_erro); });
     }
-    function tudo() { desenharTopo(); desenharBolsa(); desenharTabs(); desenharPagina(); desenharRodape(); }
+    var confQ = false, tQ;
+    function desenharRep() {
+      var lst = Object.keys(S.dup).map(function (i) { return POR[i]; }).filter(Boolean).sort(function (a, b) { return a.n - b.n; });
+      var tot = 0, g = 0; lst.forEach(function (x) { tot += S.dup[x.i]; g += S.dup[x.i] * BRASA[x.q]; });
+      repSec.innerHTML = '<div class="sg-bolsa-cab"><h2>♻ ' + esc(TX.rep_t) + ' <small>' + tot + '</small></h2>' +
+        (lst.length ? '<button type="button" class="sg-btn sg-q-todas' + (confQ ? ' conf' : '') + '">' + esc(confQ ? TX.confirma : TX.queimar_t(g)) + '</button>' : '') + '</div>' +
+        '<p class="sg-rep-t">' + esc(TX.rep_txt) + '</p>' +
+        (lst.length ? '<ul class="sg-rep-l">' + lst.map(function (x) {
+          return '<li><span class="sg-rep-i q' + x.q + '">' + img(x, 'sg-img') + '<span class="sg-n">' + pad(x.n) + '</span><b class="sg-rep-c">×' + S.dup[x.i] + '</b></span>' +
+            '<span class="sg-rep-nm">' + esc(x.t) + '</span><button type="button" class="sg-btn sg-q1" data-id="' + esc(x.i) + '">' + esc(TX.queimar1) + ' (+' + BRASA[x.q] + ')</button></li>';
+        }).join('') + '</ul>' : '<p class="sg-vazia-b">' + esc(TX.rep_vazio) + '</p>') +
+        '<p class="sg-rep-m"><button type="button" class="sg-btn sg-btn-p sg-merc-b">' + esc(TX.merc_btn) + '</button></p>';
+    }
+    repSec.addEventListener('click', function (e) {
+      var q1 = e.target.closest('.sg-q1');
+      if (q1) { var g = queimar(q1.getAttribute('data-id'), 1); if (g) { aviso(TX.queimou(g)); tudo(); } return; }
+      if (e.target.closest('.sg-q-todas')) {
+        if (!confQ) { confQ = true; desenharRep(); clearTimeout(tQ); tQ = setTimeout(function () { confQ = false; desenharRep(); }, 4000); return; }
+        clearTimeout(tQ); confQ = false; var t = queimarTodas(); if (t) aviso(TX.queimou(t)); tudo(); return;
+      }
+      if (e.target.closest('.sg-merc-b')) mercador();
+    });
+    /* --- Mercador: brasas por uma figurinha que falta --- */
+    function mercador() {
+      var q = 0, mostrar = 24, pick = null;
+      var dlg = el('div', 'sg-dlg sg-merc'); dlg.setAttribute('role', 'dialog'); dlg.setAttribute('aria-modal', 'true'); dlg.setAttribute('aria-label', TX.merc);
+      var inner = el('div', 'sg-merc-in'); dlg.appendChild(inner);
+      function falta(qq) { return ITENS.filter(function (x) { return x.q === qq && !possui(x.i); }).sort(function (a, b) { return a.n - b.n; }); }
+      function desenhar() {
+        var lst = falta(q), parte = lst.slice(0, mostrar);
+        inner.innerHTML = '<button type="button" class="sg-x" aria-label="' + esc(TX.fechar) + '">×</button><h2>🧙 ' + esc(TX.merc) + '</h2><p class="sg-merc-t">' + esc(TX.merc_txt(PRECO)) + '</p>' +
+          '<p class="sg-merc-n"><b>' + esc(TX.merc_tem(S.ember)) + '</b></p>' +
+          '<div class="sg-chips sg-merc-q" role="group" aria-label="' + esc(TX.raridade) + '">' + TX.rar.map(function (n, i) { return '<button type="button" data-q="' + i + '" aria-pressed="' + (q === i) + '">' + esc(n) + ' · ' + PRECO[i] + ' <small>' + falta(i).length + '</small></button>'; }).join('') + '</div>' +
+          (lst.length ? '<ul class="sg-merc-l">' + parte.map(function (x) {
+            return '<li><button type="button" class="sg-merc-it q' + x.q + (pick === x.i ? ' sel' : '') + '" data-id="' + esc(x.i) + '" aria-pressed="' + (pick === x.i) + '"><span class="sg-card-img">' + img(x, 'sg-img') + '<span class="sg-n">' + pad(x.n) + '</span></span><span class="sg-card-t">' + esc(x.t) + '</span></button></li>';
+          }).join('') + '</ul>' : '<p class="sg-vazia-b">' + esc(TX.merc_nada) + '</p>') +
+          (lst.length > mostrar ? '<p><button type="button" class="sg-btn sg-merc-mais">' + esc(TX.merc_mais) + '</button></p>' : '') +
+          '<p class="sg-merc-acao">' + (pick ? '<button type="button" class="sg-btn sg-btn-p sg-merc-ok">' + esc(TX.merc_comprar(pad(POR[pick].n), PRECO[POR[pick].q])) + '</button>' : '<span>' + esc(TX.merc_escolha) + '</span>') + '</p>';
+      }
+      inner.addEventListener('click', function (e) {
+        var b = e.target.closest('button'); if (!b) return;
+        if (b.classList.contains('sg-x')) { fecharDialogo(); return; }
+        if (b.hasAttribute('data-q')) { q = +b.getAttribute('data-q'); mostrar = 24; pick = null; desenhar(); var c = inner.querySelector('[data-q="' + q + '"]'); if (c) c.focus(); return; }
+        if (b.classList.contains('sg-merc-it')) { pick = b.getAttribute('data-id'); desenhar(); var s = inner.querySelector('.sg-merc-it.sel'); if (s) s.focus(); return; }
+        if (b.classList.contains('sg-merc-mais')) { mostrar += 24; desenhar(); return; }
+        if (b.classList.contains('sg-merc-ok')) {
+          var r = comprar(pick);
+          if (r === true) { aviso(TX.merc_ok(pad(POR[pick].n))); pick = null; } else aviso(r === 'lend' ? TX.merc_lend : r === 'brasas' ? TX.merc_sem : TX.merc_nada);
+          desenhar(); var x2 = inner.querySelector('.sg-merc-it'); if (x2) x2.focus();
+        }
+      });
+      dlg.addEventListener('click', function (e) { if (e.target === dlg) fecharDialogo(); });
+      desenhar();
+      abrirDialogo(dlg, function () { tudo(); }, inner.querySelector('.sg-x'));
+    }
+    function tudo() { desenharTopo(); desenharBolsa(); desenharTabs(); desenharPagina(); desenharRep(); desenharRodape(); }
 
     /* --- pacote --- */
     function onAbrir() {
@@ -569,7 +654,7 @@
         return '<button type="button" class="sg-pc q' + x.q + '" data-i="' + i + '" aria-label="' + esc(TX.toque_virar + ' ' + (i + 1)) + '"><span class="sg-pc-in">' +
           '<span class="sg-pc-costa" aria-hidden="true">᛭</span>' +
           '<span class="sg-pc-frente">' + img(x, 'sg-img', false) + '<span class="sg-n">' + pad(x.n) + '</span><b class="sg-pc-t">' + esc(x.t) + '</b>' +
-          '<span class="sg-q q' + x.q + '">' + esc(TX.rar[x.q]) + '</span><span class="sg-pc-s ' + (c.nova ? 'nova' : 'rep') + '">' + esc(c.nova ? TX.nova : TX.repetida + ' · +' + c.brasas + ' ' + TX.brasas.toLowerCase()) + '</span></span></span></button>';
+          '<span class="sg-q q' + x.q + '">' + esc(TX.rar[x.q]) + '</span><span class="sg-pc-s ' + (c.nova ? 'nova' : 'rep') + '">' + esc(c.nova ? TX.nova : TX.repetida + ' · ' + TX.rep_vai) + '</span></span></span></button>';
       }).join('') + '</div><p class="sg-pk-btns"><button type="button" class="sg-btn sg-rev">' + esc(TX.revelar) + '</button><button type="button" class="sg-btn sg-btn-p sg-ok" hidden>' + esc(TX.continuar) + '</button></p></div>';
       var rev = dlg.querySelector('.sg-rev'), ok = dlg.querySelector('.sg-ok');
       function virar(b) {

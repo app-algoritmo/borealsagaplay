@@ -5,6 +5,14 @@ olho: Nytt fra Boreal Saga Play
 template: novidades
 atualizado: 30-11-2026
 itens:
+- id: mercador
+  iso: '2026-12-01'
+  data: 30. november 2026
+  tag: Funksjon
+  titulo: Dubletter og Kjøpmannen i albumet
+  texto: 'Dobbelte klistremerker havner nå i en bunke: brenn dem til glør eller behold dem. Kjøpmannen bytter glør mot et klistremerke du mangler (ett legendarisk per uke).'
+  link: /no/album/
+  rotulo: Åpne albumet
 - id: faq
   iso: '2026-11-30'
   data: 30. november 2026
@@ -112,5 +120,5 @@ itens:
   data: 30. november 2026
   tag: Under arbeid
   titulo: Bytte av dobbelte klistremerker
-  texto: Vi forbereder bytte av dobbelte klistremerker mellom spillere. Det finnes ingen dato ennå. Foreløpig blir dobbelte til glør.
+  texto: Vi forbereder bytte mellom spillere. Det finnes ingen dato ennå. Foreløpig kan du brenne dubletter til glør og bruke Kjøpmannen.
 ---
