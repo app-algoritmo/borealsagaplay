@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I slaget ved Fulford, 20. september 1066, sør for York, beseiret Harald Hardråde og Tostig jarlene Edwin og Morcar. Så kom Stamford Bridge. Å telle synlige bannere er oppfunnet.",
     "h1": "Brett",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La línea de banderas",
+    "sub": "Toca una casilla para cambiar el número, que es la altura de una bandera. Cada fila y cada columna debe tener todas las alturas, sin repetir. Los números de los bordes dicen cuántas banderas se ven desde ese lado, porque las más altas esconden las más bajas que quedan detrás. Los números repetidos se ponen en rojo. Son 3 tableros, y el tiempo es limitado.",
+    "perdeu": "Se acabó el tiempo antes de completar la línea",
+    "v1": "¡Todas las banderas en su sitio!",
+    "v2": "En la batalla de Fulford, el 20 de septiembre de 1066, al sur de York, Harald Hardrada y Tostig derrotaron a los condes Edwin y Morcar. Después vino Stamford Bridge. Contar banderas visibles es un invento.",
+    "h1": "Tablero",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

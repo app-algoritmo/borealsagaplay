@@ -43,6 +43,20 @@ BTJogo.registrar({
     "h2": "Feil",
     "memo": "Husk figurene",
     "pergunta": "Hvilken figur forsvant?"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La forma que desapareció",
+    "sub": "Unas formas de colores aparecen durante unos segundos. Memoriza cuáles son y dónde están. Después una de ellas desaparece, y eliges, entre cuatro opciones, la forma que desapareció. Acertar seis rondas gana la partida. Tres errores ponen fin al juego.",
+    "perdeu": "Tres errores",
+    "v1": "¡Memoria de guerrero!",
+    "v2": "Holger Danske, u Ogier el Danés, aparece ya en la Chanson de Roland, hacia 1060. Según la leyenda danesa, duerme bajo el castillo de Kronborg y despierta cuando Dinamarca está en peligro. Recordar formas es un invento.",
+    "h1": "Ronda",
+    "h2": "Errores",
+    "memo": "Memoriza las formas",
+    "pergunta": "¿Qué forma desapareció?"
   }
 },
   criar: function (api) {

@@ -43,6 +43,20 @@ BTJogo.registrar({
     "h2": "Tid",
     "orc": "Budsjett",
     "gasto": "Brukt"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los caminos de la reina",
+    "sub": "Toca un camino para construirlo o deshacerlo. Cada camino tiene un coste. Une todas las ciudades entre sí, directa o indirectamente, sin gastar más que el presupuesto. Son 3 mapas, y el tiempo es limitado.",
+    "perdeu": "Se acabó el tiempo antes de unir las ciudades",
+    "v1": "¡Todas las ciudades unidas!",
+    "v2": "Emma de Normandía fue reina de Inglaterra dos veces: se casó con Æthelred en 1002 y con Cnut en 1017. Planificar caminos al menor coste es un invento.",
+    "h1": "Mapa",
+    "h2": "Tiempo",
+    "orc": "Presupuesto",
+    "gasto": "Gasto"
   }
 },
   criar: function (api) {

@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Vatnsdæla saga er en slektskrønike om dalen Vatnsdalur i Nord-Island. Ingimundr Þorsteinsson, som kjempet for Harald Hårfagre ved Hafrsfjord, flytter dit etter påtrykk fra en trollkvinne. De lyse og mørke steinene er oppfunnet.",
     "h1": "Ruter",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las piedras del valle",
+    "sub": "Cada casilla del tablero de 6 por 6 lleva una piedra clara o una oscura. Toca una casilla para alternar: clara, oscura, vacía. Reglas: nunca tres piedras iguales seguidas; cada fila y cada columna tiene 3 claras y 3 oscuras; no hay dos filas iguales ni dos columnas iguales. Las casillas en rojo rompen una regla. Las casillas con marco son fijas. Rellena el tablero.",
+    "perdeu": "Se acabó el tiempo antes de rellenar el valle",
+    "v1": "¡El valle está relleno!",
+    "v2": "La Vatnsdæla saga es una crónica familiar sobre el valle de Vatnsdalur, en el norte de Islandia. Ingimundr Þorsteinsson, que luchó por Haroldo Cabellera Hermosa en Hafrsfjord, se muda allí por instigación de una hechicera. Las piedras claras y oscuras son un invento.",
+    "h1": "Casillas",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

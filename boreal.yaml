@@ -512,6 +512,19 @@ pt:
     jogo_leao: jogo-as-runas-do-leao
     jogo_reykjavik: jogo-a-peneira-dos-achados
     jogo_tratado: jogo-pergaminho-selo-e-pena
+    jogo_skoggangr: jogo-tres-anos-ou-para-sempre
+    jogo_cumwhitton: jogo-os-tumulos-de-cumwhitton
+    jogo_eyrarland: jogo-o-homem-de-bronze
+    jogo_frojel: jogo-as-caixas-do-cais-de-frojel
+    jogo_brunost: jogo-os-blocos-de-brunost
+    jogo_lundehund: jogo-a-toca-do-lundehund
+    jogo_nyckelharpa: jogo-as-teclas-no-compasso
+    jogo_bjarkamal: jogo-a-noite-em-lejre
+    jogo_emprestimos: jogo-palavras-que-vieram-de-barco
+    jogo_brinquedos: jogo-a-espada-de-madeira
+    jogo_lyktemenn: jogo-a-lanterna-no-pantano
+    jogo_vadmal: jogo-as-batidas-do-tear
+    jogo_gunnbjorn: jogo-entre-os-recifes-de-gunnbjorn
     jogo_bakkabraedur: jogo-o-balde-de-sol-dos-irmaos
     jogo_klaebersten: jogo-as-vasilhas-de-catpund
     jogo_patins: jogo-o-lago-dos-patins-de-osso
@@ -1372,6 +1385,19 @@ en:
     jogo_leao: game-the-runes-of-the-lion
     jogo_reykjavik: game-the-sieve-of-finds
     jogo_tratado: game-scroll-seal-and-quill
+    jogo_skoggangr: game-three-years-or-for-ever
+    jogo_cumwhitton: game-the-graves-of-cumwhitton
+    jogo_eyrarland: game-the-bronze-man
+    jogo_frojel: game-the-crates-of-the-frojel-quay
+    jogo_brunost: game-the-blocks-of-brunost
+    jogo_lundehund: game-the-lundehund-s-burrow
+    jogo_nyckelharpa: game-the-keys-in-time
+    jogo_bjarkamal: game-the-night-at-lejre
+    jogo_emprestimos: game-words-that-came-by-boat
+    jogo_brinquedos: game-the-wooden-sword
+    jogo_lyktemenn: game-the-lantern-in-the-marsh
+    jogo_vadmal: game-the-beats-of-the-loom
+    jogo_gunnbjorn: game-between-gunnbjorn-s-skerries
     jogo_bakkabraedur: game-the-brothers-bucket-of-sunlight
     jogo_klaebersten: game-the-vessels-of-catpund
     jogo_patins: game-the-lake-of-the-bone-skates
@@ -2232,6 +2258,19 @@ en:
     jogo_leao: spill-runene-pa-loven
     jogo_reykjavik: spill-sikten-med-funn
     jogo_tratado: spill-pergament-segl-og-fjaerpenn
+    jogo_skoggangr: spill-tre-ar-eller-for-alltid
+    jogo_cumwhitton: spill-gravene-i-cumwhitton
+    jogo_eyrarland: spill-bronsemannen
+    jogo_frojel: spill-kassene-pa-kaia-i-frojel
+    jogo_brunost: spill-brunostbitene
+    jogo_lundehund: spill-lundehundens-hule
+    jogo_nyckelharpa: spill-tangentene-i-takt
+    jogo_bjarkamal: spill-natten-i-lejre
+    jogo_emprestimos: spill-ord-som-kom-med-bat
+    jogo_brinquedos: spill-tresverdet
+    jogo_lyktemenn: spill-lykta-i-myra
+    jogo_vadmal: spill-slagene-i-veven
+    jogo_gunnbjorn: spill-mellom-gunnbjorns-skjaer
     jogo_bakkabraedur: spill-brodrenes-botte-med-sollys
     jogo_klaebersten: spill-karene-fra-catpund
     jogo_patins: spill-innsjoen-med-beinskoytene
@@ -3228,6 +3267,32 @@ es:
     jogo_hiisi: juego-el-bosque-de-hiisi
     jogo_hoenir: juego-el-rehen-y-los-intercambios
     jogo_karitrestakk: juego-el-buey-y-las-cajas
+    jogo_skoggangr: juego-tres-anos-o-para-siempre
+    jogo_cumwhitton: juego-las-tumbas-de-cumwhitton
+    jogo_eyrarland: juego-el-hombre-de-bronce
+    jogo_frojel: juego-las-cajas-del-muelle-de-frojel
+    jogo_brunost: juego-los-bloques-de-brunost
+    jogo_lundehund: juego-la-madriguera-del-lundehund
+    jogo_nyckelharpa: juego-las-teclas-al-compas
+    jogo_bjarkamal: juego-la-noche-en-lejre
+    jogo_emprestimos: juego-palabras-que-llegaron-en-barco
+    jogo_brinquedos: juego-la-espada-de-madera
+    jogo_lyktemenn: juego-el-farol-en-el-pantano
+    jogo_vadmal: juego-los-golpes-del-telar
+    jogo_gunnbjorn: juego-entre-los-escollos-de-gunnbjorn
+    jogo_kormak: juego-los-hoyos-de-kormakr
+    jogo_tatterhood: juego-los-harapos-de-tatterhood
+    jogo_vatnsdaela: juego-las-piedras-del-valle
+    jogo_assipattle: juego-las-brasas-de-assipattle
+    jogo_fulford: juego-la-linea-de-banderas
+    jogo_emma: juego-los-caminos-de-la-reina
+    jogo_gudbrand: juego-la-apuesta-de-gudbrand
+    jogo_hallfred: juego-los-puentes-de-hallfredr
+    jogo_hardar: juego-los-vigias-de-los-islotes
+    jogo_hodr: juego-quien-miente
+    jogo_holger: juego-la-forma-que-desaparecio
+    jogo_kalevipoeg: juego-las-piedras-de-kalevipoeg
+    jogo_knytlinga: juego-el-mapa-de-los-reinos
   curiosidades: []
   interface:
     capa: Portada

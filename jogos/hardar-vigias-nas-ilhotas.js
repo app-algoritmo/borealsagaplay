@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Harðar saga ok Hólmverja tar Hörðr og følgesvennene hans, fredløse, tilflukt på en holme i Hvalfjörður, som kommer til å hete Geirshólm. Vaktene på dette brettet er oppfunnet.",
     "h1": "Brett",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los vigías de los islotes",
+    "sub": "El tablero está dividido en islotes de colores distintos. Coloca un vigía en cada islote, con un solo vigía por fila y por columna, y sin que dos vigías se toquen, ni en diagonal. Toca una casilla para poner o quitar un vigía. Los vigías en conflicto quedan con un aro rojo. Son 3 tableros, y el tiempo es limitado.",
+    "perdeu": "Se acabó el tiempo antes de colocar a los vigías",
+    "v1": "¡Todos los islotes vigilados!",
+    "v2": "En la Harðar saga ok Hólmverja, Hörðr y sus compañeros, proscritos, se refugian en un islote del Hvalfjörður, que pasa a llamarse Geirshólm. Los vigías de este tablero son un invento.",
+    "h1": "Tablero",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

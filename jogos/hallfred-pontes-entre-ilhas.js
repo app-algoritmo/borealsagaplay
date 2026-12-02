@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Ifølge sagaen tjente skalden Hallfreðr Hákon Sigurðarson, Óláfr Tryggvason og Eiríkr Hákonarson, og fortalte i vers om sin vanskelige overgang til kristendommen. Å knytte øyer sammen med broer er oppfunnet.",
     "h1": "Kart",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los puentes de Hallfreðr",
+    "sub": "Cada isla tiene un número: es cuántos puentes deben salir de ella. Toca una isla y luego otra de la misma fila o columna, sin otra isla entre ellas, para construir un puente. Toca otra vez la misma pareja para hacer un puente doble, y una vez más para deshacerlo. Los puentes no se cruzan. Todas las islas deben quedar unidas en un solo conjunto, con el número correcto de puentes. Son 3 mapas, y el tiempo es limitado.",
+    "perdeu": "Se acabó el tiempo antes de unir las islas",
+    "v1": "¡Todas las islas unidas!",
+    "v2": "Según la saga, el poeta Hallfreðr sirvió a Hákon Sigurðarson, a Óláfr Tryggvason y a Eiríkr Hákonarson, y contó en versos su difícil conversión al cristianismo. Unir islas con puentes es un invento.",
+    "h1": "Mapa",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

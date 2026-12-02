@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Lurvehette av Asbjørnsen og Moe drar en stygg prinsesse, som rir på en geit og har en tresleiv, sammen med søsteren til trollenes øy og henter tilbake hodet hennes; på bryllupsdagen blir geita, sleiva og hetta til en hest, en tryllestav eller en vifte etter versjonen, og en gullkrone. Stabelen av filler er oppfunnet.",
     "h1": "Snuinger",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los harapos de Tatterhood",
+    "sub": "Seis harapos de distintas longitudes están apilados. Toca un harapo para darle la vuelta a él y a todos los que están encima, de una vez: el orden de esa parte de la pila se invierte. Deja la pila en orden, con el harapo más corto arriba y el más largo abajo, en 10 vueltas como máximo. (Teclado: las teclas 2 a 6 dan la vuelta desde esa posición.)",
+    "perdeu": "Se acabaron las vueltas o el tiempo antes de que la pila quedara en orden",
+    "v1": "¡La pila está en orden!",
+    "v2": "En Tatterhood (Lurvehette), de Asbjørnsen y Moe, una princesa fea, que monta una cabra y lleva una cuchara de madera, va con su hermana a la isla de los trolls y recupera la cabeza de esta; el día de la boda, la cabra, la cuchara y la capucha se convierten en un caballo, una varita o un abanico, según la versión, y una corona de oro. La pila de harapos es un invento.",
+    "h1": "Vueltas",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

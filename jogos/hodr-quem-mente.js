@@ -64,6 +64,27 @@ BTJogo.registrar({
     "s5": "{A} og {B} snakker begge sant.",
     "marca0": "?",
     "falta": "Marker alle før du bekrefter"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "¿Quién miente?",
+    "sub": "Cada personaje hace una declaración sobre los demás. Quien dice la verdad siempre dice verdades, y quien miente siempre dice mentiras. Toca una línea para marcar a la persona: ? (no lo sé), ✓ (dice la verdad) o ✗ (miente). Cuando estén todas marcadas, toca Confirmar. Hay una única respuesta correcta por ronda. Tres confirmaciones erróneas ponen fin a la partida. Son 5 rondas.",
+    "perdeu": "Tres confirmaciones erróneas",
+    "v1": "¡Todas las mentiras desenmascaradas!",
+    "v2": "En la Edda en prosa, Loki guía la mano del dios ciego Höðr, que lanza la rama de muérdago que mata a Baldr. Saber quién miente y quién dice la verdad en esta mesa es un invento.",
+    "h1": "Ronda",
+    "h2": "Errores",
+    "conf": "Confirmar",
+    "s0": "{A} dice la verdad.",
+    "s1": "{A} miente.",
+    "s2": "{A} y {B} son del mismo tipo.",
+    "s3": "{A} y {B} son de tipos distintos.",
+    "s4": "Al menos uno de {A} y {B} miente.",
+    "s5": "{A} y {B} dicen la verdad.",
+    "marca0": "?",
+    "falta": "Marca a todos antes de confirmar"
   }
 },
   criar: function (api) {

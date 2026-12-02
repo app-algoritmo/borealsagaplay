@@ -49,6 +49,22 @@ BTJogo.registrar({
     "valor": "Verdi",
     "max": "maks.",
     "meta": "mål"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las piedras de Kalevipoeg",
+    "sub": "Cada piedra muestra el peso (número grande) y el valor (número con estrella). Toca las piedras para meterlas en el saco o sacarlas. El saco aguanta un peso máximo, y necesitas reunir al menos el valor de la meta sin pasar de ese peso. Hay una elección que alcanza la meta. Son 3 rondas, y el tiempo es limitado.",
+    "perdeu": "Se acabó el tiempo antes de acertar con el saco",
+    "v1": "¡Saco bien elegido!",
+    "v2": "El Kalevipoeg, epopeya estonia organizada por Friedrich Reinhold Kreutzwald después de 1850, narra las hazañas de un héroe gigante, entre ellas el lanzamiento de piedras. Elegir piedras para el saco es un invento.",
+    "h1": "Ronda",
+    "h2": "Tiempo",
+    "peso": "Peso",
+    "valor": "Valor",
+    "max": "máx.",
+    "meta": "meta"
   }
 },
   criar: function (api) {

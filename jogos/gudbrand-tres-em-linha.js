@@ -49,6 +49,22 @@ BTJogo.registrar({
     "mover": "Flytt en stein",
     "vez": "Motstanderens tur",
     "empate": "Uavgjort: på nytt"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La apuesta de Gudbrand",
+    "sub": "Cada jugador tiene tres piedras. Primero colocáis las piedras, una cada vez, en puntos libres. Después cada jugador mueve una piedra por turno a un punto vecino libre, siguiendo las líneas del tablero. Quien forme una línea de tres piedras gana la partida. Gana dos partidas antes de perder dos. Las partidas empatadas se repiten.",
+    "perdeu": "Dos partidas perdidas",
+    "v1": "¡Apuesta ganada!",
+    "v2": "En el cuento Gudbrand i Lia, el granjero cambia la vaca por un caballo, el caballo por un cerdo, y así sucesivamente, hasta quedarse sin nada. Aun así gana la apuesta, porque su mujer elogia cada cambio. Jugar al tres en raya es un invento.",
+    "h1": "Victorias",
+    "h2": "Derrotas",
+    "colocar": "Coloca una piedra",
+    "mover": "Mueve una piedra",
+    "vez": "Turno del adversario",
+    "empate": "Empate: otra vez"
   }
 },
   criar: function (api) {

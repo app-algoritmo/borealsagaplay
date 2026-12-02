@@ -40,6 +40,19 @@ BTJogo.registrar({
     "h1": "Din kasse",
     "h2": "Tid",
     "g0": "Rival"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los hoyos de Kormákr",
+    "sub": "Seis hoyos tuyos, en la fila de abajo, y seis del rival, en la de arriba; cada hoyo empieza con 4 semillas. Toca un hoyo tuyo para recoger las semillas y sembrarlas una a una en sentido contrario a las agujas del reloj (hacia la derecha abajo y hacia la izquierda arriba), pasando por tu cofre, a la derecha, y nunca por el del rival. Si la última semilla cae en tu cofre, juegas otra vez. Si cae en un hoyo tuyo vacío, te llevas esa semilla y las del hoyo opuesto. La partida termina cuando una fila se vacía, y gana quien tenga más semillas en el cofre. (Teclado: teclas 1 a 6.)",
+    "perdeu": "El rival terminó con tantas semillas como tú o con más",
+    "v1": "¡Te llevaste más semillas!",
+    "v2": "La Kormáks saga cuenta que Kormákr, poeta islandés del siglo X, ama a Steingerðr; por una maldición llega tarde a la boda y ella se casa con otro. El juego de semillas con el rival es un invento.",
+    "h1": "Tu cofre",
+    "h2": "Tiempo",
+    "g0": "Rival"
   }
 },
   criar: function (api) {

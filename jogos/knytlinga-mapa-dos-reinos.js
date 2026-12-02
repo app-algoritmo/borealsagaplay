@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Knýtlinga saga, skrevet rundt 1250, forteller om danske konger fra Harald Blåtann til slutten av 1100-tallet. Å fargelegge kart er oppfunnet.",
     "h1": "Kart",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El mapa de los reinos",
+    "sub": "El mapa está dividido en reinos. Toca un reino para pintarlo: cada toque cambia el color (cada color tiene un símbolo). Dos reinos que se tocan por un lado no pueden tener el mismo color. Pinta todos los reinos usando solo los colores de la paleta, que en las rondas siguientes pasa a tener menos colores. Los reinos vecinos del mismo color quedan con la frontera roja. Son 3 mapas, y el tiempo es limitado.",
+    "perdeu": "Se acabó el tiempo antes de pintar el mapa",
+    "v1": "¡El mapa está pintado!",
+    "v2": "La Knýtlinga saga, escrita hacia 1250, cuenta la historia de los reyes de Dinamarca desde Harald Diente Azul hasta finales del siglo XII. Colorear mapas es un invento.",
+    "h1": "Mapa",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

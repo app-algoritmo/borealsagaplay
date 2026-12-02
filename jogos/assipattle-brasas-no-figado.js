@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I eventyret fra Orknøyene tenner Assipattle, den sjuende sønnen, på leveren til Stoor Worm med en glødende torv. Ormen dør, og tennene blir til Orknøyene, Shetland og Færøyene. Å skjære glør i lufta er oppfunnet.",
     "h1": "Glør",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las brasas de Assipattle",
+    "sub": "Brasas y burbujas de agua suben y caen. Pasa el dedo (o el ratón) sobre las brasas para recogerlas, sin tocar las burbujas azules, que las apagan. Recoge 24 brasas. Tres burbujas tocadas ponen fin a la partida.",
+    "perdeu": "Tres burbujas tocadas",
+    "v1": "¡El hígado del monstruo está en llamas!",
+    "v2": "En el cuento de Orkney, Assipattle, el séptimo hijo, enciende el hígado del monstruo Stoor Worm con una turba en brasas. El gusano muere, y sus dientes se convierten en las islas Orkney, Shetland y Feroe. Cortar brasas en el aire es un invento.",
+    "h1": "Brasas",
+    "h2": "Errores"
   }
 },
   criar: function (api) {
