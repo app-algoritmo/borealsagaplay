@@ -5,7 +5,7 @@ olho: Boreal Arcade
 template: arcade
 atualizado: noviembre de 2026
 ax:
-  lead: "Cada aventura nace de una historia publicada en el sitio. Pesca una serpiente con Thor, cruza el hielo con Leif, forja espadas, talla runas y juega al hnefatafl. Se abre a pantalla completa en el móvil, la tableta o el ordenador. También funciona con mando, además de la pantalla táctil y el teclado."
+  lead: "Se abre a pantalla completa en el móvil, la tableta o el ordenador. También funciona con mando, además de la pantalla táctil y el teclado."
   btn_sorteio: "Elegir una aventura al azar"
   btn_ver: "Ver todos los juegos"
   progresso: "Mi progreso"

@@ -5,7 +5,7 @@ olho: Boreal Arcade
 template: arcade
 atualizado: November 2026
 ax:
-  lead: "Every adventure is born from a story published on the site. Fish up a serpent with Thor, cross the ice with Leif, forge swords, carve runes and play hnefatafl. It opens fullscreen on a phone, tablet or computer. It also works with a game controller, besides touch and keyboard."
+  lead: "It opens fullscreen on a phone, tablet or computer. It also works with a game controller, besides touch and keyboard."
   btn_sorteio: "Pick a random adventure"
   btn_ver: "See all games"
   progresso: "My progress"
