@@ -16,7 +16,7 @@
 {%- endif %}</svg>
 {%- endmacro %}
 
-<link rel="stylesheet" href="/g/arcade.css?v=5">
+<link rel="stylesheet" href="/g/arcade.css?v=6">
 <noscript><style>.ax-card{opacity:1!important;transform:none!important}</style></noscript>
 <div class="ax" id="ax">
 
@@ -44,18 +44,32 @@
       <li><b data-conta="{{ n_reinos }}">{{ n_reinos }}</b><span>{{ ax.stat_reinos }}</span></li>
     </ul>
   </div>
-  <div class="ax-navio" aria-hidden="true">
-    <svg viewBox="0 0 240 150" xmlns="http://www.w3.org/2000/svg">
-      <path d="M120 8 L120 96" stroke="#1a1030" stroke-width="3"/>
-      <path d="M120 14 C170 26 188 60 190 96 L120 96 Z" fill="#b4472f"/>
-      <path d="M120 14 C170 26 188 60 190 96" fill="none" stroke="#e8b04a" stroke-width="2"/>
-      <path d="M130 30 L130 96 M146 38 L146 96 M162 50 L162 96 M178 66 L178 96" stroke="#e8b04a" stroke-width="1.5" opacity=".6"/>
-      <path d="M8 84 C20 62 36 52 52 50 C46 62 52 72 62 82 L196 82 C212 72 226 64 238 38 C240 62 232 92 214 108 C190 130 150 138 118 138 C80 138 40 130 22 108 C14 100 10 92 8 84 Z" fill="#241438"/>
-      <path d="M20 100 C60 118 180 118 222 98" fill="none" stroke="#e8b04a" stroke-width="3"/>
-      <g fill="#e8b04a"><circle cx="48" cy="104" r="6"/><circle cx="78" cy="108" r="6"/><circle cx="108" cy="110" r="6"/><circle cx="138" cy="110" r="6"/><circle cx="168" cy="108" r="6"/><circle cx="198" cy="102" r="6"/></g>
-      <path d="M8 84 C4 70 6 56 16 44 C20 54 22 66 30 74" fill="#241438" stroke="#e8b04a" stroke-width="2"/>
-    </svg>
-  </div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+    <clipPath id="ax-dkv"><path d="M80 23 L180 23 L176 82 C150 90 110 90 84 82 Z"/></clipPath>
+    <symbol id="ax-dk" viewBox="0 0 260 150">
+      <path d="M40 138 C80 148 180 148 222 136" fill="none" stroke="#bfe6ff" stroke-width="3" stroke-linecap="round" opacity=".45"/>
+      <g stroke="#3a2410" stroke-width="1.2" opacity=".8"><path d="M130 14 L24 44"/><path d="M130 14 L240 46"/></g>
+      <g stroke="#5a3a1c" stroke-width="3" stroke-linecap="round"><path d="M62 104 L52 128"/><path d="M90 108 L80 132"/><path d="M118 110 L108 134"/><path d="M146 110 L136 134"/><path d="M174 108 L164 132"/><path d="M202 104 L192 128"/></g>
+      <path d="M26 86 L226 86 C220 110 204 126 182 132 C146 141 108 141 72 132 C48 126 32 110 26 86 Z" fill="#a8672f" stroke="#5a3a1c" stroke-width="2.5"/>
+      <path d="M32 100 C80 116 180 116 220 100" fill="none" stroke="#6b3f1c" stroke-width="2.5"/>
+      <path d="M44 114 C86 128 176 128 208 114" fill="none" stroke="#6b3f1c" stroke-width="2"/>
+      <path d="M26 86 L226 86" stroke="#e8b04a" stroke-width="4"/>
+      <path d="M26 88 C8 76 6 54 18 42 L30 48 C24 60 28 74 40 86 Z" fill="#a8672f" stroke="#5a3a1c" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M18 42 C10 42 3 38 1 30 C8 29 12 25 18 23 C27 21 35 28 33 38 C31 45 24 46 18 42 Z" fill="#a8672f" stroke="#5a3a1c" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M22 23 L27 11 L32 25 Z" fill="#e8b04a" stroke="#5a3a1c" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M3 31 C9 34 15 36 20 36" fill="none" stroke="#5a3a1c" stroke-width="1.6"/>
+      <circle cx="21" cy="30" r="3" fill="#f5e6c0"/><circle cx="21.6" cy="30.2" r="1.5" fill="#1a1030"/>
+      <path d="M226 88 C246 80 254 60 244 42 L236 46 C241 58 236 72 220 84 Z" fill="#a8672f" stroke="#5a3a1c" stroke-width="2.5" stroke-linejoin="round"/>
+      <rect x="127" y="14" width="6" height="74" rx="2" fill="#5a3a1c"/>
+      <g clip-path="url(#ax-dkv)"><rect x="80" y="23" width="20" height="70" fill="#c0392b"/><rect x="100" y="23" width="20" height="70" fill="#f1e6c8"/><rect x="120" y="23" width="20" height="70" fill="#c0392b"/><rect x="140" y="23" width="20" height="70" fill="#f1e6c8"/><rect x="160" y="23" width="20" height="70" fill="#c0392b"/></g>
+      <path d="M80 23 L180 23 L176 82 C150 90 110 90 84 82 Z" fill="none" stroke="#5a3a1c" stroke-width="2"/>
+      <rect x="74" y="18" width="112" height="6" rx="3" fill="#5a3a1c"/>
+      <g stroke="#3a2410" stroke-width="1.5"><circle cx="50" cy="96" r="8" fill="#c0392b"/><circle cx="76" cy="98" r="8" fill="#e8b04a"/><circle cx="102" cy="99" r="8" fill="#c0392b"/><circle cx="128" cy="99" r="8" fill="#e8b04a"/><circle cx="154" cy="99" r="8" fill="#c0392b"/><circle cx="180" cy="98" r="8" fill="#e8b04a"/><circle cx="206" cy="96" r="8" fill="#c0392b"/></g>
+      <g fill="#f5e6c0"><circle cx="50" cy="96" r="2.4"/><circle cx="76" cy="98" r="2.4"/><circle cx="102" cy="99" r="2.4"/><circle cx="128" cy="99" r="2.4"/><circle cx="154" cy="99" r="2.4"/><circle cx="180" cy="98" r="2.4"/><circle cx="206" cy="96" r="2.4"/></g>
+    </symbol></defs></svg>
+  <div class="ax-navio ax-n1" aria-hidden="true"><svg viewBox="0 0 260 150"><use href="#ax-dk"/></svg></div>
+  <div class="ax-navio ax-n2" aria-hidden="true"><svg viewBox="0 0 260 150"><use href="#ax-dk"/></svg></div>
+  <div class="ax-navio ax-n3" aria-hidden="true"><svg viewBox="0 0 260 150"><use href="#ax-dk"/></svg></div>
   <svg class="ax-montes ax-m3" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path d="M0 220V120L120 70 230 130 360 40 520 140 640 80 780 150 930 60 1080 140 1220 90 1340 130 1440 100V220Z"/></svg>
   <svg class="ax-montes ax-m2" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 200V110L90 140 210 70 330 130 470 60 600 130 760 90 900 150 1040 80 1190 140 1320 100 1440 130V200Z"/></svg>
   <svg class="ax-montes ax-m1" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true"><path d="M0 160V90L140 120 260 60 400 120 560 70 720 130 880 80 1020 125 1180 70 1320 115 1440 90V160Z"/></svg>
