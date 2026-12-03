@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Nær Liepāja i Latvia hadde Grobiņa en skandinavisk bosetning, og gravfeltet Priediens har omtrent 2000 hauger. Å ordne hauger etter synlighet er oppfunnet.",
     "h1": "Rutenett",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los túmulos de Grobiņa",
+    "sub": "Cada casilla recibe un túmulo de altura 1 a N; toca la casilla para cambiar la altura. No repitas altura en la misma fila ni en la misma columna. Los números de los bordes dicen cuántos túmulos se ven desde ese lado: un túmulo alto esconde a los más bajos detrás de él. El tiempo es limitado. Son 3 cuadrículas.",
+    "perdeu": "El tiempo se acabó",
+    "v1": "¡Túmulos levantados!",
+    "v2": "Cerca de Liepāja, en Letonia, Grobiņa tuvo un asentamiento escandinavo, y el cementerio de Priediens tiene unos 2000 túmulos. Alinear túmulos por visibilidad es invención.",
+    "h1": "Cuadrícula",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

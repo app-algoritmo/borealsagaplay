@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Hoen-skatten ble funnet i 1834 i Buskerud i Norge, med mer enn hundre perler; i dag ligger den i Oslo. Å træ perler på en tråd er oppfunnet.",
     "h1": "Halskjede",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El collar de Hoen",
+    "sub": "Ensarta todas las cuentas en un solo hilo. Empieza en la cuenta marcada con 1 y toca una cuenta vecina, arriba, abajo, a la izquierda o a la derecha, para extender el hilo. Pasa una vez por cada casilla y termina en la cuenta final. Toca la última cuenta del hilo para retroceder, o una cuenta anterior para volver hasta ella. El tiempo es limitado. Son 3 collares, cada uno mayor que el anterior.",
+    "perdeu": "El tiempo se acabó",
+    "v1": "¡Collar completo!",
+    "v2": "El tesoro de Hoen se halló en 1834, en Buskerud, en Noruega, con más de cien cuentas; hoy está en Oslo. Ensartar cuentas en un hilo es invención.",
+    "h1": "Collar",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

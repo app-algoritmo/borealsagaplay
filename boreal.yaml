@@ -3675,6 +3675,19 @@ es:
     jogo_o671: juego-el-pergamino-del-escribiente
     jogo_o661: juego-canuto-niels-o-magnus
     jogo_codex: juego-las-paginas-del-codex
+    jogo_sinfjotli: juego-las-dos-pieles-de-lobo
+    jogo_starkad: juego-el-sorteo-de-odin
+    jogo_overhogdal: juego-el-telar-de-overhogdal
+    jogo_hoen: juego-el-collar-de-hoen
+    jogo_audun: juego-el-camino-del-oso
+    jogo_finnboga: juego-la-fuerza-de-finnbogi
+    jogo_grobina: juego-los-tumulos-de-grobina
+    jogo_lif: juego-el-refugio-de-lif
+    jogo_ratatoskr: juego-las-criaturas-del-arbol
+    jogo_bosa: juego-la-bolsa-de-sjod
+    jogo_kroka: juego-las-cajas-de-ref
+    jogo_seidr: juego-el-hilo-del-seidr
+    jogo_selkiefocas: juego-las-focas-de-las-rocas
   curiosidades: []
   interface:
     capa: Portada

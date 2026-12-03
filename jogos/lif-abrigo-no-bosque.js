@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Vafþrúðnismál overlever Líf og Lífþrasir vinteren ved verdens ende skjult i skogen Hoddmímis holt, og de spiser morgendugg. Å fylle ruter etter hint er oppfunnet.",
     "h1": "Rutenett",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El refugio de Líf",
+    "sub": "Los números junto a cada fila y encima de cada columna dicen cuántas casillas seguidas deben pintarse y en qué orden. Toca una casilla para pintarla o borrarla. Pinta las casillas correctas hasta cumplir las pistas de todas las filas y columnas. El tiempo es limitado. Son 3 cuadrículas, cada una mayor que la anterior.",
+    "perdeu": "El tiempo se acabó",
+    "v1": "¡Refugio completo!",
+    "v2": "En la Vafþrúðnismál, Líf y Lífþrasir sobreviven al invierno del fin del mundo escondidos en el bosque Hoddmímis holt, y comen el rocío de la mañana. Pintar casillas por las pistas es invención.",
+    "h1": "Cuadrícula",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

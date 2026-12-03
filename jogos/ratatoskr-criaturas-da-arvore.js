@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Grímnismál løper ekornet Ratatoskr opp og ned Yggdrasil og bærer meldinger mellom ørnen, øverst, og Níðhöggr, nederst. Å finne kortpar er oppfunnet.",
     "h1": "Bord",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las criaturas del árbol",
+    "sub": "Las cartas están boca abajo, y cada símbolo aparece en dos cartas. Toca una carta para darle la vuelta y después otra. Si los símbolos son iguales, el par queda a la vista; si son distintos, las dos cartas vuelven y fallas. Encuentra todos los pares sin pasar del límite de errores. El tiempo es limitado. Son 3 mesas, cada una con más cartas.",
+    "perdeu": "Demasiados errores o se acabó el tiempo",
+    "v1": "¡Árbol completo!",
+    "v2": "En la Grímnismál, la ardilla Ratatoskr corre arriba y abajo en Yggdrasil y lleva mensajes entre el águila, en lo alto, y Níðhöggr, abajo. Encontrar pares de cartas es invención.",
+    "h1": "Mesa",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

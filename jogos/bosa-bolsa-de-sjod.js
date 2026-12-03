@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Bósa saga ok Herrauðs er Sjód kong Hrings skattmester og skatteoppkrever, og sagaen sier at ordet «sjóðr», «pung», kommer fra navnet hans. Å legge sammen mynter til en nøyaktig verdi er oppfunnet.",
     "h1": "Pung",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La bolsa de Sjód",
+    "sub": "Cada moneda tiene un valor. Toca las monedas para ponerlas en la bolsa hasta que la suma sea igual al valor pedido, mostrado arriba. Una moneda puesta en la bolsa no sale. Si la suma pasa del valor, la bolsa se vacía y fallas. Hay un límite de errores. El tiempo es limitado. Son 3 bolsas.",
+    "perdeu": "Demasiados errores o se acabó el tiempo",
+    "v1": "¡Bolsa llena!",
+    "v2": "En la Bósa saga ok Herrauðs, Sjód es el tesorero y recaudador de impuestos del rey Hring, y la saga dice que la palabra «sjóðr», «bolsa», viene de su nombre. Sumar monedas hasta un valor exacto es invención.",
+    "h1": "Bolsa",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

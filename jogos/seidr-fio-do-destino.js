@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Seiðr er en nordisk magisk praksis; ordet gjengis som «snor, tråd, snare», og utøveren holdt en rituell rokk. Å ta perler fra rekker er oppfunnet.",
     "h1": "Runde",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El hilo del seiðr",
+    "sub": "Hay varios hilos de cuentas. En tu turno, toca una cuenta para quitar esa cuenta y todas las que están a su derecha, en el mismo hilo. Después juega el adversario, que también quita cuentas de un solo hilo. Quien quite la última cuenta gana. El tiempo es limitado. Son 3 rondas, con más hilos en cada una.",
+    "perdeu": "El adversario quitó la última cuenta, o se acabó el tiempo",
+    "v1": "¡Última cuenta tuya!",
+    "v2": "Seiðr es una práctica de magia nórdica; la palabra se glosa como «cuerda, hilo, lazo», y quien la practicaba sostenía una rueca ritual. Quitar cuentas de hilos es invención.",
+    "h1": "Ronda",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

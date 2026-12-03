@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I fortellingen om Auðun kjøper en fattig islending en isbjørn på Grønland og tar den med som gave til kong Sveinn av Danmark. Å finne den billigste veien er oppfunnet.",
     "h1": "Kart",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El camino del oso",
+    "sub": "Cada casilla muestra el coste de pasar por ella. Parte de la casilla de arriba a la izquierda y llega a la de abajo a la derecha, tocando una casilla vecina cada vez, sin diagonales y sin repetir casillas. El coste total no puede pasar del límite. Tocar la última casilla del camino la deshace, pero solo 3 veces. El tiempo es limitado. Son 3 mapas.",
+    "perdeu": "Sin camino posible o sin tiempo",
+    "v1": "¡Oso entregado!",
+    "v2": "En la historia de Auðun, un islandés pobre compra un oso polar en Groenlandia y se lo lleva de regalo al rey Sveinn de Dinamarca. Encontrar el camino más barato es invención.",
+    "h1": "Mapa",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

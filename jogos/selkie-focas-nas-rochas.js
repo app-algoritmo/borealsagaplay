@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Selkier er i folketroen seler som tar av seg skinnet og blir mennesker, særlig på de nordlige øyene av Skottland; navnet kommer fra skotsk «selch», gråsel. Å trykke på seler som dukker opp er oppfunnet.",
     "h1": "Runde",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las focas de las rocas",
+    "sub": "Las focas surgen en las rocas y desaparecen pronto. Toca la foca antes de que desaparezca. La foca que desaparece y el toque en una roca vacía cuentan como errores. Hay un límite de errores. El tiempo es limitado. Son 3 rondas, con más focas pedidas en cada una.",
+    "perdeu": "Demasiados errores o se acabó el tiempo",
+    "v1": "¡Ronda superada!",
+    "v2": "Los selkies son, en el folclore, focas que se quitan la piel y se vuelven personas, sobre todo en las islas del norte de Escocia; el nombre viene del escocés «selch», foca gris. Tocar focas que surgen es invención.",
+    "h1": "Ronda",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

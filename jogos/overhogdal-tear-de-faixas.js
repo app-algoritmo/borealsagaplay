@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Overhogdal-tapetene ble funnet i 1909 i en kirke i Härjedalen; tolkningen av figurene er omdiskutert, og den mest siterte er Ragnarok. Å skyve striper er oppfunnet.",
     "h1": "Felt",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El telar de Överhogdal",
+    "sub": "Los cuadrados de colores numerados están desordenados. Toca una flecha junto a una fila o columna para deslizarla una casilla; lo que sale por un lado vuelve por el otro. Pon los números en orden, del 1 en adelante, fila por fila. El número de movimientos y el tiempo son limitados. Son 3 pantallas, cada una mayor que la anterior.",
+    "perdeu": "Se acabaron los movimientos o el tiempo",
+    "v1": "¡Pantalla en orden!",
+    "v2": "Los tapices de Överhogdal se hallaron en 1909 en una iglesia de Härjedalen; la lectura de las figuras se debate, y la más citada es la del Ragnarök. Deslizar franjas es invención.",
+    "h1": "Pantalla",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

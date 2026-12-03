@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Völsunga saga tar Sinfjötli og Sigmund på seg forbannede ulveskinn og kommer under en forbannelse om varulv. Å dreie perleringer er oppfunnet.",
     "h1": "Runde",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las dos pieles de lobo",
+    "sub": "Dos pieles de lobo se cruzan y comparten dos cuentas. Las cuentas están fuera de su sitio. Usa los cuatro botones para girar una piel, la A o la B, hacia un lado o hacia el otro. Lleva las cuentas a los colores correctos: un lado de un color, el otro de otro, y las dos cuentas del cruce doradas, como muestra la pequeña imagen. El número de giros y el tiempo son limitados. Son 3 rondas.",
+    "perdeu": "Se acabaron los giros o el tiempo",
+    "v1": "¡Pieles en orden!",
+    "v2": "En la Völsunga saga, Sinfjötli y Sigmund se visten con pieles de lobo malditas y quedan bajo una maldición de licantropía. Girar anillos de cuentas es invención.",
+    "h1": "Ronda",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

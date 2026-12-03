@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Gautreks saga blir Starkad oppdratt sammen med Vikar, og Odins lodd faller på Vikar, som blir ofret. Å skjule steinen under kopper er oppfunnet.",
     "h1": "Runde",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El sorteo de Odín",
+    "sub": "Una piedra de sorteo aparece bajo un vaso. Después todos los vasos bajan y cambian de lugar. Sigue con los ojos el vaso de la piedra y, cuando los vasos se detengan, tócalo. Un vaso equivocado termina la partida. Los vasos son más numerosos y más rápidos en cada ronda. Son 3 rondas.",
+    "perdeu": "Tocaste el vaso equivocado",
+    "v1": "¡Sorteo acertado!",
+    "v2": "En la Gautreks saga, Starkad se cría junto a Vikar, y el sorteo de Odín recae sobre Vikar, que es sacrificado. Esconder la piedra bajo vasos es invención.",
+    "h1": "Ronda",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Finnboga saga ramma gir keiser Johannes I Tzimiskes Finnbogi tilnavnet «rammi», «den sterke». Å time slaget er oppfunnet.",
     "h1": "Prøve",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La fuerza de Finnbogi",
+    "sub": "Una barra tiene un marcador que va y vuelve. Toca cuando el marcador esté dentro de la zona dorada. Cada acierto estrecha la zona y cambia su lugar. Tocar fuera de la zona es un error. Hay un límite de errores. El tiempo es limitado. Son 3 pruebas, con más aciertos pedidos en cada una.",
+    "perdeu": "Demasiados errores o se acabó el tiempo",
+    "v1": "¡Prueba superada!",
+    "v2": "En la Finnboga saga ramma, el emperador Juan I Tzimiscés da a Finnbogi el epíteto «rammi», «el Fuerte». Acertar el momento del golpe es invención.",
+    "h1": "Prueba",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

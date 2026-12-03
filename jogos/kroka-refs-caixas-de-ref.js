@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Króka-Refs saga bygger Ref et bemerkelsesverdig skip og får tilnavnet «Ref den lure» av kong Harald Hardråde. Å skyve kasser til merker er oppfunnet.",
     "h1": "Kart",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las cajas de Ref",
+    "sub": "Toca una casilla vecina a tu personaje para andar hasta ella. Si hay una caja en esa casilla, la empujas una casilla más allá, y no avanza si hay pared u otra caja detrás. Lleva todas las cajas a las marcas doradas. Tocar el propio personaje reinicia el mapa. El tiempo es limitado. Son 3 mapas.",
+    "perdeu": "El tiempo se acabó",
+    "v1": "¡Cajas en su sitio!",
+    "v2": "En la Króka-Refs saga, Ref construye un barco notable y recibe del rey Harald Hardrada el apodo de «Ref, el Astuto». Empujar cajas hasta las marcas es invención.",
+    "h1": "Mapa",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {
