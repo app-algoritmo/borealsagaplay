@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Danelaw i England finnes det mange hundre stedsnavn av skandinavisk opprinnelse; «-by» betyr en gård og er det vanligste leddet, og «-thorpe» en sekundær bosetning. Å merke ruter etter summer er oppfunnet.",
     "h1": "Rutenett",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las granjas del Danelaw",
+    "sub": "Cada casilla vale un número: el de la columna, para la suma de la fila, y el de la fila, para la suma de la columna. Toca una casilla para marcarla o desmarcarla. El número a la derecha de cada fila es la suma de los números de las columnas de las casillas marcadas en ella; el número debajo de cada columna es la suma de los números de las filas de las casillas marcadas en ella. El tiempo es limitado. Son 3 cuadrículas.",
+    "perdeu": "Se acabó el tiempo",
+    "v1": "¡Granjas marcadas!",
+    "v2": "En el Danelaw, en Inglaterra, hay muchos cientos de topónimos de origen escandinavo; «-by» designa una granja y es el elemento más común, y «-thorpe» una aldea secundaria. Marcar casillas por sumas es invención.",
+    "h1": "Cuadrícula",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

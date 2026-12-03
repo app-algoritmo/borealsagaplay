@@ -15,7 +15,7 @@ card:
 <p class="jogo-nota">Tap the game to open it fullscreen. On a computer, Esc exits; on a phone, use the ✕ button. 🎮 Also works with a game controller: connect it and press a button.</p>
 <noscript>This game needs JavaScript.</noscript>
 <script src="/g/tela.js?v=32" defer></script>
-<script src="/g/eketorp-portoes-alinhados.js?v=1" defer></script>
+<script src="/g/eketorp-portoes-alinhados.js?v=2" defer></script>
 
 ## How to play
 

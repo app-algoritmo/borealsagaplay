@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Eiríksmál kommer Eirik til Valhall og sier at fem konger følger ham, og at han selv er den sjette. Å ordne tall med tegn er oppfunnet.",
     "h1": "Rutenett",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los reyes del cortejo",
+    "sub": "Rellena la cuadrícula con los números del 1 hasta su tamaño, sin repetir ninguno en fila ni columna, y respetando los signos entre casillas vecinas: el signo apunta al número menor. Los números fijos no cambian. Toca una casilla para cambiar el número. El tiempo es limitado. Son 3 cuadrículas.",
+    "perdeu": "Se acabó el tiempo",
+    "v1": "¡Cortejo en orden!",
+    "v2": "En el Eiríksmál, Erico llega al Valhalla y dice que cinco reyes lo acompañan y que él es el sexto. Ordenar números con signos es invención.",
+    "h1": "Cuadrícula",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

@@ -512,6 +512,19 @@ pt:
     jogo_leao: jogo-as-runas-do-leao
     jogo_reykjavik: jogo-a-peneira-dos-achados
     jogo_tratado: jogo-pergaminho-selo-e-pena
+    jogo_kotkel: jogo-a-fuga-para-laxardalur
+    jogo_tupilaq: jogo-as-figuras-do-gelo
+    jogo_lisbetnypan: jogo-o-sal-da-curandeira
+    jogo_galdrabok: jogo-os-sinais-da-galdrabok
+    jogo_noveervas: jogo-as-nove-plantas
+    jogo_annepedersdotter: jogo-os-papeis-do-processo
+    jogo_steilneset: jogo-cada-frase-no-seu-lugar
+    jogo_trekyllisvik: jogo-cada-frase-na-sua-epoca
+    jogo_nabrok: jogo-a-bolsa-de-moedas
+    jogo_kvasir: jogo-a-vasilha-do-hidromel
+    jogo_nosvento: jogo-a-corda-no-conves
+    jogo_ljodatal: jogo-o-quinto-canto
+    jogo_torsaker: jogo-a-pedra-de-memoria
     jogo_skogafoss: jogo-o-bau-de-thrasi
     jogo_dimmuborgir: jogo-as-chamas-do-campo-de-lava
     jogo_asbyrgi: jogo-as-runas-da-ferradura
@@ -1463,6 +1476,19 @@ en:
     jogo_leao: game-the-runes-of-the-lion
     jogo_reykjavik: game-the-sieve-of-finds
     jogo_tratado: game-scroll-seal-and-quill
+    jogo_kotkel: game-the-flight-to-laxardalur
+    jogo_tupilaq: game-the-figures-on-the-ice
+    jogo_lisbetnypan: game-the-healer-s-salt
+    jogo_galdrabok: game-the-signs-of-the-galdrabok
+    jogo_noveervas: game-the-nine-herbs
+    jogo_annepedersdotter: game-the-papers-of-the-trial
+    jogo_steilneset: game-every-phrase-in-its-place
+    jogo_trekyllisvik: game-every-phrase-in-its-time
+    jogo_nabrok: game-the-purse-of-coins
+    jogo_kvasir: game-the-vessel-of-mead
+    jogo_nosvento: game-the-rope-on-the-deck
+    jogo_ljodatal: game-the-fifth-song
+    jogo_torsaker: game-the-memorial-stone
     jogo_skogafoss: game-thrasi-s-chest
     jogo_dimmuborgir: game-the-flames-of-the-lava-field
     jogo_asbyrgi: game-the-runes-of-the-horseshoe
@@ -2414,6 +2440,19 @@ en:
     jogo_leao: spill-runene-pa-loven
     jogo_reykjavik: spill-sikten-med-funn
     jogo_tratado: spill-pergament-segl-og-fjaerpenn
+    jogo_kotkel: spill-flukten-til-laxardalur
+    jogo_tupilaq: spill-figurene-pa-isen
+    jogo_lisbetnypan: spill-salt-til-de-syke
+    jogo_galdrabok: spill-tegnene-i-galdrabok
+    jogo_noveervas: spill-de-ni-urtene
+    jogo_annepedersdotter: spill-sakspapirene
+    jogo_steilneset: spill-hver-setning-pa-sin-plass
+    jogo_trekyllisvik: spill-hver-setning-i-sin-tid
+    jogo_nabrok: spill-myntpungen
+    jogo_kvasir: spill-karet-med-mjod
+    jogo_nosvento: spill-tauet-pa-dekket
+    jogo_ljodatal: spill-den-femte-sangen
+    jogo_torsaker: spill-minnesteinen
     jogo_skogafoss: spill-thrasis-kiste
     jogo_dimmuborgir: spill-flammene-i-lavafeltet
     jogo_asbyrgi: spill-runene-i-hesteskoen
@@ -3688,6 +3727,32 @@ es:
     jogo_kroka: juego-las-cajas-de-ref
     jogo_seidr: juego-el-hilo-del-seidr
     jogo_selkiefocas: juego-las-focas-de-las-rocas
+    jogo_kotkel: juego-la-huida-a-laxardalur
+    jogo_tupilaq: juego-las-figuras-del-hielo
+    jogo_lisbetnypan: juego-la-sal-de-la-curandera
+    jogo_galdrabok: juego-los-signos-de-la-galdrabok
+    jogo_noveervas: juego-las-nueve-plantas
+    jogo_annepedersdotter: juego-los-papeles-del-proceso
+    jogo_steilneset: juego-cada-frase-en-su-lugar
+    jogo_trekyllisvik: juego-cada-frase-en-su-epoca
+    jogo_nabrok: juego-la-bolsa-de-monedas
+    jogo_kvasir: juego-la-vasija-del-hidromiel
+    jogo_nosvento: juego-la-cuerda-en-la-cubierta
+    jogo_ljodatal: juego-el-quinto-canto
+    jogo_torsaker: juego-la-piedra-de-memoria
+    jogo_hiddensee: juego-los-colgantes-de-hiddensee
+    jogo_mammen: juego-las-hachas-de-mammen
+    jogo_topon: juego-las-granjas-del-danelaw
+    jogo_trow: juego-la-melodia-de-los-trows
+    jogo_bricio: juego-el-cuadrado-de-numeros
+    jogo_eiriksmal: juego-los-reyes-del-cortejo
+    jogo_eketorp: juego-las-puertas-de-eketorp
+    jogo_gigante: juego-los-hermanos-de-piedra
+    jogo_gjellestad: juego-la-travesia-del-barco
+    jogo_gnezdovo: juego-el-cambio-de-barcos
+    jogo_haraldklak: juego-hasta-la-desembocadura-del-rio
+    jogo_hvalsey: juego-el-muro-de-piedras
+    jogo_joik: juego-escucha-y-reconoce
   curiosidades: []
   interface:
     capa: Portada

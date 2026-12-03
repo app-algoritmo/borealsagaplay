@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Gnezdovo er et stort varjagisk område nær Smolensk. Å bytte båter fra side til side er oppfunnet.",
     "h1": "Strekning",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El cambio de barcos",
+    "sub": "Dos grupos de barcos se encuentran en un tramo estrecho, con un solo lugar vacío. Cambia los lados: los barcos azules solo van a la derecha y los naranja solo a la izquierda. Toca un barco para moverlo al lugar vacío, al lado o saltando sobre un barco. Si nadie puede moverse, se acabó. El tiempo es limitado. Son 3 tramos.",
+    "perdeu": "Barcos atascados",
+    "v1": "¡Cambio hecho!",
+    "v2": "Gnezdovo es un gran sitio varego cerca de Smolensk. Cambiar barcos de lado es invención.",
+    "h1": "Tramo",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

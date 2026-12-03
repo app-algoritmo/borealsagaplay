@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Massakren på Sankt Brictius-dagen i 1002 kom etter en ordre fra den engelske kongen Æthelred. Å fullføre et tallkvadrat er oppfunnet.",
     "h1": "Kvadrat",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El cuadrado de números",
+    "sub": "Coloca los números en las nueve casillas de modo que todas las filas, todas las columnas y las dos diagonales sumen el valor que se muestra arriba, a la derecha. Toca un número de la fila de abajo y luego una casilla vacía. Toca un número ya colocado para devolverlo. Los números dorados ya están fijos. El tiempo es limitado. Son 3 cuadrados.",
+    "perdeu": "Se acabó el tiempo",
+    "v1": "¡Cuadrado completo!",
+    "v2": "La matanza del Día de San Brizio, en 1002, partió de una orden del rey inglés Etelredo. Completar un cuadrado de números es invención.",
+    "h1": "Cuadrado",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

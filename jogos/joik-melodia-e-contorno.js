@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Joik er en samisk sang som kaller fram en person, et dyr eller et sted. Melodiene i dette spillet er oppfunnet.",
     "h1": "Trinn",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Escucha y reconoce",
+    "sub": "Toca el altavoz para oír una melodía corta. Luego toca la línea que dibuja el sube y baja de los sonidos de esa misma melodía. En cada etapa, acierta dos melodías. Con tres errores se acaba el juego. Son 3 etapas.",
+    "perdeu": "Demasiados errores",
+    "v1": "¡Melodías reconocidas!",
+    "v2": "El joik es un canto sami que evoca a una persona, un animal o un lugar. Las melodías de este juego son inventadas.",
+    "h1": "Etapa",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I eventyret som Asbjørnsen og Moe samlet inn, gjør jotunen seks prinser og brudene deres til stein. Å gjøre ruter til stein i et tallpuslespill er oppfunnet.",
     "h1": "Rutenett",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los hermanos de piedra",
+    "sub": "Cada número solo puede aparecer una vez en cada fila y en cada columna entre las casillas claras. Toca una casilla para volverla piedra, sacándola de la cuenta. Dos casillas de piedra no pueden tocarse por los lados, y las casillas claras deben seguir unidas en un solo bloque. El tiempo es limitado. Son 3 cuadrículas.",
+    "perdeu": "Se acabó el tiempo",
+    "v1": "¡Hermanos liberados!",
+    "v2": "En el cuento recogido por Asbjørnsen y Moe, el gigante convierte en piedra a seis príncipes y a sus novias. Pintar casillas de piedra en un rompecabezas de números es invención.",
+    "h1": "Cuadrícula",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

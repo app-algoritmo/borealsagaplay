@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Eketorp er en rund borg på Öland i Sverige, brukt fra jernalderen til 1200-tallet. Å vri ringer er oppfunnet.",
     "h1": "Borg",
     "h2": "Vridd"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las puertas de Eketorp",
+    "sub": "Cada anillo del fuerte tiene una abertura. Toca un anillo del lado izquierdo para girarlo un paso a la izquierda, o del lado derecho para girarlo a la derecha. Alinea las aberturas de todos los anillos en un solo camino hasta el centro, sin pasar del número de giros. El tiempo es limitado. Son 3 fuertes.",
+    "perdeu": "Demasiados giros",
+    "v1": "¡Puertas alineadas!",
+    "v2": "Eketorp es un fuerte circular de Öland, en Suecia, usado desde la Edad del Hierro hasta el siglo XIII. Girar anillos es invención.",
+    "h1": "Fuerte",
+    "h2": "Giros"
   }
 },
   criar: function (api) {

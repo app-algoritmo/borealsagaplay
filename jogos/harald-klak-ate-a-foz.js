@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Harald Klak var en dansk konge som ble døpt i 826. Å knytte sammen nabotall helt til en elvemunning er oppfunnet.",
     "h1": "Elv",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Hasta la desembocadura del río",
+    "sub": "Cada casilla recibirá un número en secuencia. Empiezas en el 1: toca una casilla vecina, también en diagonal, para poner el 2, y así sucesivamente. Los números dorados ya están en su sitio y solo caben en sus casillas. Toca la última casilla colocada para deshacer. El tiempo es limitado. Son 3 cuadrículas.",
+    "perdeu": "Se acabó el tiempo",
+    "v1": "¡Desembocadura alcanzada!",
+    "v2": "Harald Klak fue un rey danés bautizado en 826. Unir números vecinos hasta la desembocadura de un río es invención.",
+    "h1": "Río",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

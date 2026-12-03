@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Trow er ånder på Orknøy og Shetland som bor i hauger og kommer ut om natten og, ifølge folketroen, elsker felemusikk og tar med seg felespillere. Å gjenta rekker av lyder er oppfunnet.",
     "h1": "Melodi",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La melodía de los trows",
+    "sub": "Cuatro piedras se encienden en un orden y cada una toca un sonido. Observa la secuencia y repítela tocando las piedras en el mismo orden. Un toque equivocado te hace perder. El tiempo es limitado. Son 3 melodías, cada una más larga que la anterior.",
+    "perdeu": "Piedra equivocada o se acabó el tiempo",
+    "v1": "¡Melodía repetida!",
+    "v2": "Los trows son espíritus de Orcadas y Shetland que viven en los montes, salen de noche y, dice el folclore, gustan de la música de violín y se llevan a los violinistas. Repetir secuencias de sonidos es invención.",
+    "h1": "Melodía",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

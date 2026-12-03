@@ -46,6 +46,21 @@ BTJogo.registrar({
     "h3": "Tid",
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser."
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La travesía del barco",
+    "sub": "Conduce el barco por el mar del norte. Mantén pulsado el lado izquierdo o el derecho de la pantalla para girar, o usa las flechas, A y D. Recoge las runas doradas y esquiva las rocas y el hielo a la deriva. Reúne 10 runas antes de que se acabe el tiempo. Tres errores hunden el barco.",
+    "perdeu": "La travesía falló",
+    "v1": "¡Tierra a la vista!",
+    "v2": "En Gjellestad, en Noruega, un georradar encontró un barco vikingo enterrado. La travesía por el mar es invención.",
+    "h1": "Runas",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

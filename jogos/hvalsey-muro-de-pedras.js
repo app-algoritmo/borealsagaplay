@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Steinkirken i Hvalsey på Grønland har vegger av steiner som veier mange tonn. Å stable i riktig rytme er oppfunnet.",
     "h1": "Mur",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El muro de piedras",
+    "sub": "Una piedra pesada va de un lado a otro. Toca para soltarla sobre el muro. Lo que sobresale del borde de la piedra de abajo se pierde, y la pared se estrecha. Si la piedra cae entera fuera, cuenta un error. Con tres errores se acaba el juego. Llega a la línea dorada. Son 3 muros.",
+    "perdeu": "El muro cayó",
+    "v1": "¡Muro en pie!",
+    "v2": "La iglesia de piedra de Hvalsey, en Groenlandia, tiene paredes de piedra de muchas toneladas. Apilar al ritmo justo es invención.",
+    "h1": "Muro",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

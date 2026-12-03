@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I 1873, etter flom, ble 16 anheng, en brosje og en halsring, alle av gull og fra 900-tallet, funnet på den tyske øya Hiddensee. Anhengene kombinerer Thors hammer og korset. Å sortere brikker etter farge er oppfunnet.",
     "h1": "Bord",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los colgantes de Hiddensee",
+    "sub": "Cada tubo guarda piezas de colores, y caben 4 en cada uno. Toca un tubo y luego otro para mover la pieza de arriba del primero al segundo. La pieza solo entra en un tubo vacío o sobre una pieza del mismo color, y si hay espacio. Deja cada tubo con un solo color, o vacío, sin pasar del número de movimientos que se muestra arriba. El tiempo es limitado. Son 3 mesas.",
+    "perdeu": "Demasiados movimientos o se acabó el tiempo",
+    "v1": "¡Piezas separadas!",
+    "v2": "En 1873, tras ser rellenado un campo, se hallaron en la isla alemana de Hiddensee 16 colgantes, un broche y un collar, todos de oro, del siglo X. Los colgantes combinan el martillo de Thor y la cruz. Separar piezas por color es invención.",
+    "h1": "Mesa",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I graven i Mammen, nær Viborg i Danmark, lå det to økser, og den ene, med sølvinnlegg, ga navn til Mammen-stilen. Tømmeret i kammeret ble felt i 970/971. Å sette ut økser som ikke angriper hverandre er oppfunnet.",
     "h1": "Brett",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las hachas de Mammen",
+    "sub": "Toca una casilla para poner o quitar un hacha. Pon un hacha por fila, sin que dos queden en la misma fila, en la misma columna ni en la misma diagonal. Las hachas que se atacan quedan en rojo. El tiempo es limitado. Son 3 tableros, cada uno mayor que el anterior.",
+    "perdeu": "Se acabó el tiempo",
+    "v1": "¡Hachas en paz!",
+    "v2": "En la tumba de Mammen, cerca de Viborg, en Dinamarca, había dos hachas, y una de ellas, con incrustaciones de plata, dio nombre al estilo Mammen. La madera de la cámara se cortó en 970/971. Poner hachas sin que se ataquen es invención.",
+    "h1": "Tablero",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {
