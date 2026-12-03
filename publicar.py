@@ -816,6 +816,17 @@ def checar() -> int:
             if autor in ("redação", "redacao", "equipe", "newsroom", "staff"):
                 erros.append(f"{nome}: o campo autor leva o nome próprio do editor responsável")
 
+            if idioma == "pt":
+                # Cartão 3D/AR e mapa de profundidade do VR: sem eles os botões
+                # 3D/AR e VR somem da história. Gerar com ar/gerar_ar.py e
+                # ar/gerar_prof.py depois do imagem-lote.
+                _ap = apelido_de(arquivo)
+                if not (RAIZ / "jogos" / "ar" / f"{_ap}.glb").exists():
+                    erros.append(f"{nome}: falta o cartão 3D — rode 'python3 ar/gerar_ar.py'")
+                if meta.get("imagem"):
+                    _pf = RAIZ / "jogos" / "vr" / "prof" / (Path(str(meta["imagem"])).stem + ".jpg")
+                    if not _pf.exists():
+                        erros.append(f"{nome}: falta o mapa de profundidade do VR — rode 'python3 ar/gerar_prof.py'")
             if meta.get("imagem"):
                 if not meta.get("imagem_credito"):
                     erros.append(f"{nome}: imagem sem 'imagem_credito'")
