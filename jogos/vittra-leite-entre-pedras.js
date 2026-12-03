@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Vittrene er vesener i Nord-Sverige som bor under jorden og har sin egen buskap; de kan bli farlige hvis de ikke blir vist respekt. Å samle melk mellom steiner er oppfunnet.",
     "h1": "Melk",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La leche de la vittra",
+    "sub": "Una vittra hace bajar jarras de leche y piedras por un sendero de tres carriles. Tú estás en la parte de abajo. Toca a la izquierda o a la derecha de donde estás para cambiar de carril, o usa las flechas del teclado. Recoge las jarras de leche y esquiva las piedras. Reúne 14 jarras. Chocar con una piedra cuenta como error, y tres errores terminan la partida.",
+    "perdeu": "Tres errores",
+    "v1": "¡Leche recogida!",
+    "v2": "Las vittror son seres del norte de Suecia que viven bajo la tierra y tienen ganado propio; pueden volverse peligrosas si se las irrespeta. Recoger leche entre piedras es invención.",
+    "h1": "Leche",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

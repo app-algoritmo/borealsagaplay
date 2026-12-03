@@ -3,8 +3,16 @@ titulo: News
 resumo: 'What is new at Boreal Saga Play: games, stories, languages and features. Updated with each piece of news.'
 olho: Boreal Saga Play bulletin
 template: novidades
-atualizado: 30-11-2026
+atualizado: 03-12-2026
 itens:
+- id: jogos-explorar-alcancar
+  iso: '2026-12-03'
+  data: December 3, 2026
+  tag: Feature
+  titulo: 'New games: explore and reach'
+  texto: There are now games where you walk through the 3D scene. In some, you explore the place for hidden objects while fleeing a danger that roams there. In others, you reach out, pick up objects, take each to the right base and open a gate. They work with a finger on the screen, with the keyboard or with a controller, and arrive gradually alongside the new stories.
+  link: /games/
+  rotulo: See the games
 - id: minha-pagina
   iso: '2026-12-01'
   data: December 1, 2026

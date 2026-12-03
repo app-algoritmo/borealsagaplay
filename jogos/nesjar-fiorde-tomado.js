@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "25. mars 1016, palmesøndag, beseiret Olav Haraldsson Sveinn Hákonarson ved Nesjar; stedet er angitt av tradisjonen. Å male fjorden er oppfunnet.",
     "h1": "Kart",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El fiordo tomado",
+    "sub": "Empiezas en la esquina de arriba a la izquierda. Toca un color para pintar toda tu región con él: las casillas vecinas de ese color pasan a formar parte de la región. Deja todo el mapa de un solo color con un número limitado de toques. El tiempo es limitado. Son 3 mapas, cada uno mayor que el anterior.",
+    "perdeu": "Se acabaron los toques o el tiempo",
+    "v1": "¡Fiordo tomado!",
+    "v2": "El 25 de marzo de 1016, Domingo de Ramos, Olav Haraldsson derrotó a Sveinn Hákonarson en Nesjar; el lugar lo indica la tradición. Pintar el fiordo es invención.",
+    "h1": "Mapa",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

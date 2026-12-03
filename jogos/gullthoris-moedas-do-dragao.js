@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Gull-Þóris saga henter Þórir gull fra drager i en hule og krangler siden med Hallr om delingen; til slutt går det rykter om at han ble en drage. Å hoppe mynter er oppfunnet.",
     "h1": "Brett",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las monedas del dragón",
+    "sub": "Hay monedas de oro repartidas por un tablero. Toca una moneda y luego una casilla vacía, a dos casillas de distancia en línea recta, con una moneda en medio: la moneda salta y se lleva la del medio. Deja una sola moneda en el tablero. El tiempo es limitado. Son 3 tableros. Si ya no hay más saltos, el tablero empieza de nuevo.",
+    "perdeu": "El tiempo se acabó",
+    "v1": "¡Solo quedó una moneda!",
+    "v2": "En la Gull-Þóris saga, Þórir obtiene oro de dragones en una cueva y luego riñe con Hallr por el reparto; al final, corre el rumor de que se convirtió en dragón. Saltar monedas es invención.",
+    "h1": "Tablero",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

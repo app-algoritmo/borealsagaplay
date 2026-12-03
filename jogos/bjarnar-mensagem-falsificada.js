@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Bjarnar saga Hítdœlakappa forfalsker Þórðr meldingen der Björn friet til Oddný, sprer at han er død og gifter seg med henne. Å tyde segl er oppfunnet.",
     "h1": "Melding",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El mensaje falsificado",
+    "sub": "Un mensaje fue cambiado por una secuencia secreta de sellos de colores, y el mismo color puede repetirse. Toca los colores para montar un intento. Al completarlo, cada punto oscuro muestra un sello correcto en su lugar, y cada punto claro, un color correcto en el lugar equivocado. Descubre la secuencia con un número limitado de intentos. Tocar los sellos en montaje borra el último. El tiempo es limitado. Son 3 mensajes.",
+    "perdeu": "Se acabaron los intentos o el tiempo",
+    "v1": "¡Mensaje descifrado!",
+    "v2": "En la Bjarnar saga Hítdœlakappa, Þórðr falsifica el mensaje en que Björn pedía a Oddný en matrimonio, difunde que murió y se casa con ella. Descifrar sellos es invención.",
+    "h1": "Mensaje",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

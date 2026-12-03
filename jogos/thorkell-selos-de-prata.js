@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Thorkell den høye var en dansk krigsherre som ledet angrep på England fra 1009, tjente senere kong Æthelred og enda senere Knut, som gjorde ham til jarl av Øst-Anglia. Å fylle segl er oppfunnet.",
     "h1": "Brett",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los sellos de plata",
+    "sub": "En cada cuadro de 4 por 4, rellena las casillas vacías con números del 1 al 4, de modo que cada fila, cada columna y cada bloque de 2 por 2 tenga los cuatro números, sin repetir. Cada toque en una casilla vacía avanza el número: 1, 2, 3, 4 y vacío de nuevo. Los números repetidos se ponen en rojo. El tiempo es limitado. Son 3 cuadros.",
+    "perdeu": "El tiempo se acabó antes de que los sellos estuvieran bien",
+    "v1": "¡Sellos en su sitio!",
+    "v2": "Thorkell el Alto fue un jefe de guerra danés que lideró ataques a Inglaterra desde 1009, sirvió después al rey Æthelred y, más tarde, a Canuto, que lo hizo conde de Anglia Oriental. Rellenar sellos es invención.",
+    "h1": "Cuadro",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

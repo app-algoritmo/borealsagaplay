@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I folketroen på Orknøyene er Finfolk trollmenn fra havet som bortfører folk; en sølvmynt sies å være en måte å slippe unna dem på. Å snu myntstabler er oppfunnet.",
     "h1": "Stabel",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las monedas de los Finfolk",
+    "sub": "Una pila de monedas de plata de distintos tamaños está desordenada. Toca una moneda para dar la vuelta a todas las monedas de la parte de arriba de la pila hasta ella. Deja la pila en orden, con la menor arriba y la mayor abajo. El número de vueltas y el tiempo son limitados. Son 3 pilas, cada una mayor que la anterior.",
+    "perdeu": "Se acabaron las vueltas o el tiempo",
+    "v1": "¡Pila en orden!",
+    "v2": "En el folclore de las Orcadas, los Finfolk son hechiceros del mar que raptan personas; se dice que una moneda de plata es un modo de escapar de ellos. Dar la vuelta a pilas de monedas es invención.",
+    "h1": "Pila",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

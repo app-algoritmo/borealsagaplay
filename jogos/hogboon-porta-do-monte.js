@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I folketroen på Orknøyene er hogboon, eller hogboy, en ånd i hauger; fortellinger advarer mot å grave i dem, og stormer etter utgravinger knyttes til dette. Å lete etter porten er oppfunnet.",
     "h1": "Kart",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La puerta del montículo",
+    "sub": "La puerta del montículo está escondida en una casilla del mapa. Toca una casilla para sondearla: el número muestra la distancia hasta la puerta, contando pasos hacia arriba, hacia abajo y hacia los lados, sin diagonales. Cero es la puerta. Encuentra la puerta con un número limitado de sondeos. El tiempo es limitado. Son 3 mapas, cada uno mayor que el anterior.",
+    "perdeu": "Se acabaron los sondeos o el tiempo",
+    "v1": "¡Puerta encontrada!",
+    "v2": "En el folclore de las Orcadas, el hogboon, u hogboy, es un espíritu de los montículos; los cuentos advierten contra excavarlos, y se vinculan a ello las tormentas tras las excavaciones. Buscar la puerta es invención.",
+    "h1": "Mapa",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

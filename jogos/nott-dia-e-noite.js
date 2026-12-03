@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Eddaene får Nótt og Dagr hver sin vogn og hver sin hest av Odin og farer over himmelen hvert døgn, med Nótt foran. Å fylle sol og måne er oppfunnet.",
     "h1": "Rutenett",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Día y noche",
+    "sub": "Cada casilla de la cuadrícula debe tener un sol o una luna. Toca una casilla vacía para poner un sol, toca de nuevo para cambiarlo por una luna y una vez más para vaciarla. En cada fila y en cada columna, la mitad de las casillas tiene sol y la mitad tiene luna, y nunca tres iguales seguidos. Las casillas fijas no cambian. Las casillas en conflicto se ponen rojizas. El tiempo es limitado. Son 3 cuadrículas.",
+    "perdeu": "El tiempo se acabó",
+    "v1": "¡Día y noche en equilibrio!",
+    "v2": "En las Eddas, Nótt y Dagr reciben de Odín cada uno un carro y un caballo y recorren el cielo cada 24 horas, con Nótt delante. Rellenar soles y lunas es invención.",
+    "h1": "Cuadrícula",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

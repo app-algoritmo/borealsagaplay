@@ -3,8 +3,16 @@ titulo: Novedades
 resumo: 'Qué hay de nuevo en Boreal Saga Play: juegos, historias, idiomas y funciones. Se actualiza con cada novedad.'
 olho: Boletín de Boreal Saga Play
 template: novidades
-atualizado: 30-11-2026
+atualizado: 03-12-2026
 itens:
+- id: jogos-explorar-alcancar
+  iso: '2026-12-03'
+  data: 3 de diciembre de 2026
+  tag: Función
+  titulo: 'Juegos nuevos: explorar y alcanzar'
+  texto: Ahora hay juegos en los que caminas por el escenario 3D. En unos, exploras el lugar en busca de objetos escondidos mientras huyes de un peligro que vaga por allí. En otros, estiras el brazo, tomas objetos, llevas cada uno a la base correcta y abres una puerta. Funcionan con el dedo en la pantalla, con el teclado o con mando, y llegan poco a poco junto con las historias nuevas.
+  link: /es/juegos/
+  rotulo: Ver los juegos
 - id: minha-pagina
   iso: '2026-12-01'
   data: 1 de diciembre de 2026

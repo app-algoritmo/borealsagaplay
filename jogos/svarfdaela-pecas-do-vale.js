@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Svarfdœla saga, skrevet ned på 1300-tallet, handler om stridigheter under landnåmet i Svarfaðardalur, en dal i Nord-Island. Å skyve teiger er oppfunnet.",
     "h1": "Runde",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las piezas del valle",
+    "sub": "Ocho parcelas numeradas y un hueco vacío están desordenadas. Toca una parcela junto al hueco para deslizarla hacia allí. Pon los números en orden, del 1 al 8, fila por fila, con el hueco en la esquina de abajo a la derecha. El número de movimientos y el tiempo son limitados. Son 3 rondas.",
+    "perdeu": "Se acabaron los movimientos o el tiempo",
+    "v1": "¡Valle en orden!",
+    "v2": "La Svarfdœla saga, puesta por escrito en el siglo XIV, trata de disputas en la colonización de Svarfaðardalur, un valle del norte de Islandia. Deslizar parcelas es invención.",
+    "h1": "Ronda",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

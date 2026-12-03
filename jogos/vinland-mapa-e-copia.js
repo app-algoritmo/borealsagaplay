@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Vinland-kartet ble presentert for allmennheten i 1965; i 2021 viste en analyse av blekket, med en titanforbindelse som ikke ble laget før på 1920-tallet, at det er en forfalskning. Å finne forskjeller mellom to kart er oppfunnet.",
     "h1": "Forskjeller",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El mapa y la copia",
+    "sub": "Dos mapas parecen iguales, pero la copia tiene diferencias: algo desaparece, cambia de color o de lugar. Toca el punto donde ves una diferencia, en cualquiera de los dos mapas. Un toque equivocado cuenta como error, y tres errores terminan la partida. Son 3 pares de mapas, con más diferencias en cada par.",
+    "perdeu": "Te equivocaste tres veces",
+    "v1": "¡Copia desenmascarada!",
+    "v2": "El Mapa de Vinland se presentó al público en 1965; en 2021, el análisis de la tinta, con un compuesto de titanio solo producido a partir de los años 1920, mostró que es falso. Encontrar diferencias entre dos mapas es invención.",
+    "h1": "Diferencias",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

@@ -40,6 +40,19 @@ BTJogo.registrar({
     "h1": "Runde",
     "h2": "Tid",
     "alvo": "Mål"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los odres de los papar",
+    "sub": "Tienes dos odres de capacidades distintas, sin marcas de medida, una fuente y un desagüe. Toca un odre y luego la fuente para llenarlo, el desagüe para vaciarlo u otro odre para pasarle el agua, hasta llenar el otro o vaciar el primero. Deja uno de los odres con exactamente la cantidad del objetivo. El número de acciones y el tiempo son limitados. Son 3 rondas.",
+    "perdeu": "Se acabaron las acciones o el tiempo",
+    "v1": "¡Medida exacta!",
+    "v2": "Según la Landnámabók, monjes irlandeses vivieron en Islandia antes que los nórdicos y dejaron libros, campanas y báculos; la arqueología no ha comprobado su presencia. Medir agua es invención.",
+    "h1": "Ronda",
+    "h2": "Tiempo",
+    "alvo": "Objetivo"
   }
 },
   criar: function (api) {

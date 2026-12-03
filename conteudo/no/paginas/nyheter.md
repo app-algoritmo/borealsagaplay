@@ -3,8 +3,16 @@ titulo: Nyheter
 resumo: 'Hva som er nytt på Boreal Saga Play: spill, historier, språk og funksjoner. Oppdateres for hver nyhet.'
 olho: Nytt fra Boreal Saga Play
 template: novidades
-atualizado: 30-11-2026
+atualizado: 03-12-2026
 itens:
+- id: jogos-explorar-alcancar
+  iso: '2026-12-03'
+  data: 3. desember 2026
+  tag: Funksjon
+  titulo: 'Nye spill: utforsk og rekk'
+  texto: Nå finnes det spill der du går rundt i 3D-scenen. I noen utforsker du stedet etter skjulte gjenstander mens du flykter fra en fare som vandrer der. I andre rekker du ut armen, tar gjenstander, bærer hver til riktig sokkel og åpner en port. De fungerer med fingeren på skjermen, med tastaturet eller med spillkontroller, og kommer litt etter litt sammen med de nye historiene.
+  link: /no/spill/
+  rotulo: Se spillene
 - id: minha-pagina
   iso: '2026-12-01'
   data: 1. desember 2026

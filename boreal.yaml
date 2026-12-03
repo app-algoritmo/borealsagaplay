@@ -512,6 +512,19 @@ pt:
     jogo_leao: jogo-as-runas-do-leao
     jogo_reykjavik: jogo-a-peneira-dos-achados
     jogo_tratado: jogo-pergaminho-selo-e-pena
+    jogo_skogafoss: jogo-o-bau-de-thrasi
+    jogo_dimmuborgir: jogo-as-chamas-do-campo-de-lava
+    jogo_asbyrgi: jogo-as-runas-da-ferradura
+    jogo_grimsey: jogo-as-pecas-de-fiske
+    jogo_heddal: jogo-as-pedras-da-fundacao
+    jogo_tinganes: jogo-as-pedras-do-ting
+    jogo_reynisdrangar: jogo-os-trolls-de-pedra
+    jogo_seljalandsfoss: jogo-a-bacia-sob-a-queda
+    jogo_latrabjarg: jogo-a-corda-no-ritmo
+    jogo_gullfoss: jogo-cada-frase-na-sua-fonte
+    jogo_trolltunga: jogo-a-trilha-ate-a-ponta
+    jogo_hornstrandir: jogo-as-pegadas-da-raposa
+    jogo_thrihnukagigur: jogo-a-cabine-na-camara
     jogo_waldere: jogo-a-espada-mimming-2
     jogo_jarrow: jogo-o-ataque-de-794-2
     jogo_cavalo: jogo-o-tolt-nas-pradarias-2
@@ -1398,6 +1411,19 @@ en:
     jogo_leao: game-the-runes-of-the-lion
     jogo_reykjavik: game-the-sieve-of-finds
     jogo_tratado: game-scroll-seal-and-quill
+    jogo_skogafoss: game-thrasi-s-chest
+    jogo_dimmuborgir: game-the-flames-of-the-lava-field
+    jogo_asbyrgi: game-the-runes-of-the-horseshoe
+    jogo_grimsey: game-fiske-s-chess-pieces
+    jogo_heddal: game-the-stones-of-the-foundation
+    jogo_tinganes: game-the-stones-of-the-ting
+    jogo_reynisdrangar: game-the-stone-trolls
+    jogo_seljalandsfoss: game-the-basin-under-the-fall
+    jogo_latrabjarg: game-the-rope-in-rhythm
+    jogo_gullfoss: game-every-phrase-in-its-source
+    jogo_trolltunga: game-the-trail-to-the-tip
+    jogo_hornstrandir: game-the-fox-tracks
+    jogo_thrihnukagigur: game-the-cabin-in-the-chamber
     jogo_waldere: game-the-sword-mimming-2
     jogo_jarrow: game-the-attack-of-794-2
     jogo_cavalo: game-the-tolt-across-the-pastures-2
@@ -2284,6 +2310,19 @@ en:
     jogo_leao: spill-runene-pa-loven
     jogo_reykjavik: spill-sikten-med-funn
     jogo_tratado: spill-pergament-segl-og-fjaerpenn
+    jogo_skogafoss: spill-thrasis-kiste
+    jogo_dimmuborgir: spill-flammene-i-lavafeltet
+    jogo_asbyrgi: spill-runene-i-hesteskoen
+    jogo_grimsey: spill-fiskes-sjakkbrikker
+    jogo_heddal: spill-steinene-i-grunnmuren
+    jogo_tinganes: spill-tingets-steiner
+    jogo_reynisdrangar: spill-steintrollene
+    jogo_seljalandsfoss: spill-bassenget-under-fallet
+    jogo_latrabjarg: spill-tauet-i-takt
+    jogo_gullfoss: spill-hver-setning-i-sin-kilde
+    jogo_trolltunga: spill-stien-ut-til-tuppen
+    jogo_hornstrandir: spill-revesporene
+    jogo_thrihnukagigur: spill-kabinen-i-kammeret
     jogo_waldere: spill-sverdet-mimming-2
     jogo_jarrow: spill-angrepet-i-794-2
     jogo_cavalo: spill-tolt-over-beitemarkene-2
@@ -3358,6 +3397,32 @@ es:
     jogo_haensa: juego-los-fardos-de-heno
     jogo_hlodskvida: juego-la-fila-de-guerreros
     jogo_ravning: juego-los-senderos-del-puente
+    jogo_skogafoss: juego-el-cofre-de-thrasi
+    jogo_dimmuborgir: juego-las-llamas-del-campo-de-lava
+    jogo_asbyrgi: juego-las-runas-de-la-herradura
+    jogo_grimsey: juego-las-piezas-de-fiske
+    jogo_heddal: juego-las-piedras-de-los-cimientos
+    jogo_tinganes: juego-las-piedras-del-ting
+    jogo_reynisdrangar: juego-los-trols-de-piedra
+    jogo_seljalandsfoss: juego-la-cuenca-bajo-la-caida
+    jogo_latrabjarg: juego-la-cuerda-al-ritmo
+    jogo_gullfoss: juego-cada-frase-en-su-fuente
+    jogo_trolltunga: juego-el-sendero-hasta-la-punta
+    jogo_hornstrandir: juego-las-huellas-del-zorro
+    jogo_thrihnukagigur: juego-la-cabina-en-la-camara
+    jogo_rindr: juego-el-camino-hasta-rindr
+    jogo_svarfdaela: juego-las-piezas-del-valle
+    jogo_thorkell: juego-los-sellos-de-plata
+    jogo_vittra: juego-la-leche-de-la-vittra
+    jogo_bravellir: juego-la-flota-de-bravellir
+    jogo_nesjar: juego-el-fiordo-tomado
+    jogo_bjarnar: juego-el-mensaje-falsificado
+    jogo_finfolk: juego-las-monedas-de-los-finfolk
+    jogo_gullthoris: juego-las-monedas-del-dragon
+    jogo_hogboon: juego-la-puerta-del-monticulo
+    jogo_vinland: juego-el-mapa-y-la-copia
+    jogo_nott: juego-dia-y-noche
+    jogo_papar: juego-los-odres-de-los-papar
   curiosidades: []
   interface:
     capa: Portada

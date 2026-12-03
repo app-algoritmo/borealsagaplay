@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Ifølge kildene skal svenskene ha bygd 3000 skip til Brávellir, et legendarisk tall; slaget er av usikker eksistens. Å finne skjulte skip er oppfunnet.",
     "h1": "Kart",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La flota de Brávellir",
+    "sub": "Hay barcos escondidos en el mapa, en línea y sin tocarse. Los números de los bordes dicen cuántas casillas de barco hay en cada fila y columna. Toca una casilla para atacarla: si hay barco, aparece. Hunde todas las casillas de barco con un número limitado de ataques. El tiempo es limitado. Son 3 mapas.",
+    "perdeu": "Se acabaron los ataques o el tiempo",
+    "v1": "¡Flota encontrada!",
+    "v2": "Según las fuentes, los suecos habrían construido 3.000 barcos para Brávellir, una cifra legendaria; la existencia de la batalla es incierta. Encontrar barcos escondidos es invención.",
+    "h1": "Mapa",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

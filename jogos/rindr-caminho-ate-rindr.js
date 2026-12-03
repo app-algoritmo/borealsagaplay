@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I de nordiske kildene er Rindr mor til Váli, Odins sønn. Hos Saxo Grammaticus blir hun prinsessen Rinda, datter av kongen over rutenerne, og Odin forkler seg for å nå henne. Å dreie stier er oppfunnet.",
     "h1": "Kart",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El camino hasta Rindr",
+    "sub": "Cada casilla tiene un tramo de senda recto o en curva. Toca una casilla para girarla un cuarto de vuelta. Une la entrada, arriba a la izquierda, con la salida, abajo a la derecha. Las casillas unidas al camino se encienden. El tiempo es limitado. Son 3 mapas, cada uno mayor que el anterior.",
+    "perdeu": "El tiempo se acabó antes de cerrar el camino",
+    "v1": "¡Camino abierto!",
+    "v2": "En las fuentes nórdicas, Rindr es la madre de Váli, hijo de Odín. En Saxo Gramático, se convierte en la princesa Rinda, hija del rey de los rutenos, y Odín se disfraza para llegar hasta ella. Girar sendas es invención.",
+    "h1": "Mapa",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {
