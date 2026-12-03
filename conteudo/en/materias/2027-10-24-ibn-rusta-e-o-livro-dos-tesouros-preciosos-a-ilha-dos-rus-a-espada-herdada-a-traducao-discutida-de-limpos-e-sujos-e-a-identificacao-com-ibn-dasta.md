@@ -1,6 +1,6 @@
 ---
 titulo: "Ibn Rusta and the Book of Precious Treasures: the island of the Rus, the inherited sword, the disputed translation of «clean» and «unclean» and the identification with Ibn Dasta"
-resumo: "Ibn Rusta wrote the Kitab al-A'lak an-Nafisa, a geography book with a description of the Rus. See what Wikipedia tells about the island of a three-day walk, the sword left in inheritance, the translation dispute and what remains uncertain."
+resumo: "Ibn Rusta wrote the Kitab al-A'lak an-Nafisa, a geography book with a description of the Rus. See what the source consulted tells about the island of a three-day walk, the sword left in inheritance, the translation dispute and what remains uncertain."
 secao: "Sagas & Kings"
 natureza: "Documented history"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Ibn Rusta, Kitab al-A'lak an-Nafisa, Rus, Arabic geography, Chwolson, Kmoskó, Ibn Dasta, Scandinavia]
 ---
 
-Ibn Rusta is known for a geography book, the Kitab al-A'lak an-Nafisa, which contains a description of the Rus. It is one of the Arabic sources cited in studies of the eastern Rus, and the Wikipedia page gathers what is debated about him.
+Ibn Rusta is known for a geography book, the Kitab al-A'lak an-Nafisa, which contains a description of the Rus. It is one of the Arabic sources cited in studies of the eastern Rus, and the page consulted gathers what is debated about him.
 
 ## The island of the Rus
 
@@ -21,11 +21,11 @@ In the account, the Rus live on an island. The page speaks of an island that tak
 
 ## «Clean» and «unclean»
 
-Wikipedia records a translation dispute linked to Chwolson. In a passage about the Rus a word appears that he translated as «clean» and another as «unclean». The reading is disputed, and the page treats it as a question of translation, not as a settled fact about Rus life.
+The source consulted records a translation dispute linked to Chwolson. In a passage about the Rus a word appears that he translated as «clean» and another as «unclean». The reading is disputed, and the page treats it as a question of translation, not as a settled fact about Rus life.
 
 ## Who was the author?
 
-Mihály Kmoskó proposed that Ibn Rusta was the same author as Ibn Dasta. Wikipedia records the identification as a proposal. Whether the identification is accepted or not changes how the work is cited, which is why scholars' footnotes discuss the name.
+Mihály Kmoskó proposed that Ibn Rusta was the same author as Ibn Dasta. The source consulted records the identification as a proposal. Whether the identification is accepted or not changes how the work is cited, which is why scholars' footnotes discuss the name.
 
 ## Terms
 

@@ -14,7 +14,7 @@ BTJogo.registrar({
     "sub": "As expedições dos rus ao Cáspio atravessavam o território dos cazares, que, em 913, deveriam receber metade da pilhagem. Aqui você corre por três pistas do litoral, passando os pontos de controle e desviando dos obstáculos. Corra por três pistas. Toque na metade esquerda ou direita da tela, ou use as setas, para trocar de pista. Pegue os pontos de controle e desvie de os obstáculos da costa: bater neles é erro. Pegue 12 antes do tempo acabar. Três erros encerram o jogo.",
     "perdeu": "Você tropeçou num obstáculo",
     "v1": "Você passou os pontos de controle!",
-    "v2": "Segundo a Wikipédia, as expedições vão de cerca de 864 a 1041, e a de 913 teria tido 500 navios e daria metade da pilhagem aos cazares. As datas são aproximadas, e os detalhes de cada expedição dependem das fontes citadas pela página. Se os números de 913 são exatos ou arredondados é uma questão aberta. A pista, os pontos de controle e os obstáculos do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, as expedições vão de cerca de 864 a 1041, e a de 913 teria tido 500 navios e daria metade da pilhagem aos cazares. As datas são aproximadas, e os detalhes de cada expedição dependem das fontes citadas pela página. Se os números de 913 são exatos ou arredondados é uma questão aberta. A pista, os pontos de controle e os obstáculos do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Coletados",
     "dica": "Toque na esquerda ou na direita para trocar de pista"
   },
@@ -30,7 +30,7 @@ BTJogo.registrar({
     "sub": "The Rus expeditions to the Caspian crossed the territory of the Khazars, who, in 913, were to receive half of the plunder. Here you run along three lanes of the shore, passing the checkpoints and dodging the obstacles. Run along three lanes. Tap the left or right half of the screen, or use the arrow keys, to change lane. Collect the checkpoints and dodge the obstacles of the shore: hitting them is a mistake. Collect 12 before time runs out. Three mistakes end the game.",
     "perdeu": "You tripped over an obstacle",
     "v1": "You passed the checkpoints!",
-    "v2": "According to Wikipedia, the expeditions run from about 864 to 1041, and that of 913 would have had 500 ships and given half the plunder to the Khazars. The dates are approximate, and the details of each expedition depend on the sources cited by the page. Whether the numbers of 913 are exact or rounded is an open question. The track, the checkpoints and the obstacles in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, the expeditions run from about 864 to 1041, and that of 913 would have had 500 ships and given half the plunder to the Khazars. The dates are approximate, and the details of each expedition depend on the sources cited by the page. Whether the numbers of 913 are exact or rounded is an open question. The track, the checkpoints and the obstacles in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Collected",
     "dica": "Tap left or right to change lane"
   },
@@ -46,7 +46,7 @@ BTJogo.registrar({
     "sub": "Rusernes tokt til Kaspihavet gikk gjennom kasarenes område, og de skulle i 913 få halvparten av byttet. Her løper du i tre baner langs kysten, passerer sjekkpunktene og unngår hindrene. Løp i tre baner. Trykk på venstre eller høyre halvdel av skjermen, eller bruk piltastene, for å bytte bane. Samle sjekkpunktene og unngå hindrene på stranden: å treffe dem er en feil. Samle 12 før tiden er ute. Tre feil avslutter spillet.",
     "perdeu": "Du snublet i et hinder",
     "v1": "Du passerte sjekkpunktene!",
-    "v2": "Ifølge Wikipedia går toktene fra omkring 864 til 1041, og toktet i 913 skal ha hatt 500 skip og gitt halvparten av byttet til kasarene. Datoene er omtrentlige, og detaljene i hvert tokt avhenger av kildene siden siterer. Om tallene fra 913 er nøyaktige eller avrundet, er et åpent spørsmål. Banen, sjekkpunktene og hindrene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden går toktene fra omkring 864 til 1041, og toktet i 913 skal ha hatt 500 skip og gitt halvparten av byttet til kasarene. Datoene er omtrentlige, og detaljene i hvert tokt avhenger av kildene siden siterer. Om tallene fra 913 er nøyaktige eller avrundet, er et åpent spørsmål. Banen, sjekkpunktene og hindrene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Samlet",
     "dica": "Trykk til venstre eller høyre for å bytte bane"
   },
@@ -62,7 +62,7 @@ BTJogo.registrar({
     "sub": "Las expediciones de los rus al Caspio atravesaban el territorio de los jázaros, que, en 913, debían recibir la mitad del botín. Aquí corres por tres carriles de la costa, pasando los puntos de control y esquivando los obstáculos. Corre por tres carriles. Toca la mitad izquierda o derecha de la pantalla, o usa las flechas, para cambiar de carril. Recoge los puntos de control y esquiva los obstáculos de la orilla: chocar con ellos es un error. Recoge 12 antes de que acabe el tiempo. Tres errores terminan el juego.",
     "perdeu": "Tropezaste con un obstáculo",
     "v1": "¡Pasaste los puntos de control!",
-    "v2": "Según Wikipedia, las expediciones van de hacia 864 a 1041, y la de 913 habría tenido 500 barcos y dado la mitad del botín a los jázaros. Las fechas son aproximadas, y los detalles de cada expedición dependen de las fuentes citadas por la página. Si las cifras de 913 son exactas o redondeadas es una cuestión abierta. La pista, los puntos de control y los obstáculos del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, las expediciones van de hacia 864 a 1041, y la de 913 habría tenido 500 barcos y dado la mitad del botín a los jázaros. Las fechas son aproximadas, y los detalles de cada expedición dependen de las fuentes citadas por la página. Si las cifras de 913 son exactas o redondeadas es una cuestión abierta. La pista, los puntos de control y los obstáculos del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Recogidos",
     "dica": "Toca a la izquierda o a la derecha para cambiar de carril"
   }

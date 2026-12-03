@@ -1,6 +1,6 @@
 ---
 titulo: "Sviatoslav I of Kiev: the prince who destroyed the Khazar capital, fought Byzantium on the Danube and died at the Dnieper rapids in 972"
-resumo: "Sviatoslav was prince of Kiev from 945 to 972, a pagan all his life, and the first Rus ruler with a Slavic name. See what Wikipedia tells about the war on the Khazars, the Bulgarian campaign, the siege of Dorostolon and the death in an ambush, and where the sources differ."
+resumo: "Sviatoslav was prince of Kiev from 945 to 972, a pagan all his life, and the first Rus ruler with a Slavic name. See what the source consulted tells about the war on the Khazars, the Bulgarian campaign, the siege of Dorostolon and the death in an ambush, and where the sources differ."
 secao: "Sagas & Kings"
 natureza: "Documented history"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Sviatoslav, Kiev, Rus, Khazars, Bulgaria, Byzantium, Dnieper, Sveneld]
 ---
 
-Sviatoslav I Igorevich (c. 943–972) was Prince of Kiev from 945 until his death in 972. Wikipedia notes he also has the Norse name Sveinald and that the Primary Chronicle describes him as the first Rus ruler with a Slavic name, unlike his predecessors, whose names had Norse forms. He was a pagan all his life: his mother, Olga, converted in 957, and the 971 treaty with John I Tzimiskes records the Rus swearing by Perun and Veles.
+Sviatoslav I Igorevich (c. 943–972) was Prince of Kiev from 945 until his death in 972. The source consulted notes he also has the Norse name Sveinald and that the Primary Chronicle describes him as the first Rus ruler with a Slavic name, unlike his predecessors, whose names had Norse forms. He was a pagan all his life: his mother, Olga, converted in 957, and the 971 treaty with John I Tzimiskes records the Rus swearing by Perun and Veles.
 
 ## Childhood and appearance
 
@@ -21,7 +21,7 @@ His father, Igor, was killed by the Drevlians around 945, and Olga ruled as rege
 
 ## Against the Khazars, around 964 and 965
 
-Wikipedia says the campaign ended Khazar imperial power. He first brought their East Slavic vassals under his control. To the Vyatichs, who refused, the chronicler attributes the warning «I want to come at you». He attacked Volga Bulgaria, with Oghuz and Pecheneg mercenaries, destroyed the fortress of Sarkel, around 965, and destroyed the capital, Atil. He did not occupy the Khazar heartland for long, and the way across the steppe and the Black Sea opened to the Rus.
+The source consulted says the campaign ended Khazar imperial power. He first brought their East Slavic vassals under his control. To the Vyatichs, who refused, the chronicler attributes the warning «I want to come at you». He attacked Volga Bulgaria, with Oghuz and Pecheneg mercenaries, destroyed the fortress of Sarkel, around 965, and destroyed the capital, Atil. He did not occupy the Khazar heartland for long, and the way across the steppe and the Black Sea opened to the Rus.
 
 ## The Balkans, from 967 to 971
 

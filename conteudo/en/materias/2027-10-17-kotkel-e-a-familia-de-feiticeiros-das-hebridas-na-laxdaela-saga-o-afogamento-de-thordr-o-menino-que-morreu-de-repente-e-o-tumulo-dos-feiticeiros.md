@@ -14,7 +14,7 @@ fontes:
 tags: [Kotkel, Laxdæla saga, Gríma, Hallbjörn, Stígandi, Hebrides, witchcraft]
 ---
 
-In Laxdæla saga there is a family of foreign origin that the neighbourhood blames for everything bad: Kotkel, his wife Gríma and the two sons, Hallbjörn slíkisteinsauga (the «smooth-stone eye») and Stígandi. Wikipedia identifies them as a family from the Hebrides and says the saga links their witchcraft to the drowning of Þórðr Ingunarsson, Guðrún's second husband, tying the case to seiðr. The saga was written in the 13th century, between 1230 and 1260, by an unknown author.
+In Laxdæla saga there is a family of foreign origin that the neighbourhood blames for everything bad: Kotkel, his wife Gríma and the two sons, Hallbjörn slíkisteinsauga (the «smooth-stone eye») and Stígandi. The source consulted identifies them as a family from the Hebrides and says the saga links their witchcraft to the drowning of Þórðr Ingunarsson, Guðrún's second husband, tying the case to seiðr. The saga was written in the 13th century, between 1230 and 1260, by an unknown author.
 
 ## What the summary tells
 
@@ -30,6 +30,6 @@ Hebrides: islands west of Scotland. Godi: an Icelandic chieftain of the Commonwe
 
 ## What remains uncertain
 
-The summary used is from a blog and is not equal to the saga's text. Wikipedia gives the son's name as Hallbjörn slíkisteinsauga, and the pages consulted have no details on what the saga calls Kotkel's sorcery, nor proof that he practised it: the saga tells what the neighbours believed. All of this is history told in a saga, not a record of facts.
+The summary used is from a blog and is not equal to the saga's text. The source consulted gives the son's name as Hallbjörn slíkisteinsauga, and the pages consulted have no details on what the saga calls Kotkel's sorcery, nor proof that he practised it: the saga tells what the neighbours believed. All of this is history told in a saga, not a record of facts.
 
 To walk through the valley, find the waymarks and flee the armed band, play [The flight to Laxárdalur](/game-the-flight-to-laxardalur/).

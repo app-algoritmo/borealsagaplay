@@ -1,6 +1,6 @@
 ---
 titulo: "Ljóðatal: os 18 cantos mágicos de Odin no Hávamál, da cura de dores à calma do mar, e o que o poema diz de cada um sem revelar a letra"
-resumo: "No Hávamál, Odin enumera 18 cantos mágicos, e diz só para que servem, não o que cantam. Veja o que a Wikipédia e a tradução de Bellows contam sobre eles, o canto das flechas e onde o texto tem lacunas."
+resumo: "No Hávamál, Odin enumera 18 cantos mágicos, e diz só para que servem, não o que cantam. Veja o que a fonte consultada e a tradução de Bellows contam sobre eles, o canto das flechas e onde o texto tem lacunas."
 secao: "Mitos e Deuses"
 natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
@@ -14,11 +14,11 @@ fontes:
 tags: [Ljóðatal, Hávamál, Odin, Edda Poética, feitiços, runas, poesia nórdica]
 ---
 
-O Ljóðatal, «a lista dos cantos», é, segundo a Wikipédia, uma seção do Hávamál, o poema das Palavras do Altíssimo, na Edda Poética. Ela enumera 18 cantos (ljóð), ou encantamentos, e vai das estrofes 147 a 165. A estrofe 147 serve de prefácio. O falante é, por implicação, Odin, e o prefácio diz que ele conhece o que nem as mulheres dos reis conhecem.
+O Ljóðatal, «a lista dos cantos», é, segundo a fonte consultada, uma seção do Hávamál, o poema das Palavras do Altíssimo, na Edda Poética. Ela enumera 18 cantos (ljóð), ou encantamentos, e vai das estrofes 147 a 165. A estrofe 147 serve de prefácio. O falante é, por implicação, Odin, e o prefácio diz que ele conhece o que nem as mulheres dos reis conhecem.
 
 ## O que a lista não traz
 
-A Wikipédia observa que os cantos em si não são dados: o poema descreve só para que servem. O único que ela liga a algo é o décimo segundo, associado às runas e ao enforcamento de Odin na árvore. Antes do Ljóðatal vem o Rúnatal, estrofes 139 a 146, que conta como Odin ganhou as runas depois de nove noites pendurado numa árvore, ferido por uma lança.
+A fonte consultada observa que os cantos em si não são dados: o poema descreve só para que servem. O único que ela liga a algo é o décimo segundo, associado às runas e ao enforcamento de Odin na árvore. Antes do Ljóðatal vem o Rúnatal, estrofes 139 a 146, que conta como Odin ganhou as runas depois de nove noites pendurado numa árvore, ferido por uma lança.
 
 ## Para que serve cada canto
 
@@ -30,6 +30,6 @@ Hávamál: poema da Edda Poética, em que Odin dá conselhos. Edda Poética: col
 
 ## O que fica incerto
 
-A estrofe 163 tem lacuna, e a Wikipédia diz que alguns editores juntam as estrofes 163 e 164, o que muda a contagem dos cantos. Na tradução de Bellows, o segundo e o décimo sétimo cantos têm trechos faltando. Müllenhoff achava que o Ljóðatal original terminava na estrofe 161, e tratava os cantos de 16 a 18 como acréscimos tardios e obscuros. Alguns comentaristas leem a lista toda como referência às 16 letras do futhark recente, e a Wikipédia indica que runas aparecem de forma explícita só no décimo segundo canto.
+A estrofe 163 tem lacuna, e a fonte consultada diz que alguns editores juntam as estrofes 163 e 164, o que muda a contagem dos cantos. Na tradução de Bellows, o segundo e o décimo sétimo cantos têm trechos faltando. Müllenhoff achava que o Ljóðatal original terminava na estrofe 161, e tratava os cantos de 16 a 18 como acréscimos tardios e obscuros. Alguns comentaristas leem a lista toda como referência às 16 letras do futhark recente, e a fonte consultada indica que runas aparecem de forma explícita só no décimo segundo canto.
 
 Para segurar o escudo e aparar as flechas do quinto canto no lado certo, jogue [O quinto canto](/pt/jogo-o-quinto-canto/).

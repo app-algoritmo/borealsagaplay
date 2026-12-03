@@ -23,4 +23,4 @@ Ibn Khordadbeh, postmester i kalifatet, beskrev rus-kjøpmenn som solgte beversk
 
 ## Historien bak
 
-Ifølge Wikipedia døde Ibn Khordadbeh i 913 og skrev den eldste bevarte arabiske boken om administrativ geografi. Fødselsdatoen er 820 eller 825, datoen for boken er omdiskutert, og begrepet saqaliba er flertydig. Fargene, bodene og vakten i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse. Les historien i [Ibn Khordadbeh og Boken om veier og riker: kalifatets postmester som beskrev rus-kjøpmennene med beverskinn og sverd](/no/ibn-khordadbeh-og-boken-om-veier-og-riker-kalifatets/).
+Ifølge kilden døde Ibn Khordadbeh i 913 og skrev den eldste bevarte arabiske boken om administrativ geografi. Fødselsdatoen er 820 eller 825, datoen for boken er omdiskutert, og begrepet saqaliba er flertydig. Fargene, bodene og vakten i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse. Les historien i [Ibn Khordadbeh og Boken om veier og riker: kalifatets postmester som beskrev rus-kjøpmennene med beverskinn og sverd](/no/ibn-khordadbeh-og-boken-om-veier-og-riker-kalifatets/).

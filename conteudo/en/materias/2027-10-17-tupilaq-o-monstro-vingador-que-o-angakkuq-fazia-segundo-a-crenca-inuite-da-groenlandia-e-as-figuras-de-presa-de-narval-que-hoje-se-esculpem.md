@@ -1,6 +1,6 @@
 ---
 titulo: "Tupilaq: the avenging monster the angakkuq made in Inuit belief in Greenland, and the narwhal-tusk figures carved today"
-resumo: "In Inuit religion, above all in Greenland, the tupilaq was a monster made by an angakkuq to destroy an enemy. See what Wikipedia tells about the method, the risks, the versions of other Inuit peoples and the carvings of today."
+resumo: "In Inuit religion, above all in Greenland, the tupilaq was a monster made by an angakkuq to destroy an enemy. See what the source consulted tells about the method, the risks, the versions of other Inuit peoples and the carvings of today."
 secao: "Myths & Gods"
 natureza: "Myth or legend"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [tupilaq, tupilak, Greenland, Inuit, angakkuq, Inuit religion, carving]
 ---
 
-Tupilaq (also spelled tupilak; plural, tupilait) is, according to Wikipedia, a monster, or the carving of a monster. In Inuit religion, especially in Greenland, it was an avenging monster made by an angakkuq, a practitioner of witchcraft or shamanism, to destroy a specific enemy.
+Tupilaq (also spelled tupilak; plural, tupilait) is, according to the source consulted, a monster, or the carving of a monster. In Inuit religion, especially in Greenland, it was an avenging monster made by an angakkuq, a practitioner of witchcraft or shamanism, to destroy a specific enemy.
 
 ## How it was made
 
@@ -21,7 +21,7 @@ Tradition says the spell used animal parts, such as bone, skin, hair and sinew. 
 
 ## The risks
 
-If the target had more magical power than the maker, the tupilaq could turn on the one who made it and kill him. The way out, the page says, was to confess the deed in public. Wikipedia recalls that, in several Inuit groups, hiding something could produce magical effects, and confessing in public undid the effect.
+If the target had more magical power than the maker, the tupilaq could turn on the one who made it and kill him. The way out, the page says, was to confess the deed in public. The source consulted recalls that, in several Inuit groups, hiding something could produce magical effects, and confessing in public undid the effect.
 
 ## In other Inuit peoples
 
@@ -37,6 +37,6 @@ Angakkuq: a person with spiritual powers among the Inuit, sometimes called a sha
 
 ## What remains uncertain
 
-Since no tupilaq survived, everything known comes from secondhand accounts, and the versions vary widely between groups. Wikipedia presents much of this as belief and myth, not as verified fact. The page relies mainly on works from the 1980s to the 2000s and does not assess the early European accounts that shaped the carvings.
+Since no tupilaq survived, everything known comes from secondhand accounts, and the versions vary widely between groups. The source consulted presents much of this as belief and myth, not as verified fact. The page relies mainly on works from the 1980s to the 2000s and does not assess the early European accounts that shaped the carvings.
 
 To walk across the ice, find the carved tupilait and flee the shadow that roams there, play [The figures on the ice](/game-the-figures-on-the-ice/).

@@ -16,7 +16,7 @@ fontes:
 tags: [Látrabjarg, Dhoon, rescue, 1947, Westfjords, Hvallátur, Iceland]
 ---
 
-Látrabjarg is a cliff in Iceland's Westfjords. According to English Wikipedia, it is 14 kilometres long and up to 440 metres high, and is the westernmost point of Iceland. The same source calls it Europe's largest bird cliff, with millions of birds, among them puffins, gannets, guillemots and razorbills. This page deals with an episode of December 1947, when farmers of the area saved British sailors there. The sources differ on some numbers, and that is made visible below.
+Látrabjarg is a cliff in Iceland's Westfjords. According to the source consulted, it is 14 kilometres long and up to 440 metres high, and is the westernmost point of Iceland. The same source calls it Europe's largest bird cliff, with millions of birds, among them puffins, gannets, guillemots and razorbills. This page deals with an episode of December 1947, when farmers of the area saved British sailors there. The sources differ on some numbers, and that is made visible below.
 
 ## The ship
 

@@ -1,6 +1,6 @@
 ---
 titulo: "Lisbet Nypan: the healer of Trøndelag who read in salt, the six-month trial of 1670 and the 2005 sculpture at Leinstrand school"
-resumo: "Lisbet Nypan, a healer from the Trondheim area, was condemned for witchcraft in 1670, the second-to-last such execution in Norway. See what Wikipedia tells about the «reading in salt», the trial, the differences between sources and what is known of her."
+resumo: "Lisbet Nypan, a healer from the Trondheim area, was condemned for witchcraft in 1670, the second-to-last such execution in Norway. See what the source consulted tells about the «reading in salt», the trial, the differences between sources and what is known of her."
 secao: "Viking Age"
 natureza: "Documented history"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Lisbet Nypan, Trøndelag, Trondheim, healer, witch hunt, 1670, Norway]
 ---
 
-Lisbet Nypan, born Elisabeth Pedersdotter Kulgrandstad, lived from about 1610 to September 1670. Wikipedia describes her as one of the best-known victims of the Norwegian witch hunts and the second-to-last person executed for witchcraft in the country. Her father was Peder Kulgrandstad; her mother has no known name. She was born and baptised at the Kulgrandstad farm, in Høllandet, about 40 km southwest of Trondheim.
+Lisbet Nypan, born Elisabeth Pedersdotter Kulgrandstad, lived from about 1610 to September 1670. The source consulted describes her as one of the best-known victims of the Norwegian witch hunts and the second-to-last person executed for witchcraft in the country. Her father was Peder Kulgrandstad; her mother has no known name. She was born and baptised at the Kulgrandstad farm, in Høllandet, about 40 km southwest of Trondheim.
 
 ## The family and the craft
 

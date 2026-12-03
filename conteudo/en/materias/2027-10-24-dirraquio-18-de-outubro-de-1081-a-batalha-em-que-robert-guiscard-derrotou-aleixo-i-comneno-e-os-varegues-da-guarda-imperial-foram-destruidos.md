@@ -1,6 +1,6 @@
 ---
 titulo: "Dyrrhachium, 18 October 1081: the battle in which Robert Guiscard defeated Alexios I Komnenos and the Varangians of the imperial guard were destroyed"
-resumo: "In 1081, the Byzantine emperor Alexios I Komnenos marched against the Norman Robert Guiscard, who was besieging Dyrrhachium, and lost the battle. See what Wikipedia tells about the campaign, the role of the Varangians, Anna Komnene's account and what remains uncertain."
+resumo: "In 1081, the Byzantine emperor Alexios I Komnenos marched against the Norman Robert Guiscard, who was besieging Dyrrhachium, and lost the battle. See what the source consulted tells about the campaign, the role of the Varangians, Anna Komnene's account and what remains uncertain."
 secao: "Viking Age"
 natureza: "Documented history"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Dyrrhachium, Alexios I Komnenos, Robert Guiscard, Varangian Guard, Byzantium, Normans, Anna Komnene]
 ---
 
-The Battle of Dyrrhachium was fought on 18 October 1081, outside Dyrrhachium, today Durrës, in Albania, the main Byzantine stronghold in the western Balkans. Wikipedia gives the victory to the Normans and places it in the first Norman invasion of the Balkans. The emperor Alexios I Komnenos (r. 1081–1118) faced Robert Guiscard, Duke of Apulia and Calabria, who had at his side his son Bohemond of Taranto and his wife, Sichelgaita of Salerno.
+The Battle of Dyrrhachium was fought on 18 October 1081, outside Dyrrhachium, today Durrës, in Albania, the main Byzantine stronghold in the western Balkans. The source consulted gives the victory to the Normans and places it in the first Norman invasion of the Balkans. The emperor Alexios I Komnenos (r. 1081–1118) faced Robert Guiscard, Duke of Apulia and Calabria, who had at his side his son Bohemond of Taranto and his wife, Sichelgaita of Salerno.
 
 ## Why the war
 
@@ -29,7 +29,7 @@ Alexios camped on 15 October and split the army in three: Gregory Pakourianos on
 
 ## Afterwards
 
-Wikipedia gives about 5,000 Byzantine dead, including most of the Varangians, and says the Norman losses are unknown. Dyrrhachium fell in February 1082, when a citizen opened the gates. Alexios confiscated Church treasures for a new army, and in 1083 beat the Normans at Larissa. The Normans withdrew to Italy, and the Venetians recaptured Dyrrhachium and Corfu.
+The source consulted gives about 5,000 Byzantine dead, including most of the Varangians, and says the Norman losses are unknown. Dyrrhachium fell in February 1082, when a citizen opened the gates. Alexios confiscated Church treasures for a new army, and in 1083 beat the Normans at Larissa. The Normans withdrew to Italy, and the Venetians recaptured Dyrrhachium and Corfu.
 
 ## Terms
 

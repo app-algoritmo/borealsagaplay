@@ -16,7 +16,7 @@ fontes:
 tags: [Látrabjarg, Dhoon, resgate, 1947, Fiordes do Oeste, Hvallátur, Islândia]
 ---
 
-Látrabjarg é um penhasco nos Fiordes do Oeste da Islândia. Segundo a Wikipédia em inglês, tem 14 quilômetros de comprimento e até 440 metros de altura, e é o ponto mais a oeste da Islândia. A mesma fonte o chama de maior penhasco de aves da Europa, com milhões de aves, entre elas papagaios-do-mar, atobás, airos e torda-mergulheira. Esta página trata de um episódio de dezembro de 1947, quando fazendeiros da região salvaram marinheiros britânicos ali. As fontes divergem em alguns números, e isso fica visível abaixo.
+Látrabjarg é um penhasco nos Fiordes do Oeste da Islândia. Segundo a fonte consultada, tem 14 quilômetros de comprimento e até 440 metros de altura, e é o ponto mais a oeste da Islândia. A mesma fonte o chama de maior penhasco de aves da Europa, com milhões de aves, entre elas papagaios-do-mar, atobás, airos e torda-mergulheira. Esta página trata de um episódio de dezembro de 1947, quando fazendeiros da região salvaram marinheiros britânicos ali. As fontes divergem em alguns números, e isso fica visível abaixo.
 
 ## O navio
 

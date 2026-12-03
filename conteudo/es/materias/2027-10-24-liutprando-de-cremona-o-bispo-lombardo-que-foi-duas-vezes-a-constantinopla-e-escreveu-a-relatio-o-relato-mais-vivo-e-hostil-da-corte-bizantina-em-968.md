@@ -1,6 +1,6 @@
 ---
 titulo: "Liutprando de Cremona: el obispo lombardo que fue dos veces a Constantinopla y escribió la Relatio, el relato más vivo y hostil de la corte bizantina en 968"
-resumo: "Liutprando de Cremona fue historiador, diplomático y obispo, y estuvo dos veces en Constantinopla. Mira lo que cuenta la Wikipedia sobre su vida, la misión de 949, la embajada humillante de 968 y los tres libros que dejó."
+resumo: "Liutprando de Cremona fue historiador, diplomático y obispo, y estuvo dos veces en Constantinopla. Mira lo que cuenta la fuente consultada sobre su vida, la misión de 949, la embajada humillante de 968 y los tres libros que dejó."
 secao: "Era vikinga"
 natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Liutprando de Cremona, Relatio, Antapodosis, Constantinopla, Nicéforo Focas, Otón I, Bizancio]
 ---
 
-Liutprando (también Liudprand) fue historiador, diplomático y obispo de Cremona. La Wikipedia lo da como nacido hacia 920, en Pavía, de una familia lombarda prestigiosa, y muerto en 972, en Cremona. Su padre y su padrastro habían sido enviados como embajadores a Constantinopla, en 927 y 942.
+Liutprando (también Liudprand) fue historiador, diplomático y obispo de Cremona. La fuente consultada lo da como nacido hacia 920, en Pavía, de una familia lombarda prestigiosa, y muerto en 972, en Cremona. Su padre y su padrastro habían sido enviados como embajadores a Constantinopla, en 927 y 942.
 
 ## La carrera
 
@@ -21,7 +21,7 @@ En 931 entró como paje al servicio de Hugo de Arlés, rey de Italia en Pavía. 
 
 ## La primera embajada, en 949
 
-Berengario lo envió como diplomático aprendiz a la corte de Constantino VII Porfirogéneta, de quien se hizo amigo. Fue en parte para aprender griego. La Wikipedia dice que pudo haber aportado material para el capítulo 26 del De Administrando Imperio. Al volver, se enemistó con Berengario y se acercó a su rival, Otón I.
+Berengario lo envió como diplomático aprendiz a la corte de Constantino VII Porfirogéneta, de quien se hizo amigo. Fue en parte para aprender griego. La fuente consultada dice que pudo haber aportado material para el capítulo 26 del De Administrando Imperio. Al volver, se enemistó con Berengario y se acercó a su rival, Otón I.
 
 ## La segunda embajada, en 968
 
@@ -29,7 +29,7 @@ En 968 fue enviado a la corte de Nicéforo Focas para pedir la mano de Ana Porfi
 
 ## Los tres libros
 
-La Antapodosis, de seis libros, escrita en los años 950, narra los hechos de Europa, sobre todo de Italia, de 887 a 949, y está dedicada a Recemundo. La Historia Ottonis, partidista, cubre de 960 a 964. La Relatio de legatione Constantinopolitana ad Nicephorum Phocam cubre los años 968 y 969 y es, según la Wikipedia, quizá la escritura más gráfica y viva del siglo X que se conserva, valiosa por su descripción de Constantinopla, pero muy coloreada por la hostilidad hacia el imperio.
+La Antapodosis, de seis libros, escrita en los años 950, narra los hechos de Europa, sobre todo de Italia, de 887 a 949, y está dedicada a Recemundo. La Historia Ottonis, partidista, cubre de 960 a 964. La Relatio de legatione Constantinopolitana ad Nicephorum Phocam cubre los años 968 y 969 y es, según la fuente consultada, quizá la escritura más gráfica y viva del siglo X que se conserva, valiosa por su descripción de Constantinopla, pero muy coloreada por la hostilidad hacia el imperio.
 
 ## Términos
 
@@ -37,6 +37,6 @@ Embajada: misión diplomática. Canciller: alto funcionario que se ocupa de los 
 
 ## Lo que queda incierto
 
-No se sabe si volvió en 971 con la embajada que trajo a Teofanía, la futura novia. La fecha de la muerte es incierta: antes del 20 de julio de 972, y ciertamente antes del 5 de marzo de 973. Es dudoso cuánto de la descripción de la corte bizantina puede tomarse por exacto, y hay quien pregunta si Otón I llegó a leer la Relatio. La Wikipedia lo llama fuerte partidario y, a veces, injusto con sus adversarios.
+No se sabe si volvió en 971 con la embajada que trajo a Teofanía, la futura novia. La fecha de la muerte es incierta: antes del 20 de julio de 972, y ciertamente antes del 5 de marzo de 973. Es dudoso cuánto de la descripción de la corte bizantina puede tomarse por exacto, y hay quien pregunta si Otón I llegó a leer la Relatio. La fuente consultada lo llama fuerte partidario y, a veces, injusto con sus adversarios.
 
 Para llevar las telas de púrpura por la sala hasta el arca correcta, sin dejar que el guardia de la corte las confisque, juega [Los tejidos de púrpura](/es/juego-los-tejidos-de-purpura/).

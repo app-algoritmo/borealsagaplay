@@ -1,6 +1,6 @@
 ---
 titulo: "Ibn Rusta e o Livro dos Tesouros Preciosos: a ilha dos rus, a espada herdada, a tradução discutida de «limpos» e «sujos» e a identificação com Ibn Dasta"
-resumo: "Ibn Rusta escreveu o Kitab al-A'lak an-Nafisa, um livro de geografia com uma descrição dos rus. Veja o que a Wikipédia conta sobre a ilha de três dias de caminhada, a espada deixada em herança, a disputa de tradução e o que fica incerto."
+resumo: "Ibn Rusta escreveu o Kitab al-A'lak an-Nafisa, um livro de geografia com uma descrição dos rus. Veja o que a fonte consultada conta sobre a ilha de três dias de caminhada, a espada deixada em herança, a disputa de tradução e o que fica incerto."
 secao: "Sagas e Reis"
 natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Ibn Rusta, Kitab al-A'lak an-Nafisa, Rus, geografia árabe, Chwolson, Kmoskó, Ibn Dasta, Escandinávia]
 ---
 
-Ibn Rusta é conhecido por um livro de geografia, o Kitab al-A'lak an-Nafisa, em que há uma descrição dos rus. É uma das fontes árabes citadas nos estudos sobre os rus do Leste, e a página da Wikipédia reúne o que se discute sobre ele.
+Ibn Rusta é conhecido por um livro de geografia, o Kitab al-A'lak an-Nafisa, em que há uma descrição dos rus. É uma das fontes árabes citadas nos estudos sobre os rus do Leste, e a página da fonte consultada reúne o que se discute sobre ele.
 
 ## A ilha dos rus
 
@@ -21,11 +21,11 @@ No relato, os rus vivem numa ilha. A página fala de uma ilha que se leva três 
 
 ## «Limpos» e «sujos»
 
-A Wikipédia registra uma disputa de tradução ligada a Chwolson. Numa passagem sobre os rus aparece uma palavra que ele traduziu como «limpos» e outra como «sujos». A leitura é discutida, e a página trata isso como uma questão de tradução, e não como um fato fechado sobre a vida dos rus.
+A fonte consultada registra uma disputa de tradução ligada a Chwolson. Numa passagem sobre os rus aparece uma palavra que ele traduziu como «limpos» e outra como «sujos». A leitura é discutida, e a página trata isso como uma questão de tradução, e não como um fato fechado sobre a vida dos rus.
 
 ## Quem era o autor?
 
-Mihály Kmoskó propôs que Ibn Rusta seria o mesmo autor que Ibn Dasta. A Wikipédia registra a identificação como uma proposta. Se a identificação é aceita ou não muda a forma de citar a obra, e é por isso que as notas de rodapé dos estudiosos discutem o nome.
+Mihály Kmoskó propôs que Ibn Rusta seria o mesmo autor que Ibn Dasta. A fonte consultada registra a identificação como uma proposta. Se a identificação é aceita ou não muda a forma de citar a obra, e é por isso que as notas de rodapé dos estudiosos discutem o nome.
 
 ## Termos
 

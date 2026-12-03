@@ -1,6 +1,6 @@
 ---
 titulo: "Ljóðatal: Odins 18 magiske sanger i Håvamål, fra å lege smerte til å roe havet, og hva diktet sier om hver uten å gi ordene"
-resumo: "I Håvamål lister Odin opp 18 magiske sanger og sier bare hva de er til, ikke hva de synger. Se hva Wikipedia og Bellows' oversettelse forteller om dem, pilesangen og hvor teksten har hull."
+resumo: "I Håvamål lister Odin opp 18 magiske sanger og sier bare hva de er til, ikke hva de synger. Se hva kilden og Bellows' oversettelse forteller om dem, pilesangen og hvor teksten har hull."
 secao: "Myter og guder"
 natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
@@ -14,11 +14,11 @@ fontes:
 tags: [Ljóðatal, Håvamål, Odin, Den eldre Edda, trolldomsformler, runer, norrøn diktning]
 ---
 
-Ljóðatal, «sangtellingen», er ifølge Wikipedia en del av Håvamål, diktet om Den høyes tale, i Den eldre Edda. Den lister 18 sanger (ljóð), eller trylleformler, og går fra strofe 147 til 165. Strofe 147 fungerer som forord. Taleren er etter sammenhengen Odin, og forordet sier at han kjenner det ikke engang kongenes koner kjenner.
+Ljóðatal, «sangtellingen», er ifølge kilden en del av Håvamål, diktet om Den høyes tale, i Den eldre Edda. Den lister 18 sanger (ljóð), eller trylleformler, og går fra strofe 147 til 165. Strofe 147 fungerer som forord. Taleren er etter sammenhengen Odin, og forordet sier at han kjenner det ikke engang kongenes koner kjenner.
 
 ## Det listen ikke gir
 
-Wikipedia bemerker at selve sangene ikke gjengis: diktet beskriver bare hva de er til. Den eneste som knyttes til noe, er den tolvte, forbundet med runene og Odins hengning i treet. Før Ljóðatal kommer Rúnatal, strofe 139 til 146, som forteller hvordan Odin vant runene etter ni netter hengende i et tre, såret av et spyd.
+Kilden bemerker at selve sangene ikke gjengis: diktet beskriver bare hva de er til. Den eneste som knyttes til noe, er den tolvte, forbundet med runene og Odins hengning i treet. Før Ljóðatal kommer Rúnatal, strofe 139 til 146, som forteller hvordan Odin vant runene etter ni netter hengende i et tre, såret av et spyd.
 
 ## Hva hver sang er til
 
@@ -30,6 +30,6 @@ Håvamål: et dikt i Den eldre Edda der Odin gir råd. Den eldre Edda: en samlin
 
 ## Det som er usikkert
 
-Strofe 163 har et hull, og Wikipedia sier at noen utgivere slår sammen strofe 163 og 164, noe som endrer tellingen av sangene. I Bellows' oversettelse mangler det deler av den andre og den syttende sangen. Müllenhoff mente at det opprinnelige Ljóðatal sluttet ved strofe 161, og så sang 16 til 18 som sene og uklare tillegg. Noen kommentatorer leser hele listen som en henvisning til de 16 bokstavene i yngre futhark, og Wikipedia viser til at runer forekommer uttrykkelig bare i den tolvte sangen.
+Strofe 163 har et hull, og kilden sier at noen utgivere slår sammen strofe 163 og 164, noe som endrer tellingen av sangene. I Bellows' oversettelse mangler det deler av den andre og den syttende sangen. Müllenhoff mente at det opprinnelige Ljóðatal sluttet ved strofe 161, og så sang 16 til 18 som sene og uklare tillegg. Noen kommentatorer leser hele listen som en henvisning til de 16 bokstavene i yngre futhark, og kilden viser til at runer forekommer uttrykkelig bare i den tolvte sangen.
 
 For å holde skjoldet og parere pilene fra den femte sangen på riktig side, spill [Den femte sangen](/no/spill-den-femte-sangen/).

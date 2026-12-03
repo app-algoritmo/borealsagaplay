@@ -147,7 +147,7 @@ BTJogo.registrar({
     "sub": "Na Laxdæla saga, a família de Kotkel, vinda das Hébridas, foge de Skálmarfjörður para Laxárdalur depois de ser culpada por mortes. Aqui você anda pelo vale e procura os marcos do caminho antes que o bando armado chegue. Segure o dedo na tela para caminhar naquela direção, ou use as setas ou WASD. Encontre 5 marcos do caminho antes do tempo acabar e fuja do bando armado que vaga pelo cenário; cada achado dá um pouco de tempo extra, e o perigo fica mais rápido a cada um. Três toques encerram o jogo.",
     "perdeu": "O bando te alcançou",
     "v1": "Você chegou a Laxárdalur!",
-    "v2": "Segundo a Wikipédia, a Laxdæla saga foi escrita no século XIII por autor desconhecido e liga a feitiçaria de Kotkel e da família dele ao afogamento de Þórðr. Os detalhes da fuga vêm de um resumo em blogue, e não do texto da saga: a família é expulsa por Hallstein e acolhida em Laxárdalur, onde acaba cercada e morta. A saga conta o que os vizinhos acreditavam, e não há prova de que Kotkel praticasse feitiço. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, a Laxdæla saga foi escrita no século XIII por autor desconhecido e liga a feitiçaria de Kotkel e da família dele ao afogamento de Þórðr. Os detalhes da fuga vêm de um resumo em blogue, e não do texto da saga: a família é expulsa por Hallstein e acolhida em Laxárdalur, onde acaba cercada e morta. A saga conta o que os vizinhos acreditavam, e não há prova de que Kotkel praticasse feitiço. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Marcos",
     "dica": "Segure o dedo para caminhar"
   },
@@ -163,7 +163,7 @@ BTJogo.registrar({
     "sub": "In the Laxdæla saga, the family of Kotkel, from the Hebrides, flees from Skálmarfjörður to Laxárdalur after being blamed for deaths. Here you walk through the valley and look for the waymarks before the armed band arrives. Hold your finger on the screen to walk that way, or use the arrow keys or WASD. Find 5 waymarks before time runs out and flee from the armed band that roams the scene; each find adds a little extra time, and the danger gets faster with every one. Three touches end the game.",
     "perdeu": "The band caught up with you",
     "v1": "You reached Laxárdalur!",
-    "v2": "According to Wikipedia, the Laxdæla saga was written in the 13th century by an unknown author and links the witchcraft of Kotkel and his family to the drowning of Þórðr. The details of the flight come from a blog summary, not from the text of the saga: the family is expelled by Hallstein and taken in at Laxárdalur, where it ends up surrounded and killed. The saga tells what the neighbours believed, and there is no proof that Kotkel practised sorcery. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, the Laxdæla saga was written in the 13th century by an unknown author and links the witchcraft of Kotkel and his family to the drowning of Þórðr. The details of the flight come from a blog summary, not from the text of the saga: the family is expelled by Hallstein and taken in at Laxárdalur, where it ends up surrounded and killed. The saga tells what the neighbours believed, and there is no proof that Kotkel practised sorcery. The game itself, with its objects and rules, is invention.",
     "h1": "Marks",
     "dica": "Hold your finger to walk"
   },
@@ -179,7 +179,7 @@ BTJogo.registrar({
     "sub": "I Laxdæla saga flykter Kotkels familie, fra Hebridene, fra Skálmarfjörður til Laxárdalur etter å ha fått skylden for dødsfall. Her går du gjennom dalen og leter etter veimerkene før den væpnede flokken kommer. Hold fingeren på skjermen for å gå i den retningen, eller bruk piltastene eller WASD. Finn 5 veimerker før tiden er ute, og flykt fra den væpnede flokken som vandrer rundt i scenen; hvert funn gir litt ekstra tid, og faren blir raskere for hvert. Tre berøringer avslutter spillet.",
     "perdeu": "Flokken tok deg igjen",
     "v1": "Du nådde Laxárdalur!",
-    "v2": "Ifølge Wikipedia ble Laxdæla saga skrevet på 1200-tallet av en ukjent forfatter og knytter trolldommen til Kotkel og familien hans til druknedøden til Þórðr. Detaljene om flukten kommer fra et sammendrag på en blogg, ikke fra selve sagateksten: familien blir utvist av Hallstein og tatt imot i Laxárdalur, der den ender opp omringet og drept. Sagaen forteller hva naboene trodde, og det finnes ingen bevis for at Kotkel drev med trolldom. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden ble Laxdæla saga skrevet på 1200-tallet av en ukjent forfatter og knytter trolldommen til Kotkel og familien hans til druknedøden til Þórðr. Detaljene om flukten kommer fra et sammendrag på en blogg, ikke fra selve sagateksten: familien blir utvist av Hallstein og tatt imot i Laxárdalur, der den ender opp omringet og drept. Sagaen forteller hva naboene trodde, og det finnes ingen bevis for at Kotkel drev med trolldom. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Merker",
     "dica": "Hold fingeren for å gå"
   },
@@ -195,7 +195,7 @@ BTJogo.registrar({
     "sub": "En la Laxdæla saga, la familia de Kotkel, venida de las Hébridas, huye de Skálmarfjörður a Laxárdalur tras ser culpada de muertes. Aquí caminas por el valle y buscas las señales del camino antes de que llegue el grupo armado. Mantén el dedo en la pantalla para caminar en esa dirección, o usa las flechas o WASD. Encuentra 5 señales del camino antes de que se acabe el tiempo y huye del grupo armado que vaga por el escenario; cada hallazgo da un poco de tiempo extra, y el peligro se vuelve más rápido con cada uno. Tres roces terminan el juego.",
     "perdeu": "El grupo te alcanzó",
     "v1": "¡Llegaste a Laxárdalur!",
-    "v2": "Según Wikipedia, la Laxdæla saga fue escrita en el siglo XIII por un autor desconocido y vincula la brujería de Kotkel y su familia con el ahogamiento de Þórðr. Los detalles de la huida vienen de un resumen en un blog, no del texto de la saga: la familia es expulsada por Hallstein y acogida en Laxárdalur, donde acaba cercada y muerta. La saga cuenta lo que creían los vecinos, y no hay prueba de que Kotkel practicara hechicería. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, la Laxdæla saga fue escrita en el siglo XIII por un autor desconocido y vincula la brujería de Kotkel y su familia con el ahogamiento de Þórðr. Los detalles de la huida vienen de un resumen en un blog, no del texto de la saga: la familia es expulsada por Hallstein y acogida en Laxárdalur, donde acaba cercada y muerta. La saga cuenta lo que creían los vecinos, y no hay prueba de que Kotkel practicara hechicería. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Señales",
     "dica": "Mantén el dedo para caminar"
   }

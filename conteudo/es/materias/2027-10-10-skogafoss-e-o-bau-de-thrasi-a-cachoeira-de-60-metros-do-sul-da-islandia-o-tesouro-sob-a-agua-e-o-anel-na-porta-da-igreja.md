@@ -16,15 +16,15 @@ fontes:
 tags: [Skógafoss, Þrasi, Skógar, cascada, tesoro, folclore, Islandia]
 ---
 
-Skógafoss es una de las cascadas más conocidas del sur de Islandia. Según la Wikipedia en inglés, el río Skógá cae de una sola vez unos 60 metros, con unos 25 metros de ancho, por el escarpe que marcaba la antigua línea de costa. Hoy el mar está a unos 5 kilómetros. Para esta página importa la tradición ligada al agua: que un cofre de oro yace bajo la caída. Abajo está lo que afirman las fuentes consultadas, y dónde divergen o callan.
+Skógafoss es una de las cascadas más conocidas del sur de Islandia. Según la fuente consultada, el río Skógá cae de una sola vez unos 60 metros, con unos 25 metros de ancho, por el escarpe que marcaba la antigua línea de costa. Hoy el mar está a unos 5 kilómetros. Para esta página importa la tradición ligada al agua: que un cofre de oro yace bajo la caída. Abajo está lo que afirman las fuentes consultadas, y dónde divergen o callan.
 
 ## La cascada y el camino sobre ella
 
-Una ruta en la orilla este sube hasta el paso de Fimmvörðuháls, entre los glaciares Eyjafjallajökull y Mýrdalsjökull, y baja hasta Þórsmörk, desde donde la ruta Laugavegur sigue hasta Landmannalaugar. Una escalera de 527 peldaños lleva a lo alto de la caída. Estos datos vienen de la Wikipedia; las páginas sobre la tradición no dicen nada de rutas.
+Una ruta en la orilla este sube hasta el paso de Fimmvörðuháls, entre los glaciares Eyjafjallajökull y Mýrdalsjökull, y baja hasta Þórsmörk, desde donde la ruta Laugavegur sigue hasta Landmannalaugar. Una escalera de 527 peldaños lleva a lo alto de la caída. Estos datos vienen de la fuente consultada; las páginas sobre la tradición no dicen nada de rutas.
 
 ## Þrasi y el cofre
 
-Según la página de la Agencia Ambiental de Islandia, un colono llamado Þrasi, de Skógar, habría dejado un cofre de oro bajo Skógafoss. La página de Icelandic Times añade que Þrasi fue el primer colono de Skógar, un gran guerrero con dominio de artes sobrenaturales, que vivía justo al este de la cascada. Habría reñido con Loðmundur el Viejo: cada uno desvió el río Jökulsá hacia las tierras del otro. Al envejecer, Þrasi habría hundido en la poza de la cascada un cofre con dinero y objetos de valor. La Wikipedia da su nombre completo como Þrasi Þórólfsson; las otras dos fuentes no traen el patronímico.
+Según la página de la Agencia Ambiental de Islandia, un colono llamado Þrasi, de Skógar, habría dejado un cofre de oro bajo Skógafoss. La página de Icelandic Times añade que Þrasi fue el primer colono de Skógar, un gran guerrero con dominio de artes sobrenaturales, que vivía justo al este de la cascada. Habría reñido con Loðmundur el Viejo: cada uno desvió el río Jökulsá hacia las tierras del otro. Al envejecer, Þrasi habría hundido en la poza de la cascada un cofre con dinero y objetos de valor. La enciclopedia en línea da su nombre completo como Þrasi Þórólfsson; las otras dos fuentes no traen el patronímico.
 
 ## El intento de recuperar el cofre
 

@@ -1,6 +1,6 @@
 ---
 titulo: "Niså, 9 August 1062: the all-night naval battle in which Harald Hardrada beat King Sweyn Estridsson off the coast of Halland, and Earl Haakon Ivarsson rescued the king without knowing who he was"
-resumo: "In the battle of Niså, the fleets of Harald Hardrada and King Sweyn Estridsson tied their ships together and fought from the afternoon until dawn. See what Wikipedia tells, the role of Haakon Ivarsson and why the Norwegian victory did not decide the war."
+resumo: "In the battle of Niså, the fleets of Harald Hardrada and King Sweyn Estridsson tied their ships together and fought from the afternoon until dawn. See what the source consulted tells, the role of Haakon Ivarsson and why the Norwegian victory did not decide the war."
 secao: "Sagas & Kings"
 natureza: "Documented history"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Niså, Harald Hardrada, Sweyn Estridsson, Haakon Ivarsson, Halland, Snorri Sturluson, naval battle]
 ---
 
-The battle of Niså was a naval engagement fought on 9 August 1062, on the Nissan river, in Halland, then part of Denmark and today of Sweden. Wikipedia gives it as a Norwegian victory, but not a decisive one. On one side was King Harald Hardrada of Norway, with Earl Haakon Ivarsson commanding the forces of Trøndelag. On the other, King Sweyn II Estridsson of Denmark, with Earl Finn Arnesson.
+The battle of Niså was a naval engagement fought on 9 August 1062, on the Nissan river, in Halland, then part of Denmark and today of Sweden. The source consulted gives it as a Norwegian victory, but not a decisive one. On one side was King Harald Hardrada of Norway, with Earl Haakon Ivarsson commanding the forces of Trøndelag. On the other, King Sweyn II Estridsson of Denmark, with Earl Finn Arnesson.
 
 ## Why the war
 

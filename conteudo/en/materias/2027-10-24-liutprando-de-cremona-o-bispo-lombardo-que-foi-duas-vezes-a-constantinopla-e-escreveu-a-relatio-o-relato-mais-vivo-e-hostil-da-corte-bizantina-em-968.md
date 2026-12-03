@@ -1,6 +1,6 @@
 ---
 titulo: "Liutprand of Cremona: the Lombard bishop who went twice to Constantinople and wrote the Relatio, the liveliest and most hostile account of the Byzantine court in 968"
-resumo: "Liutprand of Cremona was a historian, diplomat and bishop, and was twice in Constantinople. See what Wikipedia tells about his life, the mission of 949, the humiliating embassy of 968 and the three books he left."
+resumo: "Liutprand of Cremona was a historian, diplomat and bishop, and was twice in Constantinople. See what the source consulted tells about his life, the mission of 949, the humiliating embassy of 968 and the three books he left."
 secao: "Viking Age"
 natureza: "Documented history"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Liutprand of Cremona, Relatio, Antapodosis, Constantinople, Nikephoros Phokas, Otto I, Byzantium]
 ---
 
-Liutprand (also Liudprand) was a historian, diplomat and bishop of Cremona. Wikipedia gives him as born around 920, in Pavia, into a prominent family of Lombard origin, and dead in 972, in Cremona. His father and stepfather had been sent as ambassadors to Constantinople, in 927 and 942.
+Liutprand (also Liudprand) was a historian, diplomat and bishop of Cremona. The source consulted gives him as born around 920, in Pavia, into a prominent family of Lombard origin, and dead in 972, in Cremona. His father and stepfather had been sent as ambassadors to Constantinople, in 927 and 942.
 
 ## The career
 
@@ -21,7 +21,7 @@ In 931 he entered the service of Hugh of Arles, King of Italy at Pavia, as a pag
 
 ## The first embassy, in 949
 
-Berengar sent him as an apprentice diplomat to the court of Constantine VII Porphyrogenitus, with whom he became friendly. It was partly to learn Greek. Wikipedia says he may have supplied material for chapter 26 of the De Administrando Imperio. After returning, he fell out with Berengar and attached himself to Berengar's rival, Otto I.
+Berengar sent him as an apprentice diplomat to the court of Constantine VII Porphyrogenitus, with whom he became friendly. It was partly to learn Greek. The source consulted says he may have supplied material for chapter 26 of the De Administrando Imperio. After returning, he fell out with Berengar and attached himself to Berengar's rival, Otto I.
 
 ## The second embassy, in 968
 
@@ -29,7 +29,7 @@ In 968 he was sent to the court of Nikephoros Phokas to ask for the hand of Anna
 
 ## The three books
 
-The Antapodosis, in six books, written in the 950s, narrates the events of Europe, mostly Italy, from 887 to 949, and is dedicated to Recemund. The Historia Ottonis, partisan, covers 960 to 964. The Relatio de legatione Constantinopolitana ad Nicephorum Phocam covers the years 968 and 969 and is, according to Wikipedia, perhaps the most graphic and lively 10th-century writing that survives, valued for its description of Constantinople, but highly coloured by hostility to the empire.
+The Antapodosis, in six books, written in the 950s, narrates the events of Europe, mostly Italy, from 887 to 949, and is dedicated to Recemund. The Historia Ottonis, partisan, covers 960 to 964. The Relatio de legatione Constantinopolitana ad Nicephorum Phocam covers the years 968 and 969 and is, according to the source consulted, perhaps the most graphic and lively 10th-century writing that survives, valued for its description of Constantinople, but highly coloured by hostility to the empire.
 
 ## Terms
 
@@ -37,6 +37,6 @@ Embassy: a diplomatic mission. Chancellor: a high official who looks after the r
 
 ## What remains uncertain
 
-It is not known whether he returned in 971 with the embassy that brought Theophanu, the future bride. The date of his death is uncertain: before 20 July 972, and certainly before 5 March 973. It is doubtful how much of the description of the Byzantine court can be taken as accurate, and some ask whether Otto I ever read the Relatio. Wikipedia calls him a strong partisan and at times unfair to his adversaries.
+It is not known whether he returned in 971 with the embassy that brought Theophanu, the future bride. The date of his death is uncertain: before 20 July 972, and certainly before 5 March 973. It is doubtful how much of the description of the Byzantine court can be taken as accurate, and some ask whether Otto I ever read the Relatio. The source consulted calls him a strong partisan and at times unfair to his adversaries.
 
 To carry the purple cloths across the hall to the right chest, without letting the court guard confiscate them, play [The purple cloths](/game-the-purple-cloths/).

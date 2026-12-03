@@ -147,7 +147,7 @@ BTJogo.registrar({
     "sub": "Em 18 de outubro de 1081, diante de Dirráquio, Robert Guiscard derrotou Aleixo I Comneno. Aqui você anda pelo acampamento, procura as insígnias do exército imperial e foge da patrulha normanda. Segure o dedo na tela para caminhar naquela direção, ou use as setas ou WASD. Encontre 5 insígnias antes do tempo acabar e fuja da patrulha normanda que vaga pelo cenário; cada achado dá um pouco de tempo extra, e o perigo fica mais rápido a cada um. Três toques encerram o jogo.",
     "perdeu": "A patrulha te alcançou",
     "v1": "Você reuniu as insígnias!",
-    "v2": "Segundo a Wikipédia, a batalha foi dada aos normandos, e Ana Comnena, a fonte principal, é parcial. O tamanho dos exércitos muda conforme ela e os historiadores modernos, as perdas normandas são desconhecidas, e os historiadores discordam sobre o erro de Aleixo. As insígnias, o acampamento e a patrulha do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, a batalha foi dada aos normandos, e Ana Comnena, a fonte principal, é parcial. O tamanho dos exércitos muda conforme ela e os historiadores modernos, as perdas normandas são desconhecidas, e os historiadores discordam sobre o erro de Aleixo. As insígnias, o acampamento e a patrulha do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Insígnias",
     "dica": "Segure o dedo para caminhar"
   },
@@ -163,7 +163,7 @@ BTJogo.registrar({
     "sub": "On 18 October 1081, before Dyrrhachium, Robert Guiscard defeated Alexios I Komnenos. Here you walk through the camp, look for the insignia of the imperial army and flee the Norman patrol. Hold your finger on the screen to walk that way, or use the arrow keys or WASD. Find 5 insignia before time runs out and flee from the Norman patrol that roams the scene; each find adds a little extra time, and the danger gets faster with every one. Three touches end the game.",
     "perdeu": "The patrol caught you",
     "v1": "You gathered the insignia!",
-    "v2": "According to Wikipedia, the battle went to the Normans, and Anna Komnene, the main source, is partial. The size of the armies changes according to her and to modern historians, Norman losses are unknown, and historians disagree about Alexios's mistake. The insignia, the camp and the patrol in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, the battle went to the Normans, and Anna Komnene, the main source, is partial. The size of the armies changes according to her and to modern historians, Norman losses are unknown, and historians disagree about Alexios's mistake. The insignia, the camp and the patrol in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Insignia",
     "dica": "Hold your finger to walk"
   },
@@ -179,7 +179,7 @@ BTJogo.registrar({
     "sub": "Den 18. oktober 1081 beseiret Robert Guiscard Aleksios I Komnenos foran Dyrrhachion. Her går du gjennom leiren, leter etter insigniene til den keiserlige hæren og flykter fra den normanniske patruljen. Hold fingeren på skjermen for å gå i den retningen, eller bruk piltastene eller WASD. Finn 5 insignier før tiden er ute, og flykt fra den normanniske patruljen som vandrer rundt i scenen; hvert funn gir litt ekstra tid, og faren blir raskere for hvert. Tre berøringer avslutter spillet.",
     "perdeu": "Patruljen tok deg igjen",
     "v1": "Du samlet insigniene!",
-    "v2": "Ifølge Wikipedia gikk slaget til normannerne, og Anna Komnene, hovedkilden, er partisk. Størrelsen på hærene varierer mellom henne og moderne historikere, de normanniske tapene er ukjente, og historikerne er uenige om Aleksios' feil. Insigniene, leiren og patruljen i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden gikk slaget til normannerne, og Anna Komnene, hovedkilden, er partisk. Størrelsen på hærene varierer mellom henne og moderne historikere, de normanniske tapene er ukjente, og historikerne er uenige om Aleksios' feil. Insigniene, leiren og patruljen i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Insignier",
     "dica": "Hold fingeren for å gå"
   },
@@ -195,7 +195,7 @@ BTJogo.registrar({
     "sub": "El 18 de octubre de 1081, ante Dirraquio, Roberto Guiscardo derrotó a Alejo I Comneno. Aquí caminas por el campamento, buscas las insignias del ejército imperial y huyes de la patrulla normanda. Mantén el dedo en la pantalla para caminar en esa dirección, o usa las flechas o WASD. Encuentra 5 insignias antes de que se acabe el tiempo y huye de la patrulla normanda que vaga por el escenario; cada hallazgo da un poco de tiempo extra, y el peligro se vuelve más rápido con cada uno. Tres roces terminan el juego.",
     "perdeu": "La patrulla te alcanzó",
     "v1": "¡Reuniste las insignias!",
-    "v2": "Según Wikipedia, la batalla fue para los normandos, y Ana Comnena, la fuente principal, es parcial. El tamaño de los ejércitos cambia según ella y los historiadores modernos, las pérdidas normandas se desconocen, y los historiadores discrepan sobre el error de Alejo. Las insignias, el campamento y la patrulla del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, la batalla fue para los normandos, y Ana Comnena, la fuente principal, es parcial. El tamaño de los ejércitos cambia según ella y los historiadores modernos, las pérdidas normandas se desconocen, y los historiadores discrepan sobre el error de Alejo. Las insignias, el campamento y la patrulla del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Insignias",
     "dica": "Mantén el dedo para caminar"
   }

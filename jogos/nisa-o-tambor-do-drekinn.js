@@ -14,7 +14,7 @@ BTJogo.registrar({
     "sub": "Na batalha naval de Niså, em 9 de agosto de 1062, Harald Hardrada lutou a noite inteira contra Sveinn Estridsson. Aqui você marca o ritmo de cada remada com o toque certo, no tempo certo. Um marcador vai e volta na barra. Toque na tela, ou aperte Espaço, quando ele estiver na faixa verde para remar no ritmo do tambor. Acertar bem no meio vale dois pontos. Fora da faixa é erro. A faixa encolhe e o marcador acelera. Faça 12 pontos antes do tempo acabar. Três erros encerram o jogo.",
     "perdeu": "O remo escapou das mãos",
     "v1": "A linha de navios segurou!",
-    "v2": "Segundo a Wikipédia, a batalha foi travada em 9 de agosto de 1062, no rio Nissan, em Halland, e deu a vitória aos noruegueses, mas não decisiva, porque Sveinn escapou. Os tamanhos das frotas são conflitantes entre as sagas e Saxo, e a explicação de Håkon de que não reconheceu Sveinn é relatada, mas não verificada. O tambor e o ritmo do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, a batalha foi travada em 9 de agosto de 1062, no rio Nissan, em Halland, e deu a vitória aos noruegueses, mas não decisiva, porque Sveinn escapou. Os tamanhos das frotas são conflitantes entre as sagas e Saxo, e a explicação de Håkon de que não reconheceu Sveinn é relatada, mas não verificada. O tambor e o ritmo do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Pontos",
     "dica": "Toque quando o marcador estiver na faixa verde"
   },
@@ -30,7 +30,7 @@ BTJogo.registrar({
     "sub": "In the naval battle of Niså, on 9 August 1062, Harald Hardrada fought all night against Sveinn Estridsson. Here you mark the rhythm of each stroke with the right tap at the right time. A marker runs back and forth along the bar. Tap the screen, or press Space, when it is in the green zone to row to the beat of the drum. Hitting the very middle is worth two points. Outside the zone is a mistake. The zone shrinks and the marker speeds up. Score 12 points before time runs out. Three mistakes end the game.",
     "perdeu": "The oar slipped from the hands",
     "v1": "The line of ships held!",
-    "v2": "According to Wikipedia, the battle was fought on 9 August 1062, on the river Nissan, in Halland, and gave the victory to the Norwegians, but not decisively, because Sveinn escaped. The sizes of the fleets conflict between the sagas and Saxo, and Håkon's explanation that he did not recognize Sveinn is reported but not verified. The drum and the rhythm in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, the battle was fought on 9 August 1062, on the river Nissan, in Halland, and gave the victory to the Norwegians, but not decisively, because Sveinn escaped. The sizes of the fleets conflict between the sagas and Saxo, and Håkon's explanation that he did not recognize Sveinn is reported but not verified. The drum and the rhythm in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Points",
     "dica": "Tap when the marker is in the green zone"
   },
@@ -46,7 +46,7 @@ BTJogo.registrar({
     "sub": "I sjøslaget ved Niså, 9. august 1062, kjempet Harald Hardråde hele natten mot Sven Estridsen. Her markerer du rytmen i hvert åretak med riktig trykk til riktig tid. En markør går fram og tilbake på stolpen. Trykk på skjermen, eller trykk Mellomrom, når den er i den grønne sonen for å ro i takt med trommen. Midt i blinken gir to poeng. Utenfor sonen er en feil. Sonen krymper og markøren går raskere. Få 12 poeng før tiden er ute. Tre feil avslutter spillet.",
     "perdeu": "Åren gled ut av hendene",
     "v1": "Skipslinjen holdt!",
-    "v2": "Ifølge Wikipedia ble slaget utkjempet 9. august 1062, ved elva Nissan i Halland, og ga seieren til nordmennene, men ikke avgjørende, fordi Sven slapp unna. Størrelsene på flåtene er motstridende mellom sagaene og Saxo, og Håkons forklaring på at han ikke kjente igjen Sven er gjengitt, men ikke bekreftet. Trommen og rytmen i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden ble slaget utkjempet 9. august 1062, ved elva Nissan i Halland, og ga seieren til nordmennene, men ikke avgjørende, fordi Sven slapp unna. Størrelsene på flåtene er motstridende mellom sagaene og Saxo, og Håkons forklaring på at han ikke kjente igjen Sven er gjengitt, men ikke bekreftet. Trommen og rytmen i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Poeng",
     "dica": "Trykk når markøren er i den grønne sonen"
   },
@@ -62,7 +62,7 @@ BTJogo.registrar({
     "sub": "En la batalla naval de Niså, el 9 de agosto de 1062, Harald Hardrada luchó toda la noche contra Svend Estridsson. Aquí marcas el ritmo de cada remada con el toque justo en el momento justo. Un marcador va y viene por la barra. Toca la pantalla, o pulsa Espacio, cuando esté en la franja verde para remar al ritmo del tambor. Dar justo en el centro vale dos puntos. Fuera de la franja es un error. La franja se encoge y el marcador acelera. Haz 12 puntos antes de que acabe el tiempo. Tres errores terminan el juego.",
     "perdeu": "El remo se escapó de las manos",
     "v1": "¡La línea de barcos aguantó!",
-    "v2": "Según Wikipedia, la batalla se libró el 9 de agosto de 1062, en el río Nissan, en Halland, y dio la victoria a los noruegos, pero no decisiva, porque Svend escapó. Los tamaños de las flotas son contradictorios entre las sagas y Saxo, y la explicación de Håkon de que no reconoció a Svend se relata, pero no se verifica. El tambor y el ritmo del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, la batalla se libró el 9 de agosto de 1062, en el río Nissan, en Halland, y dio la victoria a los noruegos, pero no decisiva, porque Svend escapó. Los tamaños de las flotas son contradictorios entre las sagas y Saxo, y la explicación de Håkon de que no reconoció a Svend se relata, pero no se verifica. El tambor y el ritmo del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Puntos",
     "dica": "Toca cuando el marcador esté en la franja verde"
   }

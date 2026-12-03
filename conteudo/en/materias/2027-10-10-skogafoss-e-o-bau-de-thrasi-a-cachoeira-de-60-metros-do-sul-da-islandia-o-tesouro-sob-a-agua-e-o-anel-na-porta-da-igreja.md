@@ -16,15 +16,15 @@ fontes:
 tags: [Skógafoss, Þrasi, Skógar, waterfall, treasure, folklore, Iceland]
 ---
 
-Skógafoss is one of the best-known waterfalls of southern Iceland. According to English Wikipedia, the river Skógá falls in a single drop of about 60 metres, about 25 metres wide, over the escarpment that marked the old coastline. Today the sea is some 5 kilometres away. What matters for this page is the tradition tied to the water: that a chest of gold lies under the fall. Below is what the sources consulted state, and where they differ or fall silent.
+Skógafoss is one of the best-known waterfalls of southern Iceland. According to the source consulted, the river Skógá falls in a single drop of about 60 metres, about 25 metres wide, over the escarpment that marked the old coastline. Today the sea is some 5 kilometres away. What matters for this page is the tradition tied to the water: that a chest of gold lies under the fall. Below is what the sources consulted state, and where they differ or fall silent.
 
 ## The waterfall and the path above it
 
-A trail on the east bank climbs to the Fimmvörðuháls pass, between the glaciers Eyjafjallajökull and Mýrdalsjökull, and descends to Þórsmörk, from where the Laugavegur route continues to Landmannalaugar. A staircase of 527 steps leads to the top of the fall. These details come from Wikipedia; the pages on the tradition say nothing about trails.
+A trail on the east bank climbs to the Fimmvörðuháls pass, between the glaciers Eyjafjallajökull and Mýrdalsjökull, and descends to Þórsmörk, from where the Laugavegur route continues to Landmannalaugar. A staircase of 527 steps leads to the top of the fall. These details come from the source consulted; the pages on the tradition say nothing about trails.
 
 ## Þrasi and the chest
 
-According to the page of the Environment Agency of Iceland, a settler named Þrasi, from Skógar, is said to have left a chest of gold under Skógafoss. The Icelandic Times page adds that Þrasi was the first settler of Skógar, a great warrior skilled in supernatural arts, who lived just east of the waterfall. He is said to have feuded with Loðmundur the Aged: each diverted the river Jökulsá onto the other's land. When he grew old, Þrasi is said to have sunk in the pool of the waterfall a chest of money and valuables. Wikipedia gives his full name as Þrasi Þórólfsson; the other two sources do not give the patronymic.
+According to the page of the Environment Agency of Iceland, a settler named Þrasi, from Skógar, is said to have left a chest of gold under Skógafoss. The Icelandic Times page adds that Þrasi was the first settler of Skógar, a great warrior skilled in supernatural arts, who lived just east of the waterfall. He is said to have feuded with Loðmundur the Aged: each diverted the river Jökulsá onto the other's land. When he grew old, Þrasi is said to have sunk in the pool of the waterfall a chest of money and valuables. The online encyclopedia gives his full name as Þrasi Þórólfsson; the other two sources do not give the patronymic.
 
 ## The attempt to recover the chest
 

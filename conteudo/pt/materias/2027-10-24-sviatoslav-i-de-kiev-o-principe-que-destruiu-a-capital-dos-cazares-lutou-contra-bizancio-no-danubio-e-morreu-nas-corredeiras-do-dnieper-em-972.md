@@ -1,6 +1,6 @@
 ---
 titulo: "Sviatoslav I de Kiev: o príncipe que destruiu a capital dos cazares, lutou contra Bizâncio no Danúbio e morreu nas corredeiras do Dnieper em 972"
-resumo: "Sviatoslav foi príncipe de Kiev de 945 a 972, pagão a vida inteira, e o primeiro governante rus com nome eslavo. Veja o que a Wikipédia conta sobre a guerra contra os cazares, a campanha búlgara, o cerco de Dorostolon e a morte numa emboscada, e onde as fontes divergem."
+resumo: "Sviatoslav foi príncipe de Kiev de 945 a 972, pagão a vida inteira, e o primeiro governante rus com nome eslavo. Veja o que a fonte consultada conta sobre a guerra contra os cazares, a campanha búlgara, o cerco de Dorostolon e a morte numa emboscada, e onde as fontes divergem."
 secao: "Sagas e Reis"
 natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Sviatoslav, Kiev, Rus, cazares, Bulgária, Bizâncio, Dnieper, Sveneld]
 ---
 
-Sviatoslav I Igorevich (cerca de 943–972) foi príncipe de Kiev de 945 até a morte, em 972. A Wikipédia lembra que ele tem também o nome nórdico Sveinald e que o Primeiro Cronista o descreve como o primeiro governante rus de nome eslavo, ao contrário dos antecessores, de nomes de forma nórdica. Foi pagão a vida inteira: a mãe, Olga, se converteu em 957, e o tratado de 971 com João I Tzimisces registra os rus jurando por Perun e Veles.
+Sviatoslav I Igorevich (cerca de 943–972) foi príncipe de Kiev de 945 até a morte, em 972. A fonte consultada lembra que ele tem também o nome nórdico Sveinald e que o Primeiro Cronista o descreve como o primeiro governante rus de nome eslavo, ao contrário dos antecessores, de nomes de forma nórdica. Foi pagão a vida inteira: a mãe, Olga, se converteu em 957, e o tratado de 971 com João I Tzimisces registra os rus jurando por Perun e Veles.
 
 ## A infância e o aspecto
 
@@ -21,7 +21,7 @@ O pai, Igor, foi morto pelos drevlianos por volta de 945, e Olga governou como r
 
 ## Contra os cazares, por volta de 964 e 965
 
-A Wikipédia diz que a campanha pôs fim ao poder imperial dos cazares. Ele primeiro submeteu os vassalos eslavos orientais deles. Aos viáticos, que recusaram, o cronista atribui o aviso «quero ir contra vós». Atacou a Bulgária do Volga, com mercenários oguzes e pechenegues, destruiu a fortaleza de Sarkel, por volta de 965, e destruiu a capital, Atil. Não ocupou o coração do território cazar de forma duradoura, e o caminho das estepes e do mar Negro ficou aberto aos rus.
+A fonte consultada diz que a campanha pôs fim ao poder imperial dos cazares. Ele primeiro submeteu os vassalos eslavos orientais deles. Aos viáticos, que recusaram, o cronista atribui o aviso «quero ir contra vós». Atacou a Bulgária do Volga, com mercenários oguzes e pechenegues, destruiu a fortaleza de Sarkel, por volta de 965, e destruiu a capital, Atil. Não ocupou o coração do território cazar de forma duradoura, e o caminho das estepes e do mar Negro ficou aberto aos rus.
 
 ## Os Bálcãs, de 967 a 971
 

@@ -1,6 +1,6 @@
 ---
 titulo: "Lisbet Nypan: la curandera de Trøndelag que leía en la sal, el juicio de seis meses en 1670 y la escultura de 2005 en la escuela de Leinstrand"
-resumo: "Lisbet Nypan, curandera de la zona de Trondheim, fue condenada por brujería en 1670, la penúltima ejecución de este tipo en Noruega. Mira lo que cuenta Wikipedia sobre el «leer en la sal», el juicio, las diferencias entre fuentes y lo que se sabe de ella."
+resumo: "Lisbet Nypan, curandera de la zona de Trondheim, fue condenada por brujería en 1670, la penúltima ejecución de este tipo en Noruega. Mira lo que cuenta la fuente consultada sobre el «leer en la sal», el juicio, las diferencias entre fuentes y lo que se sabe de ella."
 secao: "Era vikinga"
 natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Lisbet Nypan, Trøndelag, Trondheim, curandera, caza de brujas, 1670, Noruega]
 ---
 
-Lisbet Nypan, nacida Elisabeth Pedersdotter Kulgrandstad, vivió de hacia 1610 a septiembre de 1670. Wikipedia la describe como una de las víctimas más conocidas de las cazas de brujas de Noruega y la penúltima persona ejecutada por brujería en el país. Su padre era Peder Kulgrandstad; la madre no tiene nombre conocido. Nació y fue bautizada en la granja Kulgrandstad, en Høllandet, a unos 40 km al suroeste de Trondheim.
+Lisbet Nypan, nacida Elisabeth Pedersdotter Kulgrandstad, vivió de hacia 1610 a septiembre de 1670. La fuente consultada la describe como una de las víctimas más conocidas de las cazas de brujas de Noruega y la penúltima persona ejecutada por brujería en el país. Su padre era Peder Kulgrandstad; la madre no tiene nombre conocido. Nació y fue bautizada en la granja Kulgrandstad, en Høllandet, a unos 40 km al suroeste de Trondheim.
 
 ## La familia y el oficio
 

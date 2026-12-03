@@ -1,6 +1,6 @@
 ---
 titulo: "Dirraquio, 18 de octubre de 1081: la batalla en que Roberto Guiscardo derrotó a Alejo I Comneno y los varegos de la guardia imperial fueron destruidos"
-resumo: "En 1081, el emperador bizantino Alejo I Comneno marchó contra el normando Roberto Guiscardo, que sitiaba Dirraquio, y perdió la batalla. Mira lo que cuenta la Wikipedia sobre la campaña, el papel de los varegos, el relato de Ana Comneno y lo que queda incierto."
+resumo: "En 1081, el emperador bizantino Alejo I Comneno marchó contra el normando Roberto Guiscardo, que sitiaba Dirraquio, y perdió la batalla. Mira lo que cuenta la fuente consultada sobre la campaña, el papel de los varegos, el relato de Ana Comneno y lo que queda incierto."
 secao: "Era vikinga"
 natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Dirraquio, Alejo I Comneno, Roberto Guiscardo, Guardia Varenga, Bizancio, normandos, Ana Comneno]
 ---
 
-La batalla de Dirraquio se libró el 18 de octubre de 1081, junto a Dirraquio, hoy Durrës, en Albania, la principal fortaleza bizantina de los Balcanes occidentales. La Wikipedia da la victoria a los normandos y la sitúa en la primera invasión normanda de los Balcanes. El emperador Alejo I Comneno (r. 1081–1118) se enfrentó a Roberto Guiscardo, duque de Apulia y Calabria, que tenía a su lado a su hijo Bohemundo de Tarento y a su esposa, Sichelgaita de Salerno.
+La batalla de Dirraquio se libró el 18 de octubre de 1081, junto a Dirraquio, hoy Durrës, en Albania, la principal fortaleza bizantina de los Balcanes occidentales. La fuente consultada da la victoria a los normandos y la sitúa en la primera invasión normanda de los Balcanes. El emperador Alejo I Comneno (r. 1081–1118) se enfrentó a Roberto Guiscardo, duque de Apulia y Calabria, que tenía a su lado a su hijo Bohemundo de Tarento y a su esposa, Sichelgaita de Salerno.
 
 ## Por qué la guerra
 
@@ -29,7 +29,7 @@ Alejo acampó el 15 de octubre y dividió el ejército en tres: Gregorio Pacuria
 
 ## Después
 
-La Wikipedia da unos 5000 muertos bizantinos, incluida la mayor parte de los varegos, y dice que las pérdidas normandas son desconocidas. Dirraquio cayó en febrero de 1082, cuando un ciudadano abrió las puertas. Alejo confiscó tesoros de la Iglesia para un nuevo ejército, y en 1083 venció a los normandos en Larisa. Los normandos se retiraron a Italia, y los venecianos recuperaron Dirraquio y Corfú.
+La fuente consultada da unos 5000 muertos bizantinos, incluida la mayor parte de los varegos, y dice que las pérdidas normandas son desconocidas. Dirraquio cayó en febrero de 1082, cuando un ciudadano abrió las puertas. Alejo confiscó tesoros de la Iglesia para un nuevo ejército, y en 1083 venció a los normandos en Larisa. Los normandos se retiraron a Italia, y los venecianos recuperaron Dirraquio y Corfú.
 
 ## Términos
 

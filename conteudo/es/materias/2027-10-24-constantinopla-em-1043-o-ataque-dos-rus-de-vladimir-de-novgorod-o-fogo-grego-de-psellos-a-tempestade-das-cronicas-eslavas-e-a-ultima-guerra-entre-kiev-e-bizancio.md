@@ -1,6 +1,6 @@
 ---
 titulo: "Constantinopla en 1043: el ataque de los rus de Vladimir de Nóvgorod, el fuego griego de Psellos, la tormenta de las crónicas eslavas y la última guerra entre Kiev y Bizancio"
-resumo: "En 1043, una flota rus enviada por Yaroslav el Sabio atacó Constantinopla y fracasó, la última guerra entre la Rus de Kiev y Bizancio. Mira lo que cuenta la Wikipedia, las dos versiones del desastre y lo que queda incierto, incluida una posible continuación en Quersoneso."
+resumo: "En 1043, una flota rus enviada por Yaroslav el Sabio atacó Constantinopla y fracasó, la última guerra entre la Rus de Kiev y Bizancio. Mira lo que cuenta la fuente consultada, las dos versiones del desastre y lo que queda incierto, incluida una posible continuación en Quersoneso."
 secao: "Sagas y reyes"
 natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
@@ -13,19 +13,19 @@ fontes:
 tags: [Constantinopla, 1043, Rus de Kiev, Yaroslav, Vladimir de Nóvgorod, fuego griego, Psellos, Bizancio]
 ---
 
-La guerra rus-bizantina de 1043 fue, según la Wikipedia, la última guerra entre la Rus de Kiev y Bizancio, y en la práctica un ataque naval fracasado a Constantinopla. Fue instigada por Yaroslav el Sabio y dirigida por su hijo mayor, Vladimir de Nóvgorod. La página cita como figura clave al almirante rutenio Iván Tvorimich.
+La guerra rus-bizantina de 1043 fue, según la fuente consultada, la última guerra entre la Rus de Kiev y Bizancio, y en la práctica un ataque naval fracasado a Constantinopla. Fue instigada por Yaroslav el Sabio y dirigida por su hijo mayor, Vladimir de Nóvgorod. La página cita como figura clave al almirante rutenio Iván Tvorimich.
 
 ## Dos versiones del desastre
 
-Los motivos de la guerra se describen como discutidos. En cuanto a la batalla, las fuentes cuentan cosas distintas. Miguel Psellos, testigo del episodio, tiene un relato que la Wikipedia llama exagerado: los rus habrían sido aniquilados cerca de la costa de Anatolia por una flota imperial superior, con fuego griego. Las crónicas eslavas dicen que la flota rus fue destruida por una tormenta. Se envió un escuadrón de 14 naves tras los monóxilos, los barcos de un solo tronco, dispersos, y Tvorimich los hundió. También rescató a Vladimir tras un naufragio.
+Los motivos de la guerra se describen como discutidos. En cuanto a la batalla, las fuentes cuentan cosas distintas. Miguel Psellos, testigo del episodio, tiene un relato que la fuente consultada llama exagerado: los rus habrían sido aniquilados cerca de la costa de Anatolia por una flota imperial superior, con fuego griego. Las crónicas eslavas dicen que la flota rus fue destruida por una tormenta. Se envió un escuadrón de 14 naves tras los monóxilos, los barcos de un solo tronco, dispersos, y Tvorimich los hundió. También rescató a Vladimir tras un naufragio.
 
 ## Los prisioneros y la paz
 
-Una fuerza rutena de 6000 hombres, bajo Vyshata, no participó en la acción naval, fue capturada y llevada a Constantinopla. La Wikipedia registra que 800 de los prisioneros habrían sido cegados, pero marca la afirmación como sin fuente. Vyshata pudo volver a Kiev cuando se cerró la paz, tres años después. Por el acuerdo, Vsévolod I se casó con una hija del emperador Constantino IX Monómaco, y su hijo, Vladimir Monómaco, tomó el nombre de su abuelo materno.
+Una fuerza rutena de 6000 hombres, bajo Vyshata, no participó en la acción naval, fue capturada y llevada a Constantinopla. La fuente consultada registra que 800 de los prisioneros habrían sido cegados, pero marca la afirmación como sin fuente. Vyshata pudo volver a Kiev cuando se cerró la paz, tres años después. Por el acuerdo, Vsévolod I se casó con una hija del emperador Constantino IX Monómaco, y su hijo, Vladimir Monómaco, tomó el nombre de su abuelo materno.
 
 ## ¿Una continuación en Quersoneso?
 
-Las fuentes griegas parecen indicar que la campaña terminó en 1043, pero la página argumenta que probablemente continuó. Vera Briusova concluye que las hostilidades se reanudaron en 1044 o 1045 y que Vladimir tomó Quersoneso. Tradiciones de Nóvgorod vinculan la fundación de la catedral de Santa Sofía de Nóvgorod, en 1045, a la victoria sobre los griegos, y la Wikipedia cita el «Tesoro de Korsun», que Vladimir habría llevado a Nóvgorod. Una inscripción hallada en Quersoneso dice que la puerta de la ciudad tuvo que ser reemplazada en 1059.
+Las fuentes griegas parecen indicar que la campaña terminó en 1043, pero la página argumenta que probablemente continuó. Vera Briusova concluye que las hostilidades se reanudaron en 1044 o 1045 y que Vladimir tomó Quersoneso. Tradiciones de Nóvgorod vinculan la fundación de la catedral de Santa Sofía de Nóvgorod, en 1045, a la victoria sobre los griegos, y la fuente consultada cita el «Tesoro de Korsun», que Vladimir habría llevado a Nóvgorod. Una inscripción hallada en Quersoneso dice que la puerta de la ciudad tuvo que ser reemplazada en 1059.
 
 ## Términos
 

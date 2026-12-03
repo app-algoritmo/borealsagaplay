@@ -16,15 +16,15 @@ fontes:
 tags: [Skógafoss, Þrasi, Skógar, foss, skatt, folketro, Island]
 ---
 
-Skógafoss er en av de mest kjente fossene på Sør-Island. Ifølge engelsk Wikipedia faller elven Skógá i ett fall på omtrent 60 meter, omtrent 25 meter bredt, over skrenten som markerte den gamle kystlinjen. I dag ligger havet omtrent 5 kilometer unna. Det som teller på denne siden, er tradisjonen knyttet til vannet: at en kiste med gull ligger under fallet. Under står det kildene sier, og hvor de avviker eller tier.
+Skógafoss er en av de mest kjente fossene på Sør-Island. Ifølge kilden faller elven Skógá i ett fall på omtrent 60 meter, omtrent 25 meter bredt, over skrenten som markerte den gamle kystlinjen. I dag ligger havet omtrent 5 kilometer unna. Det som teller på denne siden, er tradisjonen knyttet til vannet: at en kiste med gull ligger under fallet. Under står det kildene sier, og hvor de avviker eller tier.
 
 ## Fossen og stien over den
 
-En sti på østsiden går opp til passet Fimmvörðuháls, mellom breene Eyjafjallajökull og Mýrdalsjökull, og ned til Þórsmörk, derfra fortsetter Laugavegur-ruten til Landmannalaugar. En trapp med 527 trinn fører til toppen av fallet. Disse opplysningene kommer fra Wikipedia; sidene om tradisjonen sier ingenting om stier.
+En sti på østsiden går opp til passet Fimmvörðuháls, mellom breene Eyjafjallajökull og Mýrdalsjökull, og ned til Þórsmörk, derfra fortsetter Laugavegur-ruten til Landmannalaugar. En trapp med 527 trinn fører til toppen av fallet. Disse opplysningene kommer fra kilden; sidene om tradisjonen sier ingenting om stier.
 
 ## Þrasi og kisten
 
-Ifølge siden til Islands miljøbyrå skal en nybygger ved navn Þrasi, fra Skógar, ha latt en kiste med gull ligge under Skógafoss. Icelandic Times legger til at Þrasi var den første nybyggeren i Skógar, en stor kriger med kunnskap i overnaturlige kunster, som bodde rett øst for fossen. Han skal ha ligget i strid med Loðmundur den gamle: hver av dem ledet elven Jökulsá over på den andres jord. Da han ble gammel, skal Þrasi ha senket en kiste med penger og verdisaker i fossekulpen. Wikipedia gir hans fulle navn som Þrasi Þórólfsson; de to andre kildene oppgir ikke farsnavnet.
+Ifølge siden til Islands miljøbyrå skal en nybygger ved navn Þrasi, fra Skógar, ha latt en kiste med gull ligge under Skógafoss. Icelandic Times legger til at Þrasi var den første nybyggeren i Skógar, en stor kriger med kunnskap i overnaturlige kunster, som bodde rett øst for fossen. Han skal ha ligget i strid med Loðmundur den gamle: hver av dem ledet elven Jökulsá over på den andres jord. Da han ble gammel, skal Þrasi ha senket en kiste med penger og verdisaker i fossekulpen. Nettleksikonet gir hans fulle navn som Þrasi Þórólfsson; de to andre kildene oppgir ikke farsnavnet.
 
 ## Forsøket på å få opp kisten
 

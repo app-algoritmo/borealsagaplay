@@ -1,6 +1,6 @@
 ---
 titulo: "Helgeå, 1025 eller 1026: sjøslaget der flåten til Knut den mektige møtte Olav II av Norge og Anund Jakob av Sverige, og demningen som oversvømte elva"
-resumo: "I slaget ved Helgeå, eller Den hellige elv, seilte flåten til Knut den mektige inn i en elv der nordmenn og svensker hadde bygd en demning. Se hva Wikipedia forteller, hva Snorre og Anglosaksisk krønike sier, og hvorfor året, stedet og vinneren er omdiskutert."
+resumo: "I slaget ved Helgeå, eller Den hellige elv, seilte flåten til Knut den mektige inn i en elv der nordmenn og svensker hadde bygd en demning. Se hva kilden forteller, hva Snorre og Anglosaksisk krønike sier, og hvorfor året, stedet og vinneren er omdiskutert."
 secao: "Sagaer og konger"
 natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Helgeå, Knut den mektige, Olav II av Norge, Anund Jakob, Ulv jarl, Heimskringla, sjøslag]
 ---
 
-Slaget ved Helgeå, også kalt slaget ved Den hellige elv, var et sjøslag ved munningen av elva Helge. Wikipedia oppgir året som 1026, men Anglosaksisk krønike setter det til 1025. På den ene siden sto marinen til den danske kongen Knut den mektige, som omfattet engelske styrker og ble ledet av Ulv jarl. På den andre en styrke av nordmenn og svensker ledet av Olav II av Norge og Anund Jakob av Sverige, som, mens Knut hadde forpliktelser i England, angrep dansk skipsfart i Østersjøen.
+Slaget ved Helgeå, også kalt slaget ved Den hellige elv, var et sjøslag ved munningen av elva Helge. Kilden oppgir året som 1026, men Anglosaksisk krønike setter det til 1025. På den ene siden sto marinen til den danske kongen Knut den mektige, som omfattet engelske styrker og ble ledet av Ulv jarl. På den andre en styrke av nordmenn og svensker ledet av Olav II av Norge og Anund Jakob av Sverige, som, mens Knut hadde forpliktelser i England, angrep dansk skipsfart i Østersjøen.
 
 ## Demningen
 

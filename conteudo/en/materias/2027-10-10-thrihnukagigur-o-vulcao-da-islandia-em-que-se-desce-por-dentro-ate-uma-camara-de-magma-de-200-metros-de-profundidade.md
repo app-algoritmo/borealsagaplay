@@ -14,23 +14,23 @@ fontes:
 tags: [Þrihnúkagígur, Thrihnukagigur, volcano, magma chamber, Iceland, Brennisteinsfjöll, Árni B. Stefánsson]
 ---
 
-Þrihnúkagígur, also spelled Thrihnukagigur, lies in the Brennisteinsfjöll volcanic system, near Reykjavík, Iceland. According to English Wikipedia, it has not erupted for more than 4,000 years and is the only volcano in the world where you descend into a magma chamber, by lift. The source Live Science gives the same idea and slightly different numbers. The place draws attention because the magma has gone, and the space it occupied was left empty.
+Þrihnúkagígur, also spelled Thrihnukagigur, lies in the Brennisteinsfjöll volcanic system, near Reykjavík, Iceland. According to the source consulted, it has not erupted for more than 4,000 years and is the only volcano in the world where you descend into a magma chamber, by lift. The source Live Science gives the same idea and slightly different numbers. The place draws attention because the magma has gone, and the space it occupied was left empty.
 
 ## The numbers
 
-Wikipedia gives an area of 3,270 square metres and a depth of 213 metres, without saying whether they refer to the chamber or the whole crater. Live Science gives about 210 metres of depth (700 feet), more than double the height of the Statue of Liberty with its pedestal, and a floor area of about 3,120 square metres. The numbers differ little, which is why they appear here as an order of magnitude.
+The source consulted gives an area of 3,270 square metres and a depth of 213 metres, without saying whether they refer to the chamber or the whole crater. Live Science gives about 210 metres of depth (700 feet), more than double the height of the Statue of Liberty with its pedestal, and a floor area of about 3,120 square metres. The numbers differ little, which is why they appear here as an order of magnitude.
 
 ## The last eruption
 
-Wikipedia says the volcano has not erupted for 4,000 years. Live Science says about 4,500 years ago. The two sources do not agree, and neither explains the difference.
+The source consulted says the volcano has not erupted for 4,000 years. Live Science says about 4,500 years ago. The two sources do not agree, and neither explains the difference.
 
 ## The discovery
 
-Wikipedia says the cave explorer Árni B. Stefánsson discovered the place in 1974. Live Science does not mention this discovery, and neither source carries an earlier rope descent.
+The source consulted says the cave explorer Árni B. Stefánsson discovered the place in 1974. Live Science does not mention this discovery, and neither source carries an earlier rope descent.
 
 ## The lift
 
-According to Live Science, an open-cabin lift, built in 2010 for scientists, has been used since 2012 to take visitors into the chamber. They descend in a metal cage and can then roam the cave floor freely. Wikipedia says the «Inside the Volcano» tour, by the company 3H Travel, is the only one open to the general public and that the place opened to visitors in 2012.
+According to Live Science, an open-cabin lift, built in 2010 for scientists, has been used since 2012 to take visitors into the chamber. They descend in a metal cage and can then roam the cave floor freely. The source consulted says the «Inside the Volcano» tour, by the company 3H Travel, is the only one open to the general public and that the place opened to visitors in 2012.
 
 ## The colours of the walls
 

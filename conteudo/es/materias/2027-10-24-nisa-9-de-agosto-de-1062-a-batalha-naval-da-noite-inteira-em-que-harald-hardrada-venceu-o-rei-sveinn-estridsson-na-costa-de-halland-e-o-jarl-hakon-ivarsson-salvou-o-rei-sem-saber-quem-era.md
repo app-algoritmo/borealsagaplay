@@ -1,6 +1,6 @@
 ---
 titulo: "Niså, 9 de agosto de 1062: la batalla naval de toda la noche en que Harald Hardrada venció al rey Sveinn Estridsson frente a la costa de Halland, y el jarl Håkon Ivarsson salvó al rey sin saber quién era"
-resumo: "En la batalla de Niså, las flotas de Harald Hardrada y del rey Sveinn Estridsson ataron sus barcos y lucharon desde la tarde hasta el amanecer. Mira lo que cuenta la Wikipedia, el papel de Håkon Ivarsson y por qué la victoria noruega no decidió la guerra."
+resumo: "En la batalla de Niså, las flotas de Harald Hardrada y del rey Sveinn Estridsson ataron sus barcos y lucharon desde la tarde hasta el amanecer. Mira lo que cuenta la fuente consultada, el papel de Håkon Ivarsson y por qué la victoria noruega no decidió la guerra."
 secao: "Sagas y reyes"
 natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Niså, Harald Hardrada, Sveinn Estridsson, Håkon Ivarsson, Halland, Snorri Sturluson, batalla naval]
 ---
 
-La batalla de Niså fue un combate naval librado el 9 de agosto de 1062, en el río Nissan, en Halland, entonces parte de Dinamarca y hoy de Suecia. La Wikipedia la da como victoria noruega, pero no decisiva. De un lado estaba el rey Harald Hardrada de Noruega, con el jarl Håkon Ivarsson al mando de las fuerzas de Trøndelag. Del otro, el rey Sveinn II Estridsson de Dinamarca, con el jarl Finn Arnesson.
+La batalla de Niså fue un combate naval librado el 9 de agosto de 1062, en el río Nissan, en Halland, entonces parte de Dinamarca y hoy de Suecia. La fuente consultada la da como victoria noruega, pero no decisiva. De un lado estaba el rey Harald Hardrada de Noruega, con el jarl Håkon Ivarsson al mando de las fuerzas de Trøndelag. Del otro, el rey Sveinn II Estridsson de Dinamarca, con el jarl Finn Arnesson.
 
 ## Por qué la guerra
 

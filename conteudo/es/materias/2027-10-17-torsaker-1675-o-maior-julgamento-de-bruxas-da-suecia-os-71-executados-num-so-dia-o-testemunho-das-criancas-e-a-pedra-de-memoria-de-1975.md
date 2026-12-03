@@ -1,6 +1,6 @@
 ---
 titulo: "Torsåker, 1675: el mayor juicio de brujas de Suecia, los 71 ejecutados en un solo día, el testimonio de los niños y la piedra de memoria de 1975"
-resumo: "En Torsåker, Suecia, unas cien personas fueron acusadas de brujería y 71 fueron ejecutadas en un solo día, en 1675. Mira lo que cuenta Wikipedia sobre el proceso, los niños que testificaron, cómo terminó y lo que queda incierto."
+resumo: "En Torsåker, Suecia, unas cien personas fueron acusadas de brujería y 71 fueron ejecutadas en un solo día, en 1675. Mira lo que cuenta la fuente consultada sobre el proceso, los niños que testificaron, cómo terminó y lo que queda incierto."
 secao: "Era vikinga"
 natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Torsåker, caza de brujas, Suecia, 1675, Blåkulla, Hornæus, Härnösand]
 ---
 
-Los juicios de Torsåker, en Suecia, fueron, según Wikipedia, los mayores juicios de brujas de la historia sueca. Ocurrieron en 1675 en la parroquia de Torsåker; el cuerpo de la página da el 15 de octubre de 1674 como inicio, y Wikipedia deja la incoherencia sin explicar. Formaban parte del pánico de brujería llamado «stora oväsendet» (el Gran Alboroto), que vino después del juicio de Märet Jonsdotter, en 1668, en Dalarna.
+Los juicios de Torsåker, en Suecia, fueron, según la fuente consultada, los mayores juicios de brujas de la historia sueca. Ocurrieron en 1675 en la parroquia de Torsåker; el cuerpo de la página da el 15 de octubre de 1674 como inicio, y la fuente consultada deja la incoherencia sin explicar. Formaban parte del pánico de brujería llamado «stora oväsendet» (el Gran Alboroto), que vino después del juicio de Märet Jonsdotter, en 1668, en Dalarna.
 
 ## Cuántos fueron
 
@@ -25,7 +25,7 @@ Johannes Wattrangius, de Torsåker, pidió a Laurentius Christophori Hornæus, d
 
 ## El testimonio de los niños
 
-La mayoría de los testigos eran niños, que acusaban a adultos de llevarlos al aquelarre de Satanás en Blåkulla. Wikipedia dice que Hornæus usó coerción para obtener el testimonio que quería, incluidos azotes, sumergir a los niños en agua helada por un agujero en el hielo y una puesta en escena de que serían hervidos en un horno.
+La mayoría de los testigos eran niños, que acusaban a adultos de llevarlos al aquelarre de Satanás en Blåkulla. La fuente consultada dice que Hornæus usó coerción para obtener el testimonio que quería, incluidos azotes, sumergir a los niños en agua helada por un agujero en el hielo y una puesta en escena de que serían hervidos en un horno.
 
 ## La ejecución
 
@@ -41,6 +41,6 @@ Aquelarre: reunión imaginada de brujas con el diablo. Blåkulla: el lugar del a
 
 ## Lo que queda incierto
 
-No se sabe cuántos de los cerca de cien acusados fueron condenados y no ejecutados; Jöns Hornæus afirma que muchos escaparon y que algunas mujeres se salvaron por estar embarazadas. Los documentos originales de 1674 dan poca información y son de mala calidad. La fuente principal es un relato de segunda mano, escrito en 1735 por Jöns Hornæus, nieto de Laurentius, a partir del dictado de su abuela, unos sesenta años después. Wikipedia dice que dos niños que señalaban a mujeres fueron hallados muertos, pero no explica quién fue el responsable.
+No se sabe cuántos de los cerca de cien acusados fueron condenados y no ejecutados; Jöns Hornæus afirma que muchos escaparon y que algunas mujeres se salvaron por estar embarazadas. Los documentos originales de 1674 dan poca información y son de mala calidad. La fuente principal es un relato de segunda mano, escrito en 1735 por Jöns Hornæus, nieto de Laurentius, a partir del dictado de su abuela, unos sesenta años después. La fuente consultada dice que dos niños que señalaban a mujeres fueron hallados muertos, pero no explica quién fue el responsable.
 
 Para llevar las piedras a lo alto de la colina y levantar la piedra de memoria sin dejarla caer, juega [La piedra de memoria](/es/juego-la-piedra-de-memoria/).

@@ -14,23 +14,23 @@ fontes:
 tags: [Reynisdrangar, Reynisfjara, Vík, troll, basalt, Island, folketro]
 ---
 
-Reynisdrangar er basaltklipper som reiser seg fra havet under fjellet Reynisfjall, nær tettstedet Vík í Mýrdal på Sør-Island. Engelsk Wikipedia kaller dem «sea stacks», frittstående steinsøyler i havet. Rundt dem ligger den svarte sandstranden Reynisfjara. Her er sagnet om klippene og hva kildene sier om stedet.
+Reynisdrangar er basaltklipper som reiser seg fra havet under fjellet Reynisfjall, nær tettstedet Vík í Mýrdal på Sør-Island. Kilden kaller dem «sea stacks», frittstående steinsøyler i havet. Rundt dem ligger den svarte sandstranden Reynisfjara. Her er sagnet om klippene og hva kildene sier om stedet.
 
 ## Fortellingen om trollene og skipet
 
-Ifølge Wikipedia prøvde to troll, uten hell, å dra et skip med tre master i land. Ved daggry ble de til steinnåler, og de nålene er Reynisdrangar. Reiseguiden forteller en variant: troll så et skip på havet om natten og vasset ut i vannet for å dra det i land, men dagen tok dem, og de og skipet ble til stein.
+Ifølge kilden prøvde to troll, uten hell, å dra et skip med tre master i land. Ved daggry ble de til steinnåler, og de nålene er Reynisdrangar. Reiseguiden forteller en variant: troll så et skip på havet om natten og vasset ut i vannet for å dra det i land, men dagen tok dem, og de og skipet ble til stein.
 
 ## Den andre fortellingen
 
-Wikipedia gjengir en annen historie: to troll skal ha bortført og frosset ned kona til en mann, og han fikk dem til å sverge på aldri å drepe igjen. Reiseguiden forteller den annerledes: to andre troll skal ha myrdet en kvinne, og mannen lurte dem til å komme ut om natten, og de ble til stein. Ifølge guiden skal restene av disse trollene ligge inne i landet. De to versjonene har samme slutt, troll tatt av lyset, og avviker i resten.
+Kilden gjengir en annen historie: to troll skal ha bortført og frosset ned kona til en mann, og han fikk dem til å sverge på aldri å drepe igjen. Reiseguiden forteller den annerledes: to andre troll skal ha myrdet en kvinne, og mannen lurte dem til å komme ut om natten, og de ble til stein. Ifølge guiden skal restene av disse trollene ligge inne i landet. De to versjonene har samme slutt, troll tatt av lyset, og avviker i resten.
 
 ## Geologien
 
-Guiden beskriver formasjonene som restene av store havklipper av basalt, som står ute i havet under Reynisfjall. Den oppgir høyden til 66 meter. Wikipedia oppgir ingen høyde. Ingen av kildene oppgir antallet nåler, og guiden navngir ikke hver enkelt.
+Guiden beskriver formasjonene som restene av store havklipper av basalt, som står ute i havet under Reynisfjall. Den oppgir høyden til 66 meter. Kilden oppgir ingen høyde. Ingen av kildene oppgir antallet nåler, og guiden navngir ikke hver enkelt.
 
 ## Stranden
 
-Wikipedia sier at Reynisfjara i 1991 ble rangert som en av de ti vakreste ikke-tropiske strendene og i 2021 som den sjette beste stranden i verden. Guiden har en advarsel: det finnes ingen betydelig landmasse mellom Reynisfjara og Antarktis, så bølger kan bygge seg opp over Atlanterhavet og skylle langt opp på sanden, selv på rolige sommerdager. Guiden anbefaler å holde minst 30 meters avstand til vannkanten. Den sier bare at «folk har dødd her før», uten tall.
+Kilden sier at Reynisfjara i 1991 ble rangert som en av de ti vakreste ikke-tropiske strendene og i 2021 som den sjette beste stranden i verden. Guiden har en advarsel: det finnes ingen betydelig landmasse mellom Reynisfjara og Antarktis, så bølger kan bygge seg opp over Atlanterhavet og skylle langt opp på sanden, selv på rolige sommerdager. Guiden anbefaler å holde minst 30 meters avstand til vannkanten. Den sier bare at «folk har dødd her før», uten tall.
 
 ## Tilgang
 
@@ -46,6 +46,6 @@ Basalt: mørk vulkansk bergart. Sea stack: en frittstående steinsøyle i havet.
 
 ## Det som er usikkert
 
-Høyden på 66 meter kommer bare fra en reiseguide. Ingen kilde oppgir antallet nåler. De to fortellingene har versjoner som avviker, og ingen kilde sier hvilken gammel tekst de kommer fra. Wikipedia nevner serien «Katla» som en nyere referanse, ikke som kilde til fortellingen. Om dødsfall på stranden sier guiden bare at de har skjedd.
+Høyden på 66 meter kommer bare fra en reiseguide. Ingen kilde oppgir antallet nåler. De to fortellingene har versjoner som avviker, og ingen kilde sier hvilken gammel tekst de kommer fra. Kilden nevner serien «Katla» som en nyere referanse, ikke som kilde til fortellingen. Om dødsfall på stranden sier guiden bare at de har skjedd.
 
 For å trykke på steintrollene som dukker opp på stranden og unngå bølgene som skyller opp på sanden, spill [Steintrollene](/no/spill-steintrollene/).

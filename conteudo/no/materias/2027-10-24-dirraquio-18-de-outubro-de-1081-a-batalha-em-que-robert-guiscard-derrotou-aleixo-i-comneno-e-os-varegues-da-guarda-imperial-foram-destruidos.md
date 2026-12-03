@@ -1,6 +1,6 @@
 ---
 titulo: "Dyrrhachium, 18. oktober 1081: slaget der Robert Guiscard beseiret Alexios I Komnenos og væringene i keisergarden ble utslettet"
-resumo: "I 1081 marsjerte den bysantinske keiseren Alexios I Komnenos mot normannerne under Robert Guiscard, som beleiret Dyrrhachium, og tapte slaget. Se hva Wikipedia forteller om kampanjen, væringenes rolle, Anna Komnenas beretning og det som er usikkert."
+resumo: "I 1081 marsjerte den bysantinske keiseren Alexios I Komnenos mot normannerne under Robert Guiscard, som beleiret Dyrrhachium, og tapte slaget. Se hva kilden forteller om kampanjen, væringenes rolle, Anna Komnenas beretning og det som er usikkert."
 secao: "Vikingtid"
 natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Dyrrhachium, Alexios I Komnenos, Robert Guiscard, væringgarden, Bysants, normannerne, Anna Komnena]
 ---
 
-Slaget ved Dyrrhachium sto 18. oktober 1081 utenfor Dyrrhachium, i dag Durrës i Albania, den viktigste bysantinske festningen i det vestlige Balkan. Wikipedia gir seieren til normannerne og setter slaget i den første normanniske invasjonen av Balkan. Keiser Alexios I Komnenos (r. 1081–1118) møtte Robert Guiscard, hertug av Apulia og Calabria, som hadde sønnen Bohemund av Taranto og kona Sikelgaita av Salerno ved sin side.
+Slaget ved Dyrrhachium sto 18. oktober 1081 utenfor Dyrrhachium, i dag Durrës i Albania, den viktigste bysantinske festningen i det vestlige Balkan. Kilden gir seieren til normannerne og setter slaget i den første normanniske invasjonen av Balkan. Keiser Alexios I Komnenos (r. 1081–1118) møtte Robert Guiscard, hertug av Apulia og Calabria, som hadde sønnen Bohemund av Taranto og kona Sikelgaita av Salerno ved sin side.
 
 ## Hvorfor krigen
 
@@ -29,7 +29,7 @@ Alexios slo leir 15. oktober og delte hæren i tre: Gregorios Pakourianos til ve
 
 ## Etterpå
 
-Wikipedia oppgir omkring 5 000 døde bysantinere, blant dem de fleste væringene, og sier at de normanniske tapene er ukjente. Dyrrhachium falt i februar 1082, da en borger åpnet portene. Alexios inndro kirkeskatter til en ny hær, og i 1083 slo han normannerne ved Larissa. Normannerne trakk seg tilbake til Italia, og venetianerne tok Dyrrhachium og Korfu tilbake.
+Kilden oppgir omkring 5 000 døde bysantinere, blant dem de fleste væringene, og sier at de normanniske tapene er ukjente. Dyrrhachium falt i februar 1082, da en borger åpnet portene. Alexios inndro kirkeskatter til en ny hær, og i 1083 slo han normannerne ved Larissa. Normannerne trakk seg tilbake til Italia, og venetianerne tok Dyrrhachium og Korfu tilbake.
 
 ## Begreper
 

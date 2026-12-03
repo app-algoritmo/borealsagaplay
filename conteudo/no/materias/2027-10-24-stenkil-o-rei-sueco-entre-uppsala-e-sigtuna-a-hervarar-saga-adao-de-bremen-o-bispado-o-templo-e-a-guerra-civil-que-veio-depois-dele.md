@@ -1,6 +1,6 @@
 ---
 titulo: "Stenkil, den svenske kongen mellom Uppsala og Sigtuna: Hervarar saga, Adam av Bremen, bispedømmet, tempelet og borgerkrigen som fulgte etter ham"
-resumo: "Stenkil regjerte Sverige fra omkring 1060 til 1066, mellom et gammelt tempel i Uppsala og et nytt bispedømme i Sigtuna. Se hva Wikipedia forteller, hva Hervarar saga og Adam av Bremen sier og hva som er usikkert."
+resumo: "Stenkil regjerte Sverige fra omkring 1060 til 1066, mellom et gammelt tempel i Uppsala og et nytt bispedømme i Sigtuna. Se hva kilden forteller, hva Hervarar saga og Adam av Bremen sier og hva som er usikkert."
 secao: "Sagaer og konger"
 natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
@@ -13,15 +13,15 @@ fontes:
 tags: [Stenkil, Sverige, Uppsala, Sigtuna, Adam av Bremen, Hervarar saga, Harald Hardråde, Håkon jarl]
 ---
 
-Stenkil var konge av Sverige fra omkring 1060 til 1066, ifølge Wikipedia. Han dukker opp i kilder som er svært ulike hverandre, og det er det som gjør skikkelsen interessant: hver forteller en del, og ingen forteller alt.
+Stenkil var konge av Sverige fra omkring 1060 til 1066, ifølge kilden. Han dukker opp i kilder som er svært ulike hverandre, og det er det som gjør skikkelsen interessant: hver forteller en del, og ingen forteller alt.
 
 ## Hva hver kilde sier
 
-Hervarar saga og Adam av Bremen er sidens hovedkilder. Adam av Bremen skriver fra kirkens synspunkt og er opptatt av kristningen av riket. Sagaen er mye yngre og har en annen slags interesse. Wikipedia bruker begge side om side og lar det være synlig hvor de ikke stemmer overens.
+Hervarar saga og Adam av Bremen er sidens hovedkilder. Adam av Bremen skriver fra kirkens synspunkt og er opptatt av kristningen av riket. Sagaen er mye yngre og har en annen slags interesse. Kilden bruker begge side om side og lar det være synlig hvor de ikke stemmer overens.
 
 ## Kirken, Sigtuna og tempelet i Uppsala
 
-Siden knytter Stenkils regjeringstid til bispedømmet i Sigtuna og til en strid om tempelet i Uppsala. I fortellingen fungerer de to stedene som to poler: Sigtuna, byen knyttet til kirken, og Uppsala, det gamle religiøse sentret. Det man vet om striden kommer fra kildene ovenfor, og Wikipedia presenterer den som en del av bildet av regjeringstiden, uten å avgjøre detaljene.
+Siden knytter Stenkils regjeringstid til bispedømmet i Sigtuna og til en strid om tempelet i Uppsala. I fortellingen fungerer de to stedene som to poler: Sigtuna, byen knyttet til kirken, og Uppsala, det gamle religiøse sentret. Det man vet om striden kommer fra kildene ovenfor, og kilden presenterer den som en del av bildet av regjeringstiden, uten å avgjøre detaljene.
 
 ## Håkon jarl og Harald Hardråde, 1064–65
 
@@ -29,7 +29,7 @@ I årene 1064 og 1065 registrerer siden et forhold mellom Stenkil, Håkon jarl o
 
 ## Sønner og borgerkrig
 
-Stenkil hadde sønner som også kom til makten, Halsten og Inge. Etter hans død, i 1066, ble det borgerkrig. Wikipedia viser dermed en regjeringstid som ser stabil ut mens han levde, og som lar tronfølgen stå åpen.
+Stenkil hadde sønner som også kom til makten, Halsten og Inge. Etter hans død, i 1066, ble det borgerkrig. Kilden viser dermed en regjeringstid som ser stabil ut mens han levde, og som lar tronfølgen stå åpen.
 
 ## Begreper
 

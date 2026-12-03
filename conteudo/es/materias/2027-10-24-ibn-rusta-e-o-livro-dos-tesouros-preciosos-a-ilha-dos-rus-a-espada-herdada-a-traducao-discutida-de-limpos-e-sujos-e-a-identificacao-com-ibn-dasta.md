@@ -1,6 +1,6 @@
 ---
 titulo: "Ibn Rusta y el Libro de los Tesoros Preciosos: la isla de los rus, la espada heredada, la traducción discutida de «limpios» y «sucios» y la identificación con Ibn Dasta"
-resumo: "Ibn Rusta escribió el Kitab al-A'lak an-Nafisa, un libro de geografía con una descripción de los rus. Mira lo que cuenta la Wikipedia sobre la isla de tres días de camino, la espada dejada en herencia, la disputa de traducción y lo que queda incierto."
+resumo: "Ibn Rusta escribió el Kitab al-A'lak an-Nafisa, un libro de geografía con una descripción de los rus. Mira lo que cuenta la fuente consultada sobre la isla de tres días de camino, la espada dejada en herencia, la disputa de traducción y lo que queda incierto."
 secao: "Sagas y reyes"
 natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Ibn Rusta, Kitab al-A'lak an-Nafisa, Rus, geografía árabe, Chwolson, Kmoskó, Ibn Dasta, Escandinavia]
 ---
 
-Ibn Rusta es conocido por un libro de geografía, el Kitab al-A'lak an-Nafisa, que contiene una descripción de los rus. Es una de las fuentes árabes citadas en los estudios sobre los rus del este, y la página de la Wikipedia reúne lo que se discute sobre él.
+Ibn Rusta es conocido por un libro de geografía, el Kitab al-A'lak an-Nafisa, que contiene una descripción de los rus. Es una de las fuentes árabes citadas en los estudios sobre los rus del este, y la página de la fuente consultada reúne lo que se discute sobre él.
 
 ## La isla de los rus
 
@@ -21,11 +21,11 @@ En el relato, los rus viven en una isla. La página habla de una isla que se tar
 
 ## «Limpios» y «sucios»
 
-La Wikipedia registra una disputa de traducción ligada a Chwolson. En un pasaje sobre los rus aparece una palabra que él tradujo como «limpios» y otra como «sucios». La lectura se discute, y la página lo trata como una cuestión de traducción, no como un hecho cerrado sobre la vida de los rus.
+La fuente consultada registra una disputa de traducción ligada a Chwolson. En un pasaje sobre los rus aparece una palabra que él tradujo como «limpios» y otra como «sucios». La lectura se discute, y la página lo trata como una cuestión de traducción, no como un hecho cerrado sobre la vida de los rus.
 
 ## ¿Quién era el autor?
 
-Mihály Kmoskó propuso que Ibn Rusta era el mismo autor que Ibn Dasta. La Wikipedia registra la identificación como una propuesta. Que la identificación se acepte o no cambia la forma de citar la obra, y por eso las notas de los estudiosos discuten el nombre.
+Mihály Kmoskó propuso que Ibn Rusta era el mismo autor que Ibn Dasta. La fuente consultada registra la identificación como una propuesta. Que la identificación se acepte o no cambia la forma de citar la obra, y por eso las notas de los estudiosos discuten el nombre.
 
 ## Términos
 

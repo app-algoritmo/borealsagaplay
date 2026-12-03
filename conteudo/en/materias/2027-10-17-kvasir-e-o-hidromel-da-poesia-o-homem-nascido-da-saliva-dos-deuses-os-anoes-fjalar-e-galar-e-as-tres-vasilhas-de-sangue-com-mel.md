@@ -14,7 +14,7 @@ fontes:
 tags: [Kvasir, Mead of Poetry, Fjalar, Galar, Odin, Æsir, Vanir, Edda]
 ---
 
-Kvasir is a figure of Norse mythology linked to the origin of poetry. Wikipedia tells, from the Skáldskaparmál (ch. 57) by Snorri Sturluson, in the 13th century, that he was born from the saliva of the Æsir and the Vanir, when the two groups of gods spat into a vessel to seal a truce. Britannica confirms that the gods spat into a shared vessel, in an ancient peace ritual, and describes Kvasir as a poet and «the wisest of all men».
+Kvasir is a figure of Norse mythology linked to the origin of poetry. The online encyclopedia tells, from the Skáldskaparmál (ch. 57) by Snorri Sturluson, in the 13th century, that he was born from the saliva of the Æsir and the Vanir, when the two groups of gods spat into a vessel to seal a truce. Britannica confirms that the gods spat into a shared vessel, in an ancient peace ritual, and describes Kvasir as a poet and «the wisest of all men».
 
 ## A sage who answered everything
 
@@ -26,7 +26,7 @@ The dwarfs Fjalar and Galar invited him to a talk in private, killed him and dra
 
 ## The mead
 
-According to Wikipedia, the blood was divided into three vessels: two vats, Són and Boðn, and a cauldron, Óðrerir. The dwarfs mixed it with honey and made a mead; whoever drank it became a poet or a scholar. Bragi says it reached mankind through Odin. «Kvasir's blood» is a poetic expression for poetry, and Wikipedia documents it in the 10th-century poem Vellekla, by Einarr skálaglamm.
+According to the source consulted, the blood was divided into three vessels: two vats, Són and Boðn, and a cauldron, Óðrerir. The dwarfs mixed it with honey and made a mead; whoever drank it became a poet or a scholar. Bragi says it reached mankind through Odin. «Kvasir's blood» is a poetic expression for poetry, and the source consulted documents it in the 10th-century poem Vellekla, by Einarr skálaglamm.
 
 ## Terms
 
@@ -34,6 +34,6 @@ According to Wikipedia, the blood was divided into three vessels: two vats, Són
 
 ## What remains uncertain
 
-The two sources differ on who made the mead: Wikipedia says the dwarfs and Britannica, the giant Suttung. Wikipedia says the origin of Kvasir's name is uncertain; some scholars link it to the Slavic word for a fermented drink. The version of the Ynglinga saga, in which he is a Vanir hostage, is a very different account from the gods' spit.
+The two sources differ on who made the mead: The online encyclopedia says the dwarfs and Britannica, the giant Suttung. The online encyclopedia says the origin of Kvasir's name is uncertain; some scholars link it to the Slavic word for a fermented drink. The version of the Ynglinga saga, in which he is a Vanir hostage, is a very different account from the gods' spit.
 
 To move the vessel and catch the falling drops of honey, without the sparks, play [The vessel of mead](/game-the-vessel-of-mead/).

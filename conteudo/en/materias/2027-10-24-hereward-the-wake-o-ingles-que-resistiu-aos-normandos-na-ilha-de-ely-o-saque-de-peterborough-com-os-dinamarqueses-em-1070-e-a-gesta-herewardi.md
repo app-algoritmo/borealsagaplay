@@ -13,11 +13,11 @@ fontes:
 tags: [Hereward, Ely, Peterborough, Norman conquest, Danelaw, Sweyn Estridsson, Gesta Herewardi]
 ---
 
-Hereward was an Anglo-Saxon nobleman and a leader of local resistance to the Norman conquest of England. Wikipedia also calls him Hereward the Outlaw, or the Exile, gives the dates c. 1035 to c. 1072 and says his base in the revolt was the Isle of Ely, in eastern England. Legend places him in the Fens, the marshes of Cambridgeshire, Lincolnshire and Norfolk.
+Hereward was an Anglo-Saxon nobleman and a leader of local resistance to the Norman conquest of England. The source consulted also calls him Hereward the Outlaw, or the Exile, gives the dates c. 1035 to c. 1072 and says his base in the revolt was the Isle of Ely, in eastern England. Legend places him in the Fens, the marshes of Cambridgeshire, Lincolnshire and Norfolk.
 
 ## The sources
 
-There is the Anglo-Saxon Chronicle, in the version written at Peterborough Abbey, the Domesday Book of 1086, which records a Hereward holding land, and the Liber Eliensis, in Latin, from the mid-12th century. The most detailed source is the Gesta Herewardi, probably from about 1109 to 1131, which presents itself as a translation of a lost Old English work, attributed to Leofric the Deacon. Wikipedia notes that the text is a eulogy and that the sources contradict one another: the Gesta puts the attack on Peterborough after the siege of Ely, the Chronicle puts it before, and historians generally prefer the Chronicle.
+There is the Anglo-Saxon Chronicle, in the version written at Peterborough Abbey, the Domesday Book of 1086, which records a Hereward holding land, and the Liber Eliensis, in Latin, from the mid-12th century. The most detailed source is the Gesta Herewardi, probably from about 1109 to 1131, which presents itself as a translation of a lost Old English work, attributed to Leofric the Deacon. The source consulted notes that the text is a eulogy and that the sources contradict one another: the Gesta puts the attack on Peterborough after the siege of Ely, the Chronicle puts it before, and historians generally prefer the Chronicle.
 
 ## The sack of Peterborough
 

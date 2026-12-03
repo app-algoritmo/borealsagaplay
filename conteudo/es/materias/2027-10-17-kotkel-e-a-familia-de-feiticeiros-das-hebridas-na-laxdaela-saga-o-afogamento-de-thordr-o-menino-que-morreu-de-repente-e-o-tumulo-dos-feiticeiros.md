@@ -14,7 +14,7 @@ fontes:
 tags: [Kotkel, Laxdæla saga, Gríma, Hallbjörn, Stígandi, Hébridas, brujería]
 ---
 
-En la Laxdæla saga hay una familia de origen extranjero a la que el vecindario culpa de todo lo malo: Kotkel, su mujer Gríma y los dos hijos, Hallbjörn slíkisteinsauga (el «ojo de piedra lisa») y Stígandi. La Wikipedia los identifica como una familia de las Hébridas y dice que la saga vincula su brujería con el ahogamiento de Þórðr Ingunarsson, segundo marido de Guðrún, y enlaza el caso con el seiðr. La saga fue escrita en el siglo XIII, entre 1230 y 1260, por un autor desconocido.
+En la Laxdæla saga hay una familia de origen extranjero a la que el vecindario culpa de todo lo malo: Kotkel, su mujer Gríma y los dos hijos, Hallbjörn slíkisteinsauga (el «ojo de piedra lisa») y Stígandi. La fuente consultada los identifica como una familia de las Hébridas y dice que la saga vincula su brujería con el ahogamiento de Þórðr Ingunarsson, segundo marido de Guðrún, y enlaza el caso con el seiðr. La saga fue escrita en el siglo XIII, entre 1230 y 1260, por un autor desconocido.
 
 ## Lo que cuenta el resumen
 
@@ -30,6 +30,6 @@ Hébridas: islas al oeste de Escocia. Godi: jefe islandés de la época de la Ma
 
 ## Lo que queda incierto
 
-El resumen usado es de un blog y no equivale al texto de la saga. La Wikipedia da el nombre del hijo como Hallbjörn slíkisteinsauga, y las páginas consultadas no tienen detalles sobre lo que la saga llama brujería de Kotkel, ni prueba de que la practicara: la saga cuenta lo que los vecinos creían. Todo esto es historia contada en una saga, no un registro de hechos.
+El resumen usado es de un blog y no equivale al texto de la saga. La fuente consultada da el nombre del hijo como Hallbjörn slíkisteinsauga, y las páginas consultadas no tienen detalles sobre lo que la saga llama brujería de Kotkel, ni prueba de que la practicara: la saga cuenta lo que los vecinos creían. Todo esto es historia contada en una saga, no un registro de hechos.
 
 Para caminar por el valle, encontrar las señales del camino y huir del grupo armado, juega [La huida a Laxárdalur](/es/juego-la-huida-a-laxardalur/).

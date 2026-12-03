@@ -14,11 +14,11 @@ fontes:
 tags: [Steilneset, Vardø, Finnmark, julgamentos de bruxas, Peter Zumthor, Louise Bourgeois, Noruega]
 ---
 
-Steilneset é um memorial em Vardø, no condado de Finnmark, no extremo nordeste da Noruega. A Wikipédia diz que ele foi desenhado pelo arquiteto suíço Peter Zumthor e pela artista franco-americana Louise Bourgeois, e que foi inaugurado em 23 de junho de 2011, pela rainha Sonja. A Wikipédia afirma que ele lembra 91 pessoas julgadas e executadas por feitiçaria; a página da Arctic Norway diz que foram 91 pessoas queimadas como bruxas em Vardø entre 1600 e 1692.
+Steilneset é um memorial em Vardø, no condado de Finnmark, no extremo nordeste da Noruega. A enciclopédia online diz que ele foi desenhado pelo arquiteto suíço Peter Zumthor e pela artista franco-americana Louise Bourgeois, e que foi inaugurado em 23 de junho de 2011, pela rainha Sonja. A enciclopédia online afirma que ele lembra 91 pessoas julgadas e executadas por feitiçaria; a página da Arctic Norway diz que foram 91 pessoas queimadas como bruxas em Vardø entre 1600 e 1692.
 
 ## Os julgamentos
 
-Segundo a Wikipédia, mais de cem pessoas foram julgadas nos processos de Vardø, e 77 mulheres e 14 homens foram queimados. Finnmark teve a maior taxa de acusações de feitiçaria da Noruega, e os julgamentos tiveram o pico em 1662 e 1663. A página da Arctic Norway acrescenta que os acusados vinham tanto de vilas de pescadores norueguesas quanto de povoados sámi, e que as acusações costumavam partir dos vizinhos: envenenar comida, lançar feitiços em animais ou pessoas, causar doenças e mortes, ir a reuniões com Satanás no monte Domen. Em cerca de um terço dos casos usou-se a prova da água: quem boiava era tido como bruxa.
+Segundo a enciclopédia online, mais de cem pessoas foram julgadas nos processos de Vardø, e 77 mulheres e 14 homens foram queimados. Finnmark teve a maior taxa de acusações de feitiçaria da Noruega, e os julgamentos tiveram o pico em 1662 e 1663. A página da Arctic Norway acrescenta que os acusados vinham tanto de vilas de pescadores norueguesas quanto de povoados sámi, e que as acusações costumavam partir dos vizinhos: envenenar comida, lançar feitiços em animais ou pessoas, causar doenças e mortes, ir a reuniões com Satanás no monte Domen. Em cerca de um terço dos casos usou-se a prova da água: quem boiava era tido como bruxa.
 
 ## O corredor e a cadeira
 
@@ -34,6 +34,6 @@ Memorial: monumento que lembra pessoas. Prova da água: teste em que o acusado e
 
 ## O que fica incerto
 
-As duas fontes divergem em detalhes. A Wikipédia situa os 91 condenados em 1621 e diz que o pico veio em 1662 e 1663; a Arctic Norway fala em 1600 a 1692. O corredor mede cerca de 100 metros de passarela (Wikipédia) ou 125 metros (Arctic Norway). A obra de Bourgeois é uma sala de aço com 17 painéis de vidro na Wikipédia e um cone de concreto dentro de um cubo de vidro na Arctic Norway. A Arctic Norway não dá a divisão entre mulheres, homens e sámi.
+As duas fontes divergem em detalhes. A enciclopédia online situa os 91 condenados em 1621 e diz que o pico veio em 1662 e 1663; a Arctic Norway fala em 1600 a 1692. O corredor mede cerca de 100 metros de passarela (enciclopédia online) ou 125 metros (Arctic Norway). A obra de Bourgeois é uma sala de aço com 17 painéis de vidro na enciclopédia online e um cone de concreto dentro de um cubo de vidro na Arctic Norway. A Arctic Norway não dá a divisão entre mulheres, homens e sámi.
 
-Para levar cada frase à caixa certa, a da Wikipédia, a da Arctic Norway ou a do que fica incerto, jogue [Cada frase no seu lugar](/pt/jogo-cada-frase-no-seu-lugar/).
+Para levar cada frase à caixa certa, a da enciclopédia online, a da Arctic Norway ou a do que fica incerto, jogue [Cada frase no seu lugar](/pt/jogo-cada-frase-no-seu-lugar/).

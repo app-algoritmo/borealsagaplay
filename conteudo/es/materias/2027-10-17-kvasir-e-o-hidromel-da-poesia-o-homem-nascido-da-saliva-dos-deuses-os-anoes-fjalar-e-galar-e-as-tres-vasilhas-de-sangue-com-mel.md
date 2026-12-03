@@ -14,7 +14,7 @@ fontes:
 tags: [Kvasir, Hidromiel de la Poesía, Fjalar, Galar, Odín, Æsir, Vanir, Edda]
 ---
 
-Kvasir es una figura de la mitología nórdica ligada al origen de la poesía. La Wikipedia cuenta, a partir del Skáldskaparmál (cap. 57) de Snorri Sturluson, en el siglo XIII, que nació de la saliva de los Æsir y los Vanir, cuando los dos grupos de dioses escupieron en una vasija para sellar una tregua. La Britannica confirma que los dioses escupieron en un recipiente común, en un antiguo ritual de paz, y describe a Kvasir como poeta y «el más sabio de todos los hombres».
+Kvasir es una figura de la mitología nórdica ligada al origen de la poesía. La enciclopedia en línea cuenta, a partir del Skáldskaparmál (cap. 57) de Snorri Sturluson, en el siglo XIII, que nació de la saliva de los Æsir y los Vanir, cuando los dos grupos de dioses escupieron en una vasija para sellar una tregua. La Britannica confirma que los dioses escupieron en un recipiente común, en un antiguo ritual de paz, y describe a Kvasir como poeta y «el más sabio de todos los hombres».
 
 ## Un sabio que respondía a todo
 
@@ -26,7 +26,7 @@ Los enanos Fjalar y Galar lo invitaron a una charla a solas, lo mataron y drenar
 
 ## El hidromiel
 
-Según la Wikipedia, la sangre se repartió en tres vasijas: dos cubas, Són y Boðn, y un caldero, Óðrerir. Los enanos la mezclaron con miel e hicieron un hidromiel; quien lo bebiera se hacía poeta o sabio. Bragi dice que llegó a la humanidad por medio de Odín. «Sangre de Kvasir» es una expresión poética para la poesía, y la Wikipedia la documenta en el poema Vellekla, del siglo X, de Einarr skálaglamm.
+Según la fuente consultada, la sangre se repartió en tres vasijas: dos cubas, Són y Boðn, y un caldero, Óðrerir. Los enanos la mezclaron con miel e hicieron un hidromiel; quien lo bebiera se hacía poeta o sabio. Bragi dice que llegó a la humanidad por medio de Odín. «Sangre de Kvasir» es una expresión poética para la poesía, y la fuente consultada la documenta en el poema Vellekla, del siglo X, de Einarr skálaglamm.
 
 ## Términos
 
@@ -34,6 +34,6 @@ Según la Wikipedia, la sangre se repartió en tres vasijas: dos cubas, Són y B
 
 ## Lo que queda incierto
 
-Las dos fuentes difieren en quién hizo el hidromiel: la Wikipedia dice que los enanos y la Britannica, el gigante Suttung. La Wikipedia dice que el origen del nombre de Kvasir es incierto; algunos estudiosos lo vinculan con la palabra eslava para una bebida fermentada. La versión de la Ynglinga saga, en la que es un rehén vane, es un relato muy distinto del de la saliva de los dioses.
+Las dos fuentes difieren en quién hizo el hidromiel: la enciclopedia en línea dice que los enanos y la Britannica, el gigante Suttung. La enciclopedia en línea dice que el origen del nombre de Kvasir es incierto; algunos estudiosos lo vinculan con la palabra eslava para una bebida fermentada. La versión de la Ynglinga saga, en la que es un rehén vane, es un relato muy distinto del de la saliva de los dioses.
 
 Para mover la vasija y atrapar las gotas de miel que caen, sin las chispas, juega [La vasija del hidromiel](/es/juego-la-vasija-del-hidromiel/).

@@ -1,6 +1,6 @@
 ---
 titulo: "Dirráquio, 18 de outubro de 1081: a batalha em que Robert Guiscard derrotou Aleixo I Comneno e os varegues da guarda imperial foram destruídos"
-resumo: "Em 1081, o imperador bizantino Aleixo I Comneno marchou contra o normando Robert Guiscard, que cercava Dirráquio, e perdeu a batalha. Veja o que a Wikipédia conta sobre a campanha, o papel dos varegues, o relato de Ana Comnena e o que fica incerto."
+resumo: "Em 1081, o imperador bizantino Aleixo I Comneno marchou contra o normando Robert Guiscard, que cercava Dirráquio, e perdeu a batalha. Veja o que a fonte consultada conta sobre a campanha, o papel dos varegues, o relato de Ana Comnena e o que fica incerto."
 secao: "Era Viking"
 natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Dirráquio, Aleixo I Comneno, Robert Guiscard, Guarda Varegue, Bizâncio, normandos, Ana Comnena]
 ---
 
-A Batalha de Dirráquio foi travada em 18 de outubro de 1081, junto a Dirráquio, hoje Durrës, na Albânia, a principal fortaleza bizantina dos Bálcãs ocidentais. A Wikipédia dá a vitória aos normandos e a coloca na primeira invasão normanda dos Bálcãs. O imperador Aleixo I Comneno (r. 1081–1118) enfrentou Robert Guiscard, duque da Apúlia e da Calábria, que tinha ao lado o filho Boemundo de Taranto e a mulher, Sichelgaita de Salerno.
+A Batalha de Dirráquio foi travada em 18 de outubro de 1081, junto a Dirráquio, hoje Durrës, na Albânia, a principal fortaleza bizantina dos Bálcãs ocidentais. A fonte consultada dá a vitória aos normandos e a coloca na primeira invasão normanda dos Bálcãs. O imperador Aleixo I Comneno (r. 1081–1118) enfrentou Robert Guiscard, duque da Apúlia e da Calábria, que tinha ao lado o filho Boemundo de Taranto e a mulher, Sichelgaita de Salerno.
 
 ## Por que a guerra
 
@@ -29,7 +29,7 @@ Aleixo acampou em 15 de outubro e dividiu o exército em três: Gregório Pacuri
 
 ## Depois
 
-A Wikipédia dá cerca de 5 mil mortos bizantinos, incluindo a maior parte dos varegues, e diz que as perdas normandas são desconhecidas. Dirráquio caiu em fevereiro de 1082, quando um cidadão abriu as portas. Aleixo confiscou tesouros da Igreja para um novo exército, e em 1083 venceu os normandos em Larissa. Os normandos voltaram à Itália, e os venezianos recuperaram Dirráquio e Corfu.
+A fonte consultada dá cerca de 5 mil mortos bizantinos, incluindo a maior parte dos varegues, e diz que as perdas normandas são desconhecidas. Dirráquio caiu em fevereiro de 1082, quando um cidadão abriu as portas. Aleixo confiscou tesouros da Igreja para um novo exército, e em 1083 venceu os normandos em Larissa. Os normandos voltaram à Itália, e os venezianos recuperaram Dirráquio e Corfu.
 
 ## Termos
 

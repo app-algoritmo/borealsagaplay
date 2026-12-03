@@ -14,7 +14,7 @@ fontes:
 tags: [Gullfoss, Sigríður Tómasdóttir, Brattholt, Islandia, cascada, ecologismo, 1979]
 ---
 
-Gullfoss, «cascada dorada», está en el río Hvítá, en el sur de Islandia. La historia que importa aquí es la de las personas que la disputaron. Según la Agencia Ambiental de Islandia, Sigríður Tómasdóttir nació en 1871 en Brattholt, cerca de la caída, y vivió allí toda su vida. La Wikipedia la llama «ampliamente vista como la primera ecologista de Islandia». Esa etiqueta es una caracterización popular, no un título oficial.
+Gullfoss, «cascada dorada», está en el río Hvítá, en el sur de Islandia. La historia que importa aquí es la de las personas que la disputaron. Según la Agencia Ambiental de Islandia, Sigríður Tómasdóttir nació en 1871 en Brattholt, cerca de la caída, y vivió allí toda su vida. La enciclopedia en línea la llama «ampliamente vista como la primera ecologista de Islandia». Esa etiqueta es una caracterización popular, no un título oficial.
 
 ## La oferta de 1907
 
@@ -22,15 +22,15 @@ La página de la Agencia cuenta que en 1907 un inglés ofreció 50.000 coronas p
 
 ## El contrato y el pleito
 
-La Wikipedia dice que su padre, Tómas Tómasson, fue uno de los propietarios que firmaron en 1907 un acuerdo que permitiría una presa hidroeléctrica en el Hvítá, lo que habría sumergido Gullfoss. Sigríður entabló una acción legal, con ayuda del abogado Sveinn Björnsson, que después fue el primer presidente de Islandia, e hizo varias protestas. La página de la Agencia dice que impugnó la venta en los tribunales y ante las autoridades, y que el fallo fue contrario a la familia de Brattholt.
+La enciclopedia en línea dice que su padre, Tómas Tómasson, fue uno de los propietarios que firmaron en 1907 un acuerdo que permitiría una presa hidroeléctrica en el Hvítá, lo que habría sumergido Gullfoss. Sigríður entabló una acción legal, con ayuda del abogado Sveinn Björnsson, que después fue el primer presidente de Islandia, e hizo varias protestas. La página de la Agencia dice que impugnó la venta en los tribunales y ante las autoridades, y que el fallo fue contrario a la familia de Brattholt.
 
 ## La caminata y la amenaza
 
-La Wikipedia afirma que hizo muchos viajes de 120 kilómetros a Reikiavik para hablar con autoridades, y añade que, «según algunos relatos», a pie. La página de la Agencia, en su relato sobre Sveinn Björnsson, dice que amenazó con arrojarse a las cataratas si comenzaba la construcción de alguna central. Esa página no menciona una presa.
+La enciclopedia en línea afirma que hizo muchos viajes de 120 kilómetros a Reikiavik para hablar con autoridades, y añade que, «según algunos relatos», a pie. La página de la Agencia, en su relato sobre Sveinn Björnsson, dice que amenazó con arrojarse a las cataratas si comenzaba la construcción de alguna central. Esa página no menciona una presa.
 
 ## El desenlace
 
-En 1928, los pagos de alquiler de las partes extranjeras cesaron, y el contrato quedó sin validez. Poco a poco, las partes extranjeras perdieron interés en aprovechar los saltos de agua islandeses. En 1939, Einar Guðmundsson compró Brattholt a Sigríður. En 1945, el gobierno islandés compró Gullfoss a Einar y a los propietarios del lado este. En 1974 y 1976, Einar donó tierras al Tesoro y al Consejo de Conservación de la Naturaleza. En 1978 se levantó un monumento a Sigríður junto a la cascada, obra del escultor Ríkarður Jónsson. El 9 de marzo de 1979, el ministro de Educación firmó el anuncio de protección de Gullfoss. Sigríður murió en 1957, a los 87 años, según la Agencia; la Wikipedia da un rango de 82 a 83, porque su fecha exacta de nacimiento no se conoce.
+En 1928, los pagos de alquiler de las partes extranjeras cesaron, y el contrato quedó sin validez. Poco a poco, las partes extranjeras perdieron interés en aprovechar los saltos de agua islandeses. En 1939, Einar Guðmundsson compró Brattholt a Sigríður. En 1945, el gobierno islandés compró Gullfoss a Einar y a los propietarios del lado este. En 1974 y 1976, Einar donó tierras al Tesoro y al Consejo de Conservación de la Naturaleza. En 1978 se levantó un monumento a Sigríður junto a la cascada, obra del escultor Ríkarður Jónsson. El 9 de marzo de 1979, el ministro de Educación firmó el anuncio de protección de Gullfoss. Sigríður murió en 1957, a los 87 años, según la Agencia; la enciclopedia en línea da un rango de 82 a 83, porque su fecha exacta de nacimiento no se conoce.
 
 ## En resumen
 
@@ -42,6 +42,6 @@ Salto de agua: cascada. Hidroeléctrica: que produce electricidad con la fuerza 
 
 ## Lo que queda incierto
 
-Las dos fuentes difieren en la edad de la muerte (87 años, o entre 82 y 83). Que Sigríður caminara hasta Reikiavik se dice solo «según algunos relatos». La amenaza de arrojarse a la cascada aparece en un relato sobre Sveinn Björnsson, no como hecho documentado en un tribunal. La Wikipedia dice que la campaña atrajo atención positiva del público y que los contratos fueron cancelados; la Agencia dice que ella perdió en los tribunales. Ambas cosas pueden ser verdad a la vez, y ninguna fuente dice qué peso tuvo la protesta en el resultado.
+Las dos fuentes difieren en la edad de la muerte (87 años, o entre 82 y 83). Que Sigríður caminara hasta Reikiavik se dice solo «según algunos relatos». La amenaza de arrojarse a la cascada aparece en un relato sobre Sveinn Björnsson, no como hecho documentado en un tribunal. La enciclopedia en línea dice que la campaña atrajo atención positiva del público y que los contratos fueron cancelados; la Agencia dice que ella perdió en los tribunales. Ambas cosas pueden ser verdad a la vez, y ninguna fuente dice qué peso tuvo la protesta en el resultado.
 
-Para llevar cada frase a la caja correcta, la de la página oficial, la de la Wikipedia o la de lo que queda incierto, juega [Cada frase en su fuente](/es/juego-cada-frase-en-su-fuente/).
+Para llevar cada frase a la caja correcta, la de la página oficial, la de la enciclopedia en línea o la de lo que queda incierto, juega [Cada frase en su fuente](/es/juego-cada-frase-en-su-fuente/).

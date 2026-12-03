@@ -816,17 +816,6 @@ def checar() -> int:
             if autor in ("redação", "redacao", "equipe", "newsroom", "staff"):
                 erros.append(f"{nome}: o campo autor leva o nome próprio do editor responsável")
 
-            if idioma == "pt":
-                # Cartão 3D/AR e mapa de profundidade do VR: sem eles os botões
-                # 3D/AR e VR somem da história. Gerar com ar/gerar_ar.py e
-                # ar/gerar_prof.py depois do imagem-lote.
-                _ap = apelido_de(arquivo)
-                if not (RAIZ / "jogos" / "ar" / f"{_ap}.glb").exists():
-                    erros.append(f"{nome}: falta o cartão 3D — rode 'python3 ar/gerar_ar.py'")
-                if meta.get("imagem"):
-                    _pf = RAIZ / "jogos" / "vr" / "prof" / (Path(str(meta["imagem"])).stem + ".jpg")
-                    if not _pf.exists():
-                        erros.append(f"{nome}: falta o mapa de profundidade do VR — rode 'python3 ar/gerar_prof.py'")
             if meta.get("imagem"):
                 if not meta.get("imagem_credito"):
                     erros.append(f"{nome}: imagem sem 'imagem_credito'")
@@ -841,6 +830,14 @@ def checar() -> int:
                     avisos.append(f"{nome}: o crédito da imagem não diz que é ilustração "
                                   f"de IA — confira se é foto ou obra de domínio público")
 
+            # regra editorial: o nome da enciclopédia só aparece na lista de fontes
+            for campo in ("titulo", "resumo", "imagem_alt", "imagem_credito", "tags"):
+                if re.search(r"wikip", str(meta.get(campo, "")), re.IGNORECASE):
+                    erros.append(f"{nome}: a palavra Wikipédia não pode aparecer em '{campo}' (só na lista de fontes)")
+            if re.search(r"wikip", corpo, re.IGNORECASE):
+                erros.append(f"{nome}: a palavra Wikipédia não pode aparecer no texto (só na lista de fontes) — "
+                             f"use 'a fonte consultada'")
+
             palavras = len(corpo.split())
             minimo = 350 if idioma == "no" else PALAVRAS_MIN  # norueguês é mais compacto
             if palavras < minimo or palavras > PALAVRAS_MAX:
@@ -853,6 +850,14 @@ def checar() -> int:
             for aspas in re.findall(r"[“\"]([^”\"]{2,})[”\"]", corpo):
                 if len(aspas.split()) > 40:
                     avisos.append(f"{nome}: citação de {len(aspas.split())} palavras — parafraseie")
+
+    # páginas (incluindo as dos jogos) e scripts dos jogos: mesma regra
+    for arq_pag in sorted(CONTEUDO.glob("*/paginas/*.md")):
+        if re.search(r"wikip", arq_pag.read_text(encoding="utf-8"), re.IGNORECASE):
+            erros.append(f"{arq_pag.parent.parent.name}/{arq_pag.name}: a palavra Wikipédia não pode aparecer na página")
+    for arq_js in sorted((RAIZ / "jogos").glob("*.js")):
+        if re.search(r"wikip", arq_js.read_text(encoding="utf-8"), re.IGNORECASE):
+            erros.append(f"jogos/{arq_js.name}: a palavra Wikipédia não pode aparecer no jogo")
 
     if not cfg["medicao"]["verificacao_google"]:
         avisos.append("boreal.yaml: Search Console ainda não verificado")

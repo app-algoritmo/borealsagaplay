@@ -16,7 +16,7 @@ fontes:
 tags: [Látrabjarg, Dhoon, rescate, 1947, Fiordos del Oeste, Hvallátur, Islandia]
 ---
 
-Látrabjarg es un acantilado en los Fiordos del Oeste de Islandia. Según la Wikipedia en inglés, mide 14 kilómetros de largo y hasta 440 metros de alto, y es el punto más occidental de Islandia. La misma fuente lo llama el mayor acantilado de aves de Europa, con millones de aves, entre ellas frailecillos, alcatraces, araos y alcas. Esta página trata de un episodio de diciembre de 1947, cuando granjeros de la zona salvaron allí a marineros británicos. Las fuentes divergen en algunos números, y eso queda visible abajo.
+Látrabjarg es un acantilado en los Fiordos del Oeste de Islandia. Según la fuente consultada, mide 14 kilómetros de largo y hasta 440 metros de alto, y es el punto más occidental de Islandia. La misma fuente lo llama el mayor acantilado de aves de Europa, con millones de aves, entre ellas frailecillos, alcatraces, araos y alcas. Esta página trata de un episodio de diciembre de 1947, cuando granjeros de la zona salvaron allí a marineros británicos. Las fuentes divergen en algunos números, y eso queda visible abajo.
 
 ## El barco
 

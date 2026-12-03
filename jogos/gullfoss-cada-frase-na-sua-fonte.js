@@ -11,15 +11,15 @@ BTJogo.registrar({
     "carregando": "Carregando o 3D…",
     "sem3d": "Este aparelho não conseguiu mostrar gráficos 3D. Tente em outro navegador.",
     "titulo": "Cada frase na sua fonte",
-    "sub": "A história de Sigríður Tómasdóttir e de Gullfoss vem de uma página oficial e de uma da Wikipédia, e algumas coisas continuam incertas. Aqui você leva cada frase à fonte certa, ou ao que fica incerto, antes que o tempo acabe. Cada frase cai do alto. Guie-a até a caixa certa: toque na caixa, ou use as setas e as teclas 1, 2 e 3 (Espaço faz cair mais rápido). Caixa errada é erro. Acerte 7 antes do tempo acabar. 3 erros encerram o jogo.",
+    "sub": "A história de Sigríður Tómasdóttir e de Gullfoss vem de uma página oficial e de uma da enciclopédia online, e algumas coisas continuam incertas. Aqui você leva cada frase à fonte certa, ou ao que fica incerto, antes que o tempo acabe. Cada frase cai do alto. Guie-a até a caixa certa: toque na caixa, ou use as setas e as teclas 1, 2 e 3 (Espaço faz cair mais rápido). Caixa errada é erro. Acerte 7 antes do tempo acabar. 3 erros encerram o jogo.",
     "perdeu": "As frases se misturaram",
     "v1": "Cada frase na sua fonte!",
-    "v2": "A página da Agência Ambiental da Islândia traz a oferta de 1907, a compra pelo governo em 1945 e a proteção de 1979. A Wikipédia traz o acordo da barragem, o advogado Sveinn Björnsson e as viagens a Reykjavík, e diz que o trajeto a pé é só «segundo alguns relatos». As fontes divergem na idade da morte, 87 anos ou entre 82 e 83, e não dizem quanto o protesto pesou no desfecho. O jogo é invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "A página da Agência Ambiental da Islândia traz a oferta de 1907, a compra pelo governo em 1945 e a proteção de 1979. A enciclopédia online traz o acordo da barragem, o advogado Sveinn Björnsson e as viagens a Reykjavík, e diz que o trajeto a pé é só «segundo alguns relatos». As fontes divergem na idade da morte, 87 anos ou entre 82 e 83, e não dizem quanto o protesto pesou no desfecho. O jogo é invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Frases",
     "dica": "Toque numa caixa ou use ← → e 1-2-3",
     "bins": [
       "Página oficial",
-      "Wikipédia",
+      "Enciclopédia online",
       "Continua incerto"
     ],
     "frases": [
@@ -43,15 +43,15 @@ BTJogo.registrar({
     "carregando": "Loading the 3D…",
     "sem3d": "This device could not show 3D graphics. Try another browser.",
     "titulo": "Every phrase in its source",
-    "sub": "The story of Sigríður Tómasdóttir and Gullfoss comes from an official page and one from Wikipedia, and some things remain uncertain. Here you take each phrase to the right source, or to what remains uncertain, before time runs out. Each phrase falls from above. Guide it to the right box: tap the box, or use the arrow keys and keys 1, 2 and 3 (Space drops it faster). The wrong box is a mistake. Get 7 right before time runs out. 3 mistakes end the game.",
+    "sub": "The story of Sigríður Tómasdóttir and Gullfoss comes from an official page and one from the online encyclopedia, and some things remain uncertain. Here you take each phrase to the right source, or to what remains uncertain, before time runs out. Each phrase falls from above. Guide it to the right box: tap the box, or use the arrow keys and keys 1, 2 and 3 (Space drops it faster). The wrong box is a mistake. Get 7 right before time runs out. 3 mistakes end the game.",
     "perdeu": "The phrases got mixed up",
     "v1": "Every phrase in its source!",
-    "v2": "The page of the Environment Agency of Iceland carries the offer of 1907, the purchase by the government in 1945 and the protection of 1979. Wikipedia carries the dam deal, the lawyer Sveinn Björnsson and the trips to Reykjavík, and says the walking is only «by some accounts». The sources differ on the age at death, 87 or between 82 and 83, and do not say how much the protest weighed in the outcome. The game is invention. The game itself, with its objects and rules, is invention.",
+    "v2": "The page of the Environment Agency of Iceland carries the offer of 1907, the purchase by the government in 1945 and the protection of 1979. The online encyclopedia carries the dam deal, the lawyer Sveinn Björnsson and the trips to Reykjavík, and says the walking is only «by some accounts». The sources differ on the age at death, 87 or between 82 and 83, and do not say how much the protest weighed in the outcome. The game is invention. The game itself, with its objects and rules, is invention.",
     "h1": "Phrases",
     "dica": "Tap a box or use ← → and 1-2-3",
     "bins": [
       "Official page",
-      "Wikipedia",
+      "Online encyclopedia",
       "Still uncertain"
     ],
     "frases": [
@@ -75,15 +75,15 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "titulo": "Hver setning i sin kilde",
-    "sub": "Historien om Sigríður Tómasdóttir og Gullfoss kommer fra en offisiell side og en fra Wikipedia, og noe er fortsatt usikkert. Her fører du hver setning til riktig kilde, eller til det som er usikkert, før tiden går ut. Hver frase faller ovenfra. Led den til riktig boks: trykk på boksen, eller bruk piltastene og tastene 1, 2 og 3 (mellomrom får den til å falle raskere). Feil boks er en feil. Få 7 riktige før tiden er ute. 3 feil avslutter spillet.",
+    "sub": "Historien om Sigríður Tómasdóttir og Gullfoss kommer fra en offisiell side og en fra nettleksikonet, og noe er fortsatt usikkert. Her fører du hver setning til riktig kilde, eller til det som er usikkert, før tiden går ut. Hver frase faller ovenfra. Led den til riktig boks: trykk på boksen, eller bruk piltastene og tastene 1, 2 og 3 (mellomrom får den til å falle raskere). Feil boks er en feil. Få 7 riktige før tiden er ute. 3 feil avslutter spillet.",
     "perdeu": "Setningene ble blandet",
     "v1": "Hver setning i sin kilde!",
-    "v2": "Siden til Islands miljøbyrå har tilbudet fra 1907, statens kjøp i 1945 og vernet i 1979. Wikipedia har demningsavtalen, advokaten Sveinn Björnsson og turene til Reykjavík, og sier at turen til fots bare er «etter noen beretninger». Kildene avviker i alderen ved dødsfallet, 87 eller mellom 82 og 83, og sier ikke hvor mye protesten veide for utfallet. Spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Siden til Islands miljøbyrå har tilbudet fra 1907, statens kjøp i 1945 og vernet i 1979. Nettleksikonet har demningsavtalen, advokaten Sveinn Björnsson og turene til Reykjavík, og sier at turen til fots bare er «etter noen beretninger». Kildene avviker i alderen ved dødsfallet, 87 eller mellom 82 og 83, og sier ikke hvor mye protesten veide for utfallet. Spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Setninger",
     "dica": "Trykk på en boks eller bruk ← → og 1-2-3",
     "bins": [
       "Offisiell side",
-      "Wikipedia",
+      "Nettleksikon",
       "Fortsatt usikkert"
     ],
     "frases": [
@@ -107,15 +107,15 @@ BTJogo.registrar({
     "carregando": "Cargando el 3D…",
     "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba con otro navegador.",
     "titulo": "Cada frase en su fuente",
-    "sub": "La historia de Sigríður Tómasdóttir y de Gullfoss viene de una página oficial y de una de la Wikipedia, y algunas cosas siguen siendo inciertas. Aquí llevas cada frase a la fuente correcta, o a lo que queda incierto, antes de que se acabe el tiempo. Cada frase cae desde arriba. Guíala hasta la caja correcta: toca la caja, o usa las flechas y las teclas 1, 2 y 3 (Espacio la hace caer más rápido). La caja equivocada es un error. Acierta 7 antes de que se acabe el tiempo. 3 errores terminan el juego.",
+    "sub": "La historia de Sigríður Tómasdóttir y de Gullfoss viene de una página oficial y de una de la enciclopedia en línea, y algunas cosas siguen siendo inciertas. Aquí llevas cada frase a la fuente correcta, o a lo que queda incierto, antes de que se acabe el tiempo. Cada frase cae desde arriba. Guíala hasta la caja correcta: toca la caja, o usa las flechas y las teclas 1, 2 y 3 (Espacio la hace caer más rápido). La caja equivocada es un error. Acierta 7 antes de que se acabe el tiempo. 3 errores terminan el juego.",
     "perdeu": "Las frases se mezclaron",
     "v1": "¡Cada frase en su fuente!",
-    "v2": "La página de la Agencia Ambiental de Islandia trae la oferta de 1907, la compra por el gobierno en 1945 y la protección de 1979. La Wikipedia trae el acuerdo de la presa, el abogado Sveinn Björnsson y los viajes a Reikiavik, y dice que el trayecto a pie es solo «según algunos relatos». Las fuentes difieren en la edad de la muerte, 87 o entre 82 y 83, y no dicen cuánto pesó la protesta en el desenlace. El juego es invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "La página de la Agencia Ambiental de Islandia trae la oferta de 1907, la compra por el gobierno en 1945 y la protección de 1979. La enciclopedia en línea trae el acuerdo de la presa, el abogado Sveinn Björnsson y los viajes a Reikiavik, y dice que el trayecto a pie es solo «según algunos relatos». Las fuentes difieren en la edad de la muerte, 87 o entre 82 y 83, y no dicen cuánto pesó la protesta en el desenlace. El juego es invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Frases",
     "dica": "Toca una caja o usa ← → y 1-2-3",
     "bins": [
       "Página oficial",
-      "Wikipedia",
+      "Enciclopedia en línea",
       "Sigue incierto"
     ],
     "frases": [

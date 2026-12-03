@@ -16,15 +16,15 @@ fontes:
 tags: [Skógafoss, Þrasi, Skógar, cachoeira, tesouro, folclore, Islândia]
 ---
 
-Skógafoss é uma das cachoeiras mais conhecidas do sul da Islândia. Segundo a Wikipédia em inglês, o rio Skógá cai de uma só vez por cerca de 60 metros, com cerca de 25 metros de largura, na escarpa que marcava a antiga linha da costa. Hoje o mar está a mais ou menos 5 quilômetros dali. Para esta página, o que interessa é a tradição ligada à água: a de que um baú de ouro jaz sob a queda. Abaixo está o que as fontes consultadas afirmam, e onde elas divergem ou se calam.
+Skógafoss é uma das cachoeiras mais conhecidas do sul da Islândia. Segundo a fonte consultada, o rio Skógá cai de uma só vez por cerca de 60 metros, com cerca de 25 metros de largura, na escarpa que marcava a antiga linha da costa. Hoje o mar está a mais ou menos 5 quilômetros dali. Para esta página, o que interessa é a tradição ligada à água: a de que um baú de ouro jaz sob a queda. Abaixo está o que as fontes consultadas afirmam, e onde elas divergem ou se calam.
 
 ## A cachoeira e o caminho acima dela
 
-Uma trilha na margem leste sobe até o passo de Fimmvörðuháls, entre as geleiras Eyjafjallajökull e Mýrdalsjökull, e desce até Þórsmörk, de onde segue a rota Laugavegur até Landmannalaugar. Uma escada de 527 degraus leva ao topo da queda. Esses dados vêm da Wikipédia; as páginas de tradição não falam de trilhas.
+Uma trilha na margem leste sobe até o passo de Fimmvörðuháls, entre as geleiras Eyjafjallajökull e Mýrdalsjökull, e desce até Þórsmörk, de onde segue a rota Laugavegur até Landmannalaugar. Uma escada de 527 degraus leva ao topo da queda. Esses dados vêm da fonte consultada; as páginas de tradição não falam de trilhas.
 
 ## Þrasi e o baú
 
-Segundo a página da Agência Ambiental da Islândia, um colono chamado Þrasi, de Skógar, teria deixado um baú de ouro debaixo de Skógafoss. A página do Icelandic Times acrescenta que Þrasi foi o primeiro colono de Skógar, um grande guerreiro com domínio de artes sobrenaturais, que morava logo a leste da cachoeira. Ele teria brigado com Loðmundur, o Velho: cada um desviou o rio Jökulsá para as terras do outro. Quando envelheceu, Þrasi teria afundado no poço da cachoeira um baú com dinheiro e valores. A Wikipédia lhe dá o nome completo de Þrasi Þórólfsson; as outras duas fontes não trazem o patronímico.
+Segundo a página da Agência Ambiental da Islândia, um colono chamado Þrasi, de Skógar, teria deixado um baú de ouro debaixo de Skógafoss. A página do Icelandic Times acrescenta que Þrasi foi o primeiro colono de Skógar, um grande guerreiro com domínio de artes sobrenaturais, que morava logo a leste da cachoeira. Ele teria brigado com Loðmundur, o Velho: cada um desviou o rio Jökulsá para as terras do outro. Quando envelheceu, Þrasi teria afundado no poço da cachoeira um baú com dinheiro e valores. A enciclopédia online lhe dá o nome completo de Þrasi Þórólfsson; as outras duas fontes não trazem o patronímico.
 
 ## A tentativa de recuperar o baú
 

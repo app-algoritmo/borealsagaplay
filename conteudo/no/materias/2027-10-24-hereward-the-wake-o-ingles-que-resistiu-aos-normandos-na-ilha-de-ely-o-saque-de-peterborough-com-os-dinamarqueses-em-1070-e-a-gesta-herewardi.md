@@ -13,11 +13,11 @@ fontes:
 tags: [Hereward, Ely, Peterborough, normannerne, Danelagen, Sven Estridsen, Gesta Herewardi]
 ---
 
-Hereward var en angelsaksisk adelsmann og leder av den lokale motstanden mot den normanniske erobringen av England. Wikipedia kaller ham også Hereward the Outlaw eller Exile, oppgir årene ca. 1035 til ca. 1072 og sier at basen hans i opprøret var Ely-øya i Øst-England. Sagnet plasserer ham i Fens, myrene i Cambridgeshire, Lincolnshire og Norfolk.
+Hereward var en angelsaksisk adelsmann og leder av den lokale motstanden mot den normanniske erobringen av England. Kilden kaller ham også Hereward the Outlaw eller Exile, oppgir årene ca. 1035 til ca. 1072 og sier at basen hans i opprøret var Ely-øya i Øst-England. Sagnet plasserer ham i Fens, myrene i Cambridgeshire, Lincolnshire og Norfolk.
 
 ## Kildene
 
-Det finnes Anglosaksisk krønike, i utgaven skrevet i Peterborough-klosteret, Domesday Book fra 1086, som registrerer en Hereward med land, og Liber Eliensis, på latin, fra midten av 1100-tallet. Den mest detaljerte kilden er Gesta Herewardi, trolig fra omkring 1109 til 1131, som presenterer seg som en oversettelse av et tapt verk på gammelengelsk, tilskrevet Leofric diakon. Wikipedia påpeker at teksten er en lovprisning og at kildene motsier hverandre: Gesta setter angrepet på Peterborough etter beleiringen av Ely, krøniken setter det før, og historikere foretrekker vanligvis krøniken.
+Det finnes Anglosaksisk krønike, i utgaven skrevet i Peterborough-klosteret, Domesday Book fra 1086, som registrerer en Hereward med land, og Liber Eliensis, på latin, fra midten av 1100-tallet. Den mest detaljerte kilden er Gesta Herewardi, trolig fra omkring 1109 til 1131, som presenterer seg som en oversettelse av et tapt verk på gammelengelsk, tilskrevet Leofric diakon. Kilden påpeker at teksten er en lovprisning og at kildene motsier hverandre: Gesta setter angrepet på Peterborough etter beleiringen av Ely, krøniken setter det før, og historikere foretrekker vanligvis krøniken.
 
 ## Plyndringen av Peterborough
 

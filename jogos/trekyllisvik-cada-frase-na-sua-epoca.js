@@ -14,7 +14,7 @@ BTJogo.registrar({
     "sub": "Em Trékyllisvík, na Islândia, os fatos de 1654 a 1658 ficam antes e depois de 1656, e alguns nunca foram esclarecidos. Aqui você leva cada frase à época certa, ou ao que fica incerto, antes que o tempo acabe. Cada frase cai do alto. Guie-a até a caixa certa: toque na caixa, ou use as setas e as teclas 1, 2 e 3 (Espaço faz cair mais rápido). Caixa errada é erro. Acerte 7 antes do tempo acabar. 3 erros encerram o jogo.",
     "perdeu": "As datas se misturaram",
     "v1": "Cada frase na sua época!",
-    "v2": "Segundo a Wikipédia, três homens foram queimados em Trékyllisvík em 1654; o pastor Jón Magnússon, em Eyri desde 1644, culpou em 1655 os dois Jón Jónsson, que foram queimados em 10 de abril de 1656; a filha Þuríður foi absolvida em 1658 e a Píslarsaga foi escrita entre 1658 e 1659. As páginas consultadas não dão os nomes dos três de 1654, e a Wikipédia anota uma execução, a de Galdra-Manga, como não confirmada. O jogo apenas separa as frases; ele é invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, três homens foram queimados em Trékyllisvík em 1654; o pastor Jón Magnússon, em Eyri desde 1644, culpou em 1655 os dois Jón Jónsson, que foram queimados em 10 de abril de 1656; a filha Þuríður foi absolvida em 1658 e a Píslarsaga foi escrita entre 1658 e 1659. As páginas consultadas não dão os nomes dos três de 1654, e a fonte consultada anota uma execução, a de Galdra-Manga, como não confirmada. O jogo apenas separa as frases; ele é invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Frases",
     "dica": "Toque numa caixa ou use ← → e 1-2-3",
     "bins": [
@@ -46,7 +46,7 @@ BTJogo.registrar({
     "sub": "In Trékyllisvík, Iceland, the facts of 1654 to 1658 fall before and after 1656, and some were never cleared up. Here you take each phrase to the right time, or to what remains uncertain, before time runs out. Each phrase falls from above. Guide it to the right box: tap the box, or use the arrow keys and keys 1, 2 and 3 (Space drops it faster). The wrong box is a mistake. Get 7 right before time runs out. 3 mistakes end the game.",
     "perdeu": "The dates got mixed up",
     "v1": "Every phrase in its time!",
-    "v2": "According to Wikipedia, three men were burned in Trékyllisvík in 1654; the pastor Jón Magnússon, at Eyri since 1644, blamed the two Jón Jónsson in 1655, and they were burned on 10 April 1656; the daughter Þuríður was acquitted in 1658 and the Píslarsaga was written between 1658 and 1659. The pages consulted do not give the names of the three of 1654, and Wikipedia notes one execution, that of Galdra-Manga, as unconfirmed. The game only sorts the phrases; it is invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, three men were burned in Trékyllisvík in 1654; the pastor Jón Magnússon, at Eyri since 1644, blamed the two Jón Jónsson in 1655, and they were burned on 10 April 1656; the daughter Þuríður was acquitted in 1658 and the Píslarsaga was written between 1658 and 1659. The pages consulted do not give the names of the three of 1654, and the source consulted notes one execution, that of Galdra-Manga, as unconfirmed. The game only sorts the phrases; it is invention. The game itself, with its objects and rules, is invention.",
     "h1": "Phrases",
     "dica": "Tap a box or use ← → and 1-2-3",
     "bins": [
@@ -78,7 +78,7 @@ BTJogo.registrar({
     "sub": "I Trékyllisvík på Island ligger faktaene fra 1654 til 1658 før og etter 1656, og noen ble aldri avklart. Her fører du hver setning til riktig tid, eller til det som er usikkert, før tiden går ut. Hver frase faller ovenfra. Led den til riktig boks: trykk på boksen, eller bruk piltastene og tastene 1, 2 og 3 (mellomrom får den til å falle raskere). Feil boks er en feil. Få 7 riktige før tiden er ute. 3 feil avslutter spillet.",
     "perdeu": "Årstallene ble blandet",
     "v1": "Hver setning i sin tid!",
-    "v2": "Ifølge Wikipedia ble tre menn brent i Trékyllisvík i 1654; presten Jón Magnússon, på Eyri siden 1644, ga i 1655 de to Jón Jónsson skylden, og de ble brent 10. april 1656; datteren Þuríður ble frifunnet i 1658, og Píslarsaga ble skrevet mellom 1658 og 1659. Sidene som er brukt, oppgir ikke navnene på de tre fra 1654, og Wikipedia noterer én henrettelse, Galdra-Mangas, som ubekreftet. Spillet sorterer bare setningene; det er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden ble tre menn brent i Trékyllisvík i 1654; presten Jón Magnússon, på Eyri siden 1644, ga i 1655 de to Jón Jónsson skylden, og de ble brent 10. april 1656; datteren Þuríður ble frifunnet i 1658, og Píslarsaga ble skrevet mellom 1658 og 1659. Sidene som er brukt, oppgir ikke navnene på de tre fra 1654, og kilden noterer én henrettelse, Galdra-Mangas, som ubekreftet. Spillet sorterer bare setningene; det er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Setninger",
     "dica": "Trykk på en boks eller bruk ← → og 1-2-3",
     "bins": [
@@ -110,7 +110,7 @@ BTJogo.registrar({
     "sub": "En Trékyllisvík, en Islandia, los hechos de 1654 a 1658 quedan antes y después de 1656, y algunos nunca se aclararon. Aquí llevas cada frase a la época correcta, o a lo que queda incierto, antes de que se acabe el tiempo. Cada frase cae desde arriba. Guíala hasta la caja correcta: toca la caja, o usa las flechas y las teclas 1, 2 y 3 (Espacio la hace caer más rápido). La caja equivocada es un error. Acierta 7 antes de que se acabe el tiempo. 3 errores terminan el juego.",
     "perdeu": "Las fechas se mezclaron",
     "v1": "¡Cada frase en su época!",
-    "v2": "Según Wikipedia, tres hombres fueron quemados en Trékyllisvík en 1654; el pastor Jón Magnússon, en Eyri desde 1644, culpó en 1655 a los dos Jón Jónsson, que fueron quemados el 10 de abril de 1656; la hija Þuríður fue absuelta en 1658 y la Píslarsaga fue escrita entre 1658 y 1659. Las páginas consultadas no dan los nombres de los tres de 1654, y Wikipedia anota una ejecución, la de Galdra-Manga, como no confirmada. El juego solo clasifica las frases; es invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, tres hombres fueron quemados en Trékyllisvík en 1654; el pastor Jón Magnússon, en Eyri desde 1644, culpó en 1655 a los dos Jón Jónsson, que fueron quemados el 10 de abril de 1656; la hija Þuríður fue absuelta en 1658 y la Píslarsaga fue escrita entre 1658 y 1659. Las páginas consultadas no dan los nombres de los tres de 1654, y la fuente consultada anota una ejecución, la de Galdra-Manga, como no confirmada. El juego solo clasifica las frases; es invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Frases",
     "dica": "Toca una caja o usa ← → y 1-2-3",
     "bins": [

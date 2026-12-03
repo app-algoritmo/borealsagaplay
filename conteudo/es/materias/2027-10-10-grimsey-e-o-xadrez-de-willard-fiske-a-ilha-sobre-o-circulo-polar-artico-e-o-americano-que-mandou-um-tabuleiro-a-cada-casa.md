@@ -1,6 +1,6 @@
 ---
 titulo: "Grímsey y el ajedrez de Willard Fiske: la isla sobre el Círculo Polar Ártico y el estadounidense que envió un tablero a cada casa"
-resumo: "Grímsey, una isla islandesa cruzada por el Círculo Polar Ártico, tenía fama de bastión del ajedrez, y el estadounidense Willard Fiske, que nunca estuvo allí según la Wikipedia, le envió suministros, dinero y juegos. Mira lo que dicen las fuentes, dónde divergen y lo que sigue incierto."
+resumo: "Grímsey, una isla islandesa cruzada por el Círculo Polar Ártico, tenía fama de bastión del ajedrez, y el estadounidense Willard Fiske, que nunca estuvo allí según la fuente consultada, le envió suministros, dinero y juegos. Mira lo que dicen las fuentes, dónde divergen y lo que sigue incierto."
 secao: "Era vikinga"
 natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
@@ -15,11 +15,11 @@ fontes:
 tags: [Grímsey, Willard Fiske, ajedrez, Círculo Polar Ártico, Islandia, isla, biblioteca]
 ---
 
-Grímsey es una isla pequeña al norte de Islandia, y el Círculo Polar Ártico la atraviesa. Según la Wikipedia en inglés, tiene 5,3 kilómetros cuadrados, una altitud máxima de 105 metros y 57 habitantes, cifra dada para 2018 y repetida para 2021. Para los jugadores de ajedrez, sin embargo, la isla es conocida por otra razón: en el siglo XIX, un estadounidense rico supo de su fama de bastión del ajedrez y decidió ayudarla. Esta página reúne lo que tres fuentes dicen de él y deja visibles los puntos en que no coinciden.
+Grímsey es una isla pequeña al norte de Islandia, y el Círculo Polar Ártico la atraviesa. Según la fuente consultada, tiene 5,3 kilómetros cuadrados, una altitud máxima de 105 metros y 57 habitantes, cifra dada para 2018 y repetida para 2021. Para los jugadores de ajedrez, sin embargo, la isla es conocida por otra razón: en el siglo XIX, un estadounidense rico supo de su fama de bastión del ajedrez y decidió ayudarla. Esta página reúne lo que tres fuentes dicen de él y deja visibles los puntos en que no coinciden.
 
 ## La isla y la línea
 
-La Wikipedia explica que el Círculo Polar Ártico se desplaza hacia el norte unos 14,5 metros por año. Cruza Grímsey desde 1750 y se espera que pase al norte de la isla hacia 2047. Hay cuatro hitos permanentes de las posiciones pasadas de la línea, colocados en 1717, 1817 y 1917. En 2017 se puso sobre la línea una esfera de piedra de ocho toneladas, «Orbis et Globus», que se mueve de vez en cuando a la línea corregida; el plan es hacerla rodar al mar cuando el círculo deje la isla.
+La fuente consultada explica que el Círculo Polar Ártico se desplaza hacia el norte unos 14,5 metros por año. Cruza Grímsey desde 1750 y se espera que pase al norte de la isla hacia 2047. Hay cuatro hitos permanentes de las posiciones pasadas de la línea, colocados en 1717, 1817 y 1917. En 2017 se puso sobre la línea una esfera de piedra de ocho toneladas, «Orbis et Globus», que se mueve de vez en cuando a la línea corregida; el plan es hacerla rodar al mar cuando el círculo deje la isla.
 
 ## Willard Fiske
 
@@ -27,7 +27,7 @@ Daniel Willard Fiske (1831–1904) fue un millonario estadounidense muy ligado a
 
 ## El ajedrez en Grímsey
 
-La Wikipedia dice que, en los años 1870, Fiske supo de la fama de Grímsey como bastión del ajedrez. Envió suministros, apoyó la economía local y dejó dinero en su testamento. La página de Akureyri añade que donó un juego de ajedrez a cada casa de la isla y una suma considerable para los proyectos futuros de la comunidad. La página de la Biblioteca Nacional dice que se impresionó por el entusiasmo de los islandeses por el ajedrez, en especial en Grímsey, y donó su colección de ajedrez a la Biblioteca Nacional de Islandia: unos 1.200 volúmenes, algunos raros, muchos en bellas encuadernaciones.
+La enciclopedia en línea dice que, en los años 1870, Fiske supo de la fama de Grímsey como bastión del ajedrez. Envió suministros, apoyó la economía local y dejó dinero en su testamento. La página de Akureyri añade que donó un juego de ajedrez a cada casa de la isla y una suma considerable para los proyectos futuros de la comunidad. La página de la Biblioteca Nacional dice que se impresionó por el entusiasmo de los islandeses por el ajedrez, en especial en Grímsey, y donó su colección de ajedrez a la Biblioteca Nacional de Islandia: unos 1.200 volúmenes, algunos raros, muchos en bellas encuadernaciones.
 
 ## El recuerdo en la isla
 
@@ -35,7 +35,7 @@ Según la página de Akureyri, los isleños celebran la memoria de Fiske cada a�
 
 ## Donde las fuentes divergen
 
-La Wikipedia dice que Fiske nunca visitó la isla. La página de Akureyri dice que pasó en barco frente a ella y se interesó por el modo de vida de los isleños y por el ajedrez. Las dos versiones no se excluyen del todo, pues pasar frente a la isla no es desembarcar, pero las fuentes no lo dicen expresamente, y aquí quedan una junto a otra.
+La enciclopedia en línea dice que Fiske nunca visitó la isla. La página de Akureyri dice que pasó en barco frente a ella y se interesó por el modo de vida de los isleños y por el ajedrez. Las dos versiones no se excluyen del todo, pues pasar frente a la isla no es desembarcar, pero las fuentes no lo dicen expresamente, y aquí quedan una junto a otra.
 
 ## Por qué una isla jugaba al ajedrez
 
@@ -47,6 +47,6 @@ Círculo Polar Ártico: la línea de latitud a partir de la cual hay día o noch
 
 ## Lo que queda incierto
 
-Las fuentes no dan el año exacto de los envíos de Fiske, ni las sumas donadas, ni los términos del testamento. No dicen cuántos juegos de ajedrez se enviaron. La Wikipedia y la página de Akureyri divergen sobre si llegó a ver la isla. La población y la posición del Círculo cambian con el tiempo; las cifras de arriba son las de las fuentes, no las de hoy.
+Las fuentes no dan el año exacto de los envíos de Fiske, ni las sumas donadas, ni los términos del testamento. No dicen cuántos juegos de ajedrez se enviaron. La enciclopedia en línea y la página de Akureyri divergen sobre si llegó a ver la isla. La población y la posición del Círculo cambian con el tiempo; las cifras de arriba son las de las fuentes, no las de hoy.
 
 Para alcanzar las piezas de ajedrez, una a una, en un patio de piedra, juega [Las piezas de Fiske](/es/juego-las-piezas-de-fiske/).

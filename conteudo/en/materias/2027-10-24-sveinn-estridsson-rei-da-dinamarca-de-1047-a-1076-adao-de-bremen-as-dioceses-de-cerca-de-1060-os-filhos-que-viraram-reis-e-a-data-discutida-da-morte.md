@@ -1,6 +1,6 @@
 ---
 titulo: "Sveinn Estridsson, king of Denmark from 1047 to 1076: Adam of Bremen, the dioceses of about 1060, the sons who became kings and the disputed date of his death"
-resumo: "Sveinn Estridsson reigned in Denmark from 1047 to 1076. See what Wikipedia tells about the reign, the organization of the Church around 1060, the testimony of Adam of Bremen, the sons who became kings and the death in 1074 or 1076."
+resumo: "Sveinn Estridsson reigned in Denmark from 1047 to 1076. See what the source consulted tells about the reign, the organization of the Church around 1060, the testimony of Adam of Bremen, the sons who became kings and the death in 1074 or 1076."
 secao: "Viking Age"
 natureza: "Documented history"
 autor: "Paulo Fernando de Barros"
@@ -13,11 +13,11 @@ fontes:
 tags: [Sveinn Estridsson, Denmark, Adam of Bremen, dioceses, Church, 1047, 1076, Scandinavia]
 ---
 
-Sveinn Estridsson reigned in Denmark from 1047 to 1076, according to Wikipedia. It is a long reign, of almost three decades, and one of the sources describing it is Adam of Bremen.
+Sveinn Estridsson reigned in Denmark from 1047 to 1076, according to the source consulted. It is a long reign, of almost three decades, and one of the sources describing it is Adam of Bremen.
 
 ## The Church around 1060
 
-The page records the organization of the dioceses around 1060. For anyone reading the history of the North, it is a landmark: the Church stops being a group of missionaries and gains a territorial structure. Wikipedia presents it as part of the reign, without summing up all that it meant.
+The page records the organization of the dioceses around 1060. For anyone reading the history of the North, it is a landmark: the Church stops being a group of missionaries and gains a territorial structure. The source consulted presents it as part of the reign, without summing up all that it meant.
 
 ## Adam of Bremen
 
@@ -29,7 +29,7 @@ Several of Sveinn's sons became kings. The page records this as one of the marks
 
 ## The date of death
 
-The date of the king's death is disputed: 1074 or 1076. Wikipedia keeps the reign as running to 1076 and records the other possibility.
+The date of the king's death is disputed: 1074 or 1076. The source consulted keeps the reign as running to 1076 and records the other possibility.
 
 ## Terms
 

@@ -1,6 +1,6 @@
 ---
 titulo: "Torsåker, 1675: Sweden's largest witch trial, the 71 executed in a single day, the testimony of children and the memorial stone of 1975"
-resumo: "In Torsåker, Sweden, about a hundred people were accused of witchcraft and 71 were executed in a single day in 1675. See what Wikipedia tells about the process, the children who testified, how it ended and what remains uncertain."
+resumo: "In Torsåker, Sweden, about a hundred people were accused of witchcraft and 71 were executed in a single day in 1675. See what the source consulted tells about the process, the children who testified, how it ended and what remains uncertain."
 secao: "Viking Age"
 natureza: "Documented history"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Torsåker, witch hunt, Sweden, 1675, Blåkulla, Hornæus, Härnösand]
 ---
 
-The Torsåker witch trials, in Sweden, were, according to Wikipedia, the largest witch trials in Swedish history. They took place in 1675 in the parish of Torsåker; the body of the page gives 15 October 1674 as the start, and Wikipedia leaves the inconsistency unexplained. They were part of the witchcraft panic called «stora oväsendet» (the Great Noise), which came after the trial of Märet Jonsdotter, in 1668, in Dalarna.
+The Torsåker witch trials, in Sweden, were, according to the source consulted, the largest witch trials in Swedish history. They took place in 1675 in the parish of Torsåker; the body of the page gives 15 October 1674 as the start, and the source consulted leaves the inconsistency unexplained. They were part of the witchcraft panic called «stora oväsendet» (the Great Noise), which came after the trial of Märet Jonsdotter, in 1668, in Dalarna.
 
 ## How many
 
@@ -25,7 +25,7 @@ Johannes Wattrangius, of Torsåker, asked Laurentius Christophori Hornæus, of Y
 
 ## The testimony of the children
 
-Most of the witnesses were children, who accused adults of taking them to Satan's sabbath at Blåkulla. Wikipedia says Hornæus used coercion to obtain the testimony he wanted, including whipping, plunging the children into icy water through a hole in the ice and a staged threat that they would be boiled in an oven.
+Most of the witnesses were children, who accused adults of taking them to Satan's sabbath at Blåkulla. The source consulted says Hornæus used coercion to obtain the testimony he wanted, including whipping, plunging the children into icy water through a hole in the ice and a staged threat that they would be boiled in an oven.
 
 ## The execution
 
@@ -41,6 +41,6 @@ Sabbath: the imagined gathering of witches with the devil. Blåkulla: the place 
 
 ## What remains uncertain
 
-It is not known how many of the roughly hundred accused were convicted but not executed; Jöns Hornæus claims many escaped and that some women were spared for being pregnant. The original 1674 documents carry little information and are of poor quality. The main source is a secondhand account, written in 1735 by Jöns Hornæus, Laurentius's grandson, from his grandmother's dictation, some sixty years later. Wikipedia says two boys who pointed at women were found dead, but does not explain who was responsible.
+It is not known how many of the roughly hundred accused were convicted but not executed; Jöns Hornæus claims many escaped and that some women were spared for being pregnant. The original 1674 documents carry little information and are of poor quality. The main source is a secondhand account, written in 1735 by Jöns Hornæus, Laurentius's grandson, from his grandmother's dictation, some sixty years later. The source consulted says two boys who pointed at women were found dead, but does not explain who was responsible.
 
 To carry the stones up the hill and raise the memorial stone without letting it fall, play [The memorial stone](/game-the-memorial-stone/).

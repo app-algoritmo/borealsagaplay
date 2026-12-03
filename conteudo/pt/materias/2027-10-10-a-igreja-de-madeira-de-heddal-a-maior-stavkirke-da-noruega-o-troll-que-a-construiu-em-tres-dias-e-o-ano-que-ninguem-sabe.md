@@ -13,7 +13,7 @@ fontes:
 tags: [Heddal, stavkirke, igreja de madeira, Noruega, Telemark, troll Finn, Idade Média]
 ---
 
-A igreja de Heddal, de madeira, fica em Telemark, na Noruega, e é considerada a maior das stavkirker, as igrejas de madeira de mastros verticais. Segundo a fonte consultada, é uma das 28 que ainda existem no país. Tem três naves e cerca de 180 lugares. A fonte, a Wikipédia em inglês, é a única usada aqui e por isso este texto fica perto do que ela diz, e marca o que ela não traz.
+A igreja de Heddal, de madeira, fica em Telemark, na Noruega, e é considerada a maior das stavkirker, as igrejas de madeira de mastros verticais. Segundo a fonte consultada, é uma das 28 que ainda existem no país. Tem três naves e cerca de 180 lugares. A fonte consultada é a única usada aqui e por isso este texto fica perto do que ela diz, e marca o que ela não traz.
 
 ## Como a igreja se sustenta
 

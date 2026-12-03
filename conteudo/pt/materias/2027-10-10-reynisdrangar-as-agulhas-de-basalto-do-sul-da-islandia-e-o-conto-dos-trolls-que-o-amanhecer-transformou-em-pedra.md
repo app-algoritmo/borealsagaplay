@@ -14,23 +14,23 @@ fontes:
 tags: [Reynisdrangar, Reynisfjara, Vík, trolls, basalto, Islândia, folclore]
 ---
 
-Os Reynisdrangar são rochas de basalto que se erguem no mar abaixo da montanha Reynisfjall, perto da vila de Vík í Mýrdal, no sul da Islândia. A Wikipédia em inglês os chama de «sea stacks», colunas de rocha isoladas no mar. Em volta há a praia de areia preta de Reynisfjara. Aqui estão a lenda das rochas e o que as fontes dizem do lugar.
+Os Reynisdrangar são rochas de basalto que se erguem no mar abaixo da montanha Reynisfjall, perto da vila de Vík í Mýrdal, no sul da Islândia. A fonte consultada os chama de «sea stacks», colunas de rocha isoladas no mar. Em volta há a praia de areia preta de Reynisfjara. Aqui estão a lenda das rochas e o que as fontes dizem do lugar.
 
 ## O conto dos trolls e do navio
 
-Segundo a Wikipédia, dois trolls tentaram, sem sucesso, arrastar até a terra um navio de três mastros. Ao amanhecer, viraram agulhas de pedra, e essas agulhas são os Reynisdrangar. O guia de viagem conta uma variante: trolls viram um navio no mar à noite e entraram na água para arrastá-lo, mas o dia os alcançou, e eles e o navio viraram pedra.
+Segundo a fonte consultada, dois trolls tentaram, sem sucesso, arrastar até a terra um navio de três mastros. Ao amanhecer, viraram agulhas de pedra, e essas agulhas são os Reynisdrangar. O guia de viagem conta uma variante: trolls viram um navio no mar à noite e entraram na água para arrastá-lo, mas o dia os alcançou, e eles e o navio viraram pedra.
 
 ## O segundo conto
 
-A Wikipédia registra outra história: dois trolls teriam raptado e congelado a mulher de um homem, e ele os fez jurar nunca mais matar. O guia de viagem conta de forma diferente: dois outros trolls teriam matado uma mulher, e o marido os enganou para que saíssem à noite, e eles viraram pedra. Segundo o guia, os restos desses trolls estariam em terra, mais para o interior. As duas versões têm o mesmo fim, trolls pegos pela luz, e divergem no resto.
+A fonte consultada registra outra história: dois trolls teriam raptado e congelado a mulher de um homem, e ele os fez jurar nunca mais matar. O guia de viagem conta de forma diferente: dois outros trolls teriam matado uma mulher, e o marido os enganou para que saíssem à noite, e eles viraram pedra. Segundo o guia, os restos desses trolls estariam em terra, mais para o interior. As duas versões têm o mesmo fim, trolls pegos pela luz, e divergem no resto.
 
 ## A geologia
 
-O guia descreve as formações como restos de grandes falésias marinhas de basalto, que ficam longe da costa, abaixo do Reynisfjall. Lista a altura em 66 metros. A Wikipédia não traz altura. Nenhuma das duas fontes dá o número de agulhas, e o guia não nomeia cada uma.
+O guia descreve as formações como restos de grandes falésias marinhas de basalto, que ficam longe da costa, abaixo do Reynisfjall. Lista a altura em 66 metros. A fonte consultada não traz altura. Nenhuma das duas fontes dá o número de agulhas, e o guia não nomeia cada uma.
 
 ## A praia
 
-A Wikipédia diz que Reynisfjara foi classificada em 1991 como uma das dez mais belas praias não tropicais e, em 2021, como a sexta melhor praia do mundo. O guia traz um aviso: não há massa de terra significativa entre Reynisfjara e a Antártida, de modo que ondas podem crescer ao longo do Atlântico e subir muito pela areia, mesmo em dias calmos de verão. O guia recomenda ficar a pelo menos 30 metros da beira da água. Diz apenas que «pessoas já morreram ali», sem número.
+A fonte consultada diz que Reynisfjara foi classificada em 1991 como uma das dez mais belas praias não tropicais e, em 2021, como a sexta melhor praia do mundo. O guia traz um aviso: não há massa de terra significativa entre Reynisfjara e a Antártida, de modo que ondas podem crescer ao longo do Atlântico e subir muito pela areia, mesmo em dias calmos de verão. O guia recomenda ficar a pelo menos 30 metros da beira da água. Diz apenas que «pessoas já morreram ali», sem número.
 
 ## Acesso
 
@@ -46,6 +46,6 @@ Basalto: rocha vulcânica escura. Agulha de mar: coluna de rocha isolada no mar,
 
 ## O que fica incerto
 
-A altura de 66 metros vem só de um guia de viagem. Nenhuma fonte dá o número de agulhas. Os dois contos têm versões que divergem, e nenhuma fonte diz de que texto antigo vêm. A Wikipédia cita a série «Katla» como referência recente, e não como fonte do conto. Sobre as mortes na praia, o guia só diz que existiram.
+A altura de 66 metros vem só de um guia de viagem. Nenhuma fonte dá o número de agulhas. Os dois contos têm versões que divergem, e nenhuma fonte diz de que texto antigo vêm. A fonte consultada cita a série «Katla» como referência recente, e não como fonte do conto. Sobre as mortes na praia, o guia só diz que existiram.
 
 Para tocar nos trolls de pedra que aparecem na praia e evitar as ondas que sobem pela areia, jogue [Os trolls de pedra](/pt/jogo-os-trolls-de-pedra/).

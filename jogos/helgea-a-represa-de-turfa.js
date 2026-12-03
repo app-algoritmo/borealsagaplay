@@ -14,7 +14,7 @@ BTJogo.registrar({
     "sub": "Segundo a tradição, na batalha de Helgeå os suecos e noruegueses represaram o rio com turfa e troncos para inundar a frota de Canuto. Aqui você empilha com precisão os blocos da represa, um sobre o outro. Um bloco vai de um lado a outro. Toque na tela, ou aperte Espaço, para soltá-lo sobre o leito do rio Helge. O que sobrar para fora cai, e a pilha fica mais estreita, mas nunca menos que um mínimo. Errar o alvo por completo é erro. Empilhe 10 antes do tempo acabar. Três erros encerram o jogo.",
     "perdeu": "A represa desabou",
     "v1": "A represa está de pé!",
-    "v2": "Segundo a Wikipédia, o ano da batalha é 1026 ou 1025, o lugar é o rio Helge, na Escânia, ou um Helgeå em Uppland, e quem venceu também varia: a página dá a vitória aos anglo-dinamarqueses, mas a Crônica Anglo-Saxônica diz o contrário. O tamanho da frota e os detalhes da represa não são conhecidos. Os blocos do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, o ano da batalha é 1026 ou 1025, o lugar é o rio Helge, na Escânia, ou um Helgeå em Uppland, e quem venceu também varia: a página dá a vitória aos anglo-dinamarqueses, mas a Crônica Anglo-Saxônica diz o contrário. O tamanho da frota e os detalhes da represa não são conhecidos. Os blocos do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Níveis",
     "dica": "Toque para soltar o bloco"
   },
@@ -30,7 +30,7 @@ BTJogo.registrar({
     "sub": "According to tradition, at the battle of Helgeå the Swedes and Norwegians dammed the river with peat and logs to flood the fleet of Cnut. Here you stack the blocks of the dam with precision, one on top of the other. A block slides from side to side. Tap the screen, or press Space, to drop it on the bed of the river Helge. Whatever overhangs falls off and the stack gets narrower, but never below a minimum. Missing the stack completely is a mistake. Stack 10 before time runs out. Three mistakes end the game.",
     "perdeu": "The dam collapsed",
     "v1": "The dam stands!",
-    "v2": "According to Wikipedia, the year of the battle is 1026 or 1025, the place is the river Helge, in Scania, or a Helgeå in Uppland, and who won also varies: the page gives the victory to the Anglo-Danes, but the Anglo-Saxon Chronicle says the opposite. The size of the fleet and the details of the dam are not known. The blocks in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, the year of the battle is 1026 or 1025, the place is the river Helge, in Scania, or a Helgeå in Uppland, and who won also varies: the page gives the victory to the Anglo-Danes, but the Anglo-Saxon Chronicle says the opposite. The size of the fleet and the details of the dam are not known. The blocks in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Levels",
     "dica": "Tap to drop the block"
   },
@@ -46,7 +46,7 @@ BTJogo.registrar({
     "sub": "Ifølge tradisjonen demmet svenskene og nordmennene opp elva med torv og tømmer i slaget ved Helgeå for å oversvømme Knuts flåte. Her stabler du blokkene i demningen presist, den ene oppå den andre. En blokk glir fra side til side. Trykk på skjermen, eller trykk Mellomrom, for å slippe den på bunnen av elva Helge. Det som henger utenfor, faller av, og stabelen blir smalere, men aldri under et minimum. Å bomme helt er en feil. Stable 10 før tiden er ute. Tre feil avslutter spillet.",
     "perdeu": "Demningen raste",
     "v1": "Demningen står!",
-    "v2": "Ifølge Wikipedia er årstallet for slaget 1026 eller 1025, stedet er elva Helge i Skåne eller en Helgeå i Uppland, og hvem som vant varierer også: siden gir seieren til anglo-danskene, men Anglo-Saxon Chronicle sier det motsatte. Størrelsen på flåten og detaljene i demningen er ikke kjent. Blokkene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden er årstallet for slaget 1026 eller 1025, stedet er elva Helge i Skåne eller en Helgeå i Uppland, og hvem som vant varierer også: siden gir seieren til anglo-danskene, men Anglo-Saxon Chronicle sier det motsatte. Størrelsen på flåten og detaljene i demningen er ikke kjent. Blokkene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Nivåer",
     "dica": "Trykk for å slippe blokken"
   },
@@ -62,7 +62,7 @@ BTJogo.registrar({
     "sub": "Según la tradición, en la batalla de Helgeå los suecos y noruegos represaron el río con turba y troncos para inundar la flota de Canuto. Aquí apilas con precisión los bloques de la represa, uno sobre otro. Un bloque se desliza de un lado a otro. Toca la pantalla, o pulsa Espacio, para soltarlo sobre el lecho del río Helge. Lo que sobresalga cae, y la pila se estrecha, pero nunca por debajo de un mínimo. Fallar del todo es un error. Apila 10 antes de que acabe el tiempo. Tres errores terminan el juego.",
     "perdeu": "La represa se derrumbó",
     "v1": "¡La represa está en pie!",
-    "v2": "Según Wikipedia, el año de la batalla es 1026 o 1025, el lugar es el río Helge, en Escania, o un Helgeå en Uppland, y quién ganó también varía: la página da la victoria a los anglodaneses, pero la Crónica Anglosajona dice lo contrario. El tamaño de la flota y los detalles de la represa no se conocen. Los bloques del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, el año de la batalla es 1026 o 1025, el lugar es el río Helge, en Escania, o un Helgeå en Uppland, y quién ganó también varía: la página da la victoria a los anglodaneses, pero la Crónica Anglosajona dice lo contrario. El tamaño de la flota y los detalles de la represa no se conocen. Los bloques del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Niveles",
     "dica": "Toca para soltar el bloque"
   }

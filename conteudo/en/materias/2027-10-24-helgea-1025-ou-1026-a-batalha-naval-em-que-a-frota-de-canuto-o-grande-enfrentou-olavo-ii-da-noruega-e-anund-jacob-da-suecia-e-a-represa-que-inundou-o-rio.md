@@ -1,6 +1,6 @@
 ---
 titulo: "Helgeå, 1025 or 1026: the naval battle in which the fleet of Cnut the Great faced Olaf II of Norway and Anund Jacob of Sweden and the dam that flooded the river"
-resumo: "In the battle of Helgeå, or of the Holy River, the fleet of Cnut the Great entered a river where Norwegians and Swedes had built a dam. See what Wikipedia tells, what Snorri and the Anglo-Saxon Chronicle say, and why the year, the place and the winner are disputed."
+resumo: "In the battle of Helgeå, or of the Holy River, the fleet of Cnut the Great entered a river where Norwegians and Swedes had built a dam. See what the source consulted tells, what Snorri and the Anglo-Saxon Chronicle say, and why the year, the place and the winner are disputed."
 secao: "Sagas & Kings"
 natureza: "Documented history"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Helgeå, Cnut the Great, Olaf II of Norway, Anund Jacob, Ulf Jarl, Heimskringla, naval battle]
 ---
 
-The battle of Helgeå, also called the battle of the Holy River, was a naval engagement at the mouth of the Helge river. Wikipedia gives the date as 1026, but the Anglo-Saxon Chronicle puts it in 1025. On one side was the navy of the Danish king Cnut the Great, which included English forces and was commanded by Ulf Jarl. On the other, a force of Norwegians and Swedes led by Olaf II of Norway and Anund Jacob of Sweden, who, while Cnut had commitments in England, attacked Danish shipping in the Baltic.
+The battle of Helgeå, also called the battle of the Holy River, was a naval engagement at the mouth of the Helge river. The source consulted gives the date as 1026, but the Anglo-Saxon Chronicle puts it in 1025. On one side was the navy of the Danish king Cnut the Great, which included English forces and was commanded by Ulf Jarl. On the other, a force of Norwegians and Swedes led by Olaf II of Norway and Anund Jacob of Sweden, who, while Cnut had commitments in England, attacked Danish shipping in the Baltic.
 
 ## The dam
 

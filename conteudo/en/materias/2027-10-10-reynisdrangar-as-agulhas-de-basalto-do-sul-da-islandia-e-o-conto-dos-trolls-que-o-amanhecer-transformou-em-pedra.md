@@ -14,23 +14,23 @@ fontes:
 tags: [Reynisdrangar, Reynisfjara, Vík, trolls, basalt, Iceland, folklore]
 ---
 
-The Reynisdrangar are basalt rocks that rise from the sea below the mountain Reynisfjall, near the village of Vík í Mýrdal in southern Iceland. English Wikipedia calls them «sea stacks», isolated columns of rock in the sea. Around them lies the black sand beach of Reynisfjara. Here are the legend of the rocks and what the sources say of the place.
+The Reynisdrangar are basalt rocks that rise from the sea below the mountain Reynisfjall, near the village of Vík í Mýrdal in southern Iceland. The source consulted calls them «sea stacks», isolated columns of rock in the sea. Around them lies the black sand beach of Reynisfjara. Here are the legend of the rocks and what the sources say of the place.
 
 ## The tale of the trolls and the ship
 
-According to Wikipedia, two trolls tried, without success, to drag a three-masted ship ashore. At daybreak they turned into needles of stone, and those needles are the Reynisdrangar. The travel guide tells a variant: trolls saw a ship at sea at night and waded into the water to drag it ashore, but day caught them, and they and the ship turned to stone.
+According to the source consulted, two trolls tried, without success, to drag a three-masted ship ashore. At daybreak they turned into needles of stone, and those needles are the Reynisdrangar. The travel guide tells a variant: trolls saw a ship at sea at night and waded into the water to drag it ashore, but day caught them, and they and the ship turned to stone.
 
 ## The second tale
 
-Wikipedia records another story: two trolls are said to have abducted and frozen a man's wife, and he made them swear never to kill again. The travel guide tells it differently: two other trolls are said to have murdered a woman, and the husband tricked them into coming out at night, and they turned to stone. According to the guide, the remains of these trolls are said to lie inland. The two versions have the same end, trolls caught by the light, and differ in the rest.
+The source consulted records another story: two trolls are said to have abducted and frozen a man's wife, and he made them swear never to kill again. The travel guide tells it differently: two other trolls are said to have murdered a woman, and the husband tricked them into coming out at night, and they turned to stone. According to the guide, the remains of these trolls are said to lie inland. The two versions have the same end, trolls caught by the light, and differ in the rest.
 
 ## The geology
 
-The guide describes the formations as the remains of large sea cliffs of basalt, which stand offshore below the Reynisfjall. It lists the height as 66 metres. Wikipedia gives no height. Neither source gives the number of needles, and the guide does not name each one.
+The guide describes the formations as the remains of large sea cliffs of basalt, which stand offshore below the Reynisfjall. It lists the height as 66 metres. The source consulted gives no height. Neither source gives the number of needles, and the guide does not name each one.
 
 ## The beach
 
-Wikipedia says Reynisfjara was ranked in 1991 as one of the ten most beautiful non-tropical beaches and, in 2021, as the sixth best beach in the world. The guide carries a warning: no significant landmass lies between Reynisfjara and Antarctica, so waves can build across the Atlantic and surge far up the sand, even on calm summer days. The guide recommends staying at least 30 metres from the water's edge. It says only that «people have died here before», without a number.
+The source consulted says Reynisfjara was ranked in 1991 as one of the ten most beautiful non-tropical beaches and, in 2021, as the sixth best beach in the world. The guide carries a warning: no significant landmass lies between Reynisfjara and Antarctica, so waves can build across the Atlantic and surge far up the sand, even on calm summer days. The guide recommends staying at least 30 metres from the water's edge. It says only that «people have died here before», without a number.
 
 ## Access
 
@@ -46,6 +46,6 @@ Basalt: dark volcanic rock. Sea stack: an isolated column of rock in the sea. Se
 
 ## What remains uncertain
 
-The height of 66 metres comes only from a travel guide. No source gives the number of needles. The two tales have versions that differ, and no source says from which old text they come. Wikipedia mentions the series «Katla» as a recent reference, not as a source of the tale. On deaths at the beach, the guide says only that they have occurred.
+The height of 66 metres comes only from a travel guide. No source gives the number of needles. The two tales have versions that differ, and no source says from which old text they come. The source consulted mentions the series «Katla» as a recent reference, not as a source of the tale. On deaths at the beach, the guide says only that they have occurred.
 
 To tap the stone trolls that appear on the beach and avoid the waves that surge up the sand, play [The stone trolls](/game-the-stone-trolls/).

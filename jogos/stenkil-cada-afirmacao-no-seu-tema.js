@@ -14,7 +14,7 @@ BTJogo.registrar({
     "sub": "Stenkil reinou na Suécia por volta de 1060 a 1066, entre o bispado de Sigtuna e o templo de Uppsala. Aqui você leva cada afirmação ao tema certo, ou ao que fica incerto, antes que o tempo acabe. Cada frase cai do alto. Guie-a até a caixa certa: toque na caixa, ou use as setas e as teclas 1, 2 e 3 (Espaço faz cair mais rápido). Caixa errada é erro. Acerte 7 antes do tempo acabar. 3 erros encerram o jogo.",
     "perdeu": "As afirmações se misturaram",
     "v1": "Cada afirmação no seu tema!",
-    "v2": "Segundo a Wikipédia, Stenkil reinou por volta de 1060 a 1066, teve os filhos Halsten e Inge, e depois da morte dele houve guerra civil. As fontes principais são a Hervarar saga e Adão de Bremen, que não coincidem em tudo, e a saga é bem posterior. Os detalhes da disputa do templo de Uppsala e a relação com Håkon Jarl e Harald Hardrada em 1064–65 ficam incertos. As caixas do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, Stenkil reinou por volta de 1060 a 1066, teve os filhos Halsten e Inge, e depois da morte dele houve guerra civil. As fontes principais são a Hervarar saga e Adão de Bremen, que não coincidem em tudo, e a saga é bem posterior. Os detalhes da disputa do templo de Uppsala e a relação com Håkon Jarl e Harald Hardrada em 1064–65 ficam incertos. As caixas do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Frases",
     "dica": "Toque numa caixa ou use ← → e 1-2-3",
     "bins": [
@@ -46,7 +46,7 @@ BTJogo.registrar({
     "sub": "Stenkil ruled Sweden from about 1060 to 1066, between the bishopric of Sigtuna and the temple at Uppsala. Here you take each claim to the right theme, or to what remains uncertain, before time runs out. Each phrase falls from above. Guide it to the right box: tap the box, or use the arrow keys and keys 1, 2 and 3 (Space drops it faster). The wrong box is a mistake. Get 7 right before time runs out. 3 mistakes end the game.",
     "perdeu": "The claims got mixed up",
     "v1": "Every claim in its theme!",
-    "v2": "According to Wikipedia, Stenkil reigned from about 1060 to 1066, had the sons Halsten and Inge, and after his death there was civil war. The main sources are the Hervarar saga and Adam of Bremen, who do not agree on everything, and the saga is much later. The details of the Uppsala temple dispute and the relationship with Håkon Jarl and Harald Hardrada in 1064–65 remain uncertain. The boxes in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, Stenkil reigned from about 1060 to 1066, had the sons Halsten and Inge, and after his death there was civil war. The main sources are the Hervarar saga and Adam of Bremen, who do not agree on everything, and the saga is much later. The details of the Uppsala temple dispute and the relationship with Håkon Jarl and Harald Hardrada in 1064–65 remain uncertain. The boxes in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Phrases",
     "dica": "Tap a box or use ← → and 1-2-3",
     "bins": [
@@ -78,7 +78,7 @@ BTJogo.registrar({
     "sub": "Stenkil regjerte Sverige fra omkring 1060 til 1066, mellom bispedømmet i Sigtuna og tempelet i Uppsala. Her fører du hver påstand til riktig tema, eller til det som er usikkert, før tiden går ut. Hver frase faller ovenfra. Led den til riktig boks: trykk på boksen, eller bruk piltastene og tastene 1, 2 og 3 (mellomrom får den til å falle raskere). Feil boks er en feil. Få 7 riktige før tiden er ute. 3 feil avslutter spillet.",
     "perdeu": "Påstandene ble blandet",
     "v1": "Hver påstand i sitt tema!",
-    "v2": "Ifølge Wikipedia regjerte Stenkil omkring 1060 til 1066, fikk sønnene Halsten og Inge, og etter hans død ble det borgerkrig. Hovedkildene er Hervarar saga og Adam av Bremen, som ikke stemmer overens i alt, og sagaen er mye yngre. Detaljene i striden om tempelet i Uppsala og forholdet til Håkon jarl og Harald Hardråde i 1064–65 er usikre. Kassene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden regjerte Stenkil omkring 1060 til 1066, fikk sønnene Halsten og Inge, og etter hans død ble det borgerkrig. Hovedkildene er Hervarar saga og Adam av Bremen, som ikke stemmer overens i alt, og sagaen er mye yngre. Detaljene i striden om tempelet i Uppsala og forholdet til Håkon jarl og Harald Hardråde i 1064–65 er usikre. Kassene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Setninger",
     "dica": "Trykk på en boks eller bruk ← → og 1-2-3",
     "bins": [
@@ -110,7 +110,7 @@ BTJogo.registrar({
     "sub": "Stenkil reinó en Suecia hacia 1060 a 1066, entre el obispado de Sigtuna y el templo de Uppsala. Aquí llevas cada afirmación al tema correcto, o a lo que queda incierto, antes de que se acabe el tiempo. Cada frase cae desde arriba. Guíala hasta la caja correcta: toca la caja, o usa las flechas y las teclas 1, 2 y 3 (Espacio la hace caer más rápido). La caja equivocada es un error. Acierta 7 antes de que se acabe el tiempo. 3 errores terminan el juego.",
     "perdeu": "Las afirmaciones se mezclaron",
     "v1": "¡Cada afirmación en su tema!",
-    "v2": "Según Wikipedia, Stenkil reinó hacia 1060 a 1066, tuvo los hijos Halsten e Inge, y tras su muerte hubo guerra civil. Las fuentes principales son la Hervarar saga y Adán de Bremen, que no coinciden en todo, y la saga es muy posterior. Los detalles de la disputa del templo de Uppsala y la relación con Håkon Jarl y Harald Hardrada en 1064–65 quedan inciertos. Las cajas del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, Stenkil reinó hacia 1060 a 1066, tuvo los hijos Halsten e Inge, y tras su muerte hubo guerra civil. Las fuentes principales son la Hervarar saga y Adán de Bremen, que no coinciden en todo, y la saga es muy posterior. Los detalles de la disputa del templo de Uppsala y la relación con Håkon Jarl y Harald Hardrada en 1064–65 quedan inciertos. Las cajas del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Frases",
     "dica": "Toca una caja o usa ← → y 1-2-3",
     "bins": [

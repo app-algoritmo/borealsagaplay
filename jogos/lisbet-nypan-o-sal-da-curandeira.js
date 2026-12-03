@@ -147,7 +147,7 @@ BTJogo.registrar({
     "sub": "Lisbet Nypan era conhecida em Trøndelag como curandeira e lia orações sobre o sal que o doente comia. Aqui você anda pelo campo da fazenda, procura os punhados de sal e foge do boato que vaga por ali. Segure o dedo na tela para caminhar naquela direção, ou use as setas ou WASD. Encontre 5 punhados de sal antes do tempo acabar e fuja do boato que vaga pelo cenário; cada achado dá um pouco de tempo extra, e o perigo fica mais rápido a cada um. Três toques encerram o jogo.",
     "perdeu": "O boato te alcançou",
     "v1": "Você juntou o sal!",
-    "v2": "Segundo a Wikipédia, Lisbet Nypan, de Høllandet, perto de Trondheim, tinha desde os anos 1640 fama de curandeira, com uma mistura de fé cristã, magia e medicina natural, incluindo o «ler no sal»; foi julgada por seis meses em 1670 e condenada, a penúltima execução por feitiçaria na Noruega. As fontes divergem sobre o local da execução. O sal, o campo e o boato do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, Lisbet Nypan, de Høllandet, perto de Trondheim, tinha desde os anos 1640 fama de curandeira, com uma mistura de fé cristã, magia e medicina natural, incluindo o «ler no sal»; foi julgada por seis meses em 1670 e condenada, a penúltima execução por feitiçaria na Noruega. As fontes divergem sobre o local da execução. O sal, o campo e o boato do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Sal",
     "dica": "Segure o dedo para caminhar"
   },
@@ -163,7 +163,7 @@ BTJogo.registrar({
     "sub": "Lisbet Nypan was known in Trøndelag as a healer and said prayers over the salt that the patient ate. Here you walk across the farm field, look for the handfuls of salt and flee the rumour that roams there. Hold your finger on the screen to walk that way, or use the arrow keys or WASD. Find 5 handfuls of salt before time runs out and flee from the rumour that roams the scene; each find adds a little extra time, and the danger gets faster with every one. Three touches end the game.",
     "perdeu": "The rumour caught you",
     "v1": "You gathered the salt!",
-    "v2": "According to Wikipedia, Lisbet Nypan, of Høllandet, near Trondheim, had since the 1640s a reputation as a healer, with a mix of Christian faith, magic and natural medicine, including «reading in salt»; she was tried for six months in 1670 and condemned, the second-to-last execution for witchcraft in Norway. The sources differ on the place of the execution. The salt, the field and the rumour in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, Lisbet Nypan, of Høllandet, near Trondheim, had since the 1640s a reputation as a healer, with a mix of Christian faith, magic and natural medicine, including «reading in salt»; she was tried for six months in 1670 and condemned, the second-to-last execution for witchcraft in Norway. The sources differ on the place of the execution. The salt, the field and the rumour in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Salt",
     "dica": "Hold your finger to walk"
   },
@@ -179,7 +179,7 @@ BTJogo.registrar({
     "sub": "Lisbet Nypan var kjent i Trøndelag som en som kunne lege og leste bønner over saltet som den syke spiste. Her går du over gårdsmarken, leter etter saltneven og flykter fra ryktet som vandrer der. Hold fingeren på skjermen for å gå i den retningen, eller bruk piltastene eller WASD. Finn 5 saltnever før tiden er ute, og flykt fra ryktet som vandrer rundt i scenen; hvert funn gir litt ekstra tid, og faren blir raskere for hvert. Tre berøringer avslutter spillet.",
     "perdeu": "Ryktet tok deg igjen",
     "v1": "Du samlet saltet!",
-    "v2": "Ifølge Wikipedia hadde Lisbet Nypan fra Høllandet nær Trondheim siden 1640-årene rykte som en som kunne lege, med en blanding av kristen tro, magi og naturmedisin, blant annet «lesing i salt»; hun ble stilt for retten i seks måneder i 1670 og dømt, den nest siste henrettelsen for trolldom i Norge. Kildene er uenige om hvor henrettelsen skjedde. Saltet, marken og ryktet i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden hadde Lisbet Nypan fra Høllandet nær Trondheim siden 1640-årene rykte som en som kunne lege, med en blanding av kristen tro, magi og naturmedisin, blant annet «lesing i salt»; hun ble stilt for retten i seks måneder i 1670 og dømt, den nest siste henrettelsen for trolldom i Norge. Kildene er uenige om hvor henrettelsen skjedde. Saltet, marken og ryktet i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Salt",
     "dica": "Hold fingeren for å gå"
   },
@@ -195,7 +195,7 @@ BTJogo.registrar({
     "sub": "Lisbet Nypan era conocida en Trøndelag como curandera y decía oraciones sobre la sal que el enfermo comía. Aquí caminas por el campo de la granja, buscas los puñados de sal y huyes del rumor que vaga por allí. Mantén el dedo en la pantalla para caminar en esa dirección, o usa las flechas o WASD. Encuentra 5 puñados de sal antes de que se acabe el tiempo y huye del rumor que vaga por el escenario; cada hallazgo da un poco de tiempo extra, y el peligro se vuelve más rápido con cada uno. Tres roces terminan el juego.",
     "perdeu": "El rumor te alcanzó",
     "v1": "¡Juntaste la sal!",
-    "v2": "Según Wikipedia, Lisbet Nypan, de Høllandet, cerca de Trondheim, tenía desde los años 1640 fama de curandera, con una mezcla de fe cristiana, magia y medicina natural, incluido el «leer en la sal»; fue juzgada durante seis meses en 1670 y condenada, la penúltima ejecución por brujería en Noruega. Las fuentes difieren sobre el lugar de la ejecución. La sal, el campo y el rumor del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, Lisbet Nypan, de Høllandet, cerca de Trondheim, tenía desde los años 1640 fama de curandera, con una mezcla de fe cristiana, magia y medicina natural, incluido el «leer en la sal»; fue juzgada durante seis meses en 1670 y condenada, la penúltima ejecución por brujería en Noruega. Las fuentes difieren sobre el lugar de la ejecución. La sal, el campo y el rumor del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Sal",
     "dica": "Mantén el dedo para caminar"
   }

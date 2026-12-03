@@ -14,19 +14,19 @@ fontes:
 tags: [Trolltunga, Noruega, Hardanger, Ringedalsvatnet, sendero, Edad de Hielo, Skjeggedal]
 ---
 
-Trolltunga, en noruego «la lengua del trol», es una formación de roca horizontal que sale de la montaña, en la región de Hardanger, en Noruega. Según la Wikipedia, está a unos 700 metros sobre el lado norte del lago Ringedalsvatnet. Visit Norway añade que la formación está a 1.180 metros sobre el nivel del mar y que se llega a ella desde Skjeggedal, cerca de Tyssedal y de la ciudad de Odda. El nombre viene del folclore, pero ninguna de las fuentes consultadas trae un cuento de trols sobre el lugar.
+Trolltunga, en noruego «la lengua del trol», es una formación de roca horizontal que sale de la montaña, en la región de Hardanger, en Noruega. Según la fuente consultada, está a unos 700 metros sobre el lado norte del lago Ringedalsvatnet. Visit Norway añade que la formación está a 1.180 metros sobre el nivel del mar y que se llega a ella desde Skjeggedal, cerca de Tyssedal y de la ciudad de Odda. El nombre viene del folclore, pero ninguna de las fuentes consultadas trae un cuento de trols sobre el lugar.
 
 ## Cómo se formó la roca
 
-La Wikipedia explica que la formación surgió durante la última Edad de Hielo, hace unos 10.000 años. El agua del glaciar se congeló en las grietas de la roca y desprendió grandes bloques angulares, que el glaciar se llevó después. La roca es gneis, y siguen formándose grietas profundas.
+La fuente consultada explica que la formación surgió durante la última Edad de Hielo, hace unos 10.000 años. El agua del glaciar se congeló en las grietas de la roca y desprendió grandes bloques angulares, que el glaciar se llevó después. La roca es gneis, y siguen formándose grietas profundas.
 
 ## El sendero
 
-Según la Wikipedia, la ida y vuelta desde Skjeggedal mide unos 27 kilómetros, con un desnivel de unos 1.100 metros y de 10 a 12 horas, y la Asociación Noruega de Senderismo la considera exigente. Visit Norway da 8 a 12 horas desde el aparcamiento P2 Skjeggedal y 20 kilómetros, de 7 a 10 horas, desde P3 Mågelitopp. Entre junio y septiembre, los senderistas con experiencia pueden ir solos; de octubre a mayo, solo se recomiendan excursiones con guía, incluidas las de raquetas de nieve en invierno. Autobuses de enlace unen Odda, Tyssedal (P1) y Skjeggedal (P2).
+Según la fuente consultada, la ida y vuelta desde Skjeggedal mide unos 27 kilómetros, con un desnivel de unos 1.100 metros y de 10 a 12 horas, y la Asociación Noruega de Senderismo la considera exigente. Visit Norway da 8 a 12 horas desde el aparcamiento P2 Skjeggedal y 20 kilómetros, de 7 a 10 horas, desde P3 Mågelitopp. Entre junio y septiembre, los senderistas con experiencia pueden ir solos; de octubre a mayo, solo se recomiendan excursiones con guía, incluidas las de raquetas de nieve en invierno. Autobuses de enlace unen Odda, Tyssedal (P1) y Skjeggedal (P2).
 
 ## La fama
 
-La Wikipedia dice que, hasta 2010, menos de 800 personas al año hacían la caminata hasta Trolltunga. En 2016 se estimaba que lo hacían 80.000, lo que la convirtió en un icono nacional y una gran atracción turística.
+La fuente consultada dice que, hasta 2010, menos de 800 personas al año hacían la caminata hasta Trolltunga. En 2016 se estimaba que lo hacían 80.000, lo que la convirtió en un icono nacional y una gran atracción turística.
 
 ## Seguridad
 

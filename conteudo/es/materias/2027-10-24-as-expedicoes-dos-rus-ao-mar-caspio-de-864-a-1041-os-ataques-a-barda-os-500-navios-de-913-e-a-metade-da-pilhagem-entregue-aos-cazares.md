@@ -1,6 +1,6 @@
 ---
 titulo: "Las expediciones de los rus al mar Caspio: de 864 a 1041, los ataques a Barda, los 500 barcos de 913 y la mitad del botín entregada a los jázaros"
-resumo: "Entre hacia 864 y 1041, bandas de rus bajaron por los ríos hasta el mar Caspio. Mira lo que cuenta la Wikipedia sobre las incursiones de 909/910 y 913, Barda en 943, las expediciones de 987–989 y 1030–33 y lo que queda incierto."
+resumo: "Entre hacia 864 y 1041, bandas de rus bajaron por los ríos hasta el mar Caspio. Mira lo que cuenta la fuente consultada sobre las incursiones de 909/910 y 913, Barda en 943, las expediciones de 987–989 y 1030–33 y lo que queda incierto."
 secao: "Era vikinga"
 natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
@@ -13,11 +13,11 @@ fontes:
 tags: [Caspio, Rus, Barda, Jázaros, 913, 943, Ingvar, Ríos del este]
 ---
 
-Las expediciones de los rus al Caspio fueron una serie de incursiones que, según la Wikipedia, van de hacia 864 a 884, luego 909/910, 913, 943, 987–989, 1030–33 y la expedición de Ingvar hacia 1041. Es una de las historias más largas de los rus en el este, y las fechas muestran que no fue un solo ataque, sino una sucesión a lo largo de casi dos siglos.
+Las expediciones de los rus al Caspio fueron una serie de incursiones que, según la fuente consultada, van de hacia 864 a 884, luego 909/910, 913, 943, 987–989, 1030–33 y la expedición de Ingvar hacia 1041. Es una de las historias más largas de los rus en el este, y las fechas muestran que no fue un solo ataque, sino una sucesión a lo largo de casi dos siglos.
 
 ## Las primeras incursiones
 
-La página enumera incursiones de hacia 864 a 884, y luego las de 909 o 910. Los datos de estas primeras salidas son breves, y la Wikipedia las trata como una secuencia, no como un relato detallado.
+La página enumera incursiones de hacia 864 a 884, y luego las de 909 o 910. Los datos de estas primeras salidas son breves, y la fuente consultada las trata como una secuencia, no como un relato detallado.
 
 ## 913: los 500 barcos y la parte de los jázaros
 
@@ -25,7 +25,7 @@ La expedición de 913 es la que más fama ganó. La página registra una flota d
 
 ## Barda, 943
 
-En 943 los rus atacaron Barda. La ciudad aparece como objetivo de una de las expediciones, y la Wikipedia la enumera como uno de los puntos altos de la serie.
+En 943 los rus atacaron Barda. La ciudad aparece como objetivo de una de las expediciones, y la fuente consultada la enumera como uno de los puntos altos de la serie.
 
 ## Después: 987–989, 1030–33 e Ingvar
 
@@ -37,6 +37,6 @@ Jázaros: pueblo de la estepa que controlaba rutas entre el Volga y el mar Caspi
 
 ## Lo que queda incierto
 
-Las fechas se dan de forma aproximada, por ejemplo «hacia 864 a 884». Los detalles de cada expedición dependen de las fuentes citadas por la página, y la Wikipedia no los resuelve todos. Si las cifras de 913, como los 500 barcos, son exactas o redondeadas por las fuentes es una cuestión abierta. La relación entre la expedición de Ingvar y las anteriores aparece como parte de la serie, pero la página no la describe en detalle.
+Las fechas se dan de forma aproximada, por ejemplo «hacia 864 a 884». Los detalles de cada expedición dependen de las fuentes citadas por la página, y la fuente consultada no los resuelve todos. Si las cifras de 913, como los 500 barcos, son exactas o redondeadas por las fuentes es una cuestión abierta. La relación entre la expedición de Ingvar y las anteriores aparece como parte de la serie, pero la página no la describe en detalle.
 
 Para correr por la costa, pasar los puntos de control y no tropezar con los obstáculos de la orilla, juega [Los puntos de control](/es/juego-los-puntos-de-control/).

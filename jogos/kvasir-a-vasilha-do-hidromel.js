@@ -14,7 +14,7 @@ BTJogo.registrar({
     "sub": "Na mitologia nórdica, o sangue de Kvasir foi misturado com mel e virou o hidromel da poesia. Aqui você move uma vasilha para pegar as gotas de mel que caem e evitar as fagulhas. Arraste o dedo ou o mouse, ou use as setas, para mover a vasilha e pegar as gotas de mel. Evite as fagulhas: cada um que cair ali é um erro. O que cair no chão não pune você. Pegue 12 antes do tempo acabar. Três erros encerram o jogo.",
     "perdeu": "Uma fagulha estragou a vasilha",
     "v1": "A vasilha está cheia!",
-    "v2": "Segundo a Wikipédia, a partir do Skáldskaparmál de Snorri, Kvasir nasceu da saliva dos Æsir e dos Vanir; os anões Fjalar e Galar o mataram, dividiram o sangue em Són, Boðn e Óðrerir e o misturaram com mel num hidromel que dava a quem o bebesse poesia ou sabedoria. A Britannica atribui o hidromel ao gigante Suttung, e a Wikipédia diz que a origem do nome é incerta. As gotas e as fagulhas do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a enciclopédia online, a partir do Skáldskaparmál de Snorri, Kvasir nasceu da saliva dos Æsir e dos Vanir; os anões Fjalar e Galar o mataram, dividiram o sangue em Són, Boðn e Óðrerir e o misturaram com mel num hidromel que dava a quem o bebesse poesia ou sabedoria. A Britannica atribui o hidromel ao gigante Suttung, e a enciclopédia online diz que a origem do nome é incerta. As gotas e as fagulhas do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Pegos",
     "dica": "Arraste para mover a cesta"
   },
@@ -30,7 +30,7 @@ BTJogo.registrar({
     "sub": "In Norse mythology, Kvasir's blood was mixed with honey and became the mead of poetry. Here you move a vessel to catch the falling drops of honey and avoid the sparks. Drag your finger or mouse, or use the arrow keys, to move the vessel and catch the drops of honey. Avoid the sparks: each one that lands there is a mistake. Whatever hits the ground costs you nothing. Catch 12 before time runs out. Three mistakes end the game.",
     "perdeu": "A spark spoiled the vessel",
     "v1": "The vessel is full!",
-    "v2": "According to Wikipedia, from Snorri's Skáldskaparmál, Kvasir was born from the saliva of the Æsir and the Vanir; the dwarfs Fjalar and Galar killed him, divided the blood into Són, Boðn and Óðrerir and mixed it with honey into a mead that made whoever drank it a poet or a sage. Britannica attributes the mead to the giant Suttung, and Wikipedia says the origin of the name is uncertain. The drops and sparks in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the online encyclopedia, from Snorri's Skáldskaparmál, Kvasir was born from the saliva of the Æsir and the Vanir; the dwarfs Fjalar and Galar killed him, divided the blood into Són, Boðn and Óðrerir and mixed it with honey into a mead that made whoever drank it a poet or a sage. Britannica attributes the mead to the giant Suttung, and the online encyclopedia says the origin of the name is uncertain. The drops and sparks in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Caught",
     "dica": "Drag to move the basket"
   },
@@ -46,7 +46,7 @@ BTJogo.registrar({
     "sub": "I norrøn mytologi ble Kvasirs blod blandet med honning og ble til diktningens mjød. Her flytter du et kar for å fange honningdråpene som faller og unngå gnistene. Dra med fingeren eller musen, eller bruk piltastene, for å flytte karet og fange honningdråpene. Unngå gnistene: hver en som lander der, er en feil. Det som treffer bakken, koster ingenting. Fang 12 før tiden er ute. Tre feil avslutter spillet.",
     "perdeu": "En gnist ødela karet",
     "v1": "Karet er fullt!",
-    "v2": "Ifølge Wikipedia ble Kvasir, etter Snorris Skáldskaparmál, født av spyttet til æsene og vanene; dvergene Fjalar og Galar drepte ham, delte blodet i Són, Boðn og Óðrerir og blandet det med honning til en mjød som gjorde den som drakk den til skald eller vismann. Britannica tilskriver mjøden jotunen Suttung, og Wikipedia sier at opphavet til navnet er usikkert. Dråpene og gnistene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge nettleksikonet ble Kvasir, etter Snorris Skáldskaparmál, født av spyttet til æsene og vanene; dvergene Fjalar og Galar drepte ham, delte blodet i Són, Boðn og Óðrerir og blandet det med honning til en mjød som gjorde den som drakk den til skald eller vismann. Britannica tilskriver mjøden jotunen Suttung, og nettleksikonet sier at opphavet til navnet er usikkert. Dråpene og gnistene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Fanget",
     "dica": "Dra for å flytte kurven"
   },
@@ -62,7 +62,7 @@ BTJogo.registrar({
     "sub": "En la mitología nórdica, la sangre de Kvasir se mezcló con miel y se convirtió en el hidromiel de la poesía. Aquí mueves una vasija para atrapar las gotas de miel que caen y evitar las chispas. Arrastra el dedo o el ratón, o usa las flechas, para mover la vasija y atrapar las gotas de miel. Evita las chispas: cada uno que caiga allí es un error. Lo que caiga al suelo no te castiga. Atrapa 12 antes de que acabe el tiempo. Tres errores terminan el juego.",
     "perdeu": "Una chispa estropeó la vasija",
     "v1": "¡La vasija está llena!",
-    "v2": "Según Wikipedia, a partir del Skáldskaparmál de Snorri, Kvasir nació de la saliva de los Æsir y los Vanir; los enanos Fjalar y Galar lo mataron, dividieron la sangre en Són, Boðn y Óðrerir y la mezclaron con miel en un hidromiel que hacía poeta o sabio a quien lo bebiera. Britannica atribuye el hidromiel al gigante Suttung, y Wikipedia dice que el origen del nombre es incierto. Las gotas y las chispas del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la enciclopedia en línea, a partir del Skáldskaparmál de Snorri, Kvasir nació de la saliva de los Æsir y los Vanir; los enanos Fjalar y Galar lo mataron, dividieron la sangre en Són, Boðn y Óðrerir y la mezclaron con miel en un hidromiel que hacía poeta o sabio a quien lo bebiera. Britannica atribuye el hidromiel al gigante Suttung, y la enciclopedia en línea dice que el origen del nombre es incierto. Las gotas y las chispas del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Atrapados",
     "dica": "Arrastra para mover la cesta"
   }

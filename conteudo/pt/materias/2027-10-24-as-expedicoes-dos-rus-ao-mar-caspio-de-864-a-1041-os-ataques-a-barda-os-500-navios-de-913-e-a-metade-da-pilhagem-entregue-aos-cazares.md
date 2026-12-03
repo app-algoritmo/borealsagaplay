@@ -1,6 +1,6 @@
 ---
 titulo: "As expedições dos rus ao mar Cáspio: de 864 a 1041, os ataques a Barda, os 500 navios de 913 e a metade da pilhagem entregue aos cazares"
-resumo: "Entre cerca de 864 e 1041, bandos de rus desceram os rios até o mar Cáspio. Veja o que a Wikipédia conta sobre os ataques de 909/910 e 913, Barda em 943, as expedições de 987–989 e de 1030–33 e o que fica incerto."
+resumo: "Entre cerca de 864 e 1041, bandos de rus desceram os rios até o mar Cáspio. Veja o que a fonte consultada conta sobre os ataques de 909/910 e 913, Barda em 943, as expedições de 987–989 e de 1030–33 e o que fica incerto."
 secao: "Era Viking"
 natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
@@ -13,11 +13,11 @@ fontes:
 tags: [Cáspio, Rus, Barda, Cazares, 913, 943, Ingvar, Rios do Leste]
 ---
 
-As expedições dos rus ao Cáspio foram uma série de incursões que, segundo a Wikipédia, vão de cerca de 864 a 884, e depois a 909/910, 913, 943, 987–989, 1030–33 e a expedição de Ingvar por volta de 1041. É uma das histórias mais longas dos rus no Leste, e as datas mostram que não foi um ataque só, mas uma sucessão ao longo de quase dois séculos.
+As expedições dos rus ao Cáspio foram uma série de incursões que, segundo a fonte consultada, vão de cerca de 864 a 884, e depois a 909/910, 913, 943, 987–989, 1030–33 e a expedição de Ingvar por volta de 1041. É uma das histórias mais longas dos rus no Leste, e as datas mostram que não foi um ataque só, mas uma sucessão ao longo de quase dois séculos.
 
 ## As primeiras incursões
 
-A página lista incursões de cerca de 864 a 884, e depois as de 909 ou 910. Os dados dessas primeiras saídas são curtos, e a Wikipédia as trata como uma sequência, não como um relato detalhado.
+A página lista incursões de cerca de 864 a 884, e depois as de 909 ou 910. Os dados dessas primeiras saídas são curtos, e a fonte consultada as trata como uma sequência, não como um relato detalhado.
 
 ## 913: os 500 navios e a parte dos cazares
 
@@ -25,7 +25,7 @@ A expedição de 913 é a que ficou mais famosa. A página registra uma frota de
 
 ## Barda, 943
 
-Em 943 os rus atacaram Barda. A cidade aparece como alvo de uma das expedições, e a Wikipédia a lista como um dos pontos altos da série.
+Em 943 os rus atacaram Barda. A cidade aparece como alvo de uma das expedições, e a fonte consultada a lista como um dos pontos altos da série.
 
 ## Depois: 987–989, 1030–33 e Ingvar
 
@@ -37,6 +37,6 @@ Cazares: povo da estepe que controlava rotas entre o Volga e o mar Cáspio. Bard
 
 ## O que fica incerto
 
-As datas são dadas de modo aproximado, por exemplo «cerca de 864 a 884». Os detalhes de cada expedição dependem das fontes citadas pela página, e a Wikipédia não os resolve todos. Se os números de 913, como os 500 navios, são exatos ou arredondados pelas fontes é uma questão aberta. A relação entre a expedição de Ingvar e as anteriores aparece como parte da série, mas sem que a página a descreva em detalhe.
+As datas são dadas de modo aproximado, por exemplo «cerca de 864 a 884». Os detalhes de cada expedição dependem das fontes citadas pela página, e a fonte consultada não os resolve todos. Se os números de 913, como os 500 navios, são exatos ou arredondados pelas fontes é uma questão aberta. A relação entre a expedição de Ingvar e as anteriores aparece como parte da série, mas sem que a página a descreva em detalhe.
 
 Para correr ao longo do litoral, passar os pontos de controle e não tropeçar nos obstáculos da costa, jogue [Os pontos de controle](/pt/jogo-os-pontos-de-controle/).

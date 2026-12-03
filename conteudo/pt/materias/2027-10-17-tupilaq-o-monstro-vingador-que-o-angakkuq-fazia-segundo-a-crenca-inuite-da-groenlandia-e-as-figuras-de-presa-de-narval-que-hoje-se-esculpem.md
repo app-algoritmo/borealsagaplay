@@ -1,6 +1,6 @@
 ---
 titulo: "Tupilaq: o monstro vingador que o angakkuq fazia segundo a crença inuíte da Groenlândia e as figuras de presa de narval que hoje se esculpem"
-resumo: "Na religião inuíte, sobretudo na Groenlândia, o tupilaq era um monstro feito por um angakkuq para destruir um inimigo. Veja o que a Wikipédia conta sobre a receita, os riscos, as versões de outros povos inuítes e as esculturas de hoje."
+resumo: "Na religião inuíte, sobretudo na Groenlândia, o tupilaq era um monstro feito por um angakkuq para destruir um inimigo. Veja o que a fonte consultada conta sobre a receita, os riscos, as versões de outros povos inuítes e as esculturas de hoje."
 secao: "Mitos e Deuses"
 natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [tupilaq, tupilak, Groenlândia, inuítes, angakkuq, religião inuíte, escultura]
 ---
 
-Tupilaq (também escrito tupilak; plural, tupilait) é, segundo a Wikipédia, um monstro, ou a escultura de um monstro. Na religião inuíte, especialmente na Groenlândia, era um monstro vingador, feito por um angakkuq, praticante de feitiçaria ou xamanismo, para destruir um inimigo determinado.
+Tupilaq (também escrito tupilak; plural, tupilait) é, segundo a fonte consultada, um monstro, ou a escultura de um monstro. Na religião inuíte, especialmente na Groenlândia, era um monstro vingador, feito por um angakkuq, praticante de feitiçaria ou xamanismo, para destruir um inimigo determinado.
 
 ## Como se fazia
 
@@ -21,7 +21,7 @@ A tradição conta que o feitiço usava partes de animais, como osso, pele, cabe
 
 ## Os riscos
 
-Se o alvo tivesse mais poder mágico que o autor, o tupilaq podia voltar contra quem o fizera e matá-lo. A saída, diz a página, era confessar publicamente o ato. A Wikipédia lembra que, em vários grupos inuítes, esconder algo podia produzir efeitos mágicos, e confessar em público desfazia o efeito.
+Se o alvo tivesse mais poder mágico que o autor, o tupilaq podia voltar contra quem o fizera e matá-lo. A saída, diz a página, era confessar publicamente o ato. A fonte consultada lembra que, em vários grupos inuítes, esconder algo podia produzir efeitos mágicos, e confessar em público desfazia o efeito.
 
 ## Em outros povos inuítes
 
@@ -37,6 +37,6 @@ Angakkuq: pessoa com poderes espirituais entre os inuítes, às vezes chamada xa
 
 ## O que fica incerto
 
-Como nenhum tupilaq sobreviveu, tudo o que se sabe vem de relatos de segunda mão, e as versões variam muito entre os grupos. A Wikipédia apresenta grande parte disso como crença e mito, e não como fato verificado. A página se apoia sobretudo em obras dos anos 1980 a 2000 e não avalia os primeiros relatos europeus que moldaram as esculturas.
+Como nenhum tupilaq sobreviveu, tudo o que se sabe vem de relatos de segunda mão, e as versões variam muito entre os grupos. A fonte consultada apresenta grande parte disso como crença e mito, e não como fato verificado. A página se apoia sobretudo em obras dos anos 1980 a 2000 e não avalia os primeiros relatos europeus que moldaram as esculturas.
 
 Para andar pelo gelo, achar os tupilait esculpidos e fugir da sombra que vaga por ali, jogue [As figuras do gelo](/pt/jogo-as-figuras-do-gelo/).

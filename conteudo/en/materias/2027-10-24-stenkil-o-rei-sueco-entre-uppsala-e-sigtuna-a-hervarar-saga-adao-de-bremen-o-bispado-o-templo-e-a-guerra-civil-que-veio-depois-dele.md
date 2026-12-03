@@ -1,6 +1,6 @@
 ---
 titulo: "Stenkil, the Swedish king between Uppsala and Sigtuna: the Hervarar saga, Adam of Bremen, the bishopric, the temple and the civil war that followed him"
-resumo: "Stenkil ruled Sweden from about 1060 to 1066, between an old temple at Uppsala and a new bishopric at Sigtuna. See what Wikipedia tells, what the Hervarar saga and Adam of Bremen say and what remains uncertain."
+resumo: "Stenkil ruled Sweden from about 1060 to 1066, between an old temple at Uppsala and a new bishopric at Sigtuna. See what the source consulted tells, what the Hervarar saga and Adam of Bremen say and what remains uncertain."
 secao: "Sagas & Kings"
 natureza: "Documented history"
 autor: "Paulo Fernando de Barros"
@@ -13,15 +13,15 @@ fontes:
 tags: [Stenkil, Sweden, Uppsala, Sigtuna, Adam of Bremen, Hervarar saga, Harald Hardrada, Håkon Jarl]
 ---
 
-Stenkil was king of Sweden from about 1060 to 1066, according to Wikipedia. He appears in sources very different from one another, which is what makes the figure interesting: each tells a part and none tells everything.
+Stenkil was king of Sweden from about 1060 to 1066, according to the source consulted. He appears in sources very different from one another, which is what makes the figure interesting: each tells a part and none tells everything.
 
 ## What each source says
 
-The Hervarar saga and Adam of Bremen are the page's main sources. Adam of Bremen writes from the Church's point of view and is interested in the Christianization of the kingdom. The saga is much later and has another kind of interest. Wikipedia uses both side by side and leaves visible where they do not agree.
+The Hervarar saga and Adam of Bremen are the page's main sources. Adam of Bremen writes from the Church's point of view and is interested in the Christianization of the kingdom. The saga is much later and has another kind of interest. The source consulted uses both side by side and leaves visible where they do not agree.
 
 ## Church, Sigtuna and the temple at Uppsala
 
-The page links Stenkil's reign to the bishopric of Sigtuna and to a dispute over the temple at Uppsala. In the story the two places work as two poles: Sigtuna, the city tied to the Church, and Uppsala, the old religious centre. What is known of this dispute comes from the sources above, and Wikipedia presents it as part of the reign's picture, without settling the details.
+The page links Stenkil's reign to the bishopric of Sigtuna and to a dispute over the temple at Uppsala. In the story the two places work as two poles: Sigtuna, the city tied to the Church, and Uppsala, the old religious centre. What is known of this dispute comes from the sources above, and the source consulted presents it as part of the reign's picture, without settling the details.
 
 ## Håkon Jarl and Harald Hardrada, 1064–65
 
@@ -29,7 +29,7 @@ In the years 1064 and 1065, the page records a relationship between Stenkil, Hå
 
 ## Sons and civil war
 
-Stenkil had sons who also came to power, Halsten and Inge. After his death, in 1066, there was civil war. Wikipedia thus shows a reign that seems stable in life and leaves the succession open.
+Stenkil had sons who also came to power, Halsten and Inge. After his death, in 1066, there was civil war. The source consulted thus shows a reign that seems stable in life and leaves the succession open.
 
 ## Terms
 

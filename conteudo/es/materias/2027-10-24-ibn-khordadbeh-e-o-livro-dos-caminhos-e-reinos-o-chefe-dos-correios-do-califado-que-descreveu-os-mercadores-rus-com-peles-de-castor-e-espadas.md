@@ -1,6 +1,6 @@
 ---
 titulo: "Ibn Khordadbeh y el Libro de los Caminos y Reinos: el jefe de correos del califato que describió a los mercaderes rus con pieles de castor y espadas"
-resumo: "Ibn Khordadbeh fue un alto funcionario persa del califato abasí y autor del libro árabe de geografía administrativa más antiguo que se conserva. Mira lo que dice de los mercaderes rus, lo que dicen las fuentes de él y dónde la Wikipedia deja dudas."
+resumo: "Ibn Khordadbeh fue un alto funcionario persa del califato abasí y autor del libro árabe de geografía administrativa más antiguo que se conserva. Mira lo que dice de los mercaderes rus, lo que dicen las fuentes de él y dónde la fuente consultada deja dudas."
 secao: "Era vikinga"
 natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
@@ -14,7 +14,7 @@ fontes:
 tags: [Ibn Khordadbeh, Libro de los Caminos y Reinos, rus, abasíes, Bagdad, Caspio, comercio]
 ---
 
-Abu al-Qasim Ubaydallah ibn Abdallah ibn Khordadbeh, conocido como Ibn Khordadbeh, fue, según la Wikipedia, un alto funcionario y geógrafo de origen persa en el califato abasí. Murió en 913 y escribió el libro árabe de geografía administrativa más antiguo que se conserva.
+Abu al-Qasim Ubaydallah ibn Abdallah ibn Khordadbeh, conocido como Ibn Khordadbeh, fue, según la fuente consultada, un alto funcionario y geógrafo de origen persa en el califato abasí. Murió en 913 y escribió el libro árabe de geografía administrativa más antiguo que se conserva.
 
 ## Quién fue
 
@@ -26,7 +26,7 @@ La obra, el Kitab al-Masalik wa'l-Mamalik, fue escrita hacia 870, con una segund
 
 ## Los mercaderes rus
 
-Ibn Khordadbeh describe a los mercaderes rus como eslavos de etnia. Dice que llevaban pieles de castor, pieles de zorro negro y espadas de tierras eslavas lejanas al «mar griego», y que el gobernante de Bizancio les cobraba un diezmo. Se le considera uno de los primeros autores musulmanes en registrar el comercio de la era vikinga hacia el este. La Wikipedia añade que los rus comerciaban en el mar Negro y el Caspio y llevaban las mercancías en camellos hasta Bagdad. La página sobre las expediciones rus al Caspio cita al mismo autor: los rus compraban bienes a los jázaros en el bajo Volga y los vendían en las ciudades del Caspio, y los llama «una especie de saqaliba».
+Ibn Khordadbeh describe a los mercaderes rus como eslavos de etnia. Dice que llevaban pieles de castor, pieles de zorro negro y espadas de tierras eslavas lejanas al «mar griego», y que el gobernante de Bizancio les cobraba un diezmo. Se le considera uno de los primeros autores musulmanes en registrar el comercio de la era vikinga hacia el este. La fuente consultada añade que los rus comerciaban en el mar Negro y el Caspio y llevaban las mercancías en camellos hasta Bagdad. La página sobre las expediciones rus al Caspio cita al mismo autor: los rus compraban bienes a los jázaros en el bajo Volga y los vendían en las ciudades del Caspio, y los llama «una especie de saqaliba».
 
 ## Términos
 
@@ -34,6 +34,6 @@ Califato abasí: el califato musulmán con capital en Bagdad. Geografía adminis
 
 ## Lo que queda incierto
 
-La Wikipedia da dos fechas de nacimiento, 820 o 825, y no resuelve el conflicto sobre la fecha del libro: «hacia 870» frente a 846, en la Enciclopedia del Islam. La identificación de su abuelo con Khordadbeh al-Razi es solo posible. El término saqaliba es ambiguo: autores antinormandistas lo leen como «eslavos», y los normandistas dicen que abarcaba europeos de pelo claro en general. La página sobre él no trata de otros grupos de mercaderes ni de los jázaros.
+La fuente consultada da dos fechas de nacimiento, 820 o 825, y no resuelve el conflicto sobre la fecha del libro: «hacia 870» frente a 846, en la Enciclopedia del Islam. La identificación de su abuelo con Khordadbeh al-Razi es solo posible. El término saqaliba es ambiguo: autores antinormandistas lo leen como «eslavos», y los normandistas dicen que abarcaba europeos de pelo claro en general. La página sobre él no trata de otros grupos de mercaderes ni de los jázaros.
 
 Para llevar las pieles y las cajas por el mercado hasta el puesto del mismo color, sin dejar que el guardia del camino se lleve la carga, juega [Las pieles del mercado](/es/juego-las-pieles-del-mercado/).

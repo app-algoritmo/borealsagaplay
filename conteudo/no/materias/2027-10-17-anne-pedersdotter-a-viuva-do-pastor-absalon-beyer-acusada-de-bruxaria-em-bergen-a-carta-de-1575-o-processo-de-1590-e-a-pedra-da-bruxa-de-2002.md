@@ -1,6 +1,6 @@
 ---
 titulo: "Anne Pedersdotter: enken etter presten Absalon Beyer, anklaget for trolldom i Bergen, brevet fra 1575, rettssaken i 1590 og Heksesteinen fra 2002"
-resumo: "Anne Pedersdotter, enke etter en prest i Bergen, ble dømt for trolldom i 1590, i en av de best dokumenterte sakene i Norge. Se hva Wikipedia forteller om de to anklagene, rettssaken, hva som ble sagt om henne og hva som er igjen i minnet."
+resumo: "Anne Pedersdotter, enke etter en prest i Bergen, ble dømt for trolldom i 1590, i en av de best dokumenterte sakene i Norge. Se hva kilden forteller om de to anklagene, rettssaken, hva som ble sagt om henne og hva som er igjen i minnet."
 secao: "Vikingtid"
 natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Anne Pedersdotter, Bergen, Absalon Pederssøn Beyer, hekseprosess, Nordnes, 1590, Norge]
 ---
 
-Anne Pedersdotter (omkring 1530 – 7. april 1590) var ifølge Wikipedia en norsk kvinne anklaget for trolldom, i en av de best dokumenterte sakene fra de mange hekseforfølgelsene i Norge på 1500- og 1600-tallet. Hun ble født i første halvdel av 1500-tallet i Trondheim, datter av en embetsmann; broren, Søren Pederssøn, ble senere dommer i byen.
+Anne Pedersdotter (omkring 1530 – 7. april 1590) var ifølge kilden en norsk kvinne anklaget for trolldom, i en av de best dokumenterte sakene fra de mange hekseforfølgelsene i Norge på 1500- og 1600-tallet. Hun ble født i første halvdel av 1500-tallet i Trondheim, datter av en embetsmann; broren, Søren Pederssøn, ble senere dommer i byen.
 
 ## Mannen og den første anklagen
 
@@ -25,7 +25,7 @@ Tidlig i 1590 ble anklagene til en formell tiltale. Hovedanklageren var barberen
 
 ## Hva som ble sagt
 
-Hun ble anklaget for å ha drept fem eller seks personer, blant dem et lite barn, ved å sende sykdom, og for å ha drept et pæretre. En tjenestekvinne, Elina, som hadde tjent henne i tjue år, sa at Anne brukte henne som kosteskaft for å fly til samlinger på Lyderhorn og Fløyen. Andre vitner sa at de hadde sett henne med demoner. Wikipedia opplyser at Anne forsvarte seg med påfallende ro; om barnet sa hun at mange dør i byen og at hun ikke hadde drept alle.
+Hun ble anklaget for å ha drept fem eller seks personer, blant dem et lite barn, ved å sende sykdom, og for å ha drept et pæretre. En tjenestekvinne, Elina, som hadde tjent henne i tjue år, sa at Anne brukte henne som kosteskaft for å fly til samlinger på Lyderhorn og Fløyen. Andre vitner sa at de hadde sett henne med demoner. Kilden opplyser at Anne forsvarte seg med påfallende ro; om barnet sa hun at mange dør i byen og at hun ikke hadde drept alle.
 
 ## Dommen og minnet
 

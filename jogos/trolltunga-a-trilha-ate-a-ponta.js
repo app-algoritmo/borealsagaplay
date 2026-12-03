@@ -14,7 +14,7 @@ BTJogo.registrar({
     "sub": "Trolltunga é uma saliência de rocha a cerca de 700 metros sobre o lago, e a trilha tem de 20 a 27 quilômetros. Aqui você corre por três pistas da trilha, recolhendo os marcos e desviando das pedras soltas. Corra por três pistas. Toque na metade esquerda ou direita da tela, ou use as setas, para trocar de pista. Pegue os marcos da trilha e desvie de as pedras soltas: bater neles é erro. Pegue 12 antes do tempo acabar. Três erros encerram o jogo.",
     "perdeu": "Você pisou em falso",
     "v1": "Você chegou à ponta!",
-    "v2": "Segundo a Wikipédia, Trolltunga fica cerca de 700 metros acima do lago Ringedalsvatnet e surgiu na última Era do Gelo, há cerca de 10.000 anos, quando a água congelada soltou blocos da rocha. A ida e volta de Skjeggedal tem cerca de 27 quilômetros, de 10 a 12 horas; a Visit Norway dá 8 a 12 horas e fala em 20 quilômetros a partir de outro ponto. Não há grade de proteção, e a maior parte dos resgates vem de caminhantes sem preparo para a volta. Os marcos do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, Trolltunga fica cerca de 700 metros acima do lago Ringedalsvatnet e surgiu na última Era do Gelo, há cerca de 10.000 anos, quando a água congelada soltou blocos da rocha. A ida e volta de Skjeggedal tem cerca de 27 quilômetros, de 10 a 12 horas; a Visit Norway dá 8 a 12 horas e fala em 20 quilômetros a partir de outro ponto. Não há grade de proteção, e a maior parte dos resgates vem de caminhantes sem preparo para a volta. Os marcos do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Coletados",
     "dica": "Toque na esquerda ou na direita para trocar de pista"
   },
@@ -30,7 +30,7 @@ BTJogo.registrar({
     "sub": "Trolltunga is a ledge of rock about 700 metres above the lake, and the trail is 20 to 27 kilometres. Here you run along three lanes of the trail, collecting the markers and dodging loose stones. Run along three lanes. Tap the left or right half of the screen, or use the arrow keys, to change lane. Collect the trail markers and dodge the loose stones: hitting them is a mistake. Collect 12 before time runs out. Three mistakes end the game.",
     "perdeu": "You stepped wrong",
     "v1": "You reached the tip!",
-    "v2": "According to Wikipedia, Trolltunga is about 700 metres above the lake Ringedalsvatnet and arose in the last Ice Age, about 10,000 years ago, when frozen water broke blocks from the rock. The round trip from Skjeggedal is about 27 kilometres, 10 to 12 hours; Visit Norway gives 8 to 12 hours and speaks of 20 kilometres from another starting point. There is no safety railing, and most rescues come from hikers unprepared for the return. The markers in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, Trolltunga is about 700 metres above the lake Ringedalsvatnet and arose in the last Ice Age, about 10,000 years ago, when frozen water broke blocks from the rock. The round trip from Skjeggedal is about 27 kilometres, 10 to 12 hours; Visit Norway gives 8 to 12 hours and speaks of 20 kilometres from another starting point. There is no safety railing, and most rescues come from hikers unprepared for the return. The markers in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Collected",
     "dica": "Tap left or right to change lane"
   },
@@ -46,7 +46,7 @@ BTJogo.registrar({
     "sub": "Trolltunga er en bergknaus omtrent 700 meter over innsjøen, og stien er 20 til 27 kilometer. Her løper du i tre baner langs stien, samler merkene og unngår løse steiner. Løp i tre baner. Trykk på venstre eller høyre halvdel av skjermen, eller bruk piltastene, for å bytte bane. Samle stimerkene og unngå de løse steinene: å treffe dem er en feil. Samle 12 før tiden er ute. Tre feil avslutter spillet.",
     "perdeu": "Du satte foten feil",
     "v1": "Du nådde tuppen!",
-    "v2": "Ifølge Wikipedia ligger Trolltunga omtrent 700 meter over innsjøen Ringedalsvatnet og oppsto under siste istid, for omtrent 10 000 år siden, da frossent vann brøt løs blokker fra berget. Turen fra Skjeggedal og tilbake er omtrent 27 kilometer, 10 til 12 timer; Visit Norway oppgir 8 til 12 timer og snakker om 20 kilometer fra et annet utgangspunkt. Det finnes ikke gelender, og de fleste redningsaksjonene kommer fra turgåere som ikke var forberedt på hjemturen. Merkene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden ligger Trolltunga omtrent 700 meter over innsjøen Ringedalsvatnet og oppsto under siste istid, for omtrent 10 000 år siden, da frossent vann brøt løs blokker fra berget. Turen fra Skjeggedal og tilbake er omtrent 27 kilometer, 10 til 12 timer; Visit Norway oppgir 8 til 12 timer og snakker om 20 kilometer fra et annet utgangspunkt. Det finnes ikke gelender, og de fleste redningsaksjonene kommer fra turgåere som ikke var forberedt på hjemturen. Merkene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Samlet",
     "dica": "Trykk til venstre eller høyre for å bytte bane"
   },
@@ -62,7 +62,7 @@ BTJogo.registrar({
     "sub": "Trolltunga es un saliente de roca a unos 700 metros sobre el lago, y el sendero mide de 20 a 27 kilómetros. Aquí corres por tres carriles del sendero, recogiendo los mojones y esquivando las piedras sueltas. Corre por tres carriles. Toca la mitad izquierda o derecha de la pantalla, o usa las flechas, para cambiar de carril. Recoge los mojones del sendero y esquiva las piedras sueltas: chocar con ellos es un error. Recoge 12 antes de que acabe el tiempo. Tres errores terminan el juego.",
     "perdeu": "Pisaste en falso",
     "v1": "¡Llegaste a la punta!",
-    "v2": "Según la Wikipedia, Trolltunga está a unos 700 metros sobre el lago Ringedalsvatnet y surgió en la última Edad de Hielo, hace unos 10.000 años, cuando el agua congelada desprendió bloques de la roca. La ida y vuelta desde Skjeggedal mide unos 27 kilómetros, de 10 a 12 horas; Visit Norway da de 8 a 12 horas y habla de 20 kilómetros desde otro punto de partida. No hay barandilla de protección, y la mayor parte de los rescates proviene de senderistas sin preparación para la vuelta. Los mojones del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, Trolltunga está a unos 700 metros sobre el lago Ringedalsvatnet y surgió en la última Edad de Hielo, hace unos 10.000 años, cuando el agua congelada desprendió bloques de la roca. La ida y vuelta desde Skjeggedal mide unos 27 kilómetros, de 10 a 12 horas; Visit Norway da de 8 a 12 horas y habla de 20 kilómetros desde otro punto de partida. No hay barandilla de protección, y la mayor parte de los rescates proviene de senderistas sin preparación para la vuelta. Los mojones del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Recogidos",
     "dica": "Toca a la izquierda o a la derecha para cambiar de carril"
   }

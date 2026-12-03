@@ -1,6 +1,6 @@
 ---
 titulo: "Svend Estridsson, rey de Dinamarca de 1047 a 1076: Adán de Bremen, las diócesis de hacia 1060, los hijos que llegaron a reyes y la fecha discutida de su muerte"
-resumo: "Svend Estridsson reinó en Dinamarca de 1047 a 1076. Mira lo que cuenta la Wikipedia sobre el reinado, la organización de la Iglesia hacia 1060, el testimonio de Adán de Bremen, los hijos que llegaron a reyes y la muerte en 1074 o 1076."
+resumo: "Svend Estridsson reinó en Dinamarca de 1047 a 1076. Mira lo que cuenta la fuente consultada sobre el reinado, la organización de la Iglesia hacia 1060, el testimonio de Adán de Bremen, los hijos que llegaron a reyes y la muerte en 1074 o 1076."
 secao: "Era vikinga"
 natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
@@ -13,11 +13,11 @@ fontes:
 tags: [Svend Estridsson, Dinamarca, Adán de Bremen, diócesis, Iglesia, 1047, 1076, Escandinavia]
 ---
 
-Svend Estridsson reinó en Dinamarca de 1047 a 1076, según la Wikipedia. Es un reinado largo, de casi tres décadas, y una de las fuentes que lo describen es Adán de Bremen.
+Svend Estridsson reinó en Dinamarca de 1047 a 1076, según la fuente consultada. Es un reinado largo, de casi tres décadas, y una de las fuentes que lo describen es Adán de Bremen.
 
 ## La Iglesia hacia 1060
 
-La página registra la organización de las diócesis hacia 1060. Para quien lee la historia del Norte, es un hito: la Iglesia deja de ser un grupo de misioneros y pasa a tener una estructura territorial. La Wikipedia lo presenta como parte del reinado, sin resumir todo lo que significó.
+La página registra la organización de las diócesis hacia 1060. Para quien lee la historia del Norte, es un hito: la Iglesia deja de ser un grupo de misioneros y pasa a tener una estructura territorial. La fuente consultada lo presenta como parte del reinado, sin resumir todo lo que significó.
 
 ## Adán de Bremen
 
@@ -29,7 +29,7 @@ Varios hijos de Svend llegaron a reyes. La página lo registra como una de las m
 
 ## La fecha de la muerte
 
-La fecha de la muerte del rey se discute: 1074 o 1076. La Wikipedia mantiene el reinado hasta 1076 y registra la otra posibilidad.
+La fecha de la muerte del rey se discute: 1074 o 1076. La fuente consultada mantiene el reinado hasta 1076 y registra la otra posibilidad.
 
 ## Términos
 

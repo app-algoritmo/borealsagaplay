@@ -1,6 +1,6 @@
 ---
 titulo: "Torsåker, 1675: o maior julgamento de bruxas da Suécia, os 71 executados num só dia, o testemunho das crianças e a pedra de memória de 1975"
-resumo: "Em Torsåker, na Suécia, cerca de cem pessoas foram acusadas de feitiçaria e 71 foram executadas num só dia, em 1675. Veja o que a Wikipédia conta sobre o processo, as crianças que testemunharam, como terminou e o que fica incerto."
+resumo: "Em Torsåker, na Suécia, cerca de cem pessoas foram acusadas de feitiçaria e 71 foram executadas num só dia, em 1675. Veja o que a fonte consultada conta sobre o processo, as crianças que testemunharam, como terminou e o que fica incerto."
 secao: "Era Viking"
 natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Torsåker, caça às bruxas, Suécia, 1675, Blåkulla, Hornæus, Härnösand]
 ---
 
-Os julgamentos de Torsåker, na Suécia, foram, segundo a Wikipédia, os maiores julgamentos de bruxas da história sueca. Ocorreram em 1675 na paróquia de Torsåker; o corpo do texto da página fala em 15 de outubro de 1674 como início, e a Wikipédia deixa a inconsistência sem explicação. Faziam parte do pânico de feitiçaria chamado «stora oväsendet» (o Grande Tumulto), que veio depois do julgamento de Märet Jonsdotter, em 1668, na Dalarna.
+Os julgamentos de Torsåker, na Suécia, foram, segundo a fonte consultada, os maiores julgamentos de bruxas da história sueca. Ocorreram em 1675 na paróquia de Torsåker; o corpo do texto da página fala em 15 de outubro de 1674 como início, e a fonte consultada deixa a inconsistência sem explicação. Faziam parte do pânico de feitiçaria chamado «stora oväsendet» (o Grande Tumulto), que veio depois do julgamento de Märet Jonsdotter, em 1668, na Dalarna.
 
 ## Quantos foram
 
@@ -25,7 +25,7 @@ Johannes Wattrangius, de Torsåker, pediu a Laurentius Christophori Hornæus, de
 
 ## O testemunho das crianças
 
-A maior parte das testemunhas eram crianças, que acusavam adultos de levá-las ao sabá de Satanás em Blåkulla. A Wikipédia diz que Hornæus usou coerção para obter o testemunho que queria, incluindo chicotadas, mergulhar as crianças em água gelada por um buraco no gelo e uma encenação de que seriam fervidas num forno.
+A maior parte das testemunhas eram crianças, que acusavam adultos de levá-las ao sabá de Satanás em Blåkulla. A fonte consultada diz que Hornæus usou coerção para obter o testemunho que queria, incluindo chicotadas, mergulhar as crianças em água gelada por um buraco no gelo e uma encenação de que seriam fervidas num forno.
 
 ## A execução
 
@@ -41,6 +41,6 @@ Sabá: reunião imaginada de bruxas com o diabo. Blåkulla: o lugar do sabá nas
 
 ## O que fica incerto
 
-Não se sabe quantos dos cerca de cem acusados foram condenados e não executados; Jöns Hornæus afirma que muitos escaparam e que algumas mulheres foram poupadas por estarem grávidas. Os documentos originais de 1674 trazem pouca informação e são de má qualidade. A fonte principal é um relato de segunda mão, escrito em 1735 por Jöns Hornæus, neto de Laurentius, a partir do ditado da avó, uns sessenta anos depois. A Wikipédia diz que dois meninos que apontavam mulheres foram achados mortos, mas não explica quem foi o responsável.
+Não se sabe quantos dos cerca de cem acusados foram condenados e não executados; Jöns Hornæus afirma que muitos escaparam e que algumas mulheres foram poupadas por estarem grávidas. Os documentos originais de 1674 trazem pouca informação e são de má qualidade. A fonte principal é um relato de segunda mão, escrito em 1735 por Jöns Hornæus, neto de Laurentius, a partir do ditado da avó, uns sessenta anos depois. A fonte consultada diz que dois meninos que apontavam mulheres foram achados mortos, mas não explica quem foi o responsável.
 
 Para levar as pedras ao alto da colina e erguer a pedra de memória sem deixá-la cair, jogue [A pedra de memória](/pt/jogo-a-pedra-de-memoria/).

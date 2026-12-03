@@ -1,6 +1,6 @@
 ---
 titulo: "Tupilaq: det hevnende monsteret angakkuq laget i inuittenes tro på Grønland, og figurene av narhvaltann som skjæres i dag"
-resumo: "I inuittenes religion, særlig på Grønland, var tupilaqen et monster laget av en angakkuq for å ødelegge en fiende. Se hva Wikipedia forteller om fremgangsmåten, risikoen, versjonene hos andre inuitter og dagens utskjæringer."
+resumo: "I inuittenes religion, særlig på Grønland, var tupilaqen et monster laget av en angakkuq for å ødelegge en fiende. Se hva kilden forteller om fremgangsmåten, risikoen, versjonene hos andre inuitter og dagens utskjæringer."
 secao: "Myter og guder"
 natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [tupilaq, tupilak, Grønland, inuitter, angakkuq, inuittenes religion, utskjæring]
 ---
 
-Tupilaq (også skrevet tupilak; flertall tupilait) er ifølge Wikipedia et monster, eller utskjæringen av et monster. I inuittenes religion, særlig på Grønland, var det et hevnende monster laget av en angakkuq, en utøver av trolldom eller sjamanisme, for å ødelegge en bestemt fiende.
+Tupilaq (også skrevet tupilak; flertall tupilait) er ifølge kilden et monster, eller utskjæringen av et monster. I inuittenes religion, særlig på Grønland, var det et hevnende monster laget av en angakkuq, en utøver av trolldom eller sjamanisme, for å ødelegge en bestemt fiende.
 
 ## Slik ble det laget
 
@@ -21,7 +21,7 @@ Tradisjonen sier at trolldommen brukte deler av dyr, som bein, hud, hår og sene
 
 ## Risikoen
 
-Hvis målet hadde mer magisk kraft enn skaperen, kunne tupilaqen vende seg mot den som laget den og drepe ham. Veien ut, sier siden, var å tilstå handlingen offentlig. Wikipedia minner om at i flere inuittgrupper kunne det å skjule noe gi magiske virkninger, og en offentlig tilståelse opphevet virkningen.
+Hvis målet hadde mer magisk kraft enn skaperen, kunne tupilaqen vende seg mot den som laget den og drepe ham. Veien ut, sier siden, var å tilstå handlingen offentlig. Kilden minner om at i flere inuittgrupper kunne det å skjule noe gi magiske virkninger, og en offentlig tilståelse opphevet virkningen.
 
 ## Hos andre inuitter
 
@@ -37,6 +37,6 @@ Angakkuq: en person med åndelige krefter blant inuittene, noen ganger kalt sjam
 
 ## Det som er usikkert
 
-Siden ingen tupilaq har overlevd, kommer alt som er kjent fra annenhåndsberetninger, og versjonene varierer mye mellom gruppene. Wikipedia fremstiller mye av dette som tro og myte, ikke som bekreftede fakta. Siden bygger mest på verk fra 1980- til 2000-tallet og vurderer ikke de tidlige europeiske beretningene som formet utskjæringene.
+Siden ingen tupilaq har overlevd, kommer alt som er kjent fra annenhåndsberetninger, og versjonene varierer mye mellom gruppene. Kilden fremstiller mye av dette som tro og myte, ikke som bekreftede fakta. Siden bygger mest på verk fra 1980- til 2000-tallet og vurderer ikke de tidlige europeiske beretningene som formet utskjæringene.
 
 For å gå over isen, finne de utskårne tupilait og flykte fra skyggen som vandrer der, spill [Figurene på isen](/no/spill-figurene-pa-isen/).

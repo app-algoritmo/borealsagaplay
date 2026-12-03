@@ -13,11 +13,11 @@ fontes:
 tags: [Hereward, Ely, Peterborough, conquista normanda, Danelaw, Sveinn Estridsson, Gesta Herewardi]
 ---
 
-Hereward fue un noble anglosajón y líder de la resistencia local a la conquista normanda de Inglaterra. La Wikipedia lo llama también Hereward el Proscrito, o el Exiliado, da las fechas de hacia 1035 a hacia 1072 y dice que su base en la revuelta fue la Isla de Ely, en el este de Inglaterra. La leyenda lo sitúa en los Fens, los pantanos de Cambridgeshire, Lincolnshire y Norfolk.
+Hereward fue un noble anglosajón y líder de la resistencia local a la conquista normanda de Inglaterra. La fuente consultada lo llama también Hereward el Proscrito, o el Exiliado, da las fechas de hacia 1035 a hacia 1072 y dice que su base en la revuelta fue la Isla de Ely, en el este de Inglaterra. La leyenda lo sitúa en los Fens, los pantanos de Cambridgeshire, Lincolnshire y Norfolk.
 
 ## Las fuentes
 
-Están la Crónica anglosajona, en la versión escrita en la Abadía de Peterborough, el Domesday Book de 1086, que registra a un Hereward con tierras, y el Liber Eliensis, en latín, de mediados del siglo XII. La fuente más detallada es la Gesta Herewardi, probablemente de hacia 1109 a 1131, que se presenta como traducción de una obra perdida en inglés antiguo, atribuida a Leofric el Diácono. La Wikipedia recuerda que el texto es un elogio y que las fuentes se contradicen: la Gesta pone el ataque a Peterborough después del cerco de Ely, la Crónica lo pone antes, y los historiadores en general prefieren la Crónica.
+Están la Crónica anglosajona, en la versión escrita en la Abadía de Peterborough, el Domesday Book de 1086, que registra a un Hereward con tierras, y el Liber Eliensis, en latín, de mediados del siglo XII. La fuente más detallada es la Gesta Herewardi, probablemente de hacia 1109 a 1131, que se presenta como traducción de una obra perdida en inglés antiguo, atribuida a Leofric el Diácono. La fuente consultada recuerda que el texto es un elogio y que las fuentes se contradicen: la Gesta pone el ataque a Peterborough después del cerco de Ely, la Crónica lo pone antes, y los historiadores en general prefieren la Crónica.
 
 ## El saqueo de Peterborough
 

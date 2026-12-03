@@ -147,7 +147,7 @@ BTJogo.registrar({
     "sub": "Sviatoslav morreu em 972 nas corredeiras do Dnieper, no caminho de volta de Bizâncio. Aqui você anda pela margem, procura os sinais do caminho e foge dos pechenegues. Segure o dedo na tela para caminhar naquela direção, ou use as setas ou WASD. Encontre 5 sinais do caminho antes do tempo acabar e fuja dos pechenegues que vaga pelo cenário; cada achado dá um pouco de tempo extra, e o perigo fica mais rápido a cada um. Três toques encerram o jogo.",
     "perdeu": "Os pechenegues te alcançaram",
     "v1": "Você passou as corredeiras!",
-    "v2": "Segundo a Wikipédia, Sviatoslav I (cerca de 943–972) foi príncipe de Kiev de 945 até a morte. Não se sabe por que cazares e rus entraram em conflito, a ordem da queda de Sarkel e de Atil é disputada, e os números bizantinos de ouro e de mortos são tidos como muito altos. Os sinais, a margem e os pechenegues do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, Sviatoslav I (cerca de 943–972) foi príncipe de Kiev de 945 até a morte. Não se sabe por que cazares e rus entraram em conflito, a ordem da queda de Sarkel e de Atil é disputada, e os números bizantinos de ouro e de mortos são tidos como muito altos. Os sinais, a margem e os pechenegues do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Sinais",
     "dica": "Segure o dedo para caminhar"
   },
@@ -163,7 +163,7 @@ BTJogo.registrar({
     "sub": "Sviatoslav died in 972 at the rapids of the Dnieper, on the way back from Byzantium. Here you walk along the bank, look for the waymarks and flee the Pechenegs. Hold your finger on the screen to walk that way, or use the arrow keys or WASD. Find 5 waymarks before time runs out and flee from the Pechenegs that roams the scene; each find adds a little extra time, and the danger gets faster with every one. Three touches end the game.",
     "perdeu": "The Pechenegs caught you",
     "v1": "You passed the rapids!",
-    "v2": "According to Wikipedia, Sviatoslav I (about 943–972) was prince of Kiev from 945 until his death. It is not known why Khazars and Rus came into conflict, the order of the fall of Sarkel and Atil is disputed, and the Byzantine numbers of gold and dead are regarded as very high. The signs, the bank and the Pechenegs in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, Sviatoslav I (about 943–972) was prince of Kiev from 945 until his death. It is not known why Khazars and Rus came into conflict, the order of the fall of Sarkel and Atil is disputed, and the Byzantine numbers of gold and dead are regarded as very high. The signs, the bank and the Pechenegs in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Signs",
     "dica": "Hold your finger to walk"
   },
@@ -179,7 +179,7 @@ BTJogo.registrar({
     "sub": "Sviatoslav døde i 972 ved strykene i Dnepr, på vei tilbake fra Bysants. Her går du langs bredden, leter etter veimerkene og flykter fra pesjenegene. Hold fingeren på skjermen for å gå i den retningen, eller bruk piltastene eller WASD. Finn 5 veimerker før tiden er ute, og flykt fra pesjenegene som vandrer rundt i scenen; hvert funn gir litt ekstra tid, og faren blir raskere for hvert. Tre berøringer avslutter spillet.",
     "perdeu": "Pesjenegene tok deg igjen",
     "v1": "Du kom forbi stryket!",
-    "v2": "Ifølge Wikipedia var Sviatoslav I (omkring 943–972) fyrste av Kiev fra 945 til sin død. Man vet ikke hvorfor kasarer og rus havnet i konflikt, rekkefølgen på fallet til Sarkel og Atil er omstridt, og de bysantinske tallene for gull og døde regnes som svært høye. Tegnene, bredden og pesjenegene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden var Sviatoslav I (omkring 943–972) fyrste av Kiev fra 945 til sin død. Man vet ikke hvorfor kasarer og rus havnet i konflikt, rekkefølgen på fallet til Sarkel og Atil er omstridt, og de bysantinske tallene for gull og døde regnes som svært høye. Tegnene, bredden og pesjenegene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Tegn",
     "dica": "Hold fingeren for å gå"
   },
@@ -195,7 +195,7 @@ BTJogo.registrar({
     "sub": "Sviatoslav murió en 972 en los rápidos del Dniéper, de regreso de Bizancio. Aquí caminas por la orilla, buscas las señales del camino y huyes de los pechenegos. Mantén el dedo en la pantalla para caminar en esa dirección, o usa las flechas o WASD. Encuentra 5 señales del camino antes de que se acabe el tiempo y huye de los pechenegos que vaga por el escenario; cada hallazgo da un poco de tiempo extra, y el peligro se vuelve más rápido con cada uno. Tres roces terminan el juego.",
     "perdeu": "Los pechenegos te alcanzaron",
     "v1": "¡Pasaste los rápidos!",
-    "v2": "Según Wikipedia, Sviatoslav I (hacia 943–972) fue príncipe de Kiev desde 945 hasta su muerte. No se sabe por qué jázaros y rus entraron en conflicto, el orden de la caída de Sarkel y Atil se discute, y las cifras bizantinas de oro y de muertos se consideran muy altas. Las señales, la orilla y los pechenegos del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, Sviatoslav I (hacia 943–972) fue príncipe de Kiev desde 945 hasta su muerte. No se sabe por qué jázaros y rus entraron en conflicto, el orden de la caída de Sarkel y Atil se discute, y las cifras bizantinas de oro y de muertos se consideran muy altas. Las señales, la orilla y los pechenegos del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Señales",
     "dica": "Mantén el dedo para caminar"
   }

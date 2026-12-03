@@ -1,6 +1,6 @@
 ---
 titulo: "Helgeå, 1025 ou 1026: a batalha naval em que a frota de Canuto, o Grande, enfrentou Olavo II da Noruega e Anund Jacob da Suécia e a represa que inundou o rio"
-resumo: "Na batalha de Helgeå, ou do Rio Sagrado, a frota de Canuto, o Grande, entrou num rio onde noruegueses e suecos tinham feito uma represa. Veja o que a Wikipédia conta, o que Snorri e a Crônica Anglo-Saxônica dizem, e por que o ano, o lugar e o vencedor são discutidos."
+resumo: "Na batalha de Helgeå, ou do Rio Sagrado, a frota de Canuto, o Grande, entrou num rio onde noruegueses e suecos tinham feito uma represa. Veja o que a fonte consultada conta, o que Snorri e a Crônica Anglo-Saxônica dizem, e por que o ano, o lugar e o vencedor são discutidos."
 secao: "Sagas e Reis"
 natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Helgeå, Canuto, o Grande, Olavo II da Noruega, Anund Jacob, Ulf Jarl, Heimskringla, batalha naval]
 ---
 
-A batalha de Helgeå, também chamada de batalha do Rio Sagrado, foi um combate naval na foz do rio Helge. A Wikipédia dá a data como 1026, mas a Crônica Anglo-Saxônica a põe em 1025. De um lado estava a marinha do rei dinamarquês Canuto, o Grande, que incluía forças inglesas e era comandada por Ulf Jarl. Do outro, uma força de noruegueses e suecos liderada por Olavo II da Noruega e Anund Jacob da Suécia, que, enquanto Canuto tinha compromissos na Inglaterra, atacavam os navios dinamarqueses no Báltico.
+A batalha de Helgeå, também chamada de batalha do Rio Sagrado, foi um combate naval na foz do rio Helge. A fonte consultada dá a data como 1026, mas a Crônica Anglo-Saxônica a põe em 1025. De um lado estava a marinha do rei dinamarquês Canuto, o Grande, que incluía forças inglesas e era comandada por Ulf Jarl. Do outro, uma força de noruegueses e suecos liderada por Olavo II da Noruega e Anund Jacob da Suécia, que, enquanto Canuto tinha compromissos na Inglaterra, atacavam os navios dinamarqueses no Báltico.
 
 ## A represa
 

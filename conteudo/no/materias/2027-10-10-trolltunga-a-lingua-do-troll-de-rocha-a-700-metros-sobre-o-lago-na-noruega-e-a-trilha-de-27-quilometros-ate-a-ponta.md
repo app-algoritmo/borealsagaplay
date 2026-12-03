@@ -14,19 +14,19 @@ fontes:
 tags: [Trolltunga, Norge, Hardanger, Ringedalsvatnet, tursti, istid, Skjeggedal]
 ---
 
-Trolltunga er en vannrett bergformasjon som stikker ut fra fjellet i Hardanger i Norge. Ifølge Wikipedia ligger den omtrent 700 meter over nordsiden av innsjøen Ringedalsvatnet. Visit Norway legger til at formasjonen ligger 1180 meter over havet og at man kommer til den fra Skjeggedal, nær Tyssedal og byen Odda. Navnet kommer fra folketroen, men ingen av kildene som er brukt, gjengir en trollfortelling om stedet.
+Trolltunga er en vannrett bergformasjon som stikker ut fra fjellet i Hardanger i Norge. Ifølge kilden ligger den omtrent 700 meter over nordsiden av innsjøen Ringedalsvatnet. Visit Norway legger til at formasjonen ligger 1180 meter over havet og at man kommer til den fra Skjeggedal, nær Tyssedal og byen Odda. Navnet kommer fra folketroen, men ingen av kildene som er brukt, gjengir en trollfortelling om stedet.
 
 ## Hvordan fjellet ble dannet
 
-Wikipedia forklarer at formasjonen oppsto under siste istid, for omtrent 10 000 år siden. Vann fra breen frøs i sprekker i berget og brøt løs store kantete blokker, som breen siden førte bort. Bergarten er gneis, og dype sprekker fortsetter å utvikle seg.
+Kilden forklarer at formasjonen oppsto under siste istid, for omtrent 10 000 år siden. Vann fra breen frøs i sprekker i berget og brøt løs store kantete blokker, som breen siden førte bort. Bergarten er gneis, og dype sprekker fortsetter å utvikle seg.
 
 ## Stien
 
-Ifølge Wikipedia er turen fra Skjeggedal og tilbake omtrent 27 kilometer, med en høydeforskjell på rundt 1100 meter og 10 til 12 timer, og Den Norske Turistforening vurderer den som krevende. Visit Norway oppgir 8 til 12 timer fra parkeringsplassen P2 Skjeggedal og 20 kilometer, 7 til 10 timer, fra P3 Mågelitopp. Mellom juni og september kan erfarne turgåere gå alene; fra oktober til mai anbefales bare guidede turer, også truger om vinteren. Skyttelbusser knytter sammen Odda, Tyssedal (P1) og Skjeggedal (P2).
+Ifølge kilden er turen fra Skjeggedal og tilbake omtrent 27 kilometer, med en høydeforskjell på rundt 1100 meter og 10 til 12 timer, og Den Norske Turistforening vurderer den som krevende. Visit Norway oppgir 8 til 12 timer fra parkeringsplassen P2 Skjeggedal og 20 kilometer, 7 til 10 timer, fra P3 Mågelitopp. Mellom juni og september kan erfarne turgåere gå alene; fra oktober til mai anbefales bare guidede turer, også truger om vinteren. Skyttelbusser knytter sammen Odda, Tyssedal (P1) og Skjeggedal (P2).
 
 ## Berømmelsen
 
-Wikipedia sier at færre enn 800 mennesker i året gikk til Trolltunga fram til 2010. I 2016 antok man at 80 000 gjorde det, noe som gjorde den til et nasjonalt ikon og en stor turistattraksjon.
+Kilden sier at færre enn 800 mennesker i året gikk til Trolltunga fram til 2010. I 2016 antok man at 80 000 gjorde det, noe som gjorde den til et nasjonalt ikon og en stor turistattraksjon.
 
 ## Sikkerhet
 

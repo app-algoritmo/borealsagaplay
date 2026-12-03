@@ -147,7 +147,7 @@ BTJogo.registrar({
     "sub": "Segundo a lenda, Hereward resistiu aos normandos na Ilha de Ely, entre os Fens. Aqui você anda pelo pântano, procura as marcas da calçada e foge da patrulha normanda. Segure o dedo na tela para caminhar naquela direção, ou use as setas ou WASD. Encontre 5 marcas da calçada antes do tempo acabar e fuja da patrulha normanda que vaga pelo cenário; cada achado dá um pouco de tempo extra, e o perigo fica mais rápido a cada um. Três toques encerram o jogo.",
     "perdeu": "A patrulha te alcançou",
     "v1": "Você achou a calçada!",
-    "v2": "Segundo a Wikipédia, a existência de Hereward não é contestada, mas os feitos da Gesta Herewardi, escrita por volta de 1109–1131, são em boa parte tidos como ficção. A origem, a data de nascimento e o fim dele variam entre as fontes, e o apelido «the Wake» só aparece no século XIV. A calçada, as marcas e a patrulha do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, a existência de Hereward não é contestada, mas os feitos da Gesta Herewardi, escrita por volta de 1109–1131, são em boa parte tidos como ficção. A origem, a data de nascimento e o fim dele variam entre as fontes, e o apelido «the Wake» só aparece no século XIV. A calçada, as marcas e a patrulha do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Marcas",
     "dica": "Segure o dedo para caminhar"
   },
@@ -163,7 +163,7 @@ BTJogo.registrar({
     "sub": "According to legend, Hereward resisted the Normans on the Isle of Ely, among the Fens. Here you walk through the marsh, look for the causeway marks and flee the Norman patrol. Hold your finger on the screen to walk that way, or use the arrow keys or WASD. Find 5 causeway marks before time runs out and flee from the Norman patrol that roams the scene; each find adds a little extra time, and the danger gets faster with every one. Three touches end the game.",
     "perdeu": "The patrol caught you",
     "v1": "You found the causeway!",
-    "v2": "According to Wikipedia, Hereward's existence is not disputed, but the deeds of the Gesta Herewardi, written about 1109–1131, are largely regarded as fiction. His origin, birth date and end vary between sources, and the nickname «the Wake» only appears in the 14th century. The causeway, the marks and the patrol in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, Hereward's existence is not disputed, but the deeds of the Gesta Herewardi, written about 1109–1131, are largely regarded as fiction. His origin, birth date and end vary between sources, and the nickname «the Wake» only appears in the 14th century. The causeway, the marks and the patrol in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Marks",
     "dica": "Hold your finger to walk"
   },
@@ -179,7 +179,7 @@ BTJogo.registrar({
     "sub": "Ifølge sagnet gjorde Hereward motstand mot normannerne på Ely-øya, midt i Fens. Her går du gjennom myra, leter etter merkene på veien og flykter fra den normanniske patruljen. Hold fingeren på skjermen for å gå i den retningen, eller bruk piltastene eller WASD. Finn 5 veimerker før tiden er ute, og flykt fra den normanniske patruljen som vandrer rundt i scenen; hvert funn gir litt ekstra tid, og faren blir raskere for hvert. Tre berøringer avslutter spillet.",
     "perdeu": "Patruljen tok deg igjen",
     "v1": "Du fant veien!",
-    "v2": "Ifølge Wikipedia er Herewards eksistens ikke omstridt, men gjerningene i Gesta Herewardi, skrevet omkring 1109–1131, regnes i stor grad som fiksjon. Opphav, fødselsdato og slutten på livet hans varierer mellom kildene, og kjenningsnavnet «the Wake» dukker først opp på 1300-tallet. Veien, merkene og patruljen i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden er Herewards eksistens ikke omstridt, men gjerningene i Gesta Herewardi, skrevet omkring 1109–1131, regnes i stor grad som fiksjon. Opphav, fødselsdato og slutten på livet hans varierer mellom kildene, og kjenningsnavnet «the Wake» dukker først opp på 1300-tallet. Veien, merkene og patruljen i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Merker",
     "dica": "Hold fingeren for å gå"
   },
@@ -195,7 +195,7 @@ BTJogo.registrar({
     "sub": "Según la leyenda, Hereward resistió a los normandos en la isla de Ely, entre los Fens. Aquí caminas por el pantano, buscas las marcas de la calzada y huyes de la patrulla normanda. Mantén el dedo en la pantalla para caminar en esa dirección, o usa las flechas o WASD. Encuentra 5 marcas de la calzada antes de que se acabe el tiempo y huye de la patrulla normanda que vaga por el escenario; cada hallazgo da un poco de tiempo extra, y el peligro se vuelve más rápido con cada uno. Tres roces terminan el juego.",
     "perdeu": "La patrulla te alcanzó",
     "v1": "¡Encontraste la calzada!",
-    "v2": "Según Wikipedia, la existencia de Hereward no se discute, pero las hazañas de la Gesta Herewardi, escrita hacia 1109–1131, se consideran en buena parte ficción. Su origen, fecha de nacimiento y final varían según las fuentes, y el apodo «the Wake» solo aparece en el siglo XIV. La calzada, las marcas y la patrulla del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, la existencia de Hereward no se discute, pero las hazañas de la Gesta Herewardi, escrita hacia 1109–1131, se consideran en buena parte ficción. Su origen, fecha de nacimiento y final varían según las fuentes, y el apodo «the Wake» solo aparece en el siglo XIV. La calzada, las marcas y la patrulla del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Marcas",
     "dica": "Mantén el dedo para caminar"
   }

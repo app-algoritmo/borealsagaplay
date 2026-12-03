@@ -14,7 +14,7 @@ BTJogo.registrar({
     "sub": "O Kitab al-A'lak an-Nafisa, de Ibn Rusta, descreve os rus numa ilha, e os estudiosos discutem tradução e autoria. Aqui você leva cada frase à gaveta certa, ou ao que fica incerto, antes que o tempo acabe. Cada frase cai do alto. Guie-a até a caixa certa: toque na caixa, ou use as setas e as teclas 1, 2 e 3 (Espaço faz cair mais rápido). Caixa errada é erro. Acerte 7 antes do tempo acabar. 3 erros encerram o jogo.",
     "perdeu": "As frases se misturaram",
     "v1": "Cada frase na sua gaveta!",
-    "v2": "Segundo a Wikipédia, Ibn Rusta escreveu o Kitab al-A'lak an-Nafisa, em que os rus vivem numa ilha que se leva três dias para percorrer a pé. A tradução de «limpos» e «sujos», de Chwolson, é discutida, e a identificação com Ibn Dasta é uma proposta de Kmoskó. O texto não diz onde ficava a ilha. As gavetas do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, Ibn Rusta escreveu o Kitab al-A'lak an-Nafisa, em que os rus vivem numa ilha que se leva três dias para percorrer a pé. A tradução de «limpos» e «sujos», de Chwolson, é discutida, e a identificação com Ibn Dasta é uma proposta de Kmoskó. O texto não diz onde ficava a ilha. As gavetas do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Frases",
     "dica": "Toque numa caixa ou use ← → e 1-2-3",
     "bins": [
@@ -46,7 +46,7 @@ BTJogo.registrar({
     "sub": "The Kitab al-A'lak an-Nafisa, by Ibn Rusta, describes the Rus on an island, and scholars debate translation and authorship. Here you take each sentence to the right drawer, or to what remains uncertain, before time runs out. Each phrase falls from above. Guide it to the right box: tap the box, or use the arrow keys and keys 1, 2 and 3 (Space drops it faster). The wrong box is a mistake. Get 7 right before time runs out. 3 mistakes end the game.",
     "perdeu": "The sentences got mixed up",
     "v1": "Every sentence in its drawer!",
-    "v2": "According to Wikipedia, Ibn Rusta wrote the Kitab al-A'lak an-Nafisa, in which the Rus live on an island that takes three days to walk around. Chwolson's translation of «clean» and «unclean» is disputed, and the identification with Ibn Dasta is a proposal by Kmoskó. The text does not say where the island lay. The drawers in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, Ibn Rusta wrote the Kitab al-A'lak an-Nafisa, in which the Rus live on an island that takes three days to walk around. Chwolson's translation of «clean» and «unclean» is disputed, and the identification with Ibn Dasta is a proposal by Kmoskó. The text does not say where the island lay. The drawers in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Phrases",
     "dica": "Tap a box or use ← → and 1-2-3",
     "bins": [
@@ -78,7 +78,7 @@ BTJogo.registrar({
     "sub": "Kitab al-A'lak an-Nafisa av Ibn Rusta beskriver rusene på en øy, og forskerne diskuterer oversettelse og forfatterskap. Her fører du hver setning til riktig skuff, eller til det som er usikkert, før tiden går ut. Hver frase faller ovenfra. Led den til riktig boks: trykk på boksen, eller bruk piltastene og tastene 1, 2 og 3 (mellomrom får den til å falle raskere). Feil boks er en feil. Få 7 riktige før tiden er ute. 3 feil avslutter spillet.",
     "perdeu": "Setningene ble blandet",
     "v1": "Hver setning i sin skuff!",
-    "v2": "Ifølge Wikipedia skrev Ibn Rusta Kitab al-A'lak an-Nafisa, der rusene bor på en øy som det tar tre dager å gå rundt. Chwolsons oversettelse av «rene» og «urene» er omdiskutert, og identifiseringen med Ibn Dasta er et forslag fra Kmoskó. Teksten sier ikke hvor øya lå. Skuffene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden skrev Ibn Rusta Kitab al-A'lak an-Nafisa, der rusene bor på en øy som det tar tre dager å gå rundt. Chwolsons oversettelse av «rene» og «urene» er omdiskutert, og identifiseringen med Ibn Dasta er et forslag fra Kmoskó. Teksten sier ikke hvor øya lå. Skuffene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Setninger",
     "dica": "Trykk på en boks eller bruk ← → og 1-2-3",
     "bins": [
@@ -110,7 +110,7 @@ BTJogo.registrar({
     "sub": "El Kitab al-A'lak an-Nafisa, de Ibn Rusta, describe a los rus en una isla, y los estudiosos discuten traducción y autoría. Aquí llevas cada frase al cajón correcto, o a lo que queda incierto, antes de que se acabe el tiempo. Cada frase cae desde arriba. Guíala hasta la caja correcta: toca la caja, o usa las flechas y las teclas 1, 2 y 3 (Espacio la hace caer más rápido). La caja equivocada es un error. Acierta 7 antes de que se acabe el tiempo. 3 errores terminan el juego.",
     "perdeu": "Las frases se mezclaron",
     "v1": "¡Cada frase en su cajón!",
-    "v2": "Según Wikipedia, Ibn Rusta escribió el Kitab al-A'lak an-Nafisa, en el que los rus viven en una isla que se tarda tres días en recorrer a pie. La traducción de «limpios» y «sucios», de Chwolson, se discute, y la identificación con Ibn Dasta es una propuesta de Kmoskó. El texto no dice dónde estaba la isla. Los cajones del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, Ibn Rusta escribió el Kitab al-A'lak an-Nafisa, en el que los rus viven en una isla que se tarda tres días en recorrer a pie. La traducción de «limpios» y «sucios», de Chwolson, se discute, y la identificación con Ibn Dasta es una propuesta de Kmoskó. El texto no dice dónde estaba la isla. Los cajones del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Frases",
     "dica": "Toca una caja o usa ← → y 1-2-3",
     "bins": [

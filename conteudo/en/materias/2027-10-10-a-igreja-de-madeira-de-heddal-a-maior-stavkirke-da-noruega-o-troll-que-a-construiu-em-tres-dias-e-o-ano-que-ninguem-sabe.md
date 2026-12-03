@@ -13,7 +13,7 @@ fontes:
 tags: [Heddal, stave church, wooden church, Norway, Telemark, troll Finn, Middle Ages]
 ---
 
-The church of Heddal, built of wood, stands in Telemark, Norway, and is considered the largest of the stave churches, the wooden churches with vertical posts. According to the source consulted, it is one of 28 still standing in the country. It has three naves and about 180 seats. The source, English Wikipedia, is the only one used here, so this text stays close to what it says, and marks what it does not give.
+The church of Heddal, built of wood, stands in Telemark, Norway, and is considered the largest of the stave churches, the wooden churches with vertical posts. According to the source consulted, it is one of 28 still standing in the country. It has three naves and about 180 seats. The source consulted is the only one used here, so this text stays close to what it says, and marks what it does not give.
 
 ## How the church stands
 

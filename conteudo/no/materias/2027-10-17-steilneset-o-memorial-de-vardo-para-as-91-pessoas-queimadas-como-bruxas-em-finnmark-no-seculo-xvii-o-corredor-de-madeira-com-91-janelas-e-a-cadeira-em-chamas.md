@@ -14,11 +14,11 @@ fontes:
 tags: [Steilneset, Vardø, Finnmark, hekseprosesser, Peter Zumthor, Louise Bourgeois, Norge]
 ---
 
-Steilneset er et minnested i Vardø i Finnmark, helt nordøst i Norge. Wikipedia sier at det ble tegnet av den sveitsiske arkitekten Peter Zumthor og den fransk-amerikanske kunstneren Louise Bourgeois, og at det ble åpnet 23. juni 2011 av dronning Sonja. Wikipedia oppgir at det minnes 91 personer som ble dømt og henrettet for trolldom; siden til Arctic Norway sier at 91 personer ble brent som hekser i Vardø mellom 1600 og 1692.
+Steilneset er et minnested i Vardø i Finnmark, helt nordøst i Norge. Nettleksikonet sier at det ble tegnet av den sveitsiske arkitekten Peter Zumthor og den fransk-amerikanske kunstneren Louise Bourgeois, og at det ble åpnet 23. juni 2011 av dronning Sonja. Nettleksikonet oppgir at det minnes 91 personer som ble dømt og henrettet for trolldom; siden til Arctic Norway sier at 91 personer ble brent som hekser i Vardø mellom 1600 og 1692.
 
 ## Rettssakene
 
-Ifølge Wikipedia ble mer enn hundre personer stilt for retten i Vardø-sakene, og 77 kvinner og 14 menn ble brent. Finnmark hadde den høyeste andelen trolldomsanklager i Norge, og prosessene nådde toppen i 1662 og 1663. Arctic Norway legger til at de anklagede kom både fra norske fiskevær og fra samiske bosetninger, og at anklagene ofte kom fra naboer: å forgifte mat, å kaste trolldom over dyr eller mennesker, å forårsake sykdom og død, å delta på sammenkomster med Satan på fjellet Domen. I omtrent en tredjedel av sakene ble vannprøven brukt: den som fløt, ble regnet som heks.
+Ifølge nettleksikonet ble mer enn hundre personer stilt for retten i Vardø-sakene, og 77 kvinner og 14 menn ble brent. Finnmark hadde den høyeste andelen trolldomsanklager i Norge, og prosessene nådde toppen i 1662 og 1663. Arctic Norway legger til at de anklagede kom både fra norske fiskevær og fra samiske bosetninger, og at anklagene ofte kom fra naboer: å forgifte mat, å kaste trolldom over dyr eller mennesker, å forårsake sykdom og død, å delta på sammenkomster med Satan på fjellet Domen. I omtrent en tredjedel av sakene ble vannprøven brukt: den som fløt, ble regnet som heks.
 
 ## Gangen og stolen
 
@@ -34,6 +34,6 @@ Minnested: et monument som minner om mennesker. Vannprøve: en prøve der den an
 
 ## Det som er usikkert
 
-De to kildene avviker i detaljer. Wikipedia plasserer de 91 dømte i 1621 og sier at toppen kom i 1662 og 1663; Arctic Norway snakker om 1600 til 1692. Gangen har en gangvei på omtrent 100 meter (Wikipedia) eller måler 125 meter (Arctic Norway). Bourgeois' verk er et stålrom med 17 glassruter hos Wikipedia og en betongkjegle inne i en glasskube hos Arctic Norway. Arctic Norway oppgir ikke fordelingen mellom kvinner, menn og samer.
+De to kildene avviker i detaljer. Nettleksikonet plasserer de 91 dømte i 1621 og sier at toppen kom i 1662 og 1663; Arctic Norway snakker om 1600 til 1692. Gangen har en gangvei på omtrent 100 meter (nettleksikonet) eller måler 125 meter (Arctic Norway). Bourgeois' verk er et stålrom med 17 glassruter hos nettleksikonet og en betongkjegle inne i en glasskube hos Arctic Norway. Arctic Norway oppgir ikke fordelingen mellom kvinner, menn og samer.
 
-For å føre hver setning til riktig boks, den fra Wikipedia, den fra Arctic Norway eller den som er usikker, spill [Hver setning på sin plass](/no/spill-hver-setning-pa-sin-plass/).
+For å føre hver setning til riktig boks, den fra nettleksikonet, den fra Arctic Norway eller den som er usikker, spill [Hver setning på sin plass](/no/spill-hver-setning-pa-sin-plass/).

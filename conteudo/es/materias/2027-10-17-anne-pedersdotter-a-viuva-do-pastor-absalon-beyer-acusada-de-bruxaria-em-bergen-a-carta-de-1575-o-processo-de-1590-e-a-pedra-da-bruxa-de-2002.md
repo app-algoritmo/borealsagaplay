@@ -1,6 +1,6 @@
 ---
 titulo: "Anne Pedersdotter: la viuda del pastor Absalon Beyer, acusada de brujería en Bergen, la carta de 1575, el proceso de 1590 y la Piedra de la Bruja de 2002"
-resumo: "Anne Pedersdotter, viuda de un pastor de Bergen, fue condenada por brujería en 1590, en uno de los casos mejor documentados de Noruega. Mira lo que cuenta Wikipedia sobre las dos acusaciones, el proceso, lo que se dijo de ella y lo que queda en la memoria."
+resumo: "Anne Pedersdotter, viuda de un pastor de Bergen, fue condenada por brujería en 1590, en uno de los casos mejor documentados de Noruega. Mira lo que cuenta la fuente consultada sobre las dos acusaciones, el proceso, lo que se dijo de ella y lo que queda en la memoria."
 secao: "Era vikinga"
 natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Anne Pedersdotter, Bergen, Absalon Pederssøn Beyer, caza de brujas, Nordnes, 1590, Noruega]
 ---
 
-Anne Pedersdotter (hacia 1530 – 7 de abril de 1590) fue, según Wikipedia, una noruega acusada de brujería, en uno de los casos mejor documentados de las muchas cazas de brujas de Noruega en los siglos XVI y XVII. Nació en la primera mitad del siglo XVI, en Trondheim, hija de un funcionario; su hermano, Søren Pederssøn, fue después juez en la ciudad.
+Anne Pedersdotter (hacia 1530 – 7 de abril de 1590) fue, según la fuente consultada, una noruega acusada de brujería, en uno de los casos mejor documentados de las muchas cazas de brujas de Noruega en los siglos XVI y XVII. Nació en la primera mitad del siglo XVI, en Trondheim, hija de un funcionario; su hermano, Søren Pederssøn, fue después juez en la ciudad.
 
 ## El marido y la primera acusación
 
@@ -25,7 +25,7 @@ A principios de 1590 las acusaciones se volvieron denuncia formal. El principal 
 
 ## Lo que se dijo
 
-Fue acusada de matar a cinco o seis personas, entre ellas un niño pequeño, lanzando enfermedades, y de matar un peral. Una criada, Elina, que la servía desde hacía veinte años, dijo que Anne la usaba como escoba para volar a reuniones en Lyderhorn y Fløyen. Otros testigos dijeron haberla visto con demonios. Wikipedia registra que Anne se defendió con notable calma; sobre el niño, dijo que muchos mueren en la ciudad y que no los había matado a todos.
+Fue acusada de matar a cinco o seis personas, entre ellas un niño pequeño, lanzando enfermedades, y de matar un peral. Una criada, Elina, que la servía desde hacía veinte años, dijo que Anne la usaba como escoba para volar a reuniones en Lyderhorn y Fløyen. Otros testigos dijeron haberla visto con demonios. La fuente consultada registra que Anne se defendió con notable calma; sobre el niño, dijo que muchos mueren en la ciudad y que no los había matado a todos.
 
 ## La sentencia y la memoria
 

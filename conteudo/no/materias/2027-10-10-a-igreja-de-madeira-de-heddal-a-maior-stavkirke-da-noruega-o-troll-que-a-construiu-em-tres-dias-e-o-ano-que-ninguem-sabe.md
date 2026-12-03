@@ -13,7 +13,7 @@ fontes:
 tags: [Heddal, stavkirke, trekirke, Norge, Telemark, trollet Finn, middelalder]
 ---
 
-Heddal stavkirke ligger i Telemark i Norge og regnes som den største av stavkirkene, trekirkene med stående stolper. Ifølge kilden som er brukt, er den en av 28 som fortsatt står i landet. Den har tre skip og omtrent 180 plasser. Kilden, engelsk Wikipedia, er den eneste som er brukt her, så denne teksten holder seg nær det den sier og markerer hva den ikke gir.
+Heddal stavkirke ligger i Telemark i Norge og regnes som den største av stavkirkene, trekirkene med stående stolper. Ifølge kilden som er brukt, er den en av 28 som fortsatt står i landet. Den har tre skip og omtrent 180 plasser. Kilden er den eneste som er brukt her, så denne teksten holder seg nær det den sier og markerer hva den ikke gir.
 
 ## Hvordan kirken står
 

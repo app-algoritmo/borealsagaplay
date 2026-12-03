@@ -147,7 +147,7 @@ BTJogo.registrar({
     "sub": "Na Groenlândia, o tupilaq era, na crença inuíte, um monstro feito por um angakkuq, e hoje o nome designa figuras esculpidas em presa. Aqui você anda por uma praia de gelo, procura as figuras esculpidas e foge da sombra que vaga por ali. Segure o dedo na tela para caminhar naquela direção, ou use as setas ou WASD. Encontre 5 figuras esculpidas antes do tempo acabar e fuja da sombra que vaga pelo gelo que vaga pelo cenário; cada achado dá um pouco de tempo extra, e o perigo fica mais rápido a cada um. Três toques encerram o jogo.",
     "perdeu": "A sombra te alcançou",
     "v1": "Você reuniu as figuras!",
-    "v2": "Segundo a Wikipédia, na religião inuíte, sobretudo na Groenlândia, o tupilaq era um monstro vingador feito por um angakkuq; nenhum se conservou, e quando visitantes europeus quiseram ver um, os inuítes passaram a esculpir representações, hoje em presa de narval ou de morsa. A página apresenta grande parte do que se conta como crença e mito, com versões que variam entre os grupos. As figuras e a sombra do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, na religião inuíte, sobretudo na Groenlândia, o tupilaq era um monstro vingador feito por um angakkuq; nenhum se conservou, e quando visitantes europeus quiseram ver um, os inuítes passaram a esculpir representações, hoje em presa de narval ou de morsa. A página apresenta grande parte do que se conta como crença e mito, com versões que variam entre os grupos. As figuras e a sombra do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Figuras",
     "dica": "Segure o dedo para caminhar"
   },
@@ -163,7 +163,7 @@ BTJogo.registrar({
     "sub": "In Greenland, the tupilaq was, in Inuit belief, a monster made by an angakkuq, and today the name designates figures carved in tusk. Here you walk along an icy beach, look for the carved figures and flee the shadow that roams there. Hold your finger on the screen to walk that way, or use the arrow keys or WASD. Find 5 carved figures before time runs out and flee from the shadow that roams the ice that roams the scene; each find adds a little extra time, and the danger gets faster with every one. Three touches end the game.",
     "perdeu": "The shadow caught you",
     "v1": "You gathered the figures!",
-    "v2": "According to Wikipedia, in Inuit religion, above all in Greenland, the tupilaq was an avenging monster made by an angakkuq; none has been preserved, and when European visitors wanted to see one, the Inuit began to carve representations, today in narwhal or walrus tusk. The page presents much of what is told as belief and myth, with versions that vary between groups. The figures and the shadow in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, in Inuit religion, above all in Greenland, the tupilaq was an avenging monster made by an angakkuq; none has been preserved, and when European visitors wanted to see one, the Inuit began to carve representations, today in narwhal or walrus tusk. The page presents much of what is told as belief and myth, with versions that vary between groups. The figures and the shadow in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Figures",
     "dica": "Hold your finger to walk"
   },
@@ -179,7 +179,7 @@ BTJogo.registrar({
     "sub": "På Grønland var tupilaqen i inuittenes tro et monster laget av en angakkuq, og i dag betegner navnet figurer skåret i støttann. Her går du langs en isete strand, leter etter de utskårne figurene og flykter fra skyggen som vandrer der. Hold fingeren på skjermen for å gå i den retningen, eller bruk piltastene eller WASD. Finn 5 utskårne figurer før tiden er ute, og flykt fra skyggen som vandrer på isen som vandrer rundt i scenen; hvert funn gir litt ekstra tid, og faren blir raskere for hvert. Tre berøringer avslutter spillet.",
     "perdeu": "Skyggen tok deg igjen",
     "v1": "Du samlet figurene!",
-    "v2": "Ifølge Wikipedia var tupilaqen i inuittenes religion, særlig på Grønland, et hevnende monster laget av en angakkuq; ingen er bevart, og da europeiske besøkende ville se en, begynte inuittene å skjære representasjoner, i dag av narhval- eller hvalrosstann. Siden fremstiller mye av det som fortelles som tro og myte, med versjoner som varierer mellom gruppene. Figurene og skyggen i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden var tupilaqen i inuittenes religion, særlig på Grønland, et hevnende monster laget av en angakkuq; ingen er bevart, og da europeiske besøkende ville se en, begynte inuittene å skjære representasjoner, i dag av narhval- eller hvalrosstann. Siden fremstiller mye av det som fortelles som tro og myte, med versjoner som varierer mellom gruppene. Figurene og skyggen i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Figurer",
     "dica": "Hold fingeren for å gå"
   },
@@ -195,7 +195,7 @@ BTJogo.registrar({
     "sub": "En Groenlandia, el tupilaq era, en la creencia inuit, un monstruo hecho por un angakkuq, y hoy el nombre designa figuras talladas en colmillo. Aquí caminas por una playa helada, buscas las figuras talladas y huyes de la sombra que vaga por allí. Mantén el dedo en la pantalla para caminar en esa dirección, o usa las flechas o WASD. Encuentra 5 figuras talladas antes de que se acabe el tiempo y huye de la sombra que vaga por el hielo que vaga por el escenario; cada hallazgo da un poco de tiempo extra, y el peligro se vuelve más rápido con cada uno. Tres roces terminan el juego.",
     "perdeu": "La sombra te alcanzó",
     "v1": "¡Reuniste las figuras!",
-    "v2": "Según Wikipedia, en la religión inuit, sobre todo en Groenlandia, el tupilaq era un monstruo vengador hecho por un angakkuq; ninguno se ha conservado, y cuando los visitantes europeos quisieron ver uno, los inuit empezaron a tallar representaciones, hoy en colmillo de narval o de morsa. La página presenta gran parte de lo que se cuenta como creencia y mito, con versiones que varían entre los grupos. Las figuras y la sombra del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, en la religión inuit, sobre todo en Groenlandia, el tupilaq era un monstruo vengador hecho por un angakkuq; ninguno se ha conservado, y cuando los visitantes europeos quisieron ver uno, los inuit empezaron a tallar representaciones, hoy en colmillo de narval o de morsa. La página presenta gran parte de lo que se cuenta como creencia y mito, con versiones que varían entre los grupos. Las figuras y la sombra del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Figuras",
     "dica": "Mantén el dedo para caminar"
   }

@@ -147,7 +147,7 @@ BTJogo.registrar({
     "sub": "Liutprando de Cremona foi duas vezes a Constantinopla e escreveu, sobre a embaixada de 968, um relato hostil da corte bizantina. Aqui você leva os tecidos ao baú da mesma cor, num salão de pedra. Segure o dedo na tela para caminhar, ou use as setas ou WASD. Procure 4 tecidos pelo cenário. Ao chegar perto de um deles, você estica o braço e o carrega, um de cada vez. Leve cada um à base da mesma cor, e cada acerto dá um pouco de tempo extra. Cuidado com o guarda que patrulha: se ele te alcançar, o objeto volta ao lugar de origem. Com todos no lugar, o portão se abre: atravesse-o antes do tempo acabar.",
     "perdeu": "O guarda confiscou os tecidos",
     "v1": "Os tecidos estão nos baús!",
-    "v2": "Segundo a Wikipédia, Liutprando nasceu por volta de 920, em Pavia, e morreu em 972, em Cremona. A data da morte é incerta, é duvidoso quanto da descrição da corte bizantina se pode tomar como exata, e a Wikipédia o chama de forte partidário e, às vezes, injusto com os adversários. Os tecidos, os baús e o guarda do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, Liutprando nasceu por volta de 920, em Pavia, e morreu em 972, em Cremona. A data da morte é incerta, é duvidoso quanto da descrição da corte bizantina se pode tomar como exata, e a fonte consultada o chama de forte partidário e, às vezes, injusto com os adversários. Os tecidos, os baús e o guarda do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Tecidos",
     "dica": "Chegue perto de um objeto para pegá-lo"
   },
@@ -163,7 +163,7 @@ BTJogo.registrar({
     "sub": "Liutprand of Cremona went twice to Constantinople and wrote, about the embassy of 968, a hostile account of the Byzantine court. Here you carry the cloths to the chest of the same colour, in a stone hall. Hold your finger on the screen to walk, or use the arrow keys or WASD. Look for 4 cloths around the scene. Get close to one and you reach out and carry it, one at a time. Take each to the base of the same colour, and each success adds a little extra time. Beware the guard on patrol: if he catches you, the object goes back to where it started. With all of them in place the gate opens: walk through it before time runs out.",
     "perdeu": "The guard confiscated the cloths",
     "v1": "The cloths are in the chests!",
-    "v2": "According to Wikipedia, Liutprand was born about 920, in Pavia, and died in 972, in Cremona. The date of death is uncertain, it is doubtful how much of the description of the Byzantine court can be taken as accurate, and Wikipedia calls him a strong partisan, at times unfair to his opponents. The cloths, the chests and the guard in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, Liutprand was born about 920, in Pavia, and died in 972, in Cremona. The date of death is uncertain, it is doubtful how much of the description of the Byzantine court can be taken as accurate, and the source consulted calls him a strong partisan, at times unfair to his opponents. The cloths, the chests and the guard in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Cloths",
     "dica": "Get close to an object to pick it up"
   },
@@ -179,7 +179,7 @@ BTJogo.registrar({
     "sub": "Liutprand av Cremona dro to ganger til Konstantinopel og skrev om delegasjonen i 968 en fiendtlig beretning om det bysantinske hoffet. Her bærer du stoffene til kisten med samme farge, i en steinhall. Hold fingeren på skjermen for å gå, eller bruk piltastene eller WASD. Let etter 4 stoffer rundt i scenen. Kommer du nær en av dem, rekker du ut armen og bærer den, én om gangen. Bær hver til sokkelen med samme farge, og hver riktige gir litt ekstra tid. Pass deg for vakten som patruljerer: tar han deg, går gjenstanden tilbake dit den lå. Med alle på plass åpner porten seg: gå gjennom den før tiden er ute.",
     "perdeu": "Vakten beslagla stoffene",
     "v1": "Stoffene er i kistene!",
-    "v2": "Ifølge Wikipedia ble Liutprand født omkring 920, i Pavia, og døde i 972, i Cremona. Dødsdatoen er usikker, det er tvilsomt hvor mye av beskrivelsen av det bysantinske hoffet som kan tas som nøyaktig, og Wikipedia kaller ham en sterk partisk skribent, til tider urettferdig mot motstanderne. Stoffene, kistene og vakten i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden ble Liutprand født omkring 920, i Pavia, og døde i 972, i Cremona. Dødsdatoen er usikker, det er tvilsomt hvor mye av beskrivelsen av det bysantinske hoffet som kan tas som nøyaktig, og kilden kaller ham en sterk partisk skribent, til tider urettferdig mot motstanderne. Stoffene, kistene og vakten i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Stoffer",
     "dica": "Gå nær en gjenstand for å ta den"
   },
@@ -195,7 +195,7 @@ BTJogo.registrar({
     "sub": "Liutprando de Cremona fue dos veces a Constantinopla y escribió, sobre la embajada de 968, un relato hostil de la corte bizantina. Aquí llevas los tejidos al baúl del mismo color, en un salón de piedra. Mantén el dedo en la pantalla para caminar, o usa las flechas o WASD. Busca 4 tejidos por el escenario. Al acercarte a uno, estiras el brazo y lo cargas, de uno en uno. Lleva cada uno a la base del mismo color, y cada acierto da un poco de tiempo extra. Cuidado con el guardia que patrulla: si te alcanza, el objeto vuelve a su lugar de origen. Con todos en su sitio, la puerta se abre: atraviésala antes de que se acabe el tiempo.",
     "perdeu": "El guardia confiscó los tejidos",
     "v1": "¡Los tejidos están en los baúles!",
-    "v2": "Según Wikipedia, Liutprando nació hacia 920, en Pavía, y murió en 972, en Cremona. La fecha de la muerte es incierta, es dudoso cuánto de la descripción de la corte bizantina puede tomarse como exacto, y la Wikipedia lo llama un fuerte partidario, a veces injusto con sus adversarios. Los tejidos, los baúles y el guardia del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, Liutprando nació hacia 920, en Pavía, y murió en 972, en Cremona. La fecha de la muerte es incierta, es dudoso cuánto de la descripción de la corte bizantina puede tomarse como exacto, y la fuente consultada lo llama un fuerte partidario, a veces injusto con sus adversarios. Los tejidos, los baúles y el guardia del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Tejidos",
     "dica": "Acércate a un objeto para tomarlo"
   }

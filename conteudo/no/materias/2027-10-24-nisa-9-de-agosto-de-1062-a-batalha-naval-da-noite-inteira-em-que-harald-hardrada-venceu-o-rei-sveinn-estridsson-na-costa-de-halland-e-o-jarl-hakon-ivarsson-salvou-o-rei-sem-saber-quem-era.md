@@ -1,6 +1,6 @@
 ---
 titulo: "Niså, 9. august 1062: sjøslaget som varte hele natten, der Harald Hardråde slo kong Sven Estridsen utenfor kysten av Halland, og jarl Håkon Ivarsson reddet kongen uten å vite hvem han var"
-resumo: "I slaget ved Niså bandt flåtene til Harald Hardråde og kong Sven Estridsen skipene sammen og kjempet fra ettermiddagen til daggry. Se hva Wikipedia forteller, Håkon Ivarssons rolle og hvorfor den norske seieren ikke avgjorde krigen."
+resumo: "I slaget ved Niså bandt flåtene til Harald Hardråde og kong Sven Estridsen skipene sammen og kjempet fra ettermiddagen til daggry. Se hva kilden forteller, Håkon Ivarssons rolle og hvorfor den norske seieren ikke avgjorde krigen."
 secao: "Sagaer og konger"
 natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Niså, Harald Hardråde, Sven Estridsen, Håkon Ivarsson, Halland, Snorre Sturlason, sjøslag]
 ---
 
-Slaget ved Niså var et sjøslag utkjempet 9. august 1062, på elva Nissan i Halland, den gang en del av Danmark og i dag av Sverige. Wikipedia oppgir det som en norsk seier, men ikke en avgjørende. På den ene siden sto kong Harald Hardråde av Norge, med jarl Håkon Ivarsson som leder for styrkene fra Trøndelag. På den andre kong Sven II Estridsen av Danmark, med jarl Finn Arnesson.
+Slaget ved Niså var et sjøslag utkjempet 9. august 1062, på elva Nissan i Halland, den gang en del av Danmark og i dag av Sverige. Kilden oppgir det som en norsk seier, men ikke en avgjørende. På den ene siden sto kong Harald Hardråde av Norge, med jarl Håkon Ivarsson som leder for styrkene fra Trøndelag. På den andre kong Sven II Estridsen av Danmark, med jarl Finn Arnesson.
 
 ## Hvorfor krigen
 

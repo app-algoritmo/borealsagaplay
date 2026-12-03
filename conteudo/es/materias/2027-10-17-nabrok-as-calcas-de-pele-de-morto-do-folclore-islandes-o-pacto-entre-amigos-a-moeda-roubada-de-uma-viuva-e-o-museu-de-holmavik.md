@@ -14,11 +14,11 @@ fontes:
 tags: [Nábrók, pantalones de piel de muerto, folclore, Islandia, Hólmavík, Jón Árnason, hechicería]
 ---
 
-Nábrók, o «pantalón de cadáver» (en inglés, necropants), es, según la Wikipedia, un par de pantalones hechos con la piel de un muerto que, en el folclore islandés, producía dinero sin fin. La propia página dice que es «muy improbable» que existieran fuera del folclore.
+Nábrók, o «pantalón de cadáver» (en inglés, necropants), es, según la fuente consultada, un par de pantalones hechos con la piel de un muerto que, en el folclore islandés, producía dinero sin fin. La propia página dice que es «muy improbable» que existieran fuera del folclore.
 
 ## La receta
 
-Dos amigos hacen un pacto: cuando uno muera, el otro podrá usar el cuerpo. Tras la muerte, el sobreviviente desentierra el cuerpo y arranca la piel de la cintura para abajo, sin perforarla. La piel debe vestirse de inmediato y, dice el relato, crece sobre quien la lleva. Para activar la magia, el portador roba una moneda a una viuda muy pobre, entre la Epístola y el Evangelio de una de las tres grandes fiestas (Yule, Pascua o Pentecostés). La moneda va al pungur, que la traducción llama «bolsillos»; la Wikipedia observa que la palabra islandesa tiene en realidad un sentido anatómico. A partir de entonces el pantalón junta monedas de otras personas, y la primera moneda no puede sacarse. Quien lo lleva no puede quitárselo hasta cerca del final de la vida, y debe pasarlo a otro una pierna por vez, empezando por la derecha, so pena de poner en riesgo la salvación de su alma.
+Dos amigos hacen un pacto: cuando uno muera, el otro podrá usar el cuerpo. Tras la muerte, el sobreviviente desentierra el cuerpo y arranca la piel de la cintura para abajo, sin perforarla. La piel debe vestirse de inmediato y, dice el relato, crece sobre quien la lleva. Para activar la magia, el portador roba una moneda a una viuda muy pobre, entre la Epístola y el Evangelio de una de las tres grandes fiestas (Yule, Pascua o Pentecostés). La moneda va al pungur, que la traducción llama «bolsillos»; la fuente consultada observa que la palabra islandesa tiene en realidad un sentido anatómico. A partir de entonces el pantalón junta monedas de otras personas, y la primera moneda no puede sacarse. Quien lo lleva no puede quitárselo hasta cerca del final de la vida, y debe pasarlo a otro una pierna por vez, empezando por la derecha, so pena de poner en riesgo la salvación de su alma.
 
 ## De dónde viene
 
@@ -26,7 +26,7 @@ La fuente principal es la colección de folclore de Jón Árnason, de 1862. El a
 
 ## El museo
 
-El Museo de Hechicería y Brujería Islandesa, en Hólmavík, abrió en junio de 2000; la investigación para él empezó en 1996. Entre las piezas ligadas a este tema hay un nábrók reconstruido, que la Wikipedia dice que es una réplica, no un original.
+El Museo de Hechicería y Brujería Islandesa, en Hólmavík, abrió en junio de 2000; la investigación para él empezó en 1996. Entre las piezas ligadas a este tema hay un nábrók reconstruido, que la fuente consultada dice que es una réplica, no un original.
 
 ## Términos
 
@@ -34,6 +34,6 @@ Pungur: palabra islandesa traducida como «bolsillos». Epístola y Evangelio: d
 
 ## Lo que queda incierto
 
-La Wikipedia no cita ninguna evidencia de uso real; una fuente citada dice que los pantalones «solo han existido en las leyendas locales». El papel con el signo mágico (nábrókarstafur) aparece en literatura reciente, y otros manuscritos dan nombres distintos al mismo signo. Las fechas de los relatos antiguos no están en las páginas consultadas.
+La fuente consultada no cita ninguna evidencia de uso real; una fuente citada dice que los pantalones «solo han existido en las leyendas locales». El papel con el signo mágico (nábrókarstafur) aparece en literatura reciente, y otros manuscritos dan nombres distintos al mismo signo. Las fechas de los relatos antiguos no están en las páginas consultadas.
 
 Para mover la bolsa y atrapar las monedas que caen, sin las piedras, juega [La bolsa de monedas](/es/juego-la-bolsa-de-monedas/).

@@ -14,7 +14,7 @@ fontes:
 tags: [Kvasir, skaldemjøden, Fjalar, Galar, Odin, æser, vaner, Edda]
 ---
 
-Kvasir er en skikkelse i norrøn mytologi knyttet til diktekunstens opprinnelse. Wikipedia forteller, etter Skáldskaparmál (kap. 57) av Snorre Sturlason, på 1200-tallet, at han ble født av spyttet til æsene og vanene, da de to gudegruppene spyttet i et kar for å besegle en våpenhvile. Britannica bekrefter at gudene spyttet i et felles kar, i et gammelt fredsritual, og beskriver Kvasir som skald og «den visaste av alle menn».
+Kvasir er en skikkelse i norrøn mytologi knyttet til diktekunstens opprinnelse. Nettleksikonet forteller, etter Skáldskaparmál (kap. 57) av Snorre Sturlason, på 1200-tallet, at han ble født av spyttet til æsene og vanene, da de to gudegruppene spyttet i et kar for å besegle en våpenhvile. Britannica bekrefter at gudene spyttet i et felles kar, i et gammelt fredsritual, og beskriver Kvasir som skald og «den visaste av alle menn».
 
 ## En vismann som svarte på alt
 
@@ -26,7 +26,7 @@ Dvergene Fjalar og Galar inviterte ham til en samtale i enrom, drepte ham og tap
 
 ## Mjøden
 
-Ifølge Wikipedia ble blodet delt i tre kar: to bøtter, Són og Boðn, og en kjele, Óðrerir. Dvergene blandet det med honning og laget en mjød; den som drakk den, ble skald eller lærd. Bragi sier at den kom til menneskene gjennom Odin. «Kvasirs blod» er et poetisk uttrykk for diktekunst, og Wikipedia dokumenterer det i diktet Vellekla fra 900-tallet, av Einarr skálaglamm.
+Ifølge kilden ble blodet delt i tre kar: to bøtter, Són og Boðn, og en kjele, Óðrerir. Dvergene blandet det med honning og laget en mjød; den som drakk den, ble skald eller lærd. Bragi sier at den kom til menneskene gjennom Odin. «Kvasirs blod» er et poetisk uttrykk for diktekunst, og kilden dokumenterer det i diktet Vellekla fra 900-tallet, av Einarr skálaglamm.
 
 ## Begreper
 
@@ -34,6 +34,6 @@ Ifølge Wikipedia ble blodet delt i tre kar: to bøtter, Són og Boðn, og en kj
 
 ## Det som er usikkert
 
-De to kildene er uenige om hvem som laget mjøden: Wikipedia sier dvergene og Britannica kjempen Suttung. Wikipedia sier at opprinnelsen til navnet Kvasir er usikker; noen forskere knytter det til det slaviske ordet for en gjæret drikk. Versjonen i Ynglinga saga, der han er et vane-gissel, er en helt annen beretning enn gudenes spytt.
+De to kildene er uenige om hvem som laget mjøden: Nettleksikonet sier dvergene og Britannica kjempen Suttung. Nettleksikonet sier at opprinnelsen til navnet Kvasir er usikker; noen forskere knytter det til det slaviske ordet for en gjæret drikk. Versjonen i Ynglinga saga, der han er et vane-gissel, er en helt annen beretning enn gudenes spytt.
 
 For å flytte karet og fange honningdråpene som faller, uten gnistene, spill [Karet med mjød](/no/spill-karet-med-mjod/).

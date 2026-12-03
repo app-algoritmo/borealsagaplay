@@ -1,6 +1,6 @@
 ---
 titulo: "Tupilaq: el monstruo vengador que el angakkuq hacía según la creencia inuit de Groenlandia y las figuras de colmillo de narval que hoy se tallan"
-resumo: "En la religión inuit, sobre todo en Groenlandia, el tupilaq era un monstruo hecho por un angakkuq para destruir a un enemigo. Mira lo que cuenta Wikipedia sobre el método, los riesgos, las versiones de otros pueblos inuit y las tallas de hoy."
+resumo: "En la religión inuit, sobre todo en Groenlandia, el tupilaq era un monstruo hecho por un angakkuq para destruir a un enemigo. Mira lo que cuenta la fuente consultada sobre el método, los riesgos, las versiones de otros pueblos inuit y las tallas de hoy."
 secao: "Mitos y dioses"
 natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [tupilaq, tupilak, Groenlandia, inuit, angakkuq, religión inuit, talla]
 ---
 
-Tupilaq (también escrito tupilak; plural, tupilait) es, según Wikipedia, un monstruo, o la talla de un monstruo. En la religión inuit, especialmente en Groenlandia, era un monstruo vengador, hecho por un angakkuq, practicante de brujería o chamanismo, para destruir a un enemigo determinado.
+Tupilaq (también escrito tupilak; plural, tupilait) es, según la fuente consultada, un monstruo, o la talla de un monstruo. En la religión inuit, especialmente en Groenlandia, era un monstruo vengador, hecho por un angakkuq, practicante de brujería o chamanismo, para destruir a un enemigo determinado.
 
 ## Cómo se hacía
 
@@ -21,7 +21,7 @@ La tradición cuenta que el hechizo usaba partes de animales, como hueso, piel, 
 
 ## Los riesgos
 
-Si el objetivo tenía más poder mágico que el autor, el tupilaq podía volverse contra quien lo había hecho y matarlo. La salida, dice la página, era confesar públicamente el acto. Wikipedia recuerda que, en varios grupos inuit, ocultar algo podía producir efectos mágicos, y confesar en público deshacía el efecto.
+Si el objetivo tenía más poder mágico que el autor, el tupilaq podía volverse contra quien lo había hecho y matarlo. La salida, dice la página, era confesar públicamente el acto. La fuente consultada recuerda que, en varios grupos inuit, ocultar algo podía producir efectos mágicos, y confesar en público deshacía el efecto.
 
 ## En otros pueblos inuit
 
@@ -37,6 +37,6 @@ Angakkuq: persona con poderes espirituales entre los inuit, a veces llamada cham
 
 ## Lo que queda incierto
 
-Como ningún tupilaq ha sobrevivido, todo lo que se sabe viene de relatos de segunda mano, y las versiones varían mucho entre los grupos. Wikipedia presenta gran parte de esto como creencia y mito, no como hecho verificado. La página se apoya sobre todo en obras de los años 1980 a 2000 y no evalúa los primeros relatos europeos que moldearon las tallas.
+Como ningún tupilaq ha sobrevivido, todo lo que se sabe viene de relatos de segunda mano, y las versiones varían mucho entre los grupos. La fuente consultada presenta gran parte de esto como creencia y mito, no como hecho verificado. La página se apoya sobre todo en obras de los años 1980 a 2000 y no evalúa los primeros relatos europeos que moldearon las tallas.
 
 Para caminar por el hielo, encontrar los tupilait tallados y huir de la sombra que vaga por allí, juega [Las figuras del hielo](/es/juego-las-figuras-del-hielo/).

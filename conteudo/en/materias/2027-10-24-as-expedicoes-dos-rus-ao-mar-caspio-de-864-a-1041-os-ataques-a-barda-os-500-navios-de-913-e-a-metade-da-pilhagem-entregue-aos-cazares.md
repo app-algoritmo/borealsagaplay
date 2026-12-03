@@ -1,6 +1,6 @@
 ---
 titulo: "The Rus expeditions to the Caspian Sea: from 864 to 1041, the attacks on Barda, the 500 ships of 913 and the half of the plunder handed to the Khazars"
-resumo: "Between about 864 and 1041, bands of Rus went down the rivers to the Caspian Sea. See what Wikipedia tells about the raids of 909/910 and 913, Barda in 943, the expeditions of 987–989 and 1030–33 and what remains uncertain."
+resumo: "Between about 864 and 1041, bands of Rus went down the rivers to the Caspian Sea. See what the source consulted tells about the raids of 909/910 and 913, Barda in 943, the expeditions of 987–989 and 1030–33 and what remains uncertain."
 secao: "Viking Age"
 natureza: "Documented history"
 autor: "Paulo Fernando de Barros"
@@ -13,11 +13,11 @@ fontes:
 tags: [Caspian, Rus, Barda, Khazars, 913, 943, Ingvar, Eastern rivers]
 ---
 
-The Rus expeditions to the Caspian were a series of raids that, according to Wikipedia, run from about 864 to 884, then 909/910, 913, 943, 987–989, 1030–33 and Ingvar's expedition around 1041. It is one of the longest stories of the Rus in the East, and the dates show it was not a single attack but a succession over nearly two centuries.
+The Rus expeditions to the Caspian were a series of raids that, according to the source consulted, run from about 864 to 884, then 909/910, 913, 943, 987–989, 1030–33 and Ingvar's expedition around 1041. It is one of the longest stories of the Rus in the East, and the dates show it was not a single attack but a succession over nearly two centuries.
 
 ## The first raids
 
-The page lists raids from about 864 to 884, and then those of 909 or 910. The data on these first sorties are short, and Wikipedia treats them as a sequence, not as a detailed account.
+The page lists raids from about 864 to 884, and then those of 909 or 910. The data on these first sorties are short, and the source consulted treats them as a sequence, not as a detailed account.
 
 ## 913: the 500 ships and the Khazar share
 
@@ -25,7 +25,7 @@ The expedition of 913 is the one that became most famous. The page records a fle
 
 ## Barda, 943
 
-In 943 the Rus attacked Barda. The city appears as the target of one of the expeditions, and Wikipedia lists it as one of the high points of the series.
+In 943 the Rus attacked Barda. The city appears as the target of one of the expeditions, and the source consulted lists it as one of the high points of the series.
 
 ## Afterwards: 987–989, 1030–33 and Ingvar
 
@@ -37,6 +37,6 @@ Khazars: a steppe people who controlled routes between the Volga and the Caspian
 
 ## What remains uncertain
 
-The dates are given approximately, for example «about 864 to 884». The details of each expedition depend on the sources cited by the page, and Wikipedia does not resolve them all. Whether the numbers of 913, such as the 500 ships, are exact or rounded by the sources is an open question. The relation between Ingvar's expedition and the earlier ones appears as part of the series, but the page does not describe it in detail.
+The dates are given approximately, for example «about 864 to 884». The details of each expedition depend on the sources cited by the page, and the source consulted does not resolve them all. Whether the numbers of 913, such as the 500 ships, are exact or rounded by the sources is an open question. The relation between Ingvar's expedition and the earlier ones appears as part of the series, but the page does not describe it in detail.
 
 To run along the coast, pass the checkpoints and not trip on the obstacles of the shore, play [The checkpoints](/game-the-checkpoints/).

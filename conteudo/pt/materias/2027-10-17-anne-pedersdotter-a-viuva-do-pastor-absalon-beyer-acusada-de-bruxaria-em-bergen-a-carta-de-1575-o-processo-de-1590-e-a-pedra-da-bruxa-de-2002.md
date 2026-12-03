@@ -1,6 +1,6 @@
 ---
 titulo: "Anne Pedersdotter: a viúva do pastor Absalon Beyer, acusada de bruxaria em Bergen, a carta de 1575, o processo de 1590 e a Pedra da Bruxa de 2002"
-resumo: "Anne Pedersdotter, viúva de um pastor de Bergen, foi condenada por feitiçaria em 1590, num dos casos mais bem documentados da Noruega. Veja o que a Wikipédia conta sobre as duas acusações, o processo, o que se disse dela e o que ficou de memória."
+resumo: "Anne Pedersdotter, viúva de um pastor de Bergen, foi condenada por feitiçaria em 1590, num dos casos mais bem documentados da Noruega. Veja o que a fonte consultada conta sobre as duas acusações, o processo, o que se disse dela e o que ficou de memória."
 secao: "Era Viking"
 natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Anne Pedersdotter, Bergen, Absalon Pederssøn Beyer, caça às bruxas, Nordnes, 1590, Noruega]
 ---
 
-Anne Pedersdotter (cerca de 1530 – 7 de abril de 1590) foi, segundo a Wikipédia, uma norueguesa acusada de bruxaria, num dos casos mais bem documentados das muitas caças às bruxas da Noruega nos séculos XVI e XVII. Nasceu na primeira metade do século XVI, em Trondheim, filha de um funcionário; o irmão, Søren Pederssøn, foi depois juiz na cidade.
+Anne Pedersdotter (cerca de 1530 – 7 de abril de 1590) foi, segundo a fonte consultada, uma norueguesa acusada de bruxaria, num dos casos mais bem documentados das muitas caças às bruxas da Noruega nos séculos XVI e XVII. Nasceu na primeira metade do século XVI, em Trondheim, filha de um funcionário; o irmão, Søren Pederssøn, foi depois juiz na cidade.
 
 ## O marido e a primeira acusação
 
@@ -25,7 +25,7 @@ No começo de 1590 as acusações viraram denúncia formal. O principal acusador
 
 ## O que se disse
 
-Ela foi acusada de matar cinco ou seis pessoas, entre elas uma criança pequena, lançando doenças, e de matar uma pereira. Uma serva, Elina, que a servia havia vinte anos, disse que Anne a usava como vassoura para voar a reuniões em Lyderhorn e Fløyen. Outras testemunhas disseram tê-la visto com demônios. A Wikipédia registra que Anne se defendeu com notável calma; sobre a criança, disse que muitas morrem na cidade e que não matara todas.
+Ela foi acusada de matar cinco ou seis pessoas, entre elas uma criança pequena, lançando doenças, e de matar uma pereira. Uma serva, Elina, que a servia havia vinte anos, disse que Anne a usava como vassoura para voar a reuniões em Lyderhorn e Fløyen. Outras testemunhas disseram tê-la visto com demônios. A fonte consultada registra que Anne se defendeu com notável calma; sobre a criança, disse que muitas morrem na cidade e que não matara todas.
 
 ## A sentença e a memória
 

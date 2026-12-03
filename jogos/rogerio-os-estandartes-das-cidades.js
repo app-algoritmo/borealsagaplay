@@ -147,7 +147,7 @@ BTJogo.registrar({
     "sub": "Rogério I tomou Messina em 1061, Palermo em 1072 e a ilha inteira até 1091. Aqui você leva os estandartes de cidade em cidade, até a torre da mesma cor, numa sala de madeira. Segure o dedo na tela para caminhar, ou use as setas ou WASD. Procure 4 estandartes pelo cenário. Ao chegar perto de um deles, você estica o braço e o carrega, um de cada vez. Leve cada um à base da mesma cor, e cada acerto dá um pouco de tempo extra. Cuidado com o guarda que patrulha: se ele te alcançar, o objeto volta ao lugar de origem. Com todos no lugar, o portão se abre: atravesse-o antes do tempo acabar.",
     "perdeu": "O guarda levou os estandartes",
     "v1": "Os estandartes estão nas torres!",
-    "v2": "Segundo a Wikipédia, Rogério I foi o primeiro Grão-Conde da Sicília, de 1071 a 1101. O ano e o lugar de nascimento não são certos, não se sabe se «Grão-Conde» era apelido ou título, e as lendas de Miguel em Cerami e da bandeira de Malta não são fatos comprovados. Os estandartes, as torres e o guarda do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, Rogério I foi o primeiro Grão-Conde da Sicília, de 1071 a 1101. O ano e o lugar de nascimento não são certos, não se sabe se «Grão-Conde» era apelido ou título, e as lendas de Miguel em Cerami e da bandeira de Malta não são fatos comprovados. Os estandartes, as torres e o guarda do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Estandartes",
     "dica": "Chegue perto de um objeto para pegá-lo"
   },
@@ -163,7 +163,7 @@ BTJogo.registrar({
     "sub": "Roger I took Messina in 1061, Palermo in 1072 and the whole island by 1091. Here you carry the banners from city to city, to the tower of the same colour, in a wooden room. Hold your finger on the screen to walk, or use the arrow keys or WASD. Look for 4 banners around the scene. Get close to one and you reach out and carry it, one at a time. Take each to the base of the same colour, and each success adds a little extra time. Beware the guard on patrol: if he catches you, the object goes back to where it started. With all of them in place the gate opens: walk through it before time runs out.",
     "perdeu": "The guard took the banners",
     "v1": "The banners are on the towers!",
-    "v2": "According to Wikipedia, Roger I was the first Great Count of Sicily, from 1071 to 1101. The year and place of his birth are not certain, it is not known whether «Great Count» was a nickname or a title, and the legends of Michael at Cerami and of the flag of Malta are not proven facts. The banners, the towers and the guard in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, Roger I was the first Great Count of Sicily, from 1071 to 1101. The year and place of his birth are not certain, it is not known whether «Great Count» was a nickname or a title, and the legends of Michael at Cerami and of the flag of Malta are not proven facts. The banners, the towers and the guard in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Banners",
     "dica": "Get close to an object to pick it up"
   },
@@ -179,7 +179,7 @@ BTJogo.registrar({
     "sub": "Roger I tok Messina i 1061, Palermo i 1072 og hele øya innen 1091. Her bærer du bannerne fra by til by, til tårnet med samme farge, i et trerom. Hold fingeren på skjermen for å gå, eller bruk piltastene eller WASD. Let etter 4 bannere rundt i scenen. Kommer du nær en av dem, rekker du ut armen og bærer den, én om gangen. Bær hver til sokkelen med samme farge, og hver riktige gir litt ekstra tid. Pass deg for vakten som patruljerer: tar han deg, går gjenstanden tilbake dit den lå. Med alle på plass åpner porten seg: gå gjennom den før tiden er ute.",
     "perdeu": "Vakten tok bannerne",
     "v1": "Bannerne er på tårnene!",
-    "v2": "Ifølge Wikipedia var Roger I den første storgreven av Sicilia, fra 1071 til 1101. Året og stedet for fødselen er ikke sikre, man vet ikke om «storgreve» var et kallenavn eller en tittel, og sagnene om Mikael ved Cerami og om Maltas flagg er ikke bevist. Bannerne, tårnene og vakten i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden var Roger I den første storgreven av Sicilia, fra 1071 til 1101. Året og stedet for fødselen er ikke sikre, man vet ikke om «storgreve» var et kallenavn eller en tittel, og sagnene om Mikael ved Cerami og om Maltas flagg er ikke bevist. Bannerne, tårnene og vakten i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Bannere",
     "dica": "Gå nær en gjenstand for å ta den"
   },
@@ -195,7 +195,7 @@ BTJogo.registrar({
     "sub": "Roger I tomó Mesina en 1061, Palermo en 1072 y toda la isla hacia 1091. Aquí llevas los estandartes de ciudad en ciudad, hasta la torre del mismo color, en una sala de madera. Mantén el dedo en la pantalla para caminar, o usa las flechas o WASD. Busca 4 estandartes por el escenario. Al acercarte a uno, estiras el brazo y lo cargas, de uno en uno. Lleva cada uno a la base del mismo color, y cada acierto da un poco de tiempo extra. Cuidado con el guardia que patrulla: si te alcanza, el objeto vuelve a su lugar de origen. Con todos en su sitio, la puerta se abre: atraviésala antes de que se acabe el tiempo.",
     "perdeu": "El guardia se llevó los estandartes",
     "v1": "¡Los estandartes están en las torres!",
-    "v2": "Según Wikipedia, Roger I fue el primer Gran Conde de Sicilia, de 1071 a 1101. El año y el lugar de su nacimiento no son seguros, no se sabe si «Gran Conde» era un apodo o un título, y las leyendas de Miguel en Cerami y de la bandera de Malta no son hechos probados. Los estandartes, las torres y el guardia del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, Roger I fue el primer Gran Conde de Sicilia, de 1071 a 1101. El año y el lugar de su nacimiento no son seguros, no se sabe si «Gran Conde» era un apodo o un título, y las leyendas de Miguel en Cerami y de la bandera de Malta no son hechos probados. Los estandartes, las torres y el guardia del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Estandartes",
     "dica": "Acércate a un objeto para tomarlo"
   }

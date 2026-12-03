@@ -14,15 +14,15 @@ fontes:
 tags: [Galdrabók, grimório, galdrastafir, runas, Islândia, magia, manuscrito]
 ---
 
-A Galdrabók, em islandês «livro de encantamentos», é um pequeno grimório da Islândia. O nome é descritivo, não um título original. A Wikipédia o data de cerca de 1600 e diz que a compilação pode ter começado no fim do século XVI e seguido até meados do XVII.
+A Galdrabók, em islandês «livro de encantamentos», é um pequeno grimório da Islândia. O nome é descritivo, não um título original. A fonte consultada o data de cerca de 1600 e diz que a compilação pode ter começado no fim do século XVI e seguido até meados do XVII.
 
 ## O que tem dentro
 
-Segundo a Wikipédia, o manuscrito reúne 47 feitiços e sinais mágicos, em latim, com material rúnico e os símbolos islandeses chamados galdrastafir. Há invocações a entidades cristãs, a demônios e a deuses nórdicos, instruções com ervas e objetos mágicos e feitiços de proteção contra dificuldades no parto, dor de cabeça, insônia, pragas, aflição no mar e maldições anteriores. Outros feitiços tinham o objetivo de causar medo, matar animais, descobrir ladrões, provocar sono ou enfeitiçar mulheres.
+Segundo a fonte consultada, o manuscrito reúne 47 feitiços e sinais mágicos, em latim, com material rúnico e os símbolos islandeses chamados galdrastafir. Há invocações a entidades cristãs, a demônios e a deuses nórdicos, instruções com ervas e objetos mágicos e feitiços de proteção contra dificuldades no parto, dor de cabeça, insônia, pragas, aflição no mar e maldições anteriores. Outros feitiços tinham o objetivo de causar medo, matar animais, descobrir ladrões, provocar sono ou enfeitiçar mulheres.
 
 ## Quem escreveu
 
-A Wikipédia diz que o livro foi compilado por quatro pessoas: três islandeses e um dinamarquês que trabalhava a partir de material islandês. Os galdrastafir, segundo o museu de Hólmavík, derivam muitas vezes de runas antigas e já eram conhecidos antes da era das caças às bruxas, aparecendo às vezes nas margens de manuscritos antigos. O museu cita ainda um manuscrito de pele do século XVII, o Lbs 143 8vo, com poucos sinais e textos em islandês e latim, a maioria de proteção.
+A fonte consultada diz que o livro foi compilado por quatro pessoas: três islandeses e um dinamarquês que trabalhava a partir de material islandês. Os galdrastafir, segundo o museu de Hólmavík, derivam muitas vezes de runas antigas e já eram conhecidos antes da era das caças às bruxas, aparecendo às vezes nas margens de manuscritos antigos. O museu cita ainda um manuscrito de pele do século XVII, o Lbs 143 8vo, com poucos sinais e textos em islandês e latim, a maioria de proteção.
 
 ## As edições
 
@@ -34,6 +34,6 @@ Grimório: livro de feitiços. Galdrastafir: «hastes mágicas», sinais usados 
 
 ## O que fica incerto
 
-A Wikipédia diz «cerca de 1600» e uma compilação que pode ter durado décadas, de modo que a data exata não é conhecida. As páginas consultadas não dizem se os feitiços foram usados na prática; o que se sabe é o que o livro contém. A fonte também não diz quem eram os quatro escribas.
+A fonte consultada diz «cerca de 1600» e uma compilação que pode ter durado décadas, de modo que a data exata não é conhecida. As páginas consultadas não dizem se os feitiços foram usados na prática; o que se sabe é o que o livro contém. A fonte também não diz quem eram os quatro escribas.
 
 Para levar os sinais mágicos copiados do livro às bases da mesma cor, jogue [Os sinais da Galdrabók](/pt/jogo-os-sinais-da-galdrabok/).

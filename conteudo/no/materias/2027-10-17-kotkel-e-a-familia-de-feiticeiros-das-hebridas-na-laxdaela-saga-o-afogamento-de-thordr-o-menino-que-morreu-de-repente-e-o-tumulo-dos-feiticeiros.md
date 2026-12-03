@@ -14,7 +14,7 @@ fontes:
 tags: [Kotkel, Laxdøla saga, Gríma, Hallbjörn, Stígandi, Hebridene, trolldom]
 ---
 
-I Laxdøla saga er det en familie av utenlandsk opprinnelse som nabolaget gir skylden for alt vondt: Kotkel, kona Gríma og de to sønnene, Hallbjörn slíkisteinsauga («glattsteinsauge») og Stígandi. Wikipedia identifiserer dem som en familie fra Hebridene og sier at sagaen knytter trolldommen deres til drukningen av Þórðr Ingunarsson, Guðrúns andre mann, og kobler saken til seiðr. Sagaen ble skrevet på 1200-tallet, mellom 1230 og 1260, av en ukjent forfatter.
+I Laxdøla saga er det en familie av utenlandsk opprinnelse som nabolaget gir skylden for alt vondt: Kotkel, kona Gríma og de to sønnene, Hallbjörn slíkisteinsauga («glattsteinsauge») og Stígandi. Kilden identifiserer dem som en familie fra Hebridene og sier at sagaen knytter trolldommen deres til drukningen av Þórðr Ingunarsson, Guðrúns andre mann, og kobler saken til seiðr. Sagaen ble skrevet på 1200-tallet, mellom 1230 og 1260, av en ukjent forfatter.
 
 ## Hva sammendraget forteller
 
@@ -30,6 +30,6 @@ Hebridene: øyer vest for Skottland. Gode: islandsk høvding i fristatstiden. Se
 
 ## Det som er usikkert
 
-Sammendraget som er brukt, er fra en blogg og er ikke det samme som sagateksten. Wikipedia oppgir sønnens navn som Hallbjörn slíkisteinsauga, og sidene som er brukt, har ingen detaljer om hva sagaen kaller Kotkels trolldom, eller bevis for at han utøvde den: sagaen forteller hva naboene trodde. Alt dette er historie fortalt i en saga, ikke en oversikt over fakta.
+Sammendraget som er brukt, er fra en blogg og er ikke det samme som sagateksten. Kilden oppgir sønnens navn som Hallbjörn slíkisteinsauga, og sidene som er brukt, har ingen detaljer om hva sagaen kaller Kotkels trolldom, eller bevis for at han utøvde den: sagaen forteller hva naboene trodde. Alt dette er historie fortalt i en saga, ikke en oversikt over fakta.
 
 For å gå gjennom dalen, finne veimerkene og flykte fra den væpnede flokken, spill [Flukten til Laxárdalur](/no/spill-flukten-til-laxardalur/).

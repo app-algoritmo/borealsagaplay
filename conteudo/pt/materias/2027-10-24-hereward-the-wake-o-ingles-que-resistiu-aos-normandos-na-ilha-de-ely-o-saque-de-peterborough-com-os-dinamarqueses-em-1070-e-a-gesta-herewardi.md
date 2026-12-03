@@ -13,11 +13,11 @@ fontes:
 tags: [Hereward, Ely, Peterborough, conquista normanda, Danelaw, Sveinn Estridsson, Gesta Herewardi]
 ---
 
-Hereward foi um nobre anglo-saxão e líder da resistência local à conquista normanda da Inglaterra. A Wikipédia o chama também de Hereward, o Fora da Lei, ou o Exilado, dá as datas de cerca de 1035 a cerca de 1072 e diz que a base dele na revolta foi a Ilha de Ely, no leste da Inglaterra. A lenda o põe nos Fens, os pântanos de Cambridgeshire, Lincolnshire e Norfolk.
+Hereward foi um nobre anglo-saxão e líder da resistência local à conquista normanda da Inglaterra. A fonte consultada o chama também de Hereward, o Fora da Lei, ou o Exilado, dá as datas de cerca de 1035 a cerca de 1072 e diz que a base dele na revolta foi a Ilha de Ely, no leste da Inglaterra. A lenda o põe nos Fens, os pântanos de Cambridgeshire, Lincolnshire e Norfolk.
 
 ## As fontes
 
-Há a Crônica Anglo-Saxônica, na versão escrita na Abadia de Peterborough, o Domesday Book de 1086, que registra um Hereward com terras, e o Liber Eliensis, em latim, de meados do século XII. A fonte mais detalhada é a Gesta Herewardi, provavelmente de cerca de 1109 a 1131, que se apresenta como tradução de uma obra perdida em inglês antigo, atribuída a Leofric, o Diácono. A Wikipédia lembra que o texto é um elogio e que as fontes se contradizem: a Gesta põe o ataque a Peterborough depois do cerco de Ely, a Crônica o põe antes, e os historiadores em geral preferem a Crônica.
+Há a Crônica Anglo-Saxônica, na versão escrita na Abadia de Peterborough, o Domesday Book de 1086, que registra um Hereward com terras, e o Liber Eliensis, em latim, de meados do século XII. A fonte mais detalhada é a Gesta Herewardi, provavelmente de cerca de 1109 a 1131, que se apresenta como tradução de uma obra perdida em inglês antigo, atribuída a Leofric, o Diácono. A fonte consultada lembra que o texto é um elogio e que as fontes se contradizem: a Gesta põe o ataque a Peterborough depois do cerco de Ely, a Crônica o põe antes, e os historiadores em geral preferem a Crônica.
 
 ## O saque de Peterborough
 

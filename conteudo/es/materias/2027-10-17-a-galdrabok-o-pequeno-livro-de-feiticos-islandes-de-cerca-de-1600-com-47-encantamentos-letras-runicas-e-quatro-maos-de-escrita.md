@@ -14,15 +14,15 @@ fontes:
 tags: [Galdrabók, grimorio, galdrastafir, runas, Islandia, magia, manuscrito]
 ---
 
-La Galdrabók, en islandés «libro de conjuros», es un pequeño grimorio de Islandia. El nombre es descriptivo, no un título original. La Wikipedia lo fecha hacia 1600 y dice que la compilación pudo comenzar a finales del siglo XVI y seguir hasta mediados del XVII.
+La Galdrabók, en islandés «libro de conjuros», es un pequeño grimorio de Islandia. El nombre es descriptivo, no un título original. La fuente consultada lo fecha hacia 1600 y dice que la compilación pudo comenzar a finales del siglo XVI y seguir hasta mediados del XVII.
 
 ## Qué contiene
 
-Según la Wikipedia, el manuscrito reúne 47 hechizos y signos mágicos, en latín, con material rúnico y los símbolos islandeses llamados galdrastafir. Hay invocaciones a entidades cristianas, a demonios y a dioses nórdicos, instrucciones con hierbas y objetos mágicos, y hechizos de protección contra problemas en el parto, dolor de cabeza, insomnio, pestes, aflicción en el mar y maldiciones anteriores. Otros hechizos buscaban causar miedo, matar animales, descubrir ladrones, provocar sueño o embrujar a mujeres.
+Según la fuente consultada, el manuscrito reúne 47 hechizos y signos mágicos, en latín, con material rúnico y los símbolos islandeses llamados galdrastafir. Hay invocaciones a entidades cristianas, a demonios y a dioses nórdicos, instrucciones con hierbas y objetos mágicos, y hechizos de protección contra problemas en el parto, dolor de cabeza, insomnio, pestes, aflicción en el mar y maldiciones anteriores. Otros hechizos buscaban causar miedo, matar animales, descubrir ladrones, provocar sueño o embrujar a mujeres.
 
 ## Quién lo escribió
 
-La Wikipedia dice que el libro fue compilado por cuatro personas: tres islandeses y un danés que trabajaba a partir de material islandés. Los galdrastafir, según el museo de Hólmavík, derivan a menudo de runas antiguas y ya se conocían antes de la era de las cazas de brujas, y a veces aparecen en los márgenes de manuscritos antiguos. El museo cita además un manuscrito de piel del siglo XVII, el Lbs 143 8vo, con unos pocos signos y textos en islandés y latín, casi todos de protección.
+La fuente consultada dice que el libro fue compilado por cuatro personas: tres islandeses y un danés que trabajaba a partir de material islandés. Los galdrastafir, según el museo de Hólmavík, derivan a menudo de runas antiguas y ya se conocían antes de la era de las cazas de brujas, y a veces aparecen en los márgenes de manuscritos antiguos. El museo cita además un manuscrito de piel del siglo XVII, el Lbs 143 8vo, con unos pocos signos y textos en islandés y latín, casi todos de protección.
 
 ## Las ediciones
 
@@ -34,6 +34,6 @@ Grimorio: libro de hechizos. Galdrastafir: «varas mágicas», signos usados en 
 
 ## Lo que queda incierto
 
-La Wikipedia dice «hacia 1600» y una compilación que pudo durar décadas, de modo que la fecha exacta no se conoce. Las páginas consultadas no dicen si los hechizos se usaron en la práctica; lo que se sabe es lo que el libro contiene. La fuente tampoco dice quiénes eran los cuatro escribas.
+La fuente consultada dice «hacia 1600» y una compilación que pudo durar décadas, de modo que la fecha exacta no se conoce. Las páginas consultadas no dicen si los hechizos se usaron en la práctica; lo que se sabe es lo que el libro contiene. La fuente tampoco dice quiénes eran los cuatro escribas.
 
 Para llevar los signos mágicos copiados del libro a las bases del mismo color, juega [Los signos de la Galdrabók](/es/juego-los-signos-de-la-galdrabok/).

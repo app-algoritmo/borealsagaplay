@@ -1,6 +1,6 @@
 ---
 titulo: "Helgeå, 1025 o 1026: la batalla naval en que la flota de Canuto el Grande enfrentó a Olaf II de Noruega y a Anund Jacob de Suecia y la presa que inundó el río"
-resumo: "En la batalla de Helgeå, o del Río Sagrado, la flota de Canuto el Grande entró en un río donde noruegos y suecos habían hecho una presa. Mira lo que cuenta la Wikipedia, lo que dicen Snorri y la Crónica anglosajona, y por qué el año, el lugar y el vencedor se discuten."
+resumo: "En la batalla de Helgeå, o del Río Sagrado, la flota de Canuto el Grande entró en un río donde noruegos y suecos habían hecho una presa. Mira lo que cuenta la fuente consultada, lo que dicen Snorri y la Crónica anglosajona, y por qué el año, el lugar y el vencedor se discuten."
 secao: "Sagas y reyes"
 natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Helgeå, Canuto el Grande, Olaf II de Noruega, Anund Jacob, Ulf Jarl, Heimskringla, batalla naval]
 ---
 
-La batalla de Helgeå, llamada también batalla del Río Sagrado, fue un combate naval en la desembocadura del río Helge. La Wikipedia da la fecha como 1026, pero la Crónica anglosajona la pone en 1025. De un lado estaba la armada del rey danés Canuto el Grande, que incluía fuerzas inglesas y estaba al mando de Ulf Jarl. Del otro, una fuerza de noruegos y suecos liderada por Olaf II de Noruega y Anund Jacob de Suecia, que, mientras Canuto tenía compromisos en Inglaterra, atacaban la navegación danesa en el Báltico.
+La batalla de Helgeå, llamada también batalla del Río Sagrado, fue un combate naval en la desembocadura del río Helge. La fuente consultada da la fecha como 1026, pero la Crónica anglosajona la pone en 1025. De un lado estaba la armada del rey danés Canuto el Grande, que incluía fuerzas inglesas y estaba al mando de Ulf Jarl. Del otro, una fuerza de noruegos y suecos liderada por Olaf II de Noruega y Anund Jacob de Suecia, que, mientras Canuto tenía compromisos en Inglaterra, atacaban la navegación danesa en el Báltico.
 
 ## La presa
 

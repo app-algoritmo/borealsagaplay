@@ -1,6 +1,6 @@
 ---
 titulo: "Ljóðatal: the 18 magic songs of Odin in the Hávamál, from healing pain to calming the sea, and what the poem says of each without giving the words"
-resumo: "In the Hávamál, Odin lists 18 magic songs and says only what they are for, not what they sing. See what Wikipedia and Bellows's translation tell about them, the song of the arrows and where the text has gaps."
+resumo: "In the Hávamál, Odin lists 18 magic songs and says only what they are for, not what they sing. See what the source consulted and Bellows's translation tell about them, the song of the arrows and where the text has gaps."
 secao: "Myths & Gods"
 natureza: "Saga or medieval source"
 autor: "Paulo Fernando de Barros"
@@ -14,11 +14,11 @@ fontes:
 tags: [Ljóðatal, Hávamál, Odin, Poetic Edda, spells, runes, Norse poetry]
 ---
 
-The Ljóðatal, "the list of songs", is, according to Wikipedia, a section of the Hávamál, the poem of the Sayings of the High One, in the Poetic Edda. It lists 18 songs (ljóð), or charms, and runs from stanza 147 to 165. Stanza 147 serves as a preface. The speaker is, by implication, Odin, and the preface says he knows what not even the wives of kings know.
+The Ljóðatal, "the list of songs", is, according to the source consulted, a section of the Hávamál, the poem of the Sayings of the High One, in the Poetic Edda. It lists 18 songs (ljóð), or charms, and runs from stanza 147 to 165. Stanza 147 serves as a preface. The speaker is, by implication, Odin, and the preface says he knows what not even the wives of kings know.
 
 ## What the list does not give
 
-Wikipedia notes that the songs themselves are not given: the poem describes only what they are for. The only one it links to anything is the twelfth, associated with the runes and Odin's hanging on the tree. Before the Ljóðatal comes the Rúnatal, stanzas 139 to 146, which tells how Odin won the runes after nine nights hanging on a tree, wounded by a spear.
+The source consulted notes that the songs themselves are not given: the poem describes only what they are for. The only one it links to anything is the twelfth, associated with the runes and Odin's hanging on the tree. Before the Ljóðatal comes the Rúnatal, stanzas 139 to 146, which tells how Odin won the runes after nine nights hanging on a tree, wounded by a spear.
 
 ## What each song is for
 
@@ -30,6 +30,6 @@ Hávamál: a poem of the Poetic Edda in which Odin gives advice. Poetic Edda: a 
 
 ## What remains uncertain
 
-Stanza 163 has a gap, and Wikipedia says some editors join stanzas 163 and 164, which changes the count of the songs. In Bellows's translation, the second and the seventeenth songs have missing passages. Müllenhoff thought the original Ljóðatal ended at stanza 161 and treated songs 16 to 18 as late and obscure additions. Some commentators read the whole list as referring to the 16 letters of the Younger Futhark, and Wikipedia indicates that runes appear explicitly only in the twelfth song.
+Stanza 163 has a gap, and the source consulted says some editors join stanzas 163 and 164, which changes the count of the songs. In Bellows's translation, the second and the seventeenth songs have missing passages. Müllenhoff thought the original Ljóðatal ended at stanza 161 and treated songs 16 to 18 as late and obscure additions. Some commentators read the whole list as referring to the 16 letters of the Younger Futhark, and the source consulted indicates that runes appear explicitly only in the twelfth song.
 
 To hold the shield and parry the arrows of the fifth song on the right side, play [The fifth song](/game-the-fifth-song/).

@@ -14,7 +14,7 @@ fontes:
 tags: [Kotkel, Laxdæla saga, Gríma, Hallbjörn, Stígandi, Hébridas, feitiçaria]
 ---
 
-Na Laxdæla saga há uma família de origem estrangeira que a vizinhança culpa por tudo de ruim: Kotkel, sua mulher Gríma e os dois filhos, Hallbjörn slíkisteinsauga (o «olho de pedra lisa») e Stígandi. A Wikipédia os identifica como uma família das Hébridas e diz que a saga liga a feitiçaria deles ao afogamento de Þórðr Ingunarsson, segundo marido de Guðrún, ligando o caso ao seiðr. A saga foi escrita no século XIII, entre 1230 e 1260, por autor desconhecido.
+Na Laxdæla saga há uma família de origem estrangeira que a vizinhança culpa por tudo de ruim: Kotkel, sua mulher Gríma e os dois filhos, Hallbjörn slíkisteinsauga (o «olho de pedra lisa») e Stígandi. A fonte consultada os identifica como uma família das Hébridas e diz que a saga liga a feitiçaria deles ao afogamento de Þórðr Ingunarsson, segundo marido de Guðrún, ligando o caso ao seiðr. A saga foi escrita no século XIII, entre 1230 e 1260, por autor desconhecido.
 
 ## O que o resumo conta
 
@@ -30,6 +30,6 @@ Hébridas: ilhas a oeste da Escócia. Godi: chefe islandês da época da Comunid
 
 ## O que fica incerto
 
-O resumo usado é de blogue e não equivale ao texto da saga. A Wikipédia lista o nome do filho como Hallbjörn slíkisteinsauga, e não há, nas páginas consultadas, detalhes sobre o que a saga chama de feitiço de Kotkel, nem prova de que ele o praticasse: a saga conta o que os vizinhos acreditavam. Tudo isso é história contada em saga, e não registro de fatos.
+O resumo usado é de blogue e não equivale ao texto da saga. A fonte consultada lista o nome do filho como Hallbjörn slíkisteinsauga, e não há, nas páginas consultadas, detalhes sobre o que a saga chama de feitiço de Kotkel, nem prova de que ele o praticasse: a saga conta o que os vizinhos acreditavam. Tudo isso é história contada em saga, e não registro de fatos.
 
 Para andar pelo vale, achar os marcos do caminho e fugir do bando armado, jogue [A fuga para Laxárdalur](/pt/jogo-a-fuga-para-laxardalur/).

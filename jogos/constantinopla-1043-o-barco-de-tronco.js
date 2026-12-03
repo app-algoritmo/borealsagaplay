@@ -14,7 +14,7 @@ BTJogo.registrar({
     "sub": "Em 1043, a frota rus de Vladimir de Novgorod usava monóxilos, barcos de um só tronco, diante de Constantinopla. Aqui você move um barco de tronco para pegar os suprimentos que caem e evitar os jarros de fogo. Arraste o dedo ou o mouse, ou use as setas, para mover o barco de tronco e pegar os suprimentos. Evite os jarros de fogo: cada um que cair ali é um erro. O que cair no chão não pune você. Pegue 12 antes do tempo acabar. Três erros encerram o jogo.",
     "perdeu": "Um jarro de fogo atingiu o barco",
     "v1": "O barco chegou carregado!",
-    "v2": "Segundo a Wikipédia, a guerra de 1043 foi a última entre a Rus de Kiev e Bizâncio. Psellos fala em fogo grego, e as crônicas eslavas falam em tempestade, e as duas versões não se conciliam. A cegueira de 800 prisioneiros não tem fonte indicada. O barco, os suprimentos e os jarros do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, a guerra de 1043 foi a última entre a Rus de Kiev e Bizâncio. Psellos fala em fogo grego, e as crônicas eslavas falam em tempestade, e as duas versões não se conciliam. A cegueira de 800 prisioneiros não tem fonte indicada. O barco, os suprimentos e os jarros do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Pegos",
     "dica": "Arraste para mover a cesta"
   },
@@ -30,7 +30,7 @@ BTJogo.registrar({
     "sub": "In 1043, the Rus fleet of Vladimir of Novgorod used monoxyla, one-log boats, before Constantinople. Here you move a log boat to catch the falling supplies and avoid the fire jars. Drag your finger or mouse, or use the arrow keys, to move the log boat and catch the supplies. Avoid the fire jars: each one that lands there is a mistake. Whatever hits the ground costs you nothing. Catch 12 before time runs out. Three mistakes end the game.",
     "perdeu": "A fire jar hit the boat",
     "v1": "The boat arrived loaded!",
-    "v2": "According to Wikipedia, the war of 1043 was the last between Kievan Rus and Byzantium. Psellos speaks of Greek fire, and the Slavonic chronicles speak of a storm, and the two versions cannot be reconciled. The blinding of 800 prisoners has no source indicated. The boat, the supplies and the jars in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, the war of 1043 was the last between Kievan Rus and Byzantium. Psellos speaks of Greek fire, and the Slavonic chronicles speak of a storm, and the two versions cannot be reconciled. The blinding of 800 prisoners has no source indicated. The boat, the supplies and the jars in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Caught",
     "dica": "Drag to move the basket"
   },
@@ -46,7 +46,7 @@ BTJogo.registrar({
     "sub": "I 1043 brukte rus-flåten til Vladimir av Novgorod monoksyler, båter av ett tre, foran Konstantinopel. Her flytter du en tømmerbåt for å fange forsyningene som faller og unngå brannkrukkene. Dra med fingeren eller musen, eller bruk piltastene, for å flytte tømmerbåten og fange forsyningene. Unngå brannkrukkene: hver en som lander der, er en feil. Det som treffer bakken, koster ingenting. Fang 12 før tiden er ute. Tre feil avslutter spillet.",
     "perdeu": "En brannkrukke traff båten",
     "v1": "Båten kom lastet fram!",
-    "v2": "Ifølge Wikipedia var krigen i 1043 den siste mellom Kiev-Rus og Bysants. Psellos snakker om gresk ild, og de slaviske krønikene snakker om storm, og de to versjonene lar seg ikke forene. Blindingen av 800 fanger har ingen oppgitt kilde. Båten, forsyningene og krukkene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden var krigen i 1043 den siste mellom Kiev-Rus og Bysants. Psellos snakker om gresk ild, og de slaviske krønikene snakker om storm, og de to versjonene lar seg ikke forene. Blindingen av 800 fanger har ingen oppgitt kilde. Båten, forsyningene og krukkene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Fanget",
     "dica": "Dra for å flytte kurven"
   },
@@ -62,7 +62,7 @@ BTJogo.registrar({
     "sub": "En 1043, la flota rus de Vladimir de Nóvgorod usaba monóxilos, barcos de un solo tronco, ante Constantinopla. Aquí mueves un barco de tronco para atrapar los suministros que caen y evitar las vasijas de fuego. Arrastra el dedo o el ratón, o usa las flechas, para mover el barco de tronco y atrapar los suministros. Evita las vasijas de fuego: cada uno que caiga allí es un error. Lo que caiga al suelo no te castiga. Atrapa 12 antes de que acabe el tiempo. Tres errores terminan el juego.",
     "perdeu": "Una vasija de fuego alcanzó el barco",
     "v1": "¡El barco llegó cargado!",
-    "v2": "Según Wikipedia, la guerra de 1043 fue la última entre la Rus de Kiev y Bizancio. Psellos habla de fuego griego, y las crónicas eslavas hablan de tormenta, y las dos versiones no se concilian. La ceguera de 800 prisioneros no tiene fuente indicada. El barco, los suministros y las vasijas del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, la guerra de 1043 fue la última entre la Rus de Kiev y Bizancio. Psellos habla de fuego griego, y las crónicas eslavas hablan de tormenta, y las dos versiones no se concilian. La ceguera de 800 prisioneros no tiene fuente indicada. El barco, los suministros y las vasijas del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Atrapados",
     "dica": "Arrastra para mover la cesta"
   }

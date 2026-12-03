@@ -15,11 +15,11 @@ fontes:
 tags: [Trékyllisvík, Jón Magnússon, Píslarsaga, witchcraft, Iceland, 1654, Strandir]
 ---
 
-In 1654, three men were executed at Trékyllisvík, in the Strandir region, in the Westfjords of Iceland. The page of the Museum of Icelandic Sorcery and Witchcraft says only that, without names. Wikipedia, in its entry on the pastor Jón Magnússon, says the three were burned and that the prefect Þorleifur Kortsson played a decisive part; he had spent his early years in Hamburg, where the fear of witches was intense.
+In 1654, three men were executed at Trékyllisvík, in the Strandir region, in the Westfjords of Iceland. The page of the Museum of Icelandic Sorcery and Witchcraft says only that, without names. The source consulted, in its entry on the pastor Jón Magnússon, says the three were burned and that the prefect Þorleifur Kortsson played a decisive part; he had spent his early years in Hamburg, where the fear of witches was intense.
 
 ## The pastor and the Jón Jónssons
 
-Jón Magnússon, born around 1610 and died in 1696, had been pastor at Eyri since 1644. In the autumn of 1655 he fell ill and blamed two parishioners, a father and son with the same name, Jón Jónsson. Wikipedia tells that the son had asked to marry the pastor's stepdaughter, Rannveig, and he refused. The two were arrested in March 1656, confessed to popular spells, denied a pact with the Devil and were burned on 10 April 1656.
+Jón Magnússon, born around 1610 and died in 1696, had been pastor at Eyri since 1644. In the autumn of 1655 he fell ill and blamed two parishioners, a father and son with the same name, Jón Jónsson. The source consulted tells that the son had asked to marry the pastor's stepdaughter, Rannveig, and he refused. The two were arrested in March 1656, confessed to popular spells, denied a pact with the Devil and were burned on 10 April 1656.
 
 ## The daughter and the Píslarsaga
 
@@ -27,7 +27,7 @@ Jón Magnússon, born around 1610 and died in 1696, had been pastor at Eyri sinc
 
 ## Across the country
 
-Wikipedia says there were 120 witchcraft trials between 1604 and 1720 and 22 confirmed executions between 1625 and 1685, 20 of men and 2 of women. The last was that of Sveinn Árnason, in 1683. In 1690, a decree required capital cases to be sent to Copenhagen, and they became fewer.
+The source consulted says there were 120 witchcraft trials between 1604 and 1720 and 22 confirmed executions between 1625 and 1685, 20 of men and 2 of women. The last was that of Sveinn Árnason, in 1683. In 1690, a decree required capital cases to be sent to Copenhagen, and they became fewer.
 
 ## Terms
 
@@ -35,6 +35,6 @@ Strandir: a region of the Westfjords. Althing: Iceland's national assembly. Pís
 
 ## What remains uncertain
 
-The three burned in 1654 have no names in the pages consulted. Wikipedia says three were burned; the museum says only «executed». Wikipedia states 20 men and 2 women among those executed, and notes one woman, Galdra-Manga, as unconfirmed. The sources do not say whether Jón Magnússon truly believed he had been bewitched or acted out of spite.
+The three burned in 1654 have no names in the pages consulted. The source consulted says three were burned; the museum says only «executed». The source consulted states 20 men and 2 women among those executed, and notes one woman, Galdra-Manga, as unconfirmed. The sources do not say whether Jón Magnússon truly believed he had been bewitched or acted out of spite.
 
 To take each phrase to the right time, before 1656, from 1656 on or that of what remains uncertain, play [Every phrase in its time](/game-every-phrase-in-its-time/).

@@ -1,6 +1,6 @@
 ---
 titulo: "Lisbet Nypan: kloke kona fra Trøndelag som leste i salt, den seks måneder lange rettssaken i 1670 og skulpturen fra 2005 ved Leinstrand skole"
-resumo: "Lisbet Nypan, en kloke kone fra Trondheim-traktene, ble dømt for trolldom i 1670, den nest siste slike henrettelsen i Norge. Se hva Wikipedia forteller om «lesing i salt», rettssaken, forskjellene mellom kildene og hva som er kjent om henne."
+resumo: "Lisbet Nypan, en kloke kone fra Trondheim-traktene, ble dømt for trolldom i 1670, den nest siste slike henrettelsen i Norge. Se hva kilden forteller om «lesing i salt», rettssaken, forskjellene mellom kildene og hva som er kjent om henne."
 secao: "Vikingtid"
 natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Lisbet Nypan, Trøndelag, Trondheim, kloke koner, hekseprosess, 1670, Norge]
 ---
 
-Lisbet Nypan, født Elisabeth Pedersdotter Kulgrandstad, levde fra omkring 1610 til september 1670. Wikipedia beskriver henne som et av de mest kjente ofrene for hekseforfølgelsene i Norge og den nest siste som ble henrettet for trolldom i landet. Faren var Peder Kulgrandstad; moren har ikke noe kjent navn. Hun ble født og døpt på gården Kulgrandstad i Høllandet, omtrent 40 km sørvest for Trondheim.
+Lisbet Nypan, født Elisabeth Pedersdotter Kulgrandstad, levde fra omkring 1610 til september 1670. Kilden beskriver henne som et av de mest kjente ofrene for hekseforfølgelsene i Norge og den nest siste som ble henrettet for trolldom i landet. Faren var Peder Kulgrandstad; moren har ikke noe kjent navn. Hun ble født og døpt på gården Kulgrandstad i Høllandet, omtrent 40 km sørvest for Trondheim.
 
 ## Familien og håndverket
 

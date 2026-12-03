@@ -1,6 +1,6 @@
 ---
 titulo: "Svjatoslav I av Kiev: fyrsten som ødela kasarenes hovedstad, kjempet mot Bysants ved Donau og døde ved Dnjepr-strykene i 972"
-resumo: "Svjatoslav var fyrste av Kiev fra 945 til 972, hedning hele livet, og den første rus-herskeren med slavisk navn. Se hva Wikipedia forteller om krigen mot kasarene, felttoget i Bulgaria, beleiringen av Dorostolon og drapet i bakhold, og hvor kildene er uenige."
+resumo: "Svjatoslav var fyrste av Kiev fra 945 til 972, hedning hele livet, og den første rus-herskeren med slavisk navn. Se hva kilden forteller om krigen mot kasarene, felttoget i Bulgaria, beleiringen av Dorostolon og drapet i bakhold, og hvor kildene er uenige."
 secao: "Sagaer og konger"
 natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Svjatoslav, Kiev, Rus, kasarene, Bulgaria, Bysants, Dnjepr, Sveneld]
 ---
 
-Svjatoslav I Igorevitsj (ca. 943–972) var fyrste av Kiev fra 945 til sin død i 972. Wikipedia nevner at han også har det norrøne navnet Sveinald og at Nestorkrøniken beskriver ham som den første rus-herskeren med slavisk navn, i motsetning til forgjengerne, som hadde navn av norrøn form. Han var hedning hele livet: moren, Olga, ble døpt i 957, og traktaten fra 971 med Johannes I Tzimiskes registrerer at rusene sverget ved Perun og Veles.
+Svjatoslav I Igorevitsj (ca. 943–972) var fyrste av Kiev fra 945 til sin død i 972. Kilden nevner at han også har det norrøne navnet Sveinald og at Nestorkrøniken beskriver ham som den første rus-herskeren med slavisk navn, i motsetning til forgjengerne, som hadde navn av norrøn form. Han var hedning hele livet: moren, Olga, ble døpt i 957, og traktaten fra 971 med Johannes I Tzimiskes registrerer at rusene sverget ved Perun og Veles.
 
 ## Barndommen og utseendet
 
@@ -21,7 +21,7 @@ Faren, Igor, ble drept av drevlianerne omkring 945, og Olga styrte som regent ti
 
 ## Mot kasarene, omkring 964 og 965
 
-Wikipedia sier at felttoget gjorde slutt på kasarenes imperiemakt. Først la han de østslaviske vasallene deres under seg. Til vjatitsjene, som nektet, tilskriver krønikeskriveren advarselen «jeg vil gå mot dere». Han angrep Volga-Bulgaria, med oghuz- og petsjeneg-leiesoldater, ødela festningen Sarkel omkring 965 og ødela hovedstaden Atil. Han okkuperte ikke kasarenes kjerneland varig, og veien over steppen og Svartehavet ble åpen for rusene.
+Kilden sier at felttoget gjorde slutt på kasarenes imperiemakt. Først la han de østslaviske vasallene deres under seg. Til vjatitsjene, som nektet, tilskriver krønikeskriveren advarselen «jeg vil gå mot dere». Han angrep Volga-Bulgaria, med oghuz- og petsjeneg-leiesoldater, ødela festningen Sarkel omkring 965 og ødela hovedstaden Atil. Han okkuperte ikke kasarenes kjerneland varig, og veien over steppen og Svartehavet ble åpen for rusene.
 
 ## Balkan, fra 967 til 971
 

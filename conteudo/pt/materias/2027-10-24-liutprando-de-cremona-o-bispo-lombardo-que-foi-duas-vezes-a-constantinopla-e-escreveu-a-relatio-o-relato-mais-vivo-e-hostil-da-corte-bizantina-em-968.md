@@ -1,6 +1,6 @@
 ---
 titulo: "Liutprando de Cremona: o bispo lombardo que foi duas vezes a Constantinopla e escreveu a Relatio, o relato mais vivo e hostil da corte bizantina em 968"
-resumo: "Liutprando de Cremona foi historiador, diplomata e bispo, e esteve duas vezes em Constantinopla. Veja o que a Wikipédia conta sobre a vida dele, a missão de 949, a embaixada humilhante de 968 e os três livros que deixou."
+resumo: "Liutprando de Cremona foi historiador, diplomata e bispo, e esteve duas vezes em Constantinopla. Veja o que a fonte consultada conta sobre a vida dele, a missão de 949, a embaixada humilhante de 968 e os três livros que deixou."
 secao: "Era Viking"
 natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Liutprando de Cremona, Relatio, Antapodosis, Constantinopla, Nicéforo Focas, Oto I, Bizâncio]
 ---
 
-Liutprando (também Liudprand) foi historiador, diplomata e bispo de Cremona. A Wikipédia o dá como nascido por volta de 920, em Pavia, de família lombarda de prestígio, e morto em 972, em Cremona. O pai e o padrasto tinham sido enviados como embaixadores a Constantinopla, em 927 e 942.
+Liutprando (também Liudprand) foi historiador, diplomata e bispo de Cremona. A fonte consultada o dá como nascido por volta de 920, em Pavia, de família lombarda de prestígio, e morto em 972, em Cremona. O pai e o padrasto tinham sido enviados como embaixadores a Constantinopla, em 927 e 942.
 
 ## A carreira
 
@@ -21,7 +21,7 @@ Em 931 entrou como pajem a serviço de Hugo de Arles, rei da Itália em Pavia. F
 
 ## A primeira embaixada, em 949
 
-Berengário o mandou como diplomata aprendiz à corte de Constantino VII Porfirogênito, de quem ficou amigo. Foi em parte para aprender grego. A Wikipédia diz que ele pode ter fornecido material para o capítulo 26 do De Administrando Imperio. Depois da volta, brigou com Berengário e se aproximou do rival dele, Oto I.
+Berengário o mandou como diplomata aprendiz à corte de Constantino VII Porfirogênito, de quem ficou amigo. Foi em parte para aprender grego. A fonte consultada diz que ele pode ter fornecido material para o capítulo 26 do De Administrando Imperio. Depois da volta, brigou com Berengário e se aproximou do rival dele, Oto I.
 
 ## A segunda embaixada, em 968
 
@@ -29,7 +29,7 @@ Em 968 foi mandado à corte de Nicéforo Focas para pedir a mão de Ana Porfirog
 
 ## Os três livros
 
-A Antapodosis, de seis livros, escrita nos anos 950, narra os fatos da Europa, sobretudo da Itália, de 887 a 949, e é dedicada a Recemundo. A Historia Ottonis, parcial, cobre de 960 a 964. A Relatio de legatione Constantinopolitana ad Nicephorum Phocam cobre os anos de 968 e 969 e é, segundo a Wikipédia, talvez a escrita mais gráfica e viva do século X que sobreviveu, valiosa pela descrição de Constantinopla, mas muito colorida pela hostilidade ao império.
+A Antapodosis, de seis livros, escrita nos anos 950, narra os fatos da Europa, sobretudo da Itália, de 887 a 949, e é dedicada a Recemundo. A Historia Ottonis, parcial, cobre de 960 a 964. A Relatio de legatione Constantinopolitana ad Nicephorum Phocam cobre os anos de 968 e 969 e é, segundo a fonte consultada, talvez a escrita mais gráfica e viva do século X que sobreviveu, valiosa pela descrição de Constantinopla, mas muito colorida pela hostilidade ao império.
 
 ## Termos
 
@@ -37,6 +37,6 @@ Embaixada: missão diplomática. Chanceler: alto funcionário que cuida dos docu
 
 ## O que fica incerto
 
-Não se sabe se ele voltou em 971 com a embaixada que trouxe Teofânia, a futura noiva. A data da morte é incerta: antes de 20 de julho de 972, e certamente antes de 5 de março de 973. É duvidoso quanto da descrição da corte bizantina se pode tomar como exata, e há quem pergunte se Oto I chegou a ler a Relatio. A Wikipédia o chama de forte partidário e, às vezes, injusto com os adversários.
+Não se sabe se ele voltou em 971 com a embaixada que trouxe Teofânia, a futura noiva. A data da morte é incerta: antes de 20 de julho de 972, e certamente antes de 5 de março de 973. É duvidoso quanto da descrição da corte bizantina se pode tomar como exata, e há quem pergunte se Oto I chegou a ler a Relatio. A fonte consultada o chama de forte partidário e, às vezes, injusto com os adversários.
 
 Para levar os tecidos de púrpura pelo salão até o baú certo, sem deixar o guarda da corte confiscá-los, jogue [Os tecidos de púrpura](/pt/jogo-os-tecidos-de-purpura/).

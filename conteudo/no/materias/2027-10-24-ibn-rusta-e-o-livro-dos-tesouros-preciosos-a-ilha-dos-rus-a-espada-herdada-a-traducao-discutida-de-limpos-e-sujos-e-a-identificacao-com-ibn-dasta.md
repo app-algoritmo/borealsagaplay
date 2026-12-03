@@ -1,6 +1,6 @@
 ---
 titulo: "Ibn Rusta og Boken om de kostbare skatter: rusernes øy, det arvede sverdet, den omdiskuterte oversettelsen av «rene» og «urene» og identifiseringen med Ibn Dasta"
-resumo: "Ibn Rusta skrev Kitab al-A'lak an-Nafisa, en geografibok med en beskrivelse av rusene. Se hva Wikipedia forteller om øya på tre dagers gange, sverdet som gikk i arv, oversettelsesstriden og hva som er usikkert."
+resumo: "Ibn Rusta skrev Kitab al-A'lak an-Nafisa, en geografibok med en beskrivelse av rusene. Se hva kilden forteller om øya på tre dagers gange, sverdet som gikk i arv, oversettelsesstriden og hva som er usikkert."
 secao: "Sagaer og konger"
 natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Ibn Rusta, Kitab al-A'lak an-Nafisa, Rus, arabisk geografi, Chwolson, Kmoskó, Ibn Dasta, Skandinavia]
 ---
 
-Ibn Rusta er kjent for en geografibok, Kitab al-A'lak an-Nafisa, som inneholder en beskrivelse av rusene. Den er en av de arabiske kildene som brukes i studier av de østlige rusene, og Wikipedia-siden samler det som diskuteres om ham.
+Ibn Rusta er kjent for en geografibok, Kitab al-A'lak an-Nafisa, som inneholder en beskrivelse av rusene. Den er en av de arabiske kildene som brukes i studier av de østlige rusene, og kildesiden samler det som diskuteres om ham.
 
 ## Rusernes øy
 
@@ -21,11 +21,11 @@ I beretningen bor rusene på en øy. Siden nevner en øy som det tar tre dager �
 
 ## «Rene» og «urene»
 
-Wikipedia registrerer en oversettelsesstrid knyttet til Chwolson. I en passasje om rusene dukker det opp et ord som han oversatte som «rene» og et annet som «urene». Lesningen er omdiskutert, og siden behandler det som et spørsmål om oversettelse, ikke som et avklart faktum om rusenes liv.
+Kilden registrerer en oversettelsesstrid knyttet til Chwolson. I en passasje om rusene dukker det opp et ord som han oversatte som «rene» og et annet som «urene». Lesningen er omdiskutert, og siden behandler det som et spørsmål om oversettelse, ikke som et avklart faktum om rusenes liv.
 
 ## Hvem var forfatteren?
 
-Mihály Kmoskó foreslo at Ibn Rusta var den samme forfatteren som Ibn Dasta. Wikipedia registrerer identifiseringen som et forslag. Om identifiseringen godtas eller ikke endrer måten verket siteres på, og derfor diskuterer forskernes fotnoter navnet.
+Mihály Kmoskó foreslo at Ibn Rusta var den samme forfatteren som Ibn Dasta. Kilden registrerer identifiseringen som et forslag. Om identifiseringen godtas eller ikke endrer måten verket siteres på, og derfor diskuterer forskernes fotnoter navnet.
 
 ## Begreper
 

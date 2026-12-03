@@ -1,6 +1,6 @@
 ---
 titulo: "Sven Estridsen, konge av Danmark fra 1047 til 1076: Adam av Bremen, bispedømmene omkring 1060, sønnene som ble konger og den omdiskuterte dødsdatoen"
-resumo: "Sven Estridsen regjerte i Danmark fra 1047 til 1076. Se hva Wikipedia forteller om regjeringstiden, organiseringen av kirken omkring 1060, vitnesbyrdet til Adam av Bremen, sønnene som ble konger og døden i 1074 eller 1076."
+resumo: "Sven Estridsen regjerte i Danmark fra 1047 til 1076. Se hva kilden forteller om regjeringstiden, organiseringen av kirken omkring 1060, vitnesbyrdet til Adam av Bremen, sønnene som ble konger og døden i 1074 eller 1076."
 secao: "Vikingtid"
 natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
@@ -13,11 +13,11 @@ fontes:
 tags: [Sven Estridsen, Danmark, Adam av Bremen, bispedømmer, Kirken, 1047, 1076, Skandinavia]
 ---
 
-Sven Estridsen regjerte i Danmark fra 1047 til 1076, ifølge Wikipedia. Det er en lang regjeringstid, på nesten tre tiår, og en av kildene som beskriver den er Adam av Bremen.
+Sven Estridsen regjerte i Danmark fra 1047 til 1076, ifølge kilden. Det er en lang regjeringstid, på nesten tre tiår, og en av kildene som beskriver den er Adam av Bremen.
 
 ## Kirken omkring 1060
 
-Siden registrerer organiseringen av bispedømmene omkring 1060. For den som leser Nordens historie er det et landemerke: kirken slutter å være en gruppe misjonærer og får en territoriell struktur. Wikipedia presenterer det som en del av regjeringstiden, uten å oppsummere alt det betydde.
+Siden registrerer organiseringen av bispedømmene omkring 1060. For den som leser Nordens historie er det et landemerke: kirken slutter å være en gruppe misjonærer og får en territoriell struktur. Kilden presenterer det som en del av regjeringstiden, uten å oppsummere alt det betydde.
 
 ## Adam av Bremen
 
@@ -29,7 +29,7 @@ Flere av Svens sønner ble konger. Siden registrerer dette som et av kjennetegne
 
 ## Dødsdatoen
 
-Datoen for kongens død er omdiskutert: 1074 eller 1076. Wikipedia lar regjeringstiden gå til 1076 og registrerer den andre muligheten.
+Datoen for kongens død er omdiskutert: 1074 eller 1076. Kilden lar regjeringstiden gå til 1076 og registrerer den andre muligheten.
 
 ## Begreper
 

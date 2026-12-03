@@ -147,7 +147,7 @@ BTJogo.registrar({
     "sub": "Ibn Khordadbeh, chefe dos correios do califado, descreveu mercadores rus que vendiam peles de castor e espadas. Aqui você leva as peles à barraca da mesma cor, num pátio de mercado. Segure o dedo na tela para caminhar, ou use as setas ou WASD. Procure 4 peles pelo cenário. Ao chegar perto de um deles, você estica o braço e o carrega, um de cada vez. Leve cada um à base da mesma cor, e cada acerto dá um pouco de tempo extra. Cuidado com o guarda que patrulha: se ele te alcançar, o objeto volta ao lugar de origem. Com todos no lugar, o portão se abre: atravesse-o antes do tempo acabar.",
     "perdeu": "O guarda levou as peles",
     "v1": "As peles estão nas barracas!",
-    "v2": "Segundo a Wikipédia, Ibn Khordadbeh morreu em 913 e escreveu o mais antigo livro árabe de geografia administrativa que sobreviveu. A data de nascimento é 820 ou 825, a data do livro é discutida, e o termo saqaliba é ambíguo. As cores, as barracas e o guarda do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, Ibn Khordadbeh morreu em 913 e escreveu o mais antigo livro árabe de geografia administrativa que sobreviveu. A data de nascimento é 820 ou 825, a data do livro é discutida, e o termo saqaliba é ambíguo. As cores, as barracas e o guarda do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Peles",
     "dica": "Chegue perto de um objeto para pegá-lo"
   },
@@ -163,7 +163,7 @@ BTJogo.registrar({
     "sub": "Ibn Khordadbeh, head of the caliphate's post, described Rus merchants who sold beaver furs and swords. Here you carry the furs to the stall of the same colour, in a market courtyard. Hold your finger on the screen to walk, or use the arrow keys or WASD. Look for 4 furs around the scene. Get close to one and you reach out and carry it, one at a time. Take each to the base of the same colour, and each success adds a little extra time. Beware the guard on patrol: if he catches you, the object goes back to where it started. With all of them in place the gate opens: walk through it before time runs out.",
     "perdeu": "The guard took the furs",
     "v1": "The furs are at the stalls!",
-    "v2": "According to Wikipedia, Ibn Khordadbeh died in 913 and wrote the oldest surviving Arabic book of administrative geography. The birth date is 820 or 825, the date of the book is disputed, and the term saqaliba is ambiguous. The colours, the stalls and the guard in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, Ibn Khordadbeh died in 913 and wrote the oldest surviving Arabic book of administrative geography. The birth date is 820 or 825, the date of the book is disputed, and the term saqaliba is ambiguous. The colours, the stalls and the guard in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Furs",
     "dica": "Get close to an object to pick it up"
   },
@@ -179,7 +179,7 @@ BTJogo.registrar({
     "sub": "Ibn Khordadbeh, postmester i kalifatet, beskrev rus-kjøpmenn som solgte beverskinn og sverd. Her bærer du skinnene til boden med samme farge, på en markedsplass. Hold fingeren på skjermen for å gå, eller bruk piltastene eller WASD. Let etter 4 skinn rundt i scenen. Kommer du nær en av dem, rekker du ut armen og bærer den, én om gangen. Bær hver til sokkelen med samme farge, og hver riktige gir litt ekstra tid. Pass deg for vakten som patruljerer: tar han deg, går gjenstanden tilbake dit den lå. Med alle på plass åpner porten seg: gå gjennom den før tiden er ute.",
     "perdeu": "Vakten tok skinnene",
     "v1": "Skinnene er i bodene!",
-    "v2": "Ifølge Wikipedia døde Ibn Khordadbeh i 913 og skrev den eldste bevarte arabiske boken om administrativ geografi. Fødselsdatoen er 820 eller 825, datoen for boken er omdiskutert, og begrepet saqaliba er flertydig. Fargene, bodene og vakten i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden døde Ibn Khordadbeh i 913 og skrev den eldste bevarte arabiske boken om administrativ geografi. Fødselsdatoen er 820 eller 825, datoen for boken er omdiskutert, og begrepet saqaliba er flertydig. Fargene, bodene og vakten i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Skinn",
     "dica": "Gå nær en gjenstand for å ta den"
   },
@@ -195,7 +195,7 @@ BTJogo.registrar({
     "sub": "Ibn Khordadbeh, jefe de correos del califato, describió a comerciantes rus que vendían pieles de castor y espadas. Aquí llevas las pieles al puesto del mismo color, en un patio de mercado. Mantén el dedo en la pantalla para caminar, o usa las flechas o WASD. Busca 4 pieles por el escenario. Al acercarte a uno, estiras el brazo y lo cargas, de uno en uno. Lleva cada uno a la base del mismo color, y cada acierto da un poco de tiempo extra. Cuidado con el guardia que patrulla: si te alcanza, el objeto vuelve a su lugar de origen. Con todos en su sitio, la puerta se abre: atraviésala antes de que se acabe el tiempo.",
     "perdeu": "El guardia se llevó las pieles",
     "v1": "¡Las pieles están en los puestos!",
-    "v2": "Según Wikipedia, Ibn Khordadbeh murió en 913 y escribió el libro árabe de geografía administrativa más antiguo que se conserva. La fecha de nacimiento es 820 o 825, la fecha del libro se discute, y el término saqaliba es ambiguo. Los colores, los puestos y el guardia del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, Ibn Khordadbeh murió en 913 y escribió el libro árabe de geografía administrativa más antiguo que se conserva. La fecha de nacimiento es 820 o 825, la fecha del libro se discute, y el término saqaliba es ambiguo. Los colores, los puestos y el guardia del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Pieles",
     "dica": "Acércate a un objeto para tomarlo"
   }

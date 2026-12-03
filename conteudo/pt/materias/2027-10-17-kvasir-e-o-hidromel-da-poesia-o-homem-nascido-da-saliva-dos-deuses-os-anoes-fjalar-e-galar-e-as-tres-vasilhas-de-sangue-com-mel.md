@@ -14,7 +14,7 @@ fontes:
 tags: [Kvasir, Hidromel da Poesia, Fjalar, Galar, Odin, Æsir, Vanir, Edda]
 ---
 
-Kvasir é uma figura da mitologia nórdica ligada à origem da poesia. A Wikipédia conta, a partir do Skáldskaparmál (cap. 57), de Snorri Sturluson, no século XIII, que ele nasceu da saliva dos Æsir e dos Vanir, quando os dois grupos de deuses cuspiram numa vasilha para selar uma trégua. A Britannica confirma que os deuses cuspiram num recipiente comum, num antigo ritual de paz, e descreve Kvasir como poeta e «o mais sábio de todos os homens».
+Kvasir é uma figura da mitologia nórdica ligada à origem da poesia. A enciclopédia online conta, a partir do Skáldskaparmál (cap. 57), de Snorri Sturluson, no século XIII, que ele nasceu da saliva dos Æsir e dos Vanir, quando os dois grupos de deuses cuspiram numa vasilha para selar uma trégua. A Britannica confirma que os deuses cuspiram num recipiente comum, num antigo ritual de paz, e descreve Kvasir como poeta e «o mais sábio de todos os homens».
 
 ## Um sábio que respondia a tudo
 
@@ -26,7 +26,7 @@ Os anões Fjalar e Galar o convidaram para uma conversa a sós, o mataram e dren
 
 ## O hidromel
 
-Segundo a Wikipédia, o sangue foi dividido em três vasilhas: duas tinas, Són e Boðn, e um caldeirão, Óðrerir. Os anões o misturaram com mel e fizeram um hidromel; quem o bebesse se tornava poeta ou sábio. Bragi diz que ele chegou à humanidade por meio de Odin. «Sangue de Kvasir» é uma expressão poética para poesia, e a Wikipédia a documenta no poema Vellekla, do século X, de Einarr skálaglamm.
+Segundo a fonte consultada, o sangue foi dividido em três vasilhas: duas tinas, Són e Boðn, e um caldeirão, Óðrerir. Os anões o misturaram com mel e fizeram um hidromel; quem o bebesse se tornava poeta ou sábio. Bragi diz que ele chegou à humanidade por meio de Odin. «Sangue de Kvasir» é uma expressão poética para poesia, e a fonte consultada a documenta no poema Vellekla, do século X, de Einarr skálaglamm.
 
 ## Termos
 
@@ -34,6 +34,6 @@ Segundo a Wikipédia, o sangue foi dividido em três vasilhas: duas tinas, Són 
 
 ## O que fica incerto
 
-As duas fontes divergem em quem fez o hidromel: a Wikipédia diz que foram os anões e a Britannica, o gigante Suttung. A Wikipédia diz que o nome de Kvasir tem origem incerta; alguns estudiosos o ligam à palavra eslava para uma bebida fermentada. A versão da Ynglinga saga, em que ele é um refém vane, é um relato bem diferente da cuspe dos deuses.
+As duas fontes divergem em quem fez o hidromel: a enciclopédia online diz que foram os anões e a Britannica, o gigante Suttung. A enciclopédia online diz que o nome de Kvasir tem origem incerta; alguns estudiosos o ligam à palavra eslava para uma bebida fermentada. A versão da Ynglinga saga, em que ele é um refém vane, é um relato bem diferente da cuspe dos deuses.
 
 Para mover a vasilha e pegar as gotas de mel que caem, sem as fagulhas, jogue [A vasilha do hidromel](/pt/jogo-a-vasilha-do-hidromel/).

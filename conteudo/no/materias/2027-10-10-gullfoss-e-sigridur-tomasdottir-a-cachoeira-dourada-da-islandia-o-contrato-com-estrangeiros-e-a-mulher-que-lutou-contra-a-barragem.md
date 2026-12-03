@@ -14,7 +14,7 @@ fontes:
 tags: [Gullfoss, Sigríður Tómasdóttir, Brattholt, Island, foss, miljøvern, 1979]
 ---
 
-Gullfoss, «den gylne fossen», ligger i elven Hvítá på Sør-Island. Historien som betyr noe her, er historien om menneskene som kjempet om den. Ifølge Islands miljøbyrå ble Sigríður Tómasdóttir født i 1871 på Brattholt, nær fallet, og bodde der hele livet. Wikipedia kaller henne «allment sett som Islands første miljøvernforkjemper». Den merkelappen er en folkelig karakteristikk, ikke en offisiell tittel.
+Gullfoss, «den gylne fossen», ligger i elven Hvítá på Sør-Island. Historien som betyr noe her, er historien om menneskene som kjempet om den. Ifølge Islands miljøbyrå ble Sigríður Tómasdóttir født i 1871 på Brattholt, nær fallet, og bodde der hele livet. Nettleksikonet kaller henne «allment sett som Islands første miljøvernforkjemper». Den merkelappen er en folkelig karakteristikk, ikke en offisiell tittel.
 
 ## Tilbudet i 1907
 
@@ -22,15 +22,15 @@ Byråets side forteller at en engelskmann i 1907 tilbød 50 000 kroner for Gullf
 
 ## Kontrakten og søksmålet
 
-Wikipedia sier at faren, Tómas Tómasson, var en av grunneierne som i 1907 skrev under på en avtale som ville tillate en vannkraftdemning i Hvítá, som ville ha satt Gullfoss under vann. Sigríður gikk rettens vei, med hjelp av advokaten Sveinn Björnsson, som senere ble Islands første president, og holdt flere protester. Byråets side sier at hun bestred salget i domstolene og overfor myndighetene, og at dommen gikk imot Brattholt-familien.
+Kilden sier at faren, Tómas Tómasson, var en av grunneierne som i 1907 skrev under på en avtale som ville tillate en vannkraftdemning i Hvítá, som ville ha satt Gullfoss under vann. Sigríður gikk rettens vei, med hjelp av advokaten Sveinn Björnsson, som senere ble Islands første president, og holdt flere protester. Byråets side sier at hun bestred salget i domstolene og overfor myndighetene, og at dommen gikk imot Brattholt-familien.
 
 ## Turene og trusselen
 
-Wikipedia sier at hun foretok mange turer på 120 kilometer til Reykjavík for å møte tjenestemenn, og legger til at det «etter noen beretninger» var til fots. Byråets side sier, i sin beretning om Sveinn Björnsson, at hun truet med å kaste seg ut i fossen hvis byggingen av et kraftverk begynte. Den siden nevner ikke en demning.
+Kilden sier at hun foretok mange turer på 120 kilometer til Reykjavík for å møte tjenestemenn, og legger til at det «etter noen beretninger» var til fots. Byråets side sier, i sin beretning om Sveinn Björnsson, at hun truet med å kaste seg ut i fossen hvis byggingen av et kraftverk begynte. Den siden nevner ikke en demning.
 
 ## Utfallet
 
-I 1928 stanset leiebetalingene fra de utenlandske partene, og kontrakten ble ugyldig. Etter hvert mistet de utenlandske partene interessen for å utnytte islandske fosser. I 1939 kjøpte Einar Guðmundsson Brattholt av Sigríður. I 1945 kjøpte den islandske staten Gullfoss av Einar og eierne på østsiden. I 1974 og 1976 ga Einar land til statskassen og til Naturvernrådet. I 1978 ble et minnesmerke over Sigríður satt opp ved fossen, utført av billedhuggeren Ríkarður Jónsson. 9. mars 1979 undertegnet utdanningsministeren kunngjøringen om vern av Gullfoss. Sigríður døde i 1957, 87 år gammel, ifølge byrået; Wikipedia oppgir et intervall på 82 til 83, fordi den nøyaktige fødselsdatoen hennes ikke er kjent.
+I 1928 stanset leiebetalingene fra de utenlandske partene, og kontrakten ble ugyldig. Etter hvert mistet de utenlandske partene interessen for å utnytte islandske fosser. I 1939 kjøpte Einar Guðmundsson Brattholt av Sigríður. I 1945 kjøpte den islandske staten Gullfoss av Einar og eierne på østsiden. I 1974 og 1976 ga Einar land til statskassen og til Naturvernrådet. I 1978 ble et minnesmerke over Sigríður satt opp ved fossen, utført av billedhuggeren Ríkarður Jónsson. 9. mars 1979 undertegnet utdanningsministeren kunngjøringen om vern av Gullfoss. Sigríður døde i 1957, 87 år gammel, ifølge byrået; kilden oppgir et intervall på 82 til 83, fordi den nøyaktige fødselsdatoen hennes ikke er kjent.
 
 ## Kort sagt
 
@@ -42,6 +42,6 @@ Foss: et vannfall. Vannkraft: elektrisitet som produseres av kraften i vann. Lei
 
 ## Det som er usikkert
 
-De to kildene avviker i alderen ved dødsfallet (87 år, eller mellom 82 og 83). At Sigríður gikk til Reykjavík, sies bare «etter noen beretninger». Trusselen om å kaste seg ut i fossen står i en beretning om Sveinn Björnsson, ikke som et faktum dokumentert i retten. Wikipedia sier at kampanjen vakte positiv offentlig oppmerksomhet og at kontraktene ble sagt opp; byrået sier at hun tapte i retten. Begge kan være sanne samtidig, og ingen av kildene sier hvilken vekt protesten hadde for utfallet.
+De to kildene avviker i alderen ved dødsfallet (87 år, eller mellom 82 og 83). At Sigríður gikk til Reykjavík, sies bare «etter noen beretninger». Trusselen om å kaste seg ut i fossen står i en beretning om Sveinn Björnsson, ikke som et faktum dokumentert i retten. Kilden sier at kampanjen vakte positiv offentlig oppmerksomhet og at kontraktene ble sagt opp; byrået sier at hun tapte i retten. Begge kan være sanne samtidig, og ingen av kildene sier hvilken vekt protesten hadde for utfallet.
 
-For å føre hver setning til riktig boks, den offisielle siden, Wikipedia eller det som er usikkert, spill [Hver setning i sin kilde](/no/spill-hver-setning-i-sin-kilde/).
+For å føre hver setning til riktig boks, den offisielle siden, nettleksikonet eller det som er usikkert, spill [Hver setning i sin kilde](/no/spill-hver-setning-i-sin-kilde/).

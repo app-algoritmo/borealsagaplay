@@ -14,11 +14,11 @@ fontes:
 tags: [Steilneset, Vardø, Finnmark, witch trials, Peter Zumthor, Louise Bourgeois, Norway]
 ---
 
-Steilneset is a memorial in Vardø, in Finnmark county, in the far north-east of Norway. Wikipedia says it was designed by the Swiss architect Peter Zumthor and the French-American artist Louise Bourgeois, and that it was opened on 23 June 2011 by Queen Sonja. Wikipedia states that it remembers 91 people tried and executed for witchcraft; the Arctic Norway page says that 91 people were burned as witches in Vardø between 1600 and 1692.
+Steilneset is a memorial in Vardø, in Finnmark county, in the far north-east of Norway. The online encyclopedia says it was designed by the Swiss architect Peter Zumthor and the French-American artist Louise Bourgeois, and that it was opened on 23 June 2011 by Queen Sonja. The online encyclopedia states that it remembers 91 people tried and executed for witchcraft; the Arctic Norway page says that 91 people were burned as witches in Vardø between 1600 and 1692.
 
 ## The trials
 
-According to Wikipedia, more than a hundred people were tried in the Vardø cases, and 77 women and 14 men were burned. Finnmark had the highest rate of witchcraft accusations in Norway, and the trials peaked in 1662 and 1663. The Arctic Norway page adds that the accused came from Norwegian fishing villages as well as Sámi settlements, and that accusations often came from neighbours: poisoning food, casting spells on animals or people, causing disease and death, attending gatherings with Satan on the mountain Domen. In about a third of the cases the water test was used: whoever floated was taken to be a witch.
+According to the online encyclopedia, more than a hundred people were tried in the Vardø cases, and 77 women and 14 men were burned. Finnmark had the highest rate of witchcraft accusations in Norway, and the trials peaked in 1662 and 1663. The Arctic Norway page adds that the accused came from Norwegian fishing villages as well as Sámi settlements, and that accusations often came from neighbours: poisoning food, casting spells on animals or people, causing disease and death, attending gatherings with Satan on the mountain Domen. In about a third of the cases the water test was used: whoever floated was taken to be a witch.
 
 ## The corridor and the chair
 
@@ -34,6 +34,6 @@ Memorial: a monument that remembers people. Water test: a test in which the accu
 
 ## What remains uncertain
 
-The two sources differ on details. Wikipedia places the 91 condemned in 1621 and says the peak came in 1662 and 1663; Arctic Norway speaks of 1600 to 1692. The corridor has a walkway of about 100 metres (Wikipedia) or measures 125 metres (Arctic Norway). Bourgeois's work is a steel room with 17 panes of glass in Wikipedia and a concrete cone inside a glass cube in Arctic Norway. Arctic Norway does not give the split between women, men and Sámi.
+The two sources differ on details. The online encyclopedia places the 91 condemned in 1621 and says the peak came in 1662 and 1663; Arctic Norway speaks of 1600 to 1692. The corridor has a walkway of about 100 metres (the online encyclopedia) or measures 125 metres (Arctic Norway). Bourgeois's work is a steel room with 17 panes of glass in the online encyclopedia and a concrete cone inside a glass cube in Arctic Norway. Arctic Norway does not give the split between women, men and Sámi.
 
-To take each phrase to the right box, that of Wikipedia, that of Arctic Norway or that of what remains uncertain, play [Every phrase in its place](/game-every-phrase-in-its-place/).
+To take each phrase to the right box, that of the online encyclopedia, that of Arctic Norway or that of what remains uncertain, play [Every phrase in its place](/game-every-phrase-in-its-place/).

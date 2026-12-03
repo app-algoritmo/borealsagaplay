@@ -147,7 +147,7 @@ BTJogo.registrar({
     "sub": "O Encanto das Nove Ervas é um poema anglo-saxão de cura, do século X, que cita o deus Woden. Aqui você leva as plantas à tigela da mesma cor, numa gruta fria e azulada. Segure o dedo na tela para caminhar, ou use as setas ou WASD. Procure 4 plantas pelo cenário. Ao chegar perto de um deles, você estica o braço e o carrega, um de cada vez. Leve cada um à base da mesma cor, e cada acerto dá um pouco de tempo extra. Cuidado com o guarda que patrulha: se ele te alcançar, o objeto volta ao lugar de origem. Com todos no lugar, o portão se abre: atravesse-o antes do tempo acabar.",
     "perdeu": "O guarda levou as plantas",
     "v1": "As plantas estão nas tigelas!",
-    "v2": "Segundo a Wikipédia, o poema aparece no conjunto de receitas Lacnunga, no manuscrito Harley 585, e as nove plantas são «às vezes» listadas assim: artemísia, tanchagem, agrião-de-cordeiro, betônica, camomila, urtiga, maçã-silvestre, cerefólio e erva-doce. A lista não é fixa. No poema, Woden golpeia uma serpente com nove varas e ela se parte em nove pedaços. As tigelas e as cores do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, o poema aparece no conjunto de receitas Lacnunga, no manuscrito Harley 585, e as nove plantas são «às vezes» listadas assim: artemísia, tanchagem, agrião-de-cordeiro, betônica, camomila, urtiga, maçã-silvestre, cerefólio e erva-doce. A lista não é fixa. No poema, Woden golpeia uma serpente com nove varas e ela se parte em nove pedaços. As tigelas e as cores do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Plantas",
     "dica": "Chegue perto de um objeto para pegá-lo"
   },
@@ -163,7 +163,7 @@ BTJogo.registrar({
     "sub": "The Nine Herbs Charm is a 10th-century Anglo-Saxon healing poem that names the god Woden. Here you take the herbs to the bowl of the same colour, in a cold bluish cave. Hold your finger on the screen to walk, or use the arrow keys or WASD. Look for 4 herbs around the scene. Get close to one and you reach out and carry it, one at a time. Take each to the base of the same colour, and each success adds a little extra time. Beware the guard on patrol: if he catches you, the object goes back to where it started. With all of them in place the gate opens: walk through it before time runs out.",
     "perdeu": "The guard took the herbs",
     "v1": "The herbs are in the bowls!",
-    "v2": "According to Wikipedia, the poem appears in the Lacnunga collection of remedies, in manuscript Harley 585, and the nine herbs are \"sometimes\" listed as: mugwort, plantain, lamb's cress, betony, chamomile, nettle, crab apple, chervil and fennel. The list is not fixed. In the poem, Woden strikes a serpent with nine rods and it breaks into nine pieces. The bowls and colours in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, the poem appears in the Lacnunga collection of remedies, in manuscript Harley 585, and the nine herbs are \"sometimes\" listed as: mugwort, plantain, lamb's cress, betony, chamomile, nettle, crab apple, chervil and fennel. The list is not fixed. In the poem, Woden strikes a serpent with nine rods and it breaks into nine pieces. The bowls and colours in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Herbs",
     "dica": "Get close to an object to pick it up"
   },
@@ -179,7 +179,7 @@ BTJogo.registrar({
     "sub": "Nine Herbs Charm er et angelsaksisk helbredelsesdikt fra 900-tallet som nevner guden Woden. Her bærer du urtene til skåla med samme farge, i en kald, blåaktig grotte. Hold fingeren på skjermen for å gå, eller bruk piltastene eller WASD. Let etter 4 urter rundt i scenen. Kommer du nær en av dem, rekker du ut armen og bærer den, én om gangen. Bær hver til sokkelen med samme farge, og hver riktige gir litt ekstra tid. Pass deg for vakten som patruljerer: tar han deg, går gjenstanden tilbake dit den lå. Med alle på plass åpner porten seg: gå gjennom den før tiden er ute.",
     "perdeu": "Vakten tok urtene",
     "v1": "Urtene er i skålene!",
-    "v2": "Ifølge Wikipedia står diktet i samlingen av oppskrifter Lacnunga, i manuskriptet Harley 585, og de ni urtene blir «noen ganger» listet slik: burot, groblad, lammekarse, betonie, kamille, nesle, villeple, kjørvel og fennikel. Listen er ikke fast. I diktet slår Woden en slange med ni stenger, og den brytes i ni deler. Skålene og fargene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden står diktet i samlingen av oppskrifter Lacnunga, i manuskriptet Harley 585, og de ni urtene blir «noen ganger» listet slik: burot, groblad, lammekarse, betonie, kamille, nesle, villeple, kjørvel og fennikel. Listen er ikke fast. I diktet slår Woden en slange med ni stenger, og den brytes i ni deler. Skålene og fargene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Urter",
     "dica": "Gå nær en gjenstand for å ta den"
   },
@@ -195,7 +195,7 @@ BTJogo.registrar({
     "sub": "El Encanto de las Nueve Hierbas es un poema anglosajón de curación, del siglo X, que menciona al dios Woden. Aquí llevas las plantas al cuenco del mismo color, en una gruta fría y azulada. Mantén el dedo en la pantalla para caminar, o usa las flechas o WASD. Busca 4 plantas por el escenario. Al acercarte a uno, estiras el brazo y lo cargas, de uno en uno. Lleva cada uno a la base del mismo color, y cada acierto da un poco de tiempo extra. Cuidado con el guardia que patrulla: si te alcanza, el objeto vuelve a su lugar de origen. Con todos en su sitio, la puerta se abre: atraviésala antes de que se acabe el tiempo.",
     "perdeu": "El guardia se llevó las plantas",
     "v1": "¡Las plantas están en los cuencos!",
-    "v2": "Según Wikipedia, el poema aparece en el conjunto de recetas Lacnunga, en el manuscrito Harley 585, y las nueve plantas se enumeran «a veces» así: artemisa, llantén, berro de cordero, betónica, manzanilla, ortiga, manzana silvestre, perifollo e hinojo. La lista no es fija. En el poema, Woden golpea una serpiente con nueve varas y esta se parte en nueve pedazos. Los cuencos y los colores del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, el poema aparece en el conjunto de recetas Lacnunga, en el manuscrito Harley 585, y las nueve plantas se enumeran «a veces» así: artemisa, llantén, berro de cordero, betónica, manzanilla, ortiga, manzana silvestre, perifollo e hinojo. La lista no es fija. En el poema, Woden golpea una serpiente con nueve varas y esta se parte en nueve pedazos. Los cuencos y los colores del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Plantas",
     "dica": "Acércate a un objeto para tomarlo"
   }

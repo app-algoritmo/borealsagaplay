@@ -16,7 +16,7 @@ fontes:
 tags: [Látrabjarg, Dhoon, redning, 1947, Vestfjordene, Hvallátur, Island]
 ---
 
-Látrabjarg er en klippe i Vestfjordene på Island. Ifølge engelsk Wikipedia er den 14 kilometer lang og opptil 440 meter høy, og er det vestligste punktet på Island. Den samme kilden kaller den Europas største fuglefjell, med millioner av fugler, blant dem lunde, havsule, lomvi og alke. Denne siden handler om en episode i desember 1947, da bønder i området reddet britiske sjøfolk der. Kildene avviker i noen tall, og det gjøres synlig under.
+Látrabjarg er en klippe i Vestfjordene på Island. Ifølge kilden er den 14 kilometer lang og opptil 440 meter høy, og er det vestligste punktet på Island. Den samme kilden kaller den Europas største fuglefjell, med millioner av fugler, blant dem lunde, havsule, lomvi og alke. Denne siden handler om en episode i desember 1947, da bønder i området reddet britiske sjøfolk der. Kildene avviker i noen tall, og det gjøres synlig under.
 
 ## Skipet
 

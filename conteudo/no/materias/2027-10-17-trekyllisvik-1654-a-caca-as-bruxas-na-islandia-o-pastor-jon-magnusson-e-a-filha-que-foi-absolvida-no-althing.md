@@ -15,11 +15,11 @@ fontes:
 tags: [Trékyllisvík, Jón Magnússon, Píslarsaga, trolldom, Island, 1654, Strandir]
 ---
 
-I 1654 ble tre menn henrettet i Trékyllisvík i Strandir, i Vestfjordene på Island. Siden til Museet for islandsk trolldom og heksekunst sier bare det, uten navn. Wikipedia, i artikkelen om presten Jón Magnússon, sier at de tre ble brent og at fogden Þorleifur Kortsson hadde en avgjørende rolle; han hadde tilbrakt sine unge år i Hamburg, der frykten for hekser var sterk.
+I 1654 ble tre menn henrettet i Trékyllisvík i Strandir, i Vestfjordene på Island. Siden til Museet for islandsk trolldom og heksekunst sier bare det, uten navn. Kilden, i artikkelen om presten Jón Magnússon, sier at de tre ble brent og at fogden Þorleifur Kortsson hadde en avgjørende rolle; han hadde tilbrakt sine unge år i Hamburg, der frykten for hekser var sterk.
 
 ## Presten og Jón Jónssonene
 
-Jón Magnússon, født omkring 1610 og død i 1696, var prest i Eyri fra 1644. Høsten 1655 ble han syk og ga to sognebarn skylden, en far og en sønn med samme navn, Jón Jónsson. Wikipedia forteller at sønnen hadde bedt om å få gifte seg med prestens stedatter, Rannveig, og at han avslo. De to ble arrestert i mars 1656, tilsto folkelig trolldom, avviste pakt med djevelen og ble brent 10. april 1656.
+Jón Magnússon, født omkring 1610 og død i 1696, var prest i Eyri fra 1644. Høsten 1655 ble han syk og ga to sognebarn skylden, en far og en sønn med samme navn, Jón Jónsson. Kilden forteller at sønnen hadde bedt om å få gifte seg med prestens stedatter, Rannveig, og at han avslo. De to ble arrestert i mars 1656, tilsto folkelig trolldom, avviste pakt med djevelen og ble brent 10. april 1656.
 
 ## Datteren og Píslarsaga
 
@@ -27,7 +27,7 @@ Jón Magnússon, født omkring 1610 og død i 1696, var prest i Eyri fra 1644. H
 
 ## I hele landet
 
-Wikipedia sier at det var 120 trolldomssaker mellom 1604 og 1720 og 22 bekreftede henrettelser mellom 1625 og 1685, 20 av menn og 2 av kvinner. Den siste var Sveinn Árnason, i 1683. I 1690 krevde et dekret at dødssaker ble sendt til København, og de ble færre.
+Kilden sier at det var 120 trolldomssaker mellom 1604 og 1720 og 22 bekreftede henrettelser mellom 1625 og 1685, 20 av menn og 2 av kvinner. Den siste var Sveinn Árnason, i 1683. I 1690 krevde et dekret at dødssaker ble sendt til København, og de ble færre.
 
 ## Begreper
 
@@ -35,6 +35,6 @@ Strandir: en region i Vestfjordene. Alltinget: Islands nasjonale forsamling. Pí
 
 ## Det som er usikkert
 
-De tre som ble brent i 1654, har ingen navn på sidene som er brukt. Wikipedia sier at tre ble brent; museet sier bare «henrettet». Wikipedia oppgir 20 menn og 2 kvinner blant de henrettede, og noterer én kvinne, Galdra-Manga, som ubekreftet. Kildene sier ikke om Jón Magnússon virkelig trodde han var forhekset eller handlet av nag.
+De tre som ble brent i 1654, har ingen navn på sidene som er brukt. Kilden sier at tre ble brent; museet sier bare «henrettet». Kilden oppgir 20 menn og 2 kvinner blant de henrettede, og noterer én kvinne, Galdra-Manga, som ubekreftet. Kildene sier ikke om Jón Magnússon virkelig trodde han var forhekset eller handlet av nag.
 
 For å føre hver setning til riktig tid, før 1656, fra 1656 og utover eller den som er usikker, spill [Hver setning i sin tid](/no/spill-hver-setning-i-sin-tid/).

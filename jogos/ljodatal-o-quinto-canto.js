@@ -14,7 +14,7 @@ BTJogo.registrar({
     "sub": "No Ljóðatal, do Hávamál, o quinto dos 18 cantos de Odin detém a flecha atirada de longe contra o povo. Aqui você segura o escudo e apara as flechas que cruzam o campo no lado certo. Golpes vêm da esquerda, do centro ou da direita. Toque no terço da tela de onde o golpe vem, ou use as setas ou as teclas 1, 2 e 3, para defender. Defender para o lado errado, ou tarde demais, é erro. Defenda 9 golpes antes do tempo acabar. Três erros encerram o jogo.",
     "perdeu": "Uma flecha te acertou",
     "v1": "As flechas pararam!",
-    "v2": "Segundo a Wikipédia, o Ljóðatal enumera 18 cantos mágicos, das estrofes 147 a 165 do Hávamál, e o poema diz só para que servem, não o que cantam. Na tradução de Bellows, o quinto detém a flecha atirada de longe contra o povo. Há lacunas no texto, e alguns editores juntam estrofes, o que muda a contagem. As flechas e o escudo do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, o Ljóðatal enumera 18 cantos mágicos, das estrofes 147 a 165 do Hávamál, e o poema diz só para que servem, não o que cantam. Na tradução de Bellows, o quinto detém a flecha atirada de longe contra o povo. Há lacunas no texto, e alguns editores juntam estrofes, o que muda a contagem. As flechas e o escudo do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Defesas",
     "dica": "Toque no lado de onde vem o golpe"
   },
@@ -30,7 +30,7 @@ BTJogo.registrar({
     "sub": "In the Ljóðatal, of the Hávamál, the fifth of Odin's 18 songs stops the arrow shot from afar at the people. Here you hold the shield and parry the arrows that cross the field on the right side. Blows come from the left, the centre or the right. Tap the third of the screen the blow comes from, or use the arrow keys or keys 1, 2 and 3, to block. Blocking the wrong side, or too late, is a mistake. Block 9 blows before time runs out. Three mistakes end the game.",
     "perdeu": "An arrow hit you",
     "v1": "The arrows have stopped!",
-    "v2": "According to Wikipedia, the Ljóðatal lists 18 magic songs, in stanzas 147 to 165 of the Hávamál, and the poem says only what they are for, not what they sing. In Bellows's translation, the fifth stops the arrow shot from afar at the people. There are gaps in the text, and some editors join stanzas, which changes the count. The arrows and the shield in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, the Ljóðatal lists 18 magic songs, in stanzas 147 to 165 of the Hávamál, and the poem says only what they are for, not what they sing. In Bellows's translation, the fifth stops the arrow shot from afar at the people. There are gaps in the text, and some editors join stanzas, which changes the count. The arrows and the shield in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Blocks",
     "dica": "Tap the side the blow comes from"
   },
@@ -46,7 +46,7 @@ BTJogo.registrar({
     "sub": "I Ljóðatal, i Håvamål, stanser den femte av Odins 18 sanger pilen skutt langveisfra mot folket. Her holder du skjoldet og parerer pilene som krysser banen på riktig side. Slag kommer fra venstre, midten eller høyre. Trykk på den tredjedelen av skjermen slaget kommer fra, eller bruk piltastene eller tastene 1, 2 og 3, for å parere. Å parere feil side, eller for sent, er en feil. Parer 9 slag før tiden er ute. Tre feil avslutter spillet.",
     "perdeu": "En pil traff deg",
     "v1": "Pilene stanset!",
-    "v2": "Ifølge Wikipedia lister Ljóðatal 18 magiske sanger, i strofe 147 til 165 av Håvamål, og diktet sier bare hva de er til, ikke hva de synger. I Bellows' oversettelse stanser den femte pilen skutt langveisfra mot folket. Det er hull i teksten, og noen utgivere slår sammen strofer, noe som endrer tellingen. Pilene og skjoldet i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden lister Ljóðatal 18 magiske sanger, i strofe 147 til 165 av Håvamål, og diktet sier bare hva de er til, ikke hva de synger. I Bellows' oversettelse stanser den femte pilen skutt langveisfra mot folket. Det er hull i teksten, og noen utgivere slår sammen strofer, noe som endrer tellingen. Pilene og skjoldet i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Parader",
     "dica": "Trykk på siden slaget kommer fra"
   },
@@ -62,7 +62,7 @@ BTJogo.registrar({
     "sub": "En el Ljóðatal, del Hávamál, el quinto de los 18 cantos de Odín detiene la flecha disparada de lejos contra el pueblo. Aquí sostienes el escudo y paras las flechas que cruzan el campo por el lado correcto. Los golpes vienen de la izquierda, del centro o de la derecha. Toca el tercio de la pantalla de donde viene el golpe, o usa las flechas o las teclas 1, 2 y 3, para parar. Parar el lado equivocado, o tarde, es un error. Para 9 golpes antes de que acabe el tiempo. Tres errores terminan el juego.",
     "perdeu": "Una flecha te alcanzó",
     "v1": "¡Las flechas se detuvieron!",
-    "v2": "Según Wikipedia, el Ljóðatal enumera 18 cantos mágicos, en las estrofas 147 a 165 del Hávamál, y el poema dice solo para qué sirven, no lo que cantan. En la traducción de Bellows, el quinto detiene la flecha disparada de lejos contra el pueblo. Hay lagunas en el texto, y algunos editores unen estrofas, lo que cambia la cuenta. Las flechas y el escudo del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, el Ljóðatal enumera 18 cantos mágicos, en las estrofas 147 a 165 del Hávamál, y el poema dice solo para qué sirven, no lo que cantan. En la traducción de Bellows, el quinto detiene la flecha disparada de lejos contra el pueblo. Hay lagunas en el texto, y algunos editores unen estrofas, lo que cambia la cuenta. Las flechas y el escudo del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Paradas",
     "dica": "Toca el lado de donde viene el golpe"
   }

@@ -14,23 +14,23 @@ fontes:
 tags: [Reynisdrangar, Reynisfjara, Vík, trols, basalto, Islandia, folclore]
 ---
 
-Los Reynisdrangar son rocas de basalto que se alzan en el mar bajo la montaña Reynisfjall, cerca del pueblo de Vík í Mýrdal, en el sur de Islandia. La Wikipedia en inglés los llama «sea stacks», columnas de roca aisladas en el mar. Alrededor está la playa de arena negra de Reynisfjara. Aquí están la leyenda de las rocas y lo que dicen las fuentes del lugar.
+Los Reynisdrangar son rocas de basalto que se alzan en el mar bajo la montaña Reynisfjall, cerca del pueblo de Vík í Mýrdal, en el sur de Islandia. La fuente consultada los llama «sea stacks», columnas de roca aisladas en el mar. Alrededor está la playa de arena negra de Reynisfjara. Aquí están la leyenda de las rocas y lo que dicen las fuentes del lugar.
 
 ## El cuento de los trols y el barco
 
-Según la Wikipedia, dos trols intentaron, sin éxito, arrastrar hasta la costa un barco de tres mástiles. Al amanecer se convirtieron en agujas de piedra, y esas agujas son los Reynisdrangar. La guía de viaje cuenta una variante: unos trols vieron un barco en el mar de noche y entraron en el agua para arrastrarlo, pero el día los alcanzó, y ellos y el barco se volvieron piedra.
+Según la fuente consultada, dos trols intentaron, sin éxito, arrastrar hasta la costa un barco de tres mástiles. Al amanecer se convirtieron en agujas de piedra, y esas agujas son los Reynisdrangar. La guía de viaje cuenta una variante: unos trols vieron un barco en el mar de noche y entraron en el agua para arrastrarlo, pero el día los alcanzó, y ellos y el barco se volvieron piedra.
 
 ## El segundo cuento
 
-La Wikipedia registra otra historia: dos trols habrían raptado y congelado a la mujer de un hombre, y él les hizo jurar no volver a matar. La guía de viaje lo cuenta de otro modo: otros dos trols habrían matado a una mujer, y el marido los engañó para que salieran de noche, y se volvieron piedra. Según la guía, los restos de esos trols estarían tierra adentro. Las dos versiones tienen el mismo final, trols atrapados por la luz, y divergen en el resto.
+La fuente consultada registra otra historia: dos trols habrían raptado y congelado a la mujer de un hombre, y él les hizo jurar no volver a matar. La guía de viaje lo cuenta de otro modo: otros dos trols habrían matado a una mujer, y el marido los engañó para que salieran de noche, y se volvieron piedra. Según la guía, los restos de esos trols estarían tierra adentro. Las dos versiones tienen el mismo final, trols atrapados por la luz, y divergen en el resto.
 
 ## La geología
 
-La guía describe las formaciones como restos de grandes acantilados marinos de basalto, que quedan mar adentro bajo el Reynisfjall. Da la altura en 66 metros. La Wikipedia no trae altura. Ninguna de las dos fuentes da el número de agujas, y la guía no nombra cada una.
+La guía describe las formaciones como restos de grandes acantilados marinos de basalto, que quedan mar adentro bajo el Reynisfjall. Da la altura en 66 metros. La fuente consultada no trae altura. Ninguna de las dos fuentes da el número de agujas, y la guía no nombra cada una.
 
 ## La playa
 
-La Wikipedia dice que Reynisfjara fue clasificada en 1991 como una de las diez playas no tropicales más bellas y, en 2021, como la sexta mejor playa del mundo. La guía trae un aviso: no hay masa de tierra significativa entre Reynisfjara y la Antártida, de modo que las olas pueden crecer a lo largo del Atlántico y subir mucho por la arena, incluso en días tranquilos de verano. La guía recomienda mantenerse al menos a 30 metros del borde del agua. Dice solo que «ya han muerto personas allí», sin número.
+La fuente consultada dice que Reynisfjara fue clasificada en 1991 como una de las diez playas no tropicales más bellas y, en 2021, como la sexta mejor playa del mundo. La guía trae un aviso: no hay masa de tierra significativa entre Reynisfjara y la Antártida, de modo que las olas pueden crecer a lo largo del Atlántico y subir mucho por la arena, incluso en días tranquilos de verano. La guía recomienda mantenerse al menos a 30 metros del borde del agua. Dice solo que «ya han muerto personas allí», sin número.
 
 ## Acceso
 
@@ -46,6 +46,6 @@ Basalto: roca volcánica oscura. Aguja marina: columna de roca aislada en el mar
 
 ## Lo que queda incierto
 
-La altura de 66 metros viene solo de una guía de viaje. Ninguna fuente da el número de agujas. Los dos cuentos tienen versiones que divergen, y ninguna fuente dice de qué texto antiguo vienen. La Wikipedia menciona la serie «Katla» como referencia reciente, no como fuente del cuento. Sobre las muertes en la playa, la guía solo dice que ocurrieron.
+La altura de 66 metros viene solo de una guía de viaje. Ninguna fuente da el número de agujas. Los dos cuentos tienen versiones que divergen, y ninguna fuente dice de qué texto antiguo vienen. La fuente consultada menciona la serie «Katla» como referencia reciente, no como fuente del cuento. Sobre las muertes en la playa, la guía solo dice que ocurrieron.
 
 Para tocar los trols de piedra que aparecen en la playa y evitar las olas que suben por la arena, juega [Los trols de piedra](/es/juego-los-trols-de-piedra/).

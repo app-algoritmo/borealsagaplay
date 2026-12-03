@@ -1,6 +1,6 @@
 ---
 titulo: "Torsåker, 1675: Sveriges største hekseprosess, de 71 henrettede på én dag, barnas vitnesbyrd og minnesteinen fra 1975"
-resumo: "I Torsåker i Sverige ble omtrent hundre personer anklaget for trolldom og 71 henrettet på én dag i 1675. Se hva Wikipedia forteller om saken, barna som vitnet, hvordan den endte og hva som er usikkert."
+resumo: "I Torsåker i Sverige ble omtrent hundre personer anklaget for trolldom og 71 henrettet på én dag i 1675. Se hva kilden forteller om saken, barna som vitnet, hvordan den endte og hva som er usikkert."
 secao: "Vikingtid"
 natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Torsåker, hekseprosess, Sverige, 1675, Blåkulla, Hornæus, Härnösand]
 ---
 
-Torsåker-prosessene i Sverige var ifølge Wikipedia de største hekseprosessene i svensk historie. De fant sted i 1675 i Torsåker sogn; hovedteksten på siden oppgir 15. oktober 1674 som start, og Wikipedia lar uoverensstemmelsen stå uforklart. De var en del av trolldomspanikken kalt «stora oväsendet» (den store uroen), som kom etter rettssaken mot Märet Jonsdotter i 1668 i Dalarna.
+Torsåker-prosessene i Sverige var ifølge kilden de største hekseprosessene i svensk historie. De fant sted i 1675 i Torsåker sogn; hovedteksten på siden oppgir 15. oktober 1674 som start, og kilden lar uoverensstemmelsen stå uforklart. De var en del av trolldomspanikken kalt «stora oväsendet» (den store uroen), som kom etter rettssaken mot Märet Jonsdotter i 1668 i Dalarna.
 
 ## Hvor mange
 
@@ -25,7 +25,7 @@ Johannes Wattrangius fra Torsåker ba Laurentius Christophori Hornæus fra Ytter
 
 ## Barnas vitnesbyrd
 
-De fleste vitnene var barn, som anklaget voksne for å ha tatt dem med til Satans sabbat i Blåkulla. Wikipedia sier at Hornæus brukte tvang for å få det vitnesbyrdet han ville ha, blant annet pisking, å dyppe barna i iskaldt vann gjennom et hull i isen og en oppsatt trussel om at de skulle kokes i en ovn.
+De fleste vitnene var barn, som anklaget voksne for å ha tatt dem med til Satans sabbat i Blåkulla. Kilden sier at Hornæus brukte tvang for å få det vitnesbyrdet han ville ha, blant annet pisking, å dyppe barna i iskaldt vann gjennom et hull i isen og en oppsatt trussel om at de skulle kokes i en ovn.
 
 ## Henrettelsen
 
@@ -41,6 +41,6 @@ Sabbat: den forestilte sammenkomsten av hekser med djevelen. Blåkulla: stedet f
 
 ## Det som er usikkert
 
-Det er ikke kjent hvor mange av de omtrent hundre anklagede som ble dømt men ikke henrettet; Jöns Hornæus hevder at mange slapp unna og at noen kvinner ble spart fordi de var gravide. De opprinnelige dokumentene fra 1674 gir lite informasjon og er av dårlig kvalitet. Hovedkilden er en annenhåndsberetning, skrevet i 1735 av Jöns Hornæus, Laurentius' barnebarn, etter diktat fra bestemoren, omtrent seksti år senere. Wikipedia sier at to gutter som pekte ut kvinner ble funnet døde, men forklarer ikke hvem som var ansvarlig.
+Det er ikke kjent hvor mange av de omtrent hundre anklagede som ble dømt men ikke henrettet; Jöns Hornæus hevder at mange slapp unna og at noen kvinner ble spart fordi de var gravide. De opprinnelige dokumentene fra 1674 gir lite informasjon og er av dårlig kvalitet. Hovedkilden er en annenhåndsberetning, skrevet i 1735 av Jöns Hornæus, Laurentius' barnebarn, etter diktat fra bestemoren, omtrent seksti år senere. Kilden sier at to gutter som pekte ut kvinner ble funnet døde, men forklarer ikke hvem som var ansvarlig.
 
 For å bære steinene opp åsen og reise minnesteinen uten å la den falle, spill [Minnesteinen](/no/spill-minnesteinen/).

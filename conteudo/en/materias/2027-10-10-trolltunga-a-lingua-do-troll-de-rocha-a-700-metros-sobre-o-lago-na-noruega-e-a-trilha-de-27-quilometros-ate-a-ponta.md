@@ -14,19 +14,19 @@ fontes:
 tags: [Trolltunga, Norway, Hardanger, Ringedalsvatnet, trail, Ice Age, Skjeggedal]
 ---
 
-Trolltunga, in Norwegian «the troll's tongue», is a horizontal rock formation jutting from the mountain, in the Hardanger region of Norway. According to Wikipedia, it is about 700 metres above the north side of the lake Ringedalsvatnet. Visit Norway adds that the formation is 1,180 metres above sea level and that it is reached from Skjeggedal, near Tyssedal and the town of Odda. The name comes from folklore, but none of the sources consulted carries a troll tale about the place.
+Trolltunga, in Norwegian «the troll's tongue», is a horizontal rock formation jutting from the mountain, in the Hardanger region of Norway. According to the source consulted, it is about 700 metres above the north side of the lake Ringedalsvatnet. Visit Norway adds that the formation is 1,180 metres above sea level and that it is reached from Skjeggedal, near Tyssedal and the town of Odda. The name comes from folklore, but none of the sources consulted carries a troll tale about the place.
 
 ## How the rock was formed
 
-Wikipedia explains that the formation arose during the last Ice Age, about 10,000 years ago. Water from the glacier froze in cracks in the rock and broke off large angular blocks, which the glacier later carried away. The rock is gneiss, and deep cracks continue to develop.
+The source consulted explains that the formation arose during the last Ice Age, about 10,000 years ago. Water from the glacier froze in cracks in the rock and broke off large angular blocks, which the glacier later carried away. The rock is gneiss, and deep cracks continue to develop.
 
 ## The trail
 
-According to Wikipedia, the round trip from Skjeggedal is about 27 kilometres, with an elevation gain of some 1,100 metres and 10 to 12 hours, and the Norwegian Trekking Association rates it as challenging. Visit Norway gives 8 to 12 hours from the car park P2 Skjeggedal and 20 kilometres, 7 to 10 hours, from P3 Mågelitopp. Between June and September, experienced hikers can go alone; from October to May, only guided hikes are recommended, including snowshoe tours in winter. Shuttle buses link Odda, Tyssedal (P1) and Skjeggedal (P2).
+According to the source consulted, the round trip from Skjeggedal is about 27 kilometres, with an elevation gain of some 1,100 metres and 10 to 12 hours, and the Norwegian Trekking Association rates it as challenging. Visit Norway gives 8 to 12 hours from the car park P2 Skjeggedal and 20 kilometres, 7 to 10 hours, from P3 Mågelitopp. Between June and September, experienced hikers can go alone; from October to May, only guided hikes are recommended, including snowshoe tours in winter. Shuttle buses link Odda, Tyssedal (P1) and Skjeggedal (P2).
 
 ## The fame
 
-Wikipedia says that until 2010 fewer than 800 people a year hiked to Trolltunga. By 2016, an estimated 80,000 people did, making it a national icon and a major tourist attraction.
+The source consulted says that until 2010 fewer than 800 people a year hiked to Trolltunga. By 2016, an estimated 80,000 people did, making it a national icon and a major tourist attraction.
 
 ## Safety
 

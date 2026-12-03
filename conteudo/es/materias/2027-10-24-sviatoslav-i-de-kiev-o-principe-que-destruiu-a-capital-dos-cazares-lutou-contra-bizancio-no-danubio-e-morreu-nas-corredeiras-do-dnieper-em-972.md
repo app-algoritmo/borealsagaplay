@@ -1,6 +1,6 @@
 ---
 titulo: "Sviatoslav I de Kiev: el príncipe que destruyó la capital de los jázaros, luchó contra Bizancio en el Danubio y murió en los rápidos del Dniéper en 972"
-resumo: "Sviatoslav fue príncipe de Kiev de 945 a 972, pagano toda su vida y el primer gobernante rus con nombre eslavo. Mira lo que cuenta la Wikipedia sobre la guerra contra los jázaros, la campaña búlgara, el cerco de Dorostolon y la muerte en una emboscada, y dónde difieren las fuentes."
+resumo: "Sviatoslav fue príncipe de Kiev de 945 a 972, pagano toda su vida y el primer gobernante rus con nombre eslavo. Mira lo que cuenta la fuente consultada sobre la guerra contra los jázaros, la campaña búlgara, el cerco de Dorostolon y la muerte en una emboscada, y dónde difieren las fuentes."
 secao: "Sagas y reyes"
 natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Sviatoslav, Kiev, Rus, jázaros, Bulgaria, Bizancio, Dniéper, Sveneld]
 ---
 
-Sviatoslav I Igorevich (hacia 943–972) fue príncipe de Kiev de 945 hasta su muerte, en 972. La Wikipedia recuerda que tiene también el nombre nórdico Sveinald y que la Crónica Primaria lo describe como el primer gobernante rus de nombre eslavo, a diferencia de sus antecesores, de nombres de forma nórdica. Fue pagano toda su vida: su madre, Olga, se convirtió en 957, y el tratado de 971 con Juan I Tzimiscés registra a los rus jurando por Perun y Veles.
+Sviatoslav I Igorevich (hacia 943–972) fue príncipe de Kiev de 945 hasta su muerte, en 972. La fuente consultada recuerda que tiene también el nombre nórdico Sveinald y que la Crónica Primaria lo describe como el primer gobernante rus de nombre eslavo, a diferencia de sus antecesores, de nombres de forma nórdica. Fue pagano toda su vida: su madre, Olga, se convirtió en 957, y el tratado de 971 con Juan I Tzimiscés registra a los rus jurando por Perun y Veles.
 
 ## La infancia y el aspecto
 
@@ -21,7 +21,7 @@ Su padre, Igor, fue muerto por los drevlianos hacia 945, y Olga gobernó como re
 
 ## Contra los jázaros, hacia 964 y 965
 
-La Wikipedia dice que la campaña puso fin al poder imperial de los jázaros. Primero sometió a sus vasallos eslavos orientales. A los viáticos, que se negaron, el cronista les atribuye el aviso «quiero ir contra vosotros». Atacó la Bulgaria del Volga, con mercenarios oguces y pechenegos, destruyó la fortaleza de Sarkel, hacia 965, y destruyó la capital, Atil. No ocupó de forma duradera el corazón del territorio jázaro, y el camino de las estepas y del mar Negro quedó abierto a los rus.
+La fuente consultada dice que la campaña puso fin al poder imperial de los jázaros. Primero sometió a sus vasallos eslavos orientales. A los viáticos, que se negaron, el cronista les atribuye el aviso «quiero ir contra vosotros». Atacó la Bulgaria del Volga, con mercenarios oguces y pechenegos, destruyó la fortaleza de Sarkel, hacia 965, y destruyó la capital, Atil. No ocupó de forma duradera el corazón del territorio jázaro, y el camino de las estepas y del mar Negro quedó abierto a los rus.
 
 ## Los Balcanes, de 967 a 971
 

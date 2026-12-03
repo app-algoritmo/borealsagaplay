@@ -14,23 +14,23 @@ fontes:
 tags: [Þrihnúkagígur, Thrihnukagigur, vulcão, câmara de magma, Islândia, Brennisteinsfjöll, Árni B. Stefánsson]
 ---
 
-Þrihnúkagígur, escrito também Thrihnukagigur, fica no sistema vulcânico de Brennisteinsfjöll, perto de Reykjavík, na Islândia. Segundo a Wikipédia em inglês, está há mais de 4.000 anos sem entrar em erupção e é o único vulcão do mundo em que se desce a uma câmara de magma, de elevador. A fonte Live Science dá a mesma ideia e dá números um pouco diferentes. O lugar chama atenção porque o magma já saiu, e o espaço que ele ocupava ficou vazio.
+Þrihnúkagígur, escrito também Thrihnukagigur, fica no sistema vulcânico de Brennisteinsfjöll, perto de Reykjavík, na Islândia. Segundo a fonte consultada, está há mais de 4.000 anos sem entrar em erupção e é o único vulcão do mundo em que se desce a uma câmara de magma, de elevador. A fonte Live Science dá a mesma ideia e dá números um pouco diferentes. O lugar chama atenção porque o magma já saiu, e o espaço que ele ocupava ficou vazio.
 
 ## Os números
 
-A Wikipédia dá uma área de 3.270 metros quadrados e uma profundidade de 213 metros, sem dizer se se referem à câmara ou à cratera inteira. A Live Science dá cerca de 210 metros de profundidade (700 pés), mais do dobro da altura da Estátua da Liberdade com o pedestal, e uma área de piso de cerca de 3.120 metros quadrados. Os números divergem pouco, e é por isso que aqui aparecem como ordem de grandeza.
+A fonte consultada dá uma área de 3.270 metros quadrados e uma profundidade de 213 metros, sem dizer se se referem à câmara ou à cratera inteira. A Live Science dá cerca de 210 metros de profundidade (700 pés), mais do dobro da altura da Estátua da Liberdade com o pedestal, e uma área de piso de cerca de 3.120 metros quadrados. Os números divergem pouco, e é por isso que aqui aparecem como ordem de grandeza.
 
 ## A última erupção
 
-A Wikipédia diz que o vulcão não entra em erupção há 4.000 anos. A Live Science diz há cerca de 4.500 anos. As duas fontes não concordam, e nenhuma explica a diferença.
+A fonte consultada diz que o vulcão não entra em erupção há 4.000 anos. A Live Science diz há cerca de 4.500 anos. As duas fontes não concordam, e nenhuma explica a diferença.
 
 ## A descoberta
 
-A Wikipédia diz que o explorador de cavernas Árni B. Stefánsson descobriu o lugar em 1974. A Live Science não menciona essa descoberta, e nenhuma das duas fontes traz uma descida anterior com corda.
+A fonte consultada diz que o explorador de cavernas Árni B. Stefánsson descobriu o lugar em 1974. A Live Science não menciona essa descoberta, e nenhuma das duas fontes traz uma descida anterior com corda.
 
 ## O elevador
 
-Segundo a Live Science, um elevador de cabine aberta, construído em 2010 para cientistas, é usado desde 2012 para levar visitantes à câmara. Eles descem numa gaiola de metal e depois podem andar livremente pelo piso da caverna. A Wikipédia diz que o passeio «Inside the Volcano», da empresa 3H Travel, é o único aberto ao público em geral e que o lugar foi aberto a visitantes em 2012.
+Segundo a Live Science, um elevador de cabine aberta, construído em 2010 para cientistas, é usado desde 2012 para levar visitantes à câmara. Eles descem numa gaiola de metal e depois podem andar livremente pelo piso da caverna. A fonte consultada diz que o passeio «Inside the Volcano», da empresa 3H Travel, é o único aberto ao público em geral e que o lugar foi aberto a visitantes em 2012.
 
 ## As cores das paredes
 

@@ -14,23 +14,23 @@ fontes:
 tags: [Þrihnúkagígur, Thrihnukagigur, vulkan, magmakammer, Island, Brennisteinsfjöll, Árni B. Stefánsson]
 ---
 
-Þrihnúkagígur, også skrevet Thrihnukagigur, ligger i vulkansystemet Brennisteinsfjöll, nær Reykjavík på Island. Ifølge engelsk Wikipedia har den ikke hatt utbrudd på mer enn 4000 år og er den eneste vulkanen i verden der man går ned i et magmakammer, med heis. Kilden Live Science gir den samme tanken og litt andre tall. Stedet vekker oppmerksomhet fordi magmaen har dratt, og rommet den fylte, ble stående tomt.
+Þrihnúkagígur, også skrevet Thrihnukagigur, ligger i vulkansystemet Brennisteinsfjöll, nær Reykjavík på Island. Ifølge kilden har den ikke hatt utbrudd på mer enn 4000 år og er den eneste vulkanen i verden der man går ned i et magmakammer, med heis. Kilden Live Science gir den samme tanken og litt andre tall. Stedet vekker oppmerksomhet fordi magmaen har dratt, og rommet den fylte, ble stående tomt.
 
 ## Tallene
 
-Wikipedia oppgir et areal på 3270 kvadratmeter og en dybde på 213 meter, uten å si om de gjelder kammeret eller hele krateret. Live Science oppgir omtrent 210 meter dybde (700 fot), mer enn det dobbelte av høyden til Frihetsgudinnen med sokkel, og et gulvareal på omtrent 3120 kvadratmeter. Tallene avviker lite, og derfor står de her som en størrelsesorden.
+Kilden oppgir et areal på 3270 kvadratmeter og en dybde på 213 meter, uten å si om de gjelder kammeret eller hele krateret. Live Science oppgir omtrent 210 meter dybde (700 fot), mer enn det dobbelte av høyden til Frihetsgudinnen med sokkel, og et gulvareal på omtrent 3120 kvadratmeter. Tallene avviker lite, og derfor står de her som en størrelsesorden.
 
 ## Det siste utbruddet
 
-Wikipedia sier at vulkanen ikke har hatt utbrudd på 4000 år. Live Science sier for omtrent 4500 år siden. De to kildene er ikke enige, og ingen forklarer forskjellen.
+Kilden sier at vulkanen ikke har hatt utbrudd på 4000 år. Live Science sier for omtrent 4500 år siden. De to kildene er ikke enige, og ingen forklarer forskjellen.
 
 ## Oppdagelsen
 
-Wikipedia sier at huleutforskeren Árni B. Stefánsson oppdaget stedet i 1974. Live Science nevner ikke denne oppdagelsen, og ingen av kildene gjengir en tidligere nedstigning med tau.
+Kilden sier at huleutforskeren Árni B. Stefánsson oppdaget stedet i 1974. Live Science nevner ikke denne oppdagelsen, og ingen av kildene gjengir en tidligere nedstigning med tau.
 
 ## Heisen
 
-Ifølge Live Science har en heis med åpen kabin, bygd i 2010 for forskere, blitt brukt siden 2012 for å ta besøkende ned i kammeret. De går ned i et metallbur og kan deretter bevege seg fritt på hulegulvet. Wikipedia sier at turen «Inside the Volcano», fra selskapet 3H Travel, er den eneste som er åpen for allmennheten, og at stedet ble åpnet for besøkende i 2012.
+Ifølge Live Science har en heis med åpen kabin, bygd i 2010 for forskere, blitt brukt siden 2012 for å ta besøkende ned i kammeret. De går ned i et metallbur og kan deretter bevege seg fritt på hulegulvet. Kilden sier at turen «Inside the Volcano», fra selskapet 3H Travel, er den eneste som er åpen for allmennheten, og at stedet ble åpnet for besøkende i 2012.
 
 ## Fargene på veggene
 

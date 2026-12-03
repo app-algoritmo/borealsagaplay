@@ -14,11 +14,11 @@ fontes:
 tags: [Nábrók, calças de pele de morto, folclore, Islândia, Hólmavík, Jón Árnason, feitiçaria]
 ---
 
-Nábrók, ou «calça de cadáver» (em inglês, necropants), é, segundo a Wikipédia, um par de calças feitas de pele de um morto que, no folclore islandês, produzia dinheiro sem fim. A própria página diz que é «altamente improvável» que elas tenham existido fora do folclore.
+Nábrók, ou «calça de cadáver» (em inglês, necropants), é, segundo a fonte consultada, um par de calças feitas de pele de um morto que, no folclore islandês, produzia dinheiro sem fim. A própria página diz que é «altamente improvável» que elas tenham existido fora do folclore.
 
 ## A receita
 
-Dois amigos fazem um pacto: quando um morrer, o outro poderá usar o corpo. Depois da morte, o sobrevivente desenterra o corpo e arranca a pele da cintura para baixo, sem furá-la. A pele deve ser vestida na hora e, diz o relato, passa a crescer sobre quem a usa. Para ativar a magia, o usuário rouba uma moeda de uma viúva muito pobre, entre a Epístola e o Evangelho de uma das três grandes festas (Yule, Páscoa ou Pentecostes). A moeda vai para o pungur, que a tradução chama de «bolsos»; a Wikipédia observa que a palavra islandesa tem na verdade um sentido anatômico. Daí em diante a calça junta moedas de outras pessoas, e a primeira moeda não pode ser retirada. Quem a usa não pode tirá-la até perto do fim da vida, e precisa passá-la adiante uma perna por vez, começando pela direita, sob pena de pôr em risco a salvação da alma.
+Dois amigos fazem um pacto: quando um morrer, o outro poderá usar o corpo. Depois da morte, o sobrevivente desenterra o corpo e arranca a pele da cintura para baixo, sem furá-la. A pele deve ser vestida na hora e, diz o relato, passa a crescer sobre quem a usa. Para ativar a magia, o usuário rouba uma moeda de uma viúva muito pobre, entre a Epístola e o Evangelho de uma das três grandes festas (Yule, Páscoa ou Pentecostes). A moeda vai para o pungur, que a tradução chama de «bolsos»; a fonte consultada observa que a palavra islandesa tem na verdade um sentido anatômico. Daí em diante a calça junta moedas de outras pessoas, e a primeira moeda não pode ser retirada. Quem a usa não pode tirá-la até perto do fim da vida, e precisa passá-la adiante uma perna por vez, começando pela direita, sob pena de pôr em risco a salvação da alma.
 
 ## De onde vem
 
@@ -26,7 +26,7 @@ A fonte principal é a coletânea de folclore de Jón Árnason, de 1862. O alem�
 
 ## O museu
 
-O Museu de Feitiçaria e Bruxaria Islandesa, em Hólmavík, foi aberto em junho de 2000; a pesquisa para ele começou em 1996. Entre as peças ligadas a esse tema há um nábrók reconstruído, que a Wikipédia diz ser uma réplica, e não um original.
+O Museu de Feitiçaria e Bruxaria Islandesa, em Hólmavík, foi aberto em junho de 2000; a pesquisa para ele começou em 1996. Entre as peças ligadas a esse tema há um nábrók reconstruído, que a fonte consultada diz ser uma réplica, e não um original.
 
 ## Termos
 
@@ -34,6 +34,6 @@ Pungur: palavra islandesa traduzida como «bolsos». Epístola e Evangelho: duas
 
 ## O que fica incerto
 
-A Wikipédia não cita nenhuma evidência de uso real; uma fonte citada diz que as calças «só existiram nas lendas locais». O papel com o sinal mágico (nábrókarstafur) aparece em literatura recente, e outros manuscritos dão nomes diferentes ao mesmo sinal. As datas dos relatos antigos não estão nas páginas consultadas.
+A fonte consultada não cita nenhuma evidência de uso real; uma fonte citada diz que as calças «só existiram nas lendas locais». O papel com o sinal mágico (nábrókarstafur) aparece em literatura recente, e outros manuscritos dão nomes diferentes ao mesmo sinal. As datas dos relatos antigos não estão nas páginas consultadas.
 
 Para mover a bolsa e pegar as moedas que caem, sem as pedras, jogue [A bolsa de moedas](/pt/jogo-a-bolsa-de-moedas/).

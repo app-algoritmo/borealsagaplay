@@ -14,7 +14,7 @@ BTJogo.registrar({
     "sub": "Sveinn Estridsson reinou na Dinamarca de 1047 a 1076, e por volta de 1060 a Igreja já tinha dioceses. Aqui você toca nos decretos que surgem na mesa do rei e evita os selos falsos. Toque em os decretos assim que aparecer, ou use as teclas 1 a 6. Não toque em os selos falsos: isso é erro. O que sumir sozinho não pune você. Pegue 12 antes do tempo acabar. Três erros encerram o jogo.",
     "perdeu": "Um selo falso te enganou",
     "v1": "Os decretos estão assinados!",
-    "v2": "Segundo a Wikipédia, Sveinn Estridsson reinou de 1047 a 1076, as dioceses foram organizadas por volta de 1060, e vários filhos dele se tornaram reis. Adão de Bremen escreve do ponto de vista da Igreja e de fora do reino, e a data da morte é 1074 ou 1076. Os decretos, os selos e a mesa do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, Sveinn Estridsson reinou de 1047 a 1076, as dioceses foram organizadas por volta de 1060, e vários filhos dele se tornaram reis. Adão de Bremen escreve do ponto de vista da Igreja e de fora do reino, e a data da morte é 1074 ou 1076. Os decretos, os selos e a mesa do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Acertos",
     "dica": "Toque no que aparecer, menos no que não serve"
   },
@@ -30,7 +30,7 @@ BTJogo.registrar({
     "sub": "Sveinn Estridsson reigned in Denmark from 1047 to 1076, and around 1060 the Church already had dioceses. Here you tap the decrees that rise on the king's table and avoid the false seals. Tap the decrees as soon as it appears, or use keys 1 to 6. Do not tap the false seals: that is a mistake. Whatever disappears by itself costs you nothing. Get 12 before time runs out. Three mistakes end the game.",
     "perdeu": "A false seal fooled you",
     "v1": "The decrees are signed!",
-    "v2": "According to Wikipedia, Sveinn Estridsson reigned from 1047 to 1076, the dioceses were organized around 1060, and several of his sons became kings. Adam of Bremen writes from the Church's point of view and from outside the kingdom, and the date of death is 1074 or 1076. The decrees, the seals and the table in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, Sveinn Estridsson reigned from 1047 to 1076, the dioceses were organized around 1060, and several of his sons became kings. Adam of Bremen writes from the Church's point of view and from outside the kingdom, and the date of death is 1074 or 1076. The decrees, the seals and the table in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Hits",
     "dica": "Tap what appears, except the wrong ones"
   },
@@ -46,7 +46,7 @@ BTJogo.registrar({
     "sub": "Sven Estridsen regjerte i Danmark fra 1047 til 1076, og omkring 1060 hadde kirken allerede bispedømmer. Her trykker du på dekretene som dukker opp på kongens bord og unngår de falske seglene. Trykk på dekretene så snart det dukker opp, eller bruk tastene 1 til 6. Ikke trykk på de falske seglene: det er en feil. Det som forsvinner av seg selv, koster ingenting. Ta 12 før tiden er ute. Tre feil avslutter spillet.",
     "perdeu": "Et falskt segl lurte deg",
     "v1": "Dekretene er signert!",
-    "v2": "Ifølge Wikipedia regjerte Sven Estridsen fra 1047 til 1076, bispedømmene ble organisert omkring 1060, og flere av sønnene hans ble konger. Adam av Bremen skriver fra kirkens synspunkt og utenfra riket, og dødsdatoen er 1074 eller 1076. Dekretene, seglene og bordet i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden regjerte Sven Estridsen fra 1047 til 1076, bispedømmene ble organisert omkring 1060, og flere av sønnene hans ble konger. Adam av Bremen skriver fra kirkens synspunkt og utenfra riket, og dødsdatoen er 1074 eller 1076. Dekretene, seglene og bordet i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Treff",
     "dica": "Trykk på det som dukker opp, unntatt de gale"
   },
@@ -62,7 +62,7 @@ BTJogo.registrar({
     "sub": "Svend Estridsson reinó en Dinamarca de 1047 a 1076, y hacia 1060 la Iglesia ya tenía diócesis. Aquí tocas los decretos que surgen en la mesa del rey y evitas los sellos falsos. Toca los decretos en cuanto aparezca, o usa las teclas 1 a 6. No toques los sellos falsos: eso es un error. Lo que desaparezca solo no te castiga. Consigue 12 antes de que acabe el tiempo. Tres errores terminan el juego.",
     "perdeu": "Un sello falso te engañó",
     "v1": "¡Los decretos están firmados!",
-    "v2": "Según Wikipedia, Svend Estridsson reinó de 1047 a 1076, las diócesis se organizaron hacia 1060, y varios de sus hijos llegaron a reyes. Adán de Bremen escribe desde el punto de vista de la Iglesia y desde fuera del reino, y la fecha de la muerte es 1074 o 1076. Los decretos, los sellos y la mesa del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, Svend Estridsson reinó de 1047 a 1076, las diócesis se organizaron hacia 1060, y varios de sus hijos llegaron a reyes. Adán de Bremen escribe desde el punto de vista de la Iglesia y desde fuera del reino, y la fecha de la muerte es 1074 o 1076. Los decretos, los sellos y la mesa del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Aciertos",
     "dica": "Toca lo que aparezca, menos lo que no sirve"
   }

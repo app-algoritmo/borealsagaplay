@@ -1,6 +1,6 @@
 ---
 titulo: "Anne Pedersdotter: the widow of the pastor Absalon Beyer, accused of witchcraft in Bergen, the letter of 1575, the trial of 1590 and the Witch Stone of 2002"
-resumo: "Anne Pedersdotter, widow of a Bergen pastor, was condemned for witchcraft in 1590, in one of the best-documented cases in Norway. See what Wikipedia tells about the two accusations, the trial, what was said of her and what remains in memory."
+resumo: "Anne Pedersdotter, widow of a Bergen pastor, was condemned for witchcraft in 1590, in one of the best-documented cases in Norway. See what the source consulted tells about the two accusations, the trial, what was said of her and what remains in memory."
 secao: "Viking Age"
 natureza: "Documented history"
 autor: "Paulo Fernando de Barros"
@@ -13,7 +13,7 @@ fontes:
 tags: [Anne Pedersdotter, Bergen, Absalon Pederssøn Beyer, witch hunt, Nordnes, 1590, Norway]
 ---
 
-Anne Pedersdotter (about 1530 – 7 April 1590) was, according to Wikipedia, a Norwegian woman accused of witchcraft, in one of the best-documented cases of the many Norwegian witch hunts of the 16th and 17th centuries. She was born in the first half of the 16th century in Trondheim, the daughter of an official; her brother, Søren Pederssøn, later became a judge in the city.
+Anne Pedersdotter (about 1530 – 7 April 1590) was, according to the source consulted, a Norwegian woman accused of witchcraft, in one of the best-documented cases of the many Norwegian witch hunts of the 16th and 17th centuries. She was born in the first half of the 16th century in Trondheim, the daughter of an official; her brother, Søren Pederssøn, later became a judge in the city.
 
 ## The husband and the first accusation
 
@@ -25,7 +25,7 @@ In early 1590 the accusations became a formal charge. The main accuser was the b
 
 ## What was said
 
-She was accused of killing five or six people, among them a small child, by casting sickness, and of killing a pear tree. A servant, Elina, who had served her for twenty years, said Anne used her as a broomstick to fly to gatherings at Lyderhorn and Fløyen. Other witnesses said they had seen her with demons. Wikipedia records that Anne defended herself with notable composure; about the child, she said many die in the city and that she had not killed them all.
+She was accused of killing five or six people, among them a small child, by casting sickness, and of killing a pear tree. A servant, Elina, who had served her for twenty years, said Anne used her as a broomstick to fly to gatherings at Lyderhorn and Fløyen. Other witnesses said they had seen her with demons. The source consulted records that Anne defended herself with notable composure; about the child, she said many die in the city and that she had not killed them all.
 
 ## The sentence and the memory
 

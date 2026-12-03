@@ -14,7 +14,7 @@ BTJogo.registrar({
     "sub": "Em Torsåker, na Suécia, uma pedra de memória foi erguida em 1975 para lembrar as 71 pessoas executadas em 1675. Aqui você empilha com precisão os blocos da pedra, um sobre o outro. Um bloco vai de um lado a outro. Toque na tela, ou aperte Espaço, para soltá-lo sobre a colina de Torsåker. O que sobrar para fora cai, e a pilha fica mais estreita, mas nunca menos que um mínimo. Errar o alvo por completo é erro. Empilhe 10 antes do tempo acabar. Três erros encerram o jogo.",
     "perdeu": "A pedra desabou",
     "v1": "A pedra está de pé!",
-    "v2": "Segundo a Wikipédia, os julgamentos de Torsåker, em 1675, foram os maiores julgamentos de bruxas da história sueca: cerca de cem acusados, 71 decapitados e queimados num só dia, com testemunho de crianças obtido sob coerção. Em 1975 foi erguida em Torsåker uma pedra de memória. As fontes principais são de segunda mão, e a página aponta datas que não batem. Os blocos do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, os julgamentos de Torsåker, em 1675, foram os maiores julgamentos de bruxas da história sueca: cerca de cem acusados, 71 decapitados e queimados num só dia, com testemunho de crianças obtido sob coerção. Em 1975 foi erguida em Torsåker uma pedra de memória. As fontes principais são de segunda mão, e a página aponta datas que não batem. Os blocos do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Níveis",
     "dica": "Toque para soltar o bloco"
   },
@@ -30,7 +30,7 @@ BTJogo.registrar({
     "sub": "In Torsåker, Sweden, a memorial stone was erected in 1975 to remember the 71 people executed in 1675. Here you stack the blocks of the stone with precision, one on top of the other. A block slides from side to side. Tap the screen, or press Space, to drop it on the hill of Torsåker. Whatever overhangs falls off and the stack gets narrower, but never below a minimum. Missing the stack completely is a mistake. Stack 10 before time runs out. Three mistakes end the game.",
     "perdeu": "The stone collapsed",
     "v1": "The stone stands!",
-    "v2": "According to Wikipedia, the Torsåker trials, in 1675, were the largest witch trials in Swedish history: about a hundred accused, 71 beheaded and burned in a single day, with testimony from children obtained under coercion. In 1975 a memorial stone was erected in Torsåker. The main sources are secondhand, and the page points out dates that do not fit. The blocks in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, the Torsåker trials, in 1675, were the largest witch trials in Swedish history: about a hundred accused, 71 beheaded and burned in a single day, with testimony from children obtained under coercion. In 1975 a memorial stone was erected in Torsåker. The main sources are secondhand, and the page points out dates that do not fit. The blocks in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Levels",
     "dica": "Tap to drop the block"
   },
@@ -46,7 +46,7 @@ BTJogo.registrar({
     "sub": "I Torsåker i Sverige ble det reist en minnestein i 1975 til minne om de 71 som ble henrettet i 1675. Her stabler du blokkene i steinen presist, den ene oppå den andre. En blokk glir fra side til side. Trykk på skjermen, eller trykk Mellomrom, for å slippe den på høyden i Torsåker. Det som henger utenfor, faller av, og stabelen blir smalere, men aldri under et minimum. Å bomme helt er en feil. Stable 10 før tiden er ute. Tre feil avslutter spillet.",
     "perdeu": "Steinen raste",
     "v1": "Steinen står!",
-    "v2": "Ifølge Wikipedia var Torsåker-prosessene i 1675 de største hekseprosessene i svensk historie: omtrent hundre anklaget, 71 halshogd og brent på én dag, med vitnesbyrd fra barn fremtvunget med tvang. I 1975 ble det reist en minnestein i Torsåker. Hovedkildene er annenhånds, og siden peker på datoer som ikke stemmer. Blokkene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden var Torsåker-prosessene i 1675 de største hekseprosessene i svensk historie: omtrent hundre anklaget, 71 halshogd og brent på én dag, med vitnesbyrd fra barn fremtvunget med tvang. I 1975 ble det reist en minnestein i Torsåker. Hovedkildene er annenhånds, og siden peker på datoer som ikke stemmer. Blokkene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Nivåer",
     "dica": "Trykk for å slippe blokken"
   },
@@ -62,7 +62,7 @@ BTJogo.registrar({
     "sub": "En Torsåker, Suecia, se erigió en 1975 una piedra de memoria para recordar a las 71 personas ejecutadas en 1675. Aquí apilas con precisión los bloques de la piedra, uno sobre otro. Un bloque se desliza de un lado a otro. Toca la pantalla, o pulsa Espacio, para soltarlo sobre la colina de Torsåker. Lo que sobresalga cae, y la pila se estrecha, pero nunca por debajo de un mínimo. Fallar del todo es un error. Apila 10 antes de que acabe el tiempo. Tres errores terminan el juego.",
     "perdeu": "La piedra se derrumbó",
     "v1": "¡La piedra está en pie!",
-    "v2": "Según Wikipedia, los juicios de Torsåker, en 1675, fueron los mayores juicios de brujas de la historia sueca: unos cien acusados, 71 decapitados y quemados en un solo día, con testimonio de niños obtenido bajo coerción. En 1975 se erigió en Torsåker una piedra de memoria. Las fuentes principales son de segunda mano, y la página señala fechas que no encajan. Los bloques del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, los juicios de Torsåker, en 1675, fueron los mayores juicios de brujas de la historia sueca: unos cien acusados, 71 decapitados y quemados en un solo día, con testimonio de niños obtenido bajo coerción. En 1975 se erigió en Torsåker una piedra de memoria. Las fuentes principales son de segunda mano, y la página señala fechas que no encajan. Los bloques del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Niveles",
     "dica": "Toca para soltar el bloque"
   }

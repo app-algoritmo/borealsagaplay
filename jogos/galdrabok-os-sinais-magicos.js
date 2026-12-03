@@ -147,7 +147,7 @@ BTJogo.registrar({
     "sub": "A Galdrabók, pequeno livro islandês de cerca de 1600, reúne 47 feitiços e sinais mágicos, os galdrastafir. Aqui você carrega os sinais copiados do livro até a base da mesma cor, numa sala de madeira. Segure o dedo na tela para caminhar, ou use as setas ou WASD. Procure 4 sinais mágicos pelo cenário. Ao chegar perto de um deles, você estica o braço e o carrega, um de cada vez. Leve cada um à base da mesma cor, e cada acerto dá um pouco de tempo extra. Cuidado com o guarda que patrulha: se ele te alcançar, o objeto volta ao lugar de origem. Com todos no lugar, o portão se abre: atravesse-o antes do tempo acabar.",
     "perdeu": "O guarda levou os sinais",
     "v1": "Os sinais estão no lugar!",
-    "v2": "Segundo a Wikipédia, a Galdrabók reúne 47 feitiços e sinais mágicos, com material rúnico e os símbolos islandeses chamados galdrastafir, e foi compilada por quatro pessoas, três islandeses e um dinamarquês, a partir de cerca de 1600. As fontes consultadas não dizem se os feitiços foram usados na prática. As cores e as bases do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
+    "v2": "Segundo a fonte consultada, a Galdrabók reúne 47 feitiços e sinais mágicos, com material rúnico e os símbolos islandeses chamados galdrastafir, e foi compilada por quatro pessoas, três islandeses e um dinamarquês, a partir de cerca de 1600. As fontes consultadas não dizem se os feitiços foram usados na prática. As cores e as bases do jogo são invenção. O jogo em si, com seus objetos e regras, é invenção.",
     "h1": "Sinais",
     "dica": "Chegue perto de um objeto para pegá-lo"
   },
@@ -163,7 +163,7 @@ BTJogo.registrar({
     "sub": "The Galdrabók, a small Icelandic book from about 1600, gathers 47 spells and magical signs, the galdrastafir. Here you carry the signs copied from the book to the base of the same colour, in a wooden room. Hold your finger on the screen to walk, or use the arrow keys or WASD. Look for 4 magical signs around the scene. Get close to one and you reach out and carry it, one at a time. Take each to the base of the same colour, and each success adds a little extra time. Beware the guard on patrol: if he catches you, the object goes back to where it started. With all of them in place the gate opens: walk through it before time runs out.",
     "perdeu": "The guard took the signs",
     "v1": "The signs are in place!",
-    "v2": "According to Wikipedia, the Galdrabók gathers 47 spells and magical signs, with runic material and the Icelandic symbols called galdrastafir, and was compiled by four people, three Icelanders and one Dane, from about 1600. The sources consulted do not say whether the spells were used in practice. The colours and bases in the game are invention. The game itself, with its objects and rules, is invention.",
+    "v2": "According to the source consulted, the Galdrabók gathers 47 spells and magical signs, with runic material and the Icelandic symbols called galdrastafir, and was compiled by four people, three Icelanders and one Dane, from about 1600. The sources consulted do not say whether the spells were used in practice. The colours and bases in the game are invention. The game itself, with its objects and rules, is invention.",
     "h1": "Signs",
     "dica": "Get close to an object to pick it up"
   },
@@ -179,7 +179,7 @@ BTJogo.registrar({
     "sub": "Galdrabók, en liten islandsk bok fra omkring 1600, samler 47 trolldomsformler og magiske tegn, galdrastafir. Her bærer du tegnene kopiert fra boken til sokkelen med samme farge, i et trerom. Hold fingeren på skjermen for å gå, eller bruk piltastene eller WASD. Let etter 4 magiske tegn rundt i scenen. Kommer du nær en av dem, rekker du ut armen og bærer den, én om gangen. Bær hver til sokkelen med samme farge, og hver riktige gir litt ekstra tid. Pass deg for vakten som patruljerer: tar han deg, går gjenstanden tilbake dit den lå. Med alle på plass åpner porten seg: gå gjennom den før tiden er ute.",
     "perdeu": "Vakten tok tegnene",
     "v1": "Tegnene er på plass!",
-    "v2": "Ifølge Wikipedia samler Galdrabók 47 trolldomsformler og magiske tegn, med runemateriale og de islandske symbolene kalt galdrastafir, og ble satt sammen av fire personer, tre islendinger og en dansk, fra omkring 1600. Kildene som er brukt, sier ikke om formlene ble brukt i praksis. Fargene og sokkelene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
+    "v2": "Ifølge kilden samler Galdrabók 47 trolldomsformler og magiske tegn, med runemateriale og de islandske symbolene kalt galdrastafir, og ble satt sammen av fire personer, tre islendinger og en dansk, fra omkring 1600. Kildene som er brukt, sier ikke om formlene ble brukt i praksis. Fargene og sokkelene i spillet er oppfinnelse. Selve spillet, med gjenstander og regler, er oppfinnelse.",
     "h1": "Tegn",
     "dica": "Gå nær en gjenstand for å ta den"
   },
@@ -195,7 +195,7 @@ BTJogo.registrar({
     "sub": "La Galdrabók, pequeño libro islandés de hacia 1600, reúne 47 hechizos y signos mágicos, los galdrastafir. Aquí cargas los signos copiados del libro hasta la base del mismo color, en una sala de madera. Mantén el dedo en la pantalla para caminar, o usa las flechas o WASD. Busca 4 signos mágicos por el escenario. Al acercarte a uno, estiras el brazo y lo cargas, de uno en uno. Lleva cada uno a la base del mismo color, y cada acierto da un poco de tiempo extra. Cuidado con el guardia que patrulla: si te alcanza, el objeto vuelve a su lugar de origen. Con todos en su sitio, la puerta se abre: atraviésala antes de que se acabe el tiempo.",
     "perdeu": "El guardia se llevó los signos",
     "v1": "¡Los signos están en su lugar!",
-    "v2": "Según Wikipedia, la Galdrabók reúne 47 hechizos y signos mágicos, con material rúnico y los símbolos islandeses llamados galdrastafir, y fue compilada por cuatro personas, tres islandeses y un danés, a partir de hacia 1600. Las fuentes consultadas no dicen si los hechizos se usaron en la práctica. Los colores y las bases del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
+    "v2": "Según la fuente consultada, la Galdrabók reúne 47 hechizos y signos mágicos, con material rúnico y los símbolos islandeses llamados galdrastafir, y fue compilada por cuatro personas, tres islandeses y un danés, a partir de hacia 1600. Las fuentes consultadas no dicen si los hechizos se usaron en la práctica. Los colores y las bases del juego son invención. El juego en sí, con sus objetos y reglas, es invención.",
     "h1": "Signos",
     "dica": "Acércate a un objeto para tomarlo"
   }

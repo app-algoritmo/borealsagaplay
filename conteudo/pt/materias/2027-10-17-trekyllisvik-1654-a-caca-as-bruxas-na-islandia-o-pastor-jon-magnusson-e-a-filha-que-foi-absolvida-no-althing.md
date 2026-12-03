@@ -15,11 +15,11 @@ fontes:
 tags: [Trékyllisvík, Jón Magnússon, Píslarsaga, bruxaria, Islândia, 1654, Strandir]
 ---
 
-Em 1654, três homens foram executados em Trékyllisvík, na região de Strandir, nos Fiordes do Oeste da Islândia. A página do Museu de Feitiçaria e Bruxaria Islandesa diz só isso, sem nomes. A Wikipédia, no verbete do pastor Jón Magnússon, diz que os três foram queimados e que o prefeito Þorleifur Kortsson teve papel decisivo; ele passou os primeiros anos em Hamburgo, onde o medo de bruxas era intenso.
+Em 1654, três homens foram executados em Trékyllisvík, na região de Strandir, nos Fiordes do Oeste da Islândia. A página do Museu de Feitiçaria e Bruxaria Islandesa diz só isso, sem nomes. A fonte consultada, no verbete do pastor Jón Magnússon, diz que os três foram queimados e que o prefeito Þorleifur Kortsson teve papel decisivo; ele passou os primeiros anos em Hamburgo, onde o medo de bruxas era intenso.
 
 ## O pastor e os Jón Jónsson
 
-Jón Magnússon, nascido por volta de 1610 e morto em 1696, era pastor em Eyri desde 1644. No outono de 1655, adoeceu e culpou dois paroquianos, pai e filho com o mesmo nome, Jón Jónsson. A Wikipédia conta que o filho tinha pedido em casamento a enteada do pastor, Rannveig, e ele recusou. Os dois foram presos em março de 1656, confessaram feitiços populares, negaram pacto com o Diabo e foram queimados em 10 de abril de 1656.
+Jón Magnússon, nascido por volta de 1610 e morto em 1696, era pastor em Eyri desde 1644. No outono de 1655, adoeceu e culpou dois paroquianos, pai e filho com o mesmo nome, Jón Jónsson. A fonte consultada conta que o filho tinha pedido em casamento a enteada do pastor, Rannveig, e ele recusou. Os dois foram presos em março de 1656, confessaram feitiços populares, negaram pacto com o Diabo e foram queimados em 10 de abril de 1656.
 
 ## A filha e a Píslarsaga
 
@@ -27,7 +27,7 @@ Jón Magnússon, nascido por volta de 1610 e morto em 1696, era pastor em Eyri d
 
 ## No país inteiro
 
-A Wikipédia diz que houve 120 processos de feitiçaria entre 1604 e 1720 e 22 execuções confirmadas entre 1625 e 1685, 20 de homens e 2 de mulheres. A última foi a de Sveinn Árnason, em 1683. Em 1690, um decreto exigiu que casos capitais fossem enviados a Copenhague, e eles diminuíram.
+A fonte consultada diz que houve 120 processos de feitiçaria entre 1604 e 1720 e 22 execuções confirmadas entre 1625 e 1685, 20 de homens e 2 de mulheres. A última foi a de Sveinn Árnason, em 1683. Em 1690, um decreto exigiu que casos capitais fossem enviados a Copenhague, e eles diminuíram.
 
 ## Termos
 
@@ -35,6 +35,6 @@ Strandir: região dos Fiordes do Oeste. Althing: assembleia nacional islandesa. 
 
 ## O que fica incerto
 
-Os três queimados de 1654 não têm nome nas páginas consultadas. A Wikipédia diz que três foram queimados; o museu diz apenas «executados». A Wikipédia afirma 20 homens e 2 mulheres entre os executados, e anota uma mulher, Galdra-Manga, como não confirmada. As fontes não dizem se Jón Magnússon realmente acreditava ter sido enfeitiçado ou se agiu por rancor.
+Os três queimados de 1654 não têm nome nas páginas consultadas. A fonte consultada diz que três foram queimados; o museu diz apenas «executados». A fonte consultada afirma 20 homens e 2 mulheres entre os executados, e anota uma mulher, Galdra-Manga, como não confirmada. As fontes não dizem se Jón Magnússon realmente acreditava ter sido enfeitiçado ou se agiu por rancor.
 
 Para levar cada frase à época certa, antes de 1656, de 1656 em diante ou a do que fica incerto, jogue [Cada frase na sua época](/pt/jogo-cada-frase-na-sua-epoca/).
