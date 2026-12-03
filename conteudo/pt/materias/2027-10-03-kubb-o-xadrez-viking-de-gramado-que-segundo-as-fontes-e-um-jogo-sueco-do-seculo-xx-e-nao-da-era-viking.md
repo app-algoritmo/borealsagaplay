@@ -49,4 +49,4 @@ Kubb: bloco de madeira alvo do jogo, e nome do jogo. Hnefatafl: jogo de tabuleir
 
 A ligação do kubb com jogos parecidos, como o kyykkä da Carélia, o bunnock siberiano, um jogo polonês do século XVI e o jogo alemão kaisers, de 1800, não está provada. A identificação do kägelkrig como ancestral é interpretação de Wallin. O registro de 1931 é o primeiro uso conhecido do nome, não necessariamente a primeira vez que o jogo foi jogado. E as regras variam entre países.
 
-Para defender o rei dos bastões que cruzam o campo, jogue [O rei no gramado](/pt/jogo-o-rei-no-gramado-2/).
+Para defender o rei dos bastões que cruzam o campo, jogue [O rei no gramado](/pt/jogo-o-rei-no-gramado/).

@@ -49,4 +49,4 @@ Kubb: bloque de madera que es blanco del juego, y nombre del juego. Hnefatafl: j
 
 El vínculo del kubb con juegos parecidos, como el kyykkä de Carelia, el bunnock siberiano, un juego polaco del siglo XVI y el juego alemán kaisers, de 1800, no está probado. La identificación del kägelkrig como antepasado es interpretación de Wallin. El registro de 1931 es el primer uso conocido del nombre, no necesariamente la primera vez que se jugó. Y las reglas varían entre países.
 
-Para defender al rey de los bastones que cruzan el campo, juega [El rey en el césped](/es/juego-el-rey-en-el-cesped-2/).
+Para defender al rey de los bastones que cruzan el campo, juega [El rey en el césped](/es/juego-el-rey-en-el-cesped/).

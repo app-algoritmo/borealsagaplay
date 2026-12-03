@@ -57,4 +57,4 @@ Tölt: andadura de quatro tempos, característica da raça. Skeið: passo voado,
 
 As datas dos primeiros cavalos, 860 a 935, vêm de uma única fonte de turismo, e a precisão é a de quem resume. A proibição de 982 é uma data que as obras de referência repetem, mas a fonte principal não diz como foi aplicada. E a ligação dos cavalos com sagas e brigas de cavalos, famosas na literatura islandesa, não foi comprovada nas fontes consultadas: serve de pista, não de prova.
 
-Para correr com o tölt pelas pradarias da Islândia, jogue [O tölt nas pradarias](/pt/jogo-o-tolt-nas-pradarias-2/).
+Para correr com o tölt pelas pradarias da Islândia, jogue [O tölt nas pradarias](/pt/jogo-o-tolt-nas-pradarias/).

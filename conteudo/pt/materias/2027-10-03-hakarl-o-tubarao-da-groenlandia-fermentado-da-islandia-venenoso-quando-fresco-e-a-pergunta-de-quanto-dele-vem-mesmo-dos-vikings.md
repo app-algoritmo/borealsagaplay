@@ -49,4 +49,4 @@ Fermentação: transformação de um alimento por micro-organismos, que aqui tam
 
 A fonte afirma que os vikings enterravam o tubarão, mas não dá data nem extensão da prática. Também não identifica os compostos que tornam a carne fresca tóxica, além do ácido úrico, nem como a fermentação os elimina. Não sabemos, portanto, se a técnica descrita é a mesma de mil anos atrás, e é prudente chamar a origem de tradição popular, e não de fato documentado. A segurança do prato também não é tratada. Quem for provar deve seguir as regras de produtores e de vendedores reconhecidos.
 
-Para pegar os pedaços de tubarão e deixar passar o que estragou, jogue [A bandeja de tubarão](/pt/jogo-a-bandeja-de-tubarao-2/).
+Para pegar os pedaços de tubarão e deixar passar o que estragou, jogue [A bandeja de tubarão](/pt/jogo-a-bandeja-de-tubarao/).

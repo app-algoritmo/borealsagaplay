@@ -49,4 +49,4 @@ Kubb: en trekubbe som er mål i spillet, og navnet på spillet. Hnefatafl: et ga
 
 Koblingen mellom kubb og lignende spill, som det karelske kyykkä, det sibirske bunnock, et polsk spill fra 1500-tallet og det tyske spillet kaisers fra 1800, er ikke bevist. Identifiseringen av kägelkrig som forfader er Wallins tolkning. Registreringen fra 1931 er den første kjente bruken av navnet, ikke nødvendigvis første gang spillet ble spilt. Og reglene varierer mellom land.
 
-For å forsvare kongen mot kjeppene som krysser banen, spill [Kongen på plenen](/no/spill-kongen-pa-plenen-2/).
+For å forsvare kongen mot kjeppene som krysser banen, spill [Kongen på plenen](/no/spill-kongen-pa-plenen/).

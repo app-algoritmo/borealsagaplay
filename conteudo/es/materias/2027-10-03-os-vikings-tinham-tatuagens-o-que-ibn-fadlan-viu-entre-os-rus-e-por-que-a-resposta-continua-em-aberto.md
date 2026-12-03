@@ -45,4 +45,4 @@ Rus: grupo de origen escandinavo que comerciaba y se asentó en la región del V
 
 No sabemos si los rus de Ibn Fadlan estaban tatuados, si la palabra árabe significa tatuaje u otra cosa, ni si la costumbre existía entre los escandinavos de Escandinavia. También es imposible decir cuántas personas llevaban dibujos ni con qué significado. Lo que hay es un relato aislado de un viajero, y la ausencia de piel conservada impide confirmarlo o refutarlo.
 
-Para marcar el compás de cada dibujo sin perder el ritmo, juega [El dibujo al compás](/es/juego-el-dibujo-al-compas-2/).
+Para marcar el compás de cada dibujo sin perder el ritmo, juega [El dibujo al compás](/es/juego-el-dibujo-al-compas/).

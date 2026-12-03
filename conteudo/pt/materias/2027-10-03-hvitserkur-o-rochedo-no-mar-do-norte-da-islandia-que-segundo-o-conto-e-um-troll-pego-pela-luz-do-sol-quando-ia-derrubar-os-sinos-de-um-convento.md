@@ -49,4 +49,4 @@ Dique: rocha vulcânica que se solidificou numa fenda e fica de pé quando a roc
 
 O conto do troll de Strandir é folclore, e a fonte não dá outra versão nem data. A página não cita fontes geológicas além do livro mencionado, e a própria autora diz não ser especialista. Um terremoto de 1963 em Skagafjörður é descrito como de magnitude 7, mas sem fonte. Ela também não afirma que a história tenha relação com a era viking. As fotos da página são de 2010, e a situação do concreto e do rochedo pode ter mudado.
 
-Para correr pela praia de Vatnsnes até o rochedo antes do sol nascer, jogue [A corrida antes do sol](/pt/jogo-a-corrida-antes-do-sol-2/).
+Para correr pela praia de Vatnsnes até o rochedo antes do sol nascer, jogue [A corrida antes do sol](/pt/jogo-a-corrida-antes-do-sol/).

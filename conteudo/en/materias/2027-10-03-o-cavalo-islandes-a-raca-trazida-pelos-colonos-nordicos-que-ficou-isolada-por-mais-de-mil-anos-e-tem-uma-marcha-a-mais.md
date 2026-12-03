@@ -57,4 +57,4 @@ Tölt: a four-beat gait, characteristic of the breed. Skeið: the flying pace, i
 
 The dates of the first horses, 860 to 935, come from a single tourism source, and the precision is that of a summary. The ban of 982 is a date the reference works repeat, but the main source does not say how it was enforced. And the link between the horses and sagas and horse fights, famous in Icelandic literature, has not been proven in the sources consulted: it serves as a clue, not as proof.
 
-To race with the tölt across the pastures of Iceland, play [The tölt across the pastures](/game-the-tolt-across-the-pastures-2/).
+To race with the tölt across the pastures of Iceland, play [The tölt across the pastures](/game-the-tolt-across-the-pastures/).

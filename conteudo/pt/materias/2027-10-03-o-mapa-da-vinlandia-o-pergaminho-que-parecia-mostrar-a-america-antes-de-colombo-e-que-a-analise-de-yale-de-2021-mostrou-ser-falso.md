@@ -49,4 +49,4 @@ Anatásio: forma cristalina do dióxido de titânio. Pergaminho: pele de animal 
 
 A conclusão de Yale é firme, e o curador Raymond Clemens diz: «O Mapa da Vinlândia é uma falsificação». Mas as fontes que li não dizem quem fez a falsificação, quando, nem por quê. E a falsidade do mapa não diz nada sobre a Vinlândia real: os vestígios nórdicos de L'Anse aux Meadows, no Canadá, são outra questão, que este texto não trata.
 
-Para separar o que é antigo do que é recente, como um conservador diante da folha, jogue [O que é antigo, o que é novo](/pt/jogo-o-que-e-antigo-o-que-e-novo-2/).
+Para separar o que é antigo do que é recente, como um conservador diante da folha, jogue [O que é antigo, o que é novo](/pt/jogo-o-que-e-antigo-o-que-e-novo/).

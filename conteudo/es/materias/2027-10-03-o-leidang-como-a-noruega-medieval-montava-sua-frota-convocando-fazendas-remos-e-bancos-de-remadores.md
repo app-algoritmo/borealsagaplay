@@ -45,4 +45,4 @@ Leiðangr: palabra nórdica antigua para la convocatoria de la flota. Skipreide:
 
 La fecha y la forma del sistema noruego se discuten. Los historiadores Niels Lund y Sverre Bagge discrepan: Lund cree que no había un leidang verdadero en Dinamarca antes de 1170, y Bagge discrepa de esa visión. Las cifras de hombres por granja y de remos varían según la fuente, y algunas afirmaciones de las obras de referencia no tienen cita. El vínculo con Haakon el Bueno viene de las sagas, que se escribieron mucho después. En cuanto al servicio en la práctica, no sabemos cuántas veces se convocó realmente la flota en cada generación.
 
-Para apilar los remos y los cofres de un barco del leidang antes de que la flota zarpe, juega [Los cofres del barco](/es/juego-los-cofres-del-barco-2/).
+Para apilar los remos y los cofres de un barco del leidang antes de que la flota zarpe, juega [Los cofres del barco](/es/juego-los-cofres-del-barco/).

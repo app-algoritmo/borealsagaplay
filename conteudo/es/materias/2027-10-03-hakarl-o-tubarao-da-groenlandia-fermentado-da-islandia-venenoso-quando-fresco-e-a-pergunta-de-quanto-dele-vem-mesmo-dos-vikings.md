@@ -49,4 +49,4 @@ Fermentación: transformación de un alimento por microorganismos, que aquí tam
 
 La fuente afirma que los vikingos enterraban el tiburón, pero no da fecha ni extensión de la práctica. Tampoco identifica los compuestos que hacen tóxica la carne fresca, aparte del ácido úrico, ni cómo la fermentación los elimina. No sabemos, por tanto, si la técnica descrita es la misma de hace mil años, y es prudente llamar al origen una tradición popular, no un hecho documentado. La seguridad del plato tampoco se trata. Quien vaya a probarlo debe seguir las normas de productores y vendedores reconocidos.
 
-Para atrapar los trozos de tiburón y dejar pasar lo que se ha echado a perder, juega [La bandeja de tiburón](/es/juego-la-bandeja-de-tiburon-2/).
+Para atrapar los trozos de tiburón y dejar pasar lo que se ha echado a perder, juega [La bandeja de tiburón](/es/juego-la-bandeja-de-tiburon/).

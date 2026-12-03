@@ -57,4 +57,4 @@ Tölt: aire de cuatro tiempos, característico de la raza. Skeið: paso volado, 
 
 Las fechas de los primeros caballos, 860 a 935, vienen de una sola fuente de turismo, y la precisión es la de un resumen. La prohibición de 982 es una fecha que repiten las obras de referencia, pero la fuente principal no dice cómo se aplicó. Y el vínculo de los caballos con las sagas y las peleas de caballos, famosas en la literatura islandesa, no se ha probado en las fuentes consultadas: sirve de pista, no de prueba.
 
-Para correr al tölt por las praderas de Islandia, juega [El tölt por las praderas](/es/juego-el-tolt-por-las-praderas-2/).
+Para correr al tölt por las praderas de Islandia, juega [El tölt por las praderas](/es/juego-el-tolt-por-las-praderas/).

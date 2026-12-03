@@ -49,4 +49,4 @@ Geysa: an Old Norse verb, «to gush». Sinter: a mineral deposit that hot water 
 
 The date of 1150 is an inference by geologists, and the reference works point out that some heights, such as those of 1845 and 2000, have no clear source. It also remains unknown where the water comes from: the Langjökull glacier has been suggested, but it is not proven. As for the name, Britannica speaks of 1647 and Useless Etymology of English records of the 1760s. It is not possible to say, from the sources, whether the name was already used before that in the spoken language.
 
-To burst steam bubbles like those of Geysir before they rise, play [The jet of Haukadalur](/game-the-jet-of-haukadalur-2/).
+To burst steam bubbles like those of Geysir before they rise, play [The jet of Haukadalur](/game-the-jet-of-haukadalur/).

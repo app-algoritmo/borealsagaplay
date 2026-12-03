@@ -49,4 +49,4 @@ Gang: vulkansk bergart som stivnet i en sprekk og blir stående når bergarten r
 
 Fortellingen om trollet fra Strandir er folketro, og kilden oppgir ingen annen versjon eller dato. Siden oppgir ingen geologiske kilder utover boken som er nevnt, og forfatteren sier selv at hun ikke er spesialist. Et jordskjelv i 1963 i Skagafjörður beskrives som styrke 7, men uten kilde. Hun hevder heller ikke at historien har noe med vikingtiden å gjøre. Bildene på siden er fra 2010, og tilstanden til betongen og stakken kan ha endret seg.
 
-For å løpe langs stranden på Vatnsnes til stakken før solen står opp, spill [Løpet før solen](/no/spill-lopet-for-solen-2/).
+For å løpe langs stranden på Vatnsnes til stakken før solen står opp, spill [Løpet før solen](/no/spill-lopet-for-solen/).

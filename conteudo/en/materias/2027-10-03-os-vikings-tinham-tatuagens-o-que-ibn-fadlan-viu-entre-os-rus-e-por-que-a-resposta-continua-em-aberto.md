@@ -45,4 +45,4 @@ Rus: a group of Scandinavian origin that traded and settled in the region of the
 
 We do not know whether Ibn Fadlan's Rus were tattooed, whether the Arabic word means tattoo or something else, or whether the custom existed among the Scandinavians of Scandinavia. It is also impossible to say how many people wore designs or with what meaning. What there is is an isolated account by a traveller, and the absence of preserved skin prevents confirming or refuting it.
 
-To mark the beat of each design without missing the rhythm, play [The design in time](/game-the-design-in-time-2/).
+To mark the beat of each design without missing the rhythm, play [The design in time](/game-the-design-in-time/).

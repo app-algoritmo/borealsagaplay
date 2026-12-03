@@ -45,4 +45,4 @@ Fragmento: texto incompleto del que solo sobrevivió una parte. Mimming: nombre 
 
 La fecha del poema no se conoce. Las obras de referencia dicen que el manuscrito es de hacia el año 1000, pero la composición puede ser anterior. Un estudioso, Förster, cree que la letra no es anterior a la segunda mitad del siglo X, mientras que Keller la coloca después de 1000. Tampoco sabemos cuánto medía el poema original ni cómo terminaba. El final pacífico de la leyenda, la boda de Waldere e Hildegyth, no está en los fragmentos y aparece en otras versiones. Por eso es arriesgado decir que el poema inglés seguía la misma trama que Ekkehard: todo lo que tenemos son dos escenas.
 
-Para parar golpes de espada como Waldere ante Guthhere, juega [La espada Mimming](/es/juego-la-espada-mimming-2/).
+Para parar golpes de espada como Waldere ante Guthhere, juega [La espada Mimming](/es/juego-la-espada-mimming/).

@@ -45,4 +45,4 @@ Crônica Anglo-Saxônica: série de anais em inglês antigo, escrita em vários 
 
 Quase tudo o que sabemos vem de dois textos, a Crônica e Simeão, e Simeão escreveu três séculos depois. Há divergências sobre qual mosteiro foi atacado, Jarrow ou Wearmouth, e a data de 794 vem da própria Crônica, que nem sempre acerta o ano. Uma página sobre sítios de batalha dá números exatos para os dois lados, de 300 a 600 invasores contra 50 a 150 defensores, mas não cita fontes, e por isso não os adoto aqui. Também não se sabe quem era o chefe morto, nem de onde vinham os navios.
 
-Para separar o saque do que se pode provar, como um monge que arruma o que importa, jogue [O ataque de 794](/pt/jogo-o-ataque-de-794-2/).
+Para separar o saque do que se pode provar, como um monge que arruma o que importa, jogue [O ataque de 794](/pt/jogo-o-ataque-de-794/).

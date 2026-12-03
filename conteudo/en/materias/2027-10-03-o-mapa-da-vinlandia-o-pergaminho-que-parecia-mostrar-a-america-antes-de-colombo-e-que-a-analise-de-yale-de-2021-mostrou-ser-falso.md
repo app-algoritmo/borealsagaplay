@@ -49,4 +49,4 @@ Anatase: a crystalline form of titanium dioxide. Parchment: animal skin prepared
 
 Yale's conclusion is firm, and the curator Raymond Clemens says: «The Vinland Map is a fake». But the sources I read do not say who made the forgery, when, or why. And the falsity of the map says nothing about the real Vinland: the Norse remains at L'Anse aux Meadows, in Canada, are another matter, which this text does not treat.
 
-To separate what is old from what is recent, like a conservator before the sheet, play [What is old, what is new](/game-what-is-old-what-is-new-2/).
+To separate what is old from what is recent, like a conservator before the sheet, play [What is old, what is new](/game-what-is-old-what-is-new/).

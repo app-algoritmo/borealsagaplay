@@ -44,4 +44,4 @@ Friso: faixa contínua de imagens. Iluminador: artista que decorava manuscritos.
 
 Não sabemos onde foi feita, quem a encomendou, quem a desenhou nem quem bordou. Não se sabe quem é a mulher chamada Ælfgyva, e a candidata Emma da Normandia não é aceita por todos. Não é certo qual figura na cena final é Haroldo, a da esquerda, a da direita ou as duas. E a tapeçaria está danificada no fim e quase certamente incompleta: alguns estudiosos pensam que terminava com a coroação de Guilherme no Natal de 1066.
 
-Para bordar ponto a ponto no ritmo certo, como as mãos que fizeram a Tapeçaria de Bayeux, jogue [Ponto a ponto no bordado](/pt/jogo-ponto-a-ponto-no-bordado-2/).
+Para bordar ponto a ponto no ritmo certo, como as mãos que fizeram a Tapeçaria de Bayeux, jogue [Ponto a ponto no bordado](/pt/jogo-ponto-a-ponto-no-bordado/).

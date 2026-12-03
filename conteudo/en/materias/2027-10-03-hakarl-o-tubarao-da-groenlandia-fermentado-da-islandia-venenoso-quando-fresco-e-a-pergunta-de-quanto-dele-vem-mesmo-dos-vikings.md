@@ -49,4 +49,4 @@ Fermentation: the transformation of a food by micro-organisms, which here also r
 
 The source states that the Vikings buried the shark, but gives neither a date nor the extent of the practice. Nor does it identify the compounds that make fresh meat toxic, beyond uric acid, or how fermentation removes them. We do not know, therefore, whether the technique described is the same as a thousand years ago, and it is prudent to call the origin a popular tradition, not a documented fact. The safety of the dish is not treated either. Anyone going to taste it should follow the rules of recognised producers and sellers.
 
-To catch the pieces of shark and let what has spoiled pass, play [The tray of shark](/game-the-tray-of-shark-2/).
+To catch the pieces of shark and let what has spoiled pass, play [The tray of shark](/game-the-tray-of-shark/).

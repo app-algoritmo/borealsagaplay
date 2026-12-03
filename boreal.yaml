@@ -538,19 +538,19 @@ pt:
     jogo_trolltunga: jogo-a-trilha-ate-a-ponta
     jogo_hornstrandir: jogo-as-pegadas-da-raposa
     jogo_thrihnukagigur: jogo-a-cabine-na-camara
-    jogo_waldere: jogo-a-espada-mimming-2
-    jogo_jarrow: jogo-o-ataque-de-794-2
-    jogo_cavalo: jogo-o-tolt-nas-pradarias-2
-    jogo_geysir: jogo-o-jato-de-haukadalur-2
-    jogo_geismar: jogo-as-toras-do-carvalho-2
-    jogo_leidang: jogo-os-baus-do-navio-2
-    jogo_norn: jogo-as-palavras-que-sobraram-2
-    jogo_tatuagem: jogo-o-desenho-no-compasso-2
-    jogo_bayeux: jogo-ponto-a-ponto-no-bordado-2
-    jogo_vinlandmap: jogo-o-que-e-antigo-o-que-e-novo-2
-    jogo_hvitserkur: jogo-a-corrida-antes-do-sol-2
-    jogo_hakarl: jogo-a-bandeja-de-tubarao-2
-    jogo_kubb: jogo-o-rei-no-gramado-2
+    jogo_waldere: jogo-a-espada-mimming
+    jogo_jarrow: jogo-o-ataque-de-794
+    jogo_cavalo: jogo-o-tolt-nas-pradarias
+    jogo_geysir: jogo-o-jato-de-haukadalur
+    jogo_geismar: jogo-as-toras-do-carvalho
+    jogo_leidang: jogo-os-baus-do-navio
+    jogo_norn: jogo-as-palavras-que-sobraram
+    jogo_tatuagem: jogo-o-desenho-no-compasso
+    jogo_bayeux: jogo-ponto-a-ponto-no-bordado
+    jogo_vinlandmap: jogo-o-que-e-antigo-o-que-e-novo
+    jogo_hvitserkur: jogo-a-corrida-antes-do-sol
+    jogo_hakarl: jogo-a-bandeja-de-tubarao
+    jogo_kubb: jogo-o-rei-no-gramado
     jogo_skoggangr: jogo-tres-anos-ou-para-sempre
     jogo_cumwhitton: jogo-os-tumulos-de-cumwhitton
     jogo_eyrarland: jogo-o-homem-de-bronze
@@ -876,7 +876,6 @@ pt:
     jogo_grobina: jogo-os-montes-de-grobina
     jogo_selkiefocas: jogo-as-focas-das-rochas
     jogo_trow: jogo-a-melodia-dos-trows
-    jogo_o734: jogo-ponto-a-ponto-no-bordado
     jogo_o648: jogo-a-prova-do-ferro-de-inga
     jogo_o682: jogo-as-folhas-das-visoes
     jogo_o683: jogo-o-escudo-de-brunkeberg
@@ -884,35 +883,23 @@ pt:
     jogo_o649: jogo-fuga-pelas-florestas-de-viken
     jogo_o658: jogo-as-provisoes-da-donzela
     jogo_o657: jogo-a-estrada-para-skara
-    jogo_o737: jogo-a-bandeja-de-tubarao
     jogo_o669: jogo-a-lei-de-vordingborg
     jogo_o650: jogo-o-papa-o-cardeal-ou-o-rei
-    jogo_o732: jogo-as-palavras-que-sobraram
     jogo_o663: jogo-as-tacas-de-roskilde
     jogo_o654: jogo-a-pena-de-sturla
-    jogo_o733: jogo-o-desenho-no-compasso
     jogo_o672: jogo-o-selo-da-venda
-    jogo_o729: jogo-o-jato-de-haukadalur
     jogo_o684: jogo-o-pedestal-do-santo
-    jogo_o730: jogo-as-toras-do-carvalho
     jogo_o668: jogo-o-escudo-de-bornhoved
     jogo_o673: jogo-os-barris-do-cais
     jogo_o664: jogo-o-chifre-de-svantevit
-    jogo_o731: jogo-os-baus-do-navio
     jogo_o656: jogo-as-moedas-do-arcebispo
-    jogo_o735: jogo-o-que-e-antigo-o-que-e-novo
-    jogo_o728: jogo-o-tolt-nas-pradarias
-    jogo_o726: jogo-a-espada-mimming
     jogo_o674: jogo-lenda-ossos-ou-incerto
     jogo_o681: jogo-cronica-castelo-ou-lenda
-    jogo_o736: jogo-a-corrida-antes-do-sol
-    jogo_o727: jogo-o-ataque-de-794
     jogo_o686: jogo-o-prado-das-pedras
     jogo_o662: jogo-o-escudo-de-fotevik
     jogo_o675: jogo-o-gelo-do-lago
     jogo_o652: jogo-as-pedras-do-grande-salao
     jogo_o651: jogo-os-peixes-do-urso-branco
-    jogo_o738: jogo-o-rei-no-gramado
     jogo_o680: jogo-a-corrida-do-rei-crianca
     jogo_o667: jogo-o-cesto-da-cacada
     jogo_o677: jogo-os-celeiros-de-ladulas
@@ -1502,19 +1489,19 @@ en:
     jogo_trolltunga: game-the-trail-to-the-tip
     jogo_hornstrandir: game-the-fox-tracks
     jogo_thrihnukagigur: game-the-cabin-in-the-chamber
-    jogo_waldere: game-the-sword-mimming-2
-    jogo_jarrow: game-the-attack-of-794-2
-    jogo_cavalo: game-the-tolt-across-the-pastures-2
-    jogo_geysir: game-the-jet-of-haukadalur-2
-    jogo_geismar: game-the-logs-of-the-oak-2
-    jogo_leidang: game-the-chests-of-the-ship-2
-    jogo_norn: game-the-words-that-were-left-2
-    jogo_tatuagem: game-the-design-in-time-2
-    jogo_bayeux: game-stitch-by-stitch-2
-    jogo_vinlandmap: game-what-is-old-what-is-new-2
-    jogo_hvitserkur: game-the-run-before-the-sun-2
-    jogo_hakarl: game-the-tray-of-shark-2
-    jogo_kubb: game-the-king-on-the-lawn-2
+    jogo_waldere: game-the-sword-mimming
+    jogo_jarrow: game-the-attack-of-794
+    jogo_cavalo: game-the-tolt-across-the-pastures
+    jogo_geysir: game-the-jet-of-haukadalur
+    jogo_geismar: game-the-logs-of-the-oak
+    jogo_leidang: game-the-chests-of-the-ship
+    jogo_norn: game-the-words-that-were-left
+    jogo_tatuagem: game-the-design-in-time
+    jogo_bayeux: game-stitch-by-stitch
+    jogo_vinlandmap: game-what-is-old-what-is-new
+    jogo_hvitserkur: game-the-run-before-the-sun
+    jogo_hakarl: game-the-tray-of-shark
+    jogo_kubb: game-the-king-on-the-lawn
     jogo_skoggangr: game-three-years-or-for-ever
     jogo_cumwhitton: game-the-graves-of-cumwhitton
     jogo_eyrarland: game-the-bronze-man
@@ -1840,7 +1827,6 @@ en:
     jogo_grobina: game-the-mounds-of-grobina
     jogo_selkiefocas: game-the-seals-on-the-rocks
     jogo_trow: game-the-melody-of-the-trows
-    jogo_o734: game-stitch-by-stitch
     jogo_o648: game-inga-s-iron-ordeal
     jogo_o682: game-the-sheets-of-the-visions
     jogo_o683: game-the-shield-of-brunkeberg
@@ -1848,35 +1834,23 @@ en:
     jogo_o649: game-flight-through-the-forests-of-viken
     jogo_o658: game-the-maid-s-provisions
     jogo_o657: game-the-road-to-skara
-    jogo_o737: game-the-tray-of-shark
     jogo_o669: game-the-law-of-vordingborg
     jogo_o650: game-the-pope-the-cardinal-or-the-king
-    jogo_o732: game-the-words-that-were-left
     jogo_o663: game-the-cups-of-roskilde
     jogo_o654: game-sturla-s-quill
-    jogo_o733: game-the-design-in-time
     jogo_o672: game-the-seal-of-the-sale
-    jogo_o729: game-the-jet-of-haukadalur
     jogo_o684: game-the-saint-s-pedestal
-    jogo_o730: game-the-logs-of-the-oak
     jogo_o668: game-the-shield-of-bornhoved
     jogo_o673: game-the-barrels-on-the-quay
     jogo_o664: game-svantevit-s-horn
-    jogo_o731: game-the-chests-of-the-ship
     jogo_o656: game-the-archbishop-s-coins
-    jogo_o735: game-what-is-old-what-is-new
-    jogo_o728: game-the-tolt-across-the-pastures
-    jogo_o726: game-the-sword-mimming
     jogo_o674: game-legend-bones-or-uncertain
     jogo_o681: game-chronicle-castle-or-legend
-    jogo_o736: game-the-run-before-the-sun
-    jogo_o727: game-the-attack-of-794
     jogo_o686: game-the-meadow-of-the-stones
     jogo_o662: game-the-shield-of-fotevik
     jogo_o675: game-the-ice-of-the-lake
     jogo_o652: game-the-stones-of-the-great-hall
     jogo_o651: game-the-white-bear-s-fish
-    jogo_o738: game-the-king-on-the-lawn
     jogo_o680: game-the-child-king-s-run
     jogo_o667: game-the-hunting-basket
     jogo_o677: game-ladulas-s-barns
@@ -2466,19 +2440,19 @@ en:
     jogo_trolltunga: spill-stien-ut-til-tuppen
     jogo_hornstrandir: spill-revesporene
     jogo_thrihnukagigur: spill-kabinen-i-kammeret
-    jogo_waldere: spill-sverdet-mimming-2
-    jogo_jarrow: spill-angrepet-i-794-2
-    jogo_cavalo: spill-tolt-over-beitemarkene-2
-    jogo_geysir: spill-stralen-i-haukadalur-2
-    jogo_geismar: spill-stokkene-fra-eika-2
-    jogo_leidang: spill-kistene-pa-skipet-2
-    jogo_norn: spill-ordene-som-ble-igjen-2
-    jogo_tatuagem: spill-tegningen-i-takt-2
-    jogo_bayeux: spill-sting-for-sting-2
-    jogo_vinlandmap: spill-hva-som-er-gammelt-hva-som-er-nytt-2
-    jogo_hvitserkur: spill-lopet-for-solen-2
-    jogo_hakarl: spill-brettet-med-hai-2
-    jogo_kubb: spill-kongen-pa-plenen-2
+    jogo_waldere: game-the-sword-mimming
+    jogo_jarrow: game-the-attack-of-794
+    jogo_cavalo: game-the-tolt-across-the-pastures
+    jogo_geysir: game-the-jet-of-haukadalur
+    jogo_geismar: game-the-logs-of-the-oak
+    jogo_leidang: game-the-chests-of-the-ship
+    jogo_norn: game-the-words-that-were-left
+    jogo_tatuagem: game-the-design-in-time
+    jogo_bayeux: game-stitch-by-stitch
+    jogo_vinlandmap: game-what-is-old-what-is-new
+    jogo_hvitserkur: game-the-run-before-the-sun
+    jogo_hakarl: game-the-tray-of-shark
+    jogo_kubb: game-the-king-on-the-lawn
     jogo_skoggangr: spill-tre-ar-eller-for-alltid
     jogo_cumwhitton: spill-gravene-i-cumwhitton
     jogo_eyrarland: spill-bronsemannen
@@ -2804,7 +2778,6 @@ en:
     jogo_grobina: spill-haugene-i-grobina
     jogo_selkiefocas: spill-selene-pa-skjaerene
     jogo_trow: spill-trollenes-melodi
-    jogo_o734: spill-sting-for-sting
     jogo_o648: spill-ingas-jernbyrd
     jogo_o682: spill-visjonenes-ark
     jogo_o683: spill-skjoldet-ved-brunkeberg
@@ -2812,35 +2785,23 @@ en:
     jogo_o649: spill-flukt-gjennom-skogene-i-viken
     jogo_o658: spill-jomfruens-proviant
     jogo_o657: spill-veien-til-skara
-    jogo_o737: spill-brettet-med-hai
     jogo_o669: spill-loven-fra-vordingborg
     jogo_o650: spill-paven-kardinalen-eller-kongen
-    jogo_o732: spill-ordene-som-ble-igjen
     jogo_o663: spill-begrene-i-roskilde
     jogo_o654: spill-sturlas-fjaerpenn
-    jogo_o733: spill-tegningen-i-takt
     jogo_o672: spill-salgets-segl
-    jogo_o729: spill-stralen-i-haukadalur
     jogo_o684: spill-helgenens-sokkel
-    jogo_o730: spill-stokkene-fra-eika
     jogo_o668: spill-skjoldet-ved-bornhoved
     jogo_o673: spill-tonnene-pa-kaia
     jogo_o664: spill-svantevits-horn
-    jogo_o731: spill-kistene-pa-skipet
     jogo_o656: spill-erkebiskopens-mynter
-    jogo_o735: spill-hva-som-er-gammelt-hva-som-er-nytt
-    jogo_o728: spill-tolt-over-beitemarkene
-    jogo_o726: spill-sverdet-mimming
     jogo_o674: spill-legende-bein-eller-uvisst
     jogo_o681: spill-kronike-slott-eller-legende
-    jogo_o736: spill-lopet-for-solen
-    jogo_o727: spill-angrepet-i-794
     jogo_o686: spill-engen-med-steinene
     jogo_o662: spill-skjoldet-ved-fotevik
     jogo_o675: spill-isen-pa-sjoen
     jogo_o652: spill-steinene-i-storsalen
     jogo_o651: spill-den-hvite-bjornens-fisk
-    jogo_o738: spill-kongen-pa-plenen
     jogo_o680: spill-barnekongens-lop
     jogo_o667: spill-jaktkurven
     jogo_o677: spill-ladulas-laver
@@ -3565,19 +3526,19 @@ es:
     jogo_holger: juego-la-forma-que-desaparecio
     jogo_kalevipoeg: juego-las-piedras-de-kalevipoeg
     jogo_knytlinga: juego-el-mapa-de-los-reinos
-    jogo_waldere: juego-la-espada-mimming-2
-    jogo_jarrow: juego-el-ataque-de-794-2
-    jogo_cavalo: juego-el-tolt-por-las-praderas-2
-    jogo_geysir: juego-el-chorro-de-haukadalur-2
-    jogo_geismar: juego-los-troncos-del-roble-2
-    jogo_leidang: juego-los-cofres-del-barco-2
-    jogo_norn: juego-las-palabras-que-quedaron-2
-    jogo_tatuagem: juego-el-dibujo-al-compas-2
-    jogo_bayeux: juego-punto-a-punto-en-el-bordado-2
-    jogo_vinlandmap: juego-lo-que-es-antiguo-y-lo-que-es-nuevo-2
-    jogo_hvitserkur: juego-la-carrera-antes-del-sol-2
-    jogo_hakarl: juego-la-bandeja-de-tiburon-2
-    jogo_kubb: juego-el-rey-en-el-cesped-2
+    jogo_waldere: juego-la-espada-mimming
+    jogo_jarrow: juego-el-ataque-de-794
+    jogo_cavalo: juego-el-tolt-por-las-praderas
+    jogo_geysir: juego-el-chorro-de-haukadalur
+    jogo_geismar: juego-los-troncos-del-roble
+    jogo_leidang: juego-los-cofres-del-barco
+    jogo_norn: juego-las-palabras-que-quedaron
+    jogo_tatuagem: juego-el-dibujo-al-compas
+    jogo_bayeux: juego-punto-a-punto-en-el-bordado
+    jogo_vinlandmap: juego-lo-que-es-antiguo-y-lo-que-es-nuevo
+    jogo_hvitserkur: juego-la-carrera-antes-del-sol
+    jogo_hakarl: juego-la-bandeja-de-tiburon
+    jogo_kubb: juego-el-rey-en-el-cesped
     jogo_magni: juego-el-giro-de-magni
     jogo_naglfar: juego-las-cuerdas-de-naglfar
     jogo_kensington: juego-las-runas-borradas
@@ -3622,7 +3583,6 @@ es:
     jogo_sigyn_antigo: juego-el-cuenco-de-sigyn
     jogo_birka_antigo: juego-los-bienes-de-la-tumba
     jogo_rognvald: juego-la-catedral-de-kirkwall
-    jogo_o734: juego-punto-a-punto-en-el-bordado
     jogo_jarlshof: juego-la-torre-de-jarlshof
     jogo_gulating: juego-las-cuentas-del-gulating
     jogo_o648: juego-la-prueba-del-hierro-de-inga
@@ -3632,48 +3592,37 @@ es:
     jogo_o649: juego-huida-por-los-bosques-de-viken
     jogo_o658: juego-las-provisiones-de-la-doncella
     jogo_o657: juego-el-camino-a-skara
-    jogo_o737: juego-la-bandeja-de-tiburon
     jogo_o669: juego-la-ley-de-vordingborg
     jogo_sieidi: juego-la-piedra-sagrada
     jogo_ullr: juego-el-hielo-de-ullr
     jogo_o650: juego-el-papa-el-cardenal-o-el-rey
-    jogo_o732: juego-las-palabras-que-quedaron
     jogo_o663: juego-las-copas-de-roskilde
     jogo_heimskringla: juego-las-clavijas-del-orbe
     jogo_o654: juego-la-pluma-de-sturla
     jogo_morkinskinna: juego-los-pergaminos-de-la-morkinskinna
     jogo_anoes: juego-la-mina-de-los-enanos
     jogo_backahast: juego-el-vado-del-caballo-del-arroyo
-    jogo_o733: juego-el-dibujo-al-compas
     jogo_nuckelavee: juego-el-nuckelavee-en-el-brezal
     jogo_andvari: juego-el-oro-de-andvari
     jogo_o672: juego-el-sello-de-la-venta
     jogo_torksey: juego-la-pieza-diferente-de-torksey
-    jogo_o729: juego-el-chorro-de-haukadalur
     jogo_magnus1103: juego-el-campo-de-emboscadas
     jogo_julbock: juego-el-codigo-del-cabron-de-paja
     jogo_o684: juego-el-pedestal-del-santo
     jogo_wulfstan: juego-las-marcas-de-la-ruta
     jogo_ahkka: juego-el-tambor-de-las-ahkka
-    jogo_o730: juego-los-troncos-del-roble
     jogo_jotnar: juego-dioses-y-jotnar-en-el-rio
     jogo_o668: juego-el-escudo-de-bornhoved
     jogo_o673: juego-los-barriles-del-muelle
     jogo_o664: juego-el-cuerno-de-svantevit
     jogo_conversao: juego-los-cuatro-bloques
-    jogo_o731: juego-los-cofres-del-barco
     jogo_o656: juego-las-monedas-del-arzobispo
-    jogo_o735: juego-lo-que-es-antiguo-y-lo-que-es-nuevo
-    jogo_o728: juego-el-tolt-por-las-praderas
     jogo_vidarr: juego-el-zapato-de-vidarr
-    jogo_o726: juego-la-espada-mimming
     jogo_o674: juego-leyenda-huesos-o-incierto
     jogo_o681: juego-cronica-castillo-o-leyenda
     jogo_haakon: juego-el-tablero-de-haakon
     jogo_njordr: juego-los-dados-del-puerto
     jogo_york: juego-las-monedas-del-valle-de-york
-    jogo_o736: juego-la-carrera-antes-del-sol
-    jogo_o727: juego-el-ataque-de-794
     jogo_spillings: juego-las-monedas-de-spillings
     jogo_o686: juego-el-prado-de-las-piedras
     jogo_o662: juego-el-escudo-de-fotevik
@@ -3682,7 +3631,6 @@ es:
     jogo_mastermyr: juego-las-herramientas-de-mastermyr
     jogo_o652: juego-las-piedras-del-gran-salon
     jogo_o651: juego-los-peces-del-oso-blanco
-    jogo_o738: juego-el-rey-en-el-cesped
     jogo_o680: juego-la-carrera-del-rey-nino
     jogo_o667: juego-la-cesta-de-la-caceria
     jogo_hardrada: juego-el-zorro-y-las-ocas

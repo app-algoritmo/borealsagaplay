@@ -49,4 +49,4 @@ Gjæring: omdanning av en mat ved mikroorganismer, som her også reduserer gifti
 
 Kilden sier at vikingene gravde ned haien, men oppgir verken dato eller omfang av praksisen. Den identifiserer heller ikke forbindelsene som gjør ferskt kjøtt giftig, utover urinsyre, eller hvordan gjæringen fjerner dem. Vi vet derfor ikke om teknikken som beskrives er den samme som for tusen år siden, og det er klokt å kalle opprinnelsen en folkelig tradisjon, ikke et dokumentert faktum. Rettens sikkerhet behandles heller ikke. Den som skal smake bør følge reglene til anerkjente produsenter og selgere.
 
-For å fange haibitene og la det som er bedervet passere, spill [Brettet med hai](/no/spill-brettet-med-hai-2/).
+For å fange haibitene og la det som er bedervet passere, spill [Brettet med hai](/no/spill-brettet-med-hai/).

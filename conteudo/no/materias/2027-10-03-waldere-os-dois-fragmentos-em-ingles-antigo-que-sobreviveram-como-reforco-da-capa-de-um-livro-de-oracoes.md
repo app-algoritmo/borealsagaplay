@@ -45,4 +45,4 @@ Fragment: en ufullstendig tekst der bare en del overlevde. Mimming: navnet på W
 
 Diktets alder er ikke kjent. Oppslagsverkene sier at manuskriptet er fra omkring år 1000, men selve diktet kan være eldre. En forsker, Förster, mener at skriften ikke er eldre enn andre halvdel av 900-tallet, mens Keller plasserer den etter 1000. Vi vet heller ikke hvor langt det opprinnelige diktet var eller hvordan det endte. Den fredelige slutten på sagnet, bryllupet mellom Waldere og Hildegyth, står ikke i fragmentene, og finnes i andre versjoner. Derfor er det risikabelt å si at det engelske diktet fulgte samme handling som Ekkehard: alt vi har er to scener.
 
-For å avverge sverdslag som Waldere mot Guthhere, spill [Sverdet Mimming](/no/spill-sverdet-mimming-2/).
+For å avverge sverdslag som Waldere mot Guthhere, spill [Sverdet Mimming](/no/spill-sverdet-mimming/).

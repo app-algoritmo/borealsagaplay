@@ -44,4 +44,4 @@ Frise: et sammenhengende bånd av bilder. Illuminator: en kunstner som dekorerte
 
 Vi vet ikke hvor det ble laget, hvem som bestilte det, hvem som tegnet det eller hvem som broderte. Man vet ikke hvem kvinnen som kalles Ælfgyva er, og kandidaten Emma av Normandie blir ikke godtatt av alle. Det er ikke sikkert hvilken figur i sluttscenen som er Harald, den til venstre, den til høyre eller begge. Og teppet er skadet i enden og nesten helt sikkert ufullstendig: noen forskere mener det endte med Vilhelms kroning juledag 1066.
 
-For å brodere sting for sting i riktig rytme, som hendene som laget Bayeux-teppet, spill [Sting for sting](/no/spill-sting-for-sting-2/).
+For å brodere sting for sting i riktig rytme, som hendene som laget Bayeux-teppet, spill [Sting for sting](/no/spill-sting-for-sting/).

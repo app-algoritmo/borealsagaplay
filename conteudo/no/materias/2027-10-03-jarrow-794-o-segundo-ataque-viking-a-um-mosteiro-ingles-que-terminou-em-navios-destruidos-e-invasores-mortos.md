@@ -45,4 +45,4 @@ Anglosaksisk krønike: en serie annaler på gammelengelsk, skrevet i flere klost
 
 Nesten alt vi vet kommer fra to tekster, krøniken og Symeon, og han skrev tre århundrer senere. Det er uenighet om hvilket kloster som ble angrepet, Jarrow eller Wearmouth, og årstallet 794 kommer fra krøniken selv, som ikke alltid har rett år. En side om slagsteder oppgir nøyaktige tall for begge sider, 300 til 600 angripere mot 50 til 150 forsvarere, men den oppgir ingen kilder, og derfor bruker jeg dem ikke her. Det er heller ikke kjent hvem den drepte høvdingen var, eller hvor skipene kom fra.
 
-For å skille byttet fra det som kan bevises, som en munk som sorterer det som betyr noe, spill [Angrepet i 794](/no/spill-angrepet-i-794-2/).
+For å skille byttet fra det som kan bevises, som en munk som sorterer det som betyr noe, spill [Angrepet i 794](/no/spill-angrepet-i-794/).

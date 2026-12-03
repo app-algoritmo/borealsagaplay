@@ -49,4 +49,4 @@ Liv: en middelaldersjanger, biografi om en helgen. Bedehus: et lite kapell. Dona
 
 Willibalds liv er en kristen tekst, skrevet for å prise Bonifatius, og scenen fortelles fra ståstedet til den som felte treet. Kildene jeg har brukt sier ikke når Willibald skrev, og det finnes ikke arkeologisk bevis for eika. Den folkelige sagnet om at juletreet ble født der, står ikke i dem. Vi vet heller ikke hvordan hessene så på eika: Willibald sier at den var gjenstand for dyrkelse, men det er en beskrivelse fra en motstander av den gamle troen. Det nøyaktige stedet diskuteres, og årstallet 723 eller 724 er et anslag.
 
-For å stable stokkene fra eika og reise Bonifatius' kapell uten at det velter, spill [Stokkene fra eika](/no/spill-stokkene-fra-eika-2/).
+For å stable stokkene fra eika og reise Bonifatius' kapell uten at det velter, spill [Stokkene fra eika](/no/spill-stokkene-fra-eika/).

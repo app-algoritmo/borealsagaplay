@@ -49,4 +49,4 @@ Anatasa: forma cristalina del dióxido de titanio. Pergamino: piel de animal pre
 
 La conclusión de Yale es firme, y el conservador Raymond Clemens dice: «El Mapa de Vinland es un falso». Pero las fuentes que leí no dicen quién hizo la falsificación, cuándo ni por qué. Y la falsedad del mapa no dice nada sobre la Vinland real: los restos nórdicos de L'Anse aux Meadows, en Canadá, son otra cuestión, que este texto no trata.
 
-Para separar lo antiguo de lo reciente, como un conservador ante la hoja, juega [Lo que es antiguo y lo que es nuevo](/es/juego-lo-que-es-antiguo-y-lo-que-es-nuevo-2/).
+Para separar lo antiguo de lo reciente, como un conservador ante la hoja, juega [Lo que es antiguo y lo que es nuevo](/es/juego-lo-que-es-antiguo-y-lo-que-es-nuevo/).

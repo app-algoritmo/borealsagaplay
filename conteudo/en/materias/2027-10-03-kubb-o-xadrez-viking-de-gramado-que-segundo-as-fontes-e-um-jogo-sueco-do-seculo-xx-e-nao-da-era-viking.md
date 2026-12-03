@@ -49,4 +49,4 @@ Kubb: a wooden block that is a target in the game, and the name of the game. Hne
 
 The link of kubb with similar games, such as Karelian kyykkä, Siberian bunnock, a sixteenth-century Polish game and the German game kaisers, of 1800, is not proven. The identification of kägelkrig as an ancestor is Wallin's interpretation. The record of 1931 is the first known use of the name, not necessarily the first time the game was played. And the rules vary between countries.
 
-To defend the king from the batons that cross the field, play [The king on the lawn](/game-the-king-on-the-lawn-2/).
+To defend the king from the batons that cross the field, play [The king on the lawn](/game-the-king-on-the-lawn/).

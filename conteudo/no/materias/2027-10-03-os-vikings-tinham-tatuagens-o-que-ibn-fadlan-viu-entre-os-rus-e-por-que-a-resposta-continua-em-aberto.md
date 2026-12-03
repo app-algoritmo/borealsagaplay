@@ -45,4 +45,4 @@ Rus: en gruppe av skandinavisk opphav som drev handel og slo seg ned i området 
 
 Vi vet ikke om Ibn Fadlans rus var tatoverte, om det arabiske ordet betyr tatovering eller noe annet, eller om skikken fantes blant skandinavene i Skandinavia. Det er også umulig å si hvor mange som bar tegninger eller med hvilken betydning. Det som finnes er en isolert beretning fra en reisende, og fraværet av bevart hud hindrer at den kan bekreftes eller avkreftes.
 
-For å markere takten i hvert mønster uten å miste rytmen, spill [Tegningen i takt](/no/spill-tegningen-i-takt-2/).
+For å markere takten i hvert mønster uten å miste rytmen, spill [Tegningen i takt](/no/spill-tegningen-i-takt/).

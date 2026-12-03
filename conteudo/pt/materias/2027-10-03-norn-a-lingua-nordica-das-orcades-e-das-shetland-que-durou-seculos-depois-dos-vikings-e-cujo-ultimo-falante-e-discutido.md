@@ -49,4 +49,4 @@ Norn: língua escandinava das Órcades e das Shetland. Nórdico antigo: língua 
 
 George Low não era estudioso do norn, e seu material pode não ser representativo. As transcrições de Jakobsen são variadas, e a afirmação de Rendboe é contestada. Os próprios termos norn, escocês e dialeto são usados de modo vago, o que dificulta dizer onde uma língua acaba e a outra começa. Também não sabemos ao certo quantas pessoas falavam norn em 1700, nem se a língua morreu ao mesmo tempo nas duas ilhas.
 
-Para estourar as palavras que sobraram em vez de deixá-las sumir, como o norn no vento, jogue [As palavras que sobraram](/pt/jogo-as-palavras-que-sobraram-2/).
+Para estourar as palavras que sobraram em vez de deixá-las sumir, como o norn no vento, jogue [As palavras que sobraram](/pt/jogo-as-palavras-que-sobraram/).

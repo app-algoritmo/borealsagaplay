@@ -49,4 +49,4 @@ Dique: roca volcánica que se solidificó en una grieta y queda en pie cuando la
 
 El cuento del troll de Strandir es folclore, y la fuente no da otra versión ni fecha. La página no cita fuentes geológicas más allá del libro mencionado, y la propia autora dice que no es especialista. Un terremoto de 1963 en Skagafjörður se describe como de magnitud 7, pero sin fuente. Ella tampoco afirma que la historia tenga relación con la era vikinga. Las fotos de la página son de 2010, y el estado del hormigón y del farallón puede haber cambiado.
 
-Para correr por la playa de Vatnsnes hasta el farallón antes de que salga el sol, juega [La carrera antes del sol](/es/juego-la-carrera-antes-del-sol-2/).
+Para correr por la playa de Vatnsnes hasta el farallón antes de que salga el sol, juega [La carrera antes del sol](/es/juego-la-carrera-antes-del-sol/).

@@ -49,4 +49,4 @@ Geysa: verbo nórdico antigo, «jorrar». Sinter: depósito mineral que a água 
 
 A data de 1150 é uma inferência dos geólogos, e as obras de referência apontam que algumas alturas, como as de 1845 e 2000, não têm fonte clara. Também falta saber de onde vem a água: a geleira Langjökull foi sugerida, mas não está provada. Quanto ao nome, a Britannica fala em 1647 e a Useless Etymology em registros ingleses dos anos 1760. Não é possível dizer, a partir das fontes, se o nome já era usado antes disso na língua falada.
 
-Para estourar bolhas de vapor como as do Geysir antes que subam, jogue [O jato de Haukadalur](/pt/jogo-o-jato-de-haukadalur-2/).
+Para estourar bolhas de vapor como as do Geysir antes que subam, jogue [O jato de Haukadalur](/pt/jogo-o-jato-de-haukadalur/).

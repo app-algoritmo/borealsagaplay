@@ -44,4 +44,4 @@ Friso: banda continua de imágenes. Iluminador: artista que decoraba manuscritos
 
 No sabemos dónde se hizo, quién lo encargó, quién lo diseñó ni quién bordó. No se sabe quién es la mujer llamada Ælfgyva, y la candidata Emma de Normandía no es aceptada por todos. No es seguro qué figura de la escena final es Haroldo, la de la izquierda, la de la derecha o las dos. Y el tapiz está dañado al final y casi con certeza incompleto: algunos estudiosos piensan que terminaba con la coronación de Guillermo el día de Navidad de 1066.
 
-Para bordar punto a punto al ritmo justo, como las manos que hicieron el Tapiz de Bayeux, juega [Punto a punto en el bordado](/es/juego-punto-a-punto-en-el-bordado-2/).
+Para bordar punto a punto al ritmo justo, como las manos que hicieron el Tapiz de Bayeux, juega [Punto a punto en el bordado](/es/juego-punto-a-punto-en-el-bordado/).

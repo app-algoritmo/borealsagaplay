@@ -57,4 +57,4 @@ Tølt: en firetakts gangart, typisk for rasen. Skeið: flyvende pass, i to takte
 
 Årstallene for de første hestene, 860 til 935, kommer fra én enkelt turistkilde, og presisjonen er den et sammendrag har. Forbudet i 982 er en dato oppslagsverkene gjentar, men hovedkilden sier ikke hvordan det ble håndhevet. Og koblingen mellom hestene og sagaer og hestekamper, kjent fra islandsk litteratur, er ikke bevist i kildene jeg har brukt: den er en pekepinn, ikke et bevis.
 
-For å ri i tølt over islandske beitemarker, spill [Tølt over beitemarkene](/no/spill-tolt-over-beitemarkene-2/).
+For å ri i tølt over islandske beitemarker, spill [Tølt over beitemarkene](/no/spill-tolt-over-beitemarkene/).

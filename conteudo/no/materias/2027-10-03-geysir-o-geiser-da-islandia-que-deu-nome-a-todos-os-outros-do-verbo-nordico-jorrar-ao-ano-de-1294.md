@@ -49,4 +49,4 @@ Geysa: et gammelnorsk verb, «å fosse». Sinter: en mineralavsetning som varmt 
 
 Årstallet 1150 er en slutning fra geologer, og oppslagsverkene peker på at noen høyder, som de fra 1845 og 2000, ikke har noen tydelig kilde. Det er også uvisst hvor vannet kommer fra: breen Langjökull er foreslått, men det er ikke bevist. Når det gjelder navnet, snakker Britannica om 1647 og Useless Etymology om engelske opptegnelser fra 1760-årene. Ut fra kildene kan man ikke si om navnet allerede var i bruk før det i talespråket.
 
-For å sprenge dampbobler som Geysirs før de stiger, spill [Strålen i Haukadalur](/no/spill-stralen-i-haukadalur-2/).
+For å sprenge dampbobler som Geysirs før de stiger, spill [Strålen i Haukadalur](/no/spill-stralen-i-haukadalur/).

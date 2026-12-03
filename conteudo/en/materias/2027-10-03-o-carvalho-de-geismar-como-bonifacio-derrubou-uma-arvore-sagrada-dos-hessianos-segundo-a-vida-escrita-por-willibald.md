@@ -49,4 +49,4 @@ Life: a medieval genre of saint's biography. Oratory: a small chapel. Donar: the
 
 Willibald's life is a Christian text, written to praise Boniface, and the scene is told from the point of view of the one who felled the tree. The sources consulted do not say when Willibald wrote, and there is no archaeological proof of the oak. The popular legend that the Christmas tree was born there does not appear in them. Nor do we know how the Hessians saw the oak: Willibald says it was an object of worship, but this is the description of an enemy of the old religion. The exact site is debated, and the date of 723 or 724 is an estimate.
 
-To stack the logs of the oak and raise Boniface's chapel without it toppling, play [The logs of the oak](/game-the-logs-of-the-oak-2/).
+To stack the logs of the oak and raise Boniface's chapel without it toppling, play [The logs of the oak](/game-the-logs-of-the-oak/).

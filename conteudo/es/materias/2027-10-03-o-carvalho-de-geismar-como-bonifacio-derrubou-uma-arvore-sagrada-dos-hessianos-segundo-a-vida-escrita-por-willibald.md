@@ -49,4 +49,4 @@ Vida: género medieval de biografía de un santo. Oratorio: pequeña capilla. Do
 
 La vida de Willibald es un texto cristiano, escrito para alabar a Bonifacio, y la escena se cuenta desde el punto de vista de quien derribó el árbol. Las fuentes consultadas no dicen cuándo escribió Willibald, y no hay prueba arqueológica del roble. La leyenda popular de que de allí nació el árbol de Navidad no aparece en ellas. Tampoco sabemos cómo veían los hesianos el roble: Willibald dice que era objeto de culto, pero es la descripción de un enemigo de la religión antigua. El lugar exacto se debate, y la fecha de 723 o 724 es una estimación.
 
-Para apilar los troncos del roble y levantar la capilla de Bonifacio sin que caiga, juega [Los troncos del roble](/es/juego-los-troncos-del-roble-2/).
+Para apilar los troncos del roble y levantar la capilla de Bonifacio sin que caiga, juega [Los troncos del roble](/es/juego-los-troncos-del-roble/).

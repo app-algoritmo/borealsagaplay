@@ -49,4 +49,4 @@ Norn: det skandinaviske språket på Orknøyene og Shetland. Norrønt: språket 
 
 George Low var ingen norn-forsker, og materialet hans er kanskje ikke representativt. Jakobsens oppskrifter er varierte, og Rendboes påstand er omstridt. Selve begrepene norn, skotsk og dialekt brukes upresist, noe som gjør det vanskelig å si hvor det ene språket slutter og det andre begynner. Vi vet heller ikke sikkert hvor mange som snakket norn i 1700, eller om språket døde samtidig på begge øygruppene.
 
-For å sprenge ordene som er igjen i stedet for å la dem forsvinne, som norn i vinden, spill [Ordene som ble igjen](/no/spill-ordene-som-ble-igjen-2/).
+For å sprenge ordene som er igjen i stedet for å la dem forsvinne, som norn i vinden, spill [Ordene som ble igjen](/no/spill-ordene-som-ble-igjen/).

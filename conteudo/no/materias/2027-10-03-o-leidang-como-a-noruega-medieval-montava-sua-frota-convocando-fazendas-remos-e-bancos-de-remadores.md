@@ -45,4 +45,4 @@ Leiðangr: det norrøne ordet for utkallingen av flåten. Skipreide: et distrikt
 
 Tidspunktet og formen på det norske systemet diskuteres. Historikerne Niels Lund og Sverre Bagge er uenige: Lund mener at det ikke fantes noen ekte leidang i Danmark før 1170, og Bagge er uenig i det synet. Tallene for menn per gård og for årer varierer etter kilden, og noen påstander i oppslagsverkene mangler henvisning. Koblingen til Håkon den gode kommer fra sagaene, som ble skrevet mye senere. Hva gjelder tjenesten i praksis, vet vi ikke hvor mange ganger flåten faktisk ble kalt ut i hver generasjon.
 
-For å stable årer og kister på et leidangsskip før flåten seiler, spill [Kistene på skipet](/no/spill-kistene-pa-skipet-2/).
+For å stable årer og kister på et leidangsskip før flåten seiler, spill [Kistene på skipet](/no/spill-kistene-pa-skipet/).

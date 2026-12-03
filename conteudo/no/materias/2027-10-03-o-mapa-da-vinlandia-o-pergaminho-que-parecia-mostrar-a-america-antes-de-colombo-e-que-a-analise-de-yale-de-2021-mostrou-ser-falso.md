@@ -49,4 +49,4 @@ Anatas: en krystallform av titandioksid. Pergament: dyrehud tilberedt for skrivi
 
 Yales konklusjon er fast, og kuratoren Raymond Clemens sier: «Vinland-kartet er en forfalskning». Men kildene jeg har lest sier ikke hvem som laget forfalskningen, når eller hvorfor. Og at kartet er falskt sier ingenting om det virkelige Vinland: de norrøne levningene ved L'Anse aux Meadows i Canada er en annen sak, som denne teksten ikke behandler.
 
-For å skille det gamle fra det nye, som en konservator foran arket, spill [Hva som er gammelt, hva som er nytt](/no/spill-hva-som-er-gammelt-hva-som-er-nytt-2/).
+For å skille det gamle fra det nye, som en konservator foran arket, spill [Hva som er gammelt, hva som er nytt](/no/spill-hva-som-er-gammelt-hva-som-er-nytt/).

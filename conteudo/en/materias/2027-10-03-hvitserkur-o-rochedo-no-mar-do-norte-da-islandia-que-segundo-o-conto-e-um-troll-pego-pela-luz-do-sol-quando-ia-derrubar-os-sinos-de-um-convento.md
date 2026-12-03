@@ -49,4 +49,4 @@ Dyke: volcanic rock that solidified in a crack and stands up when the surroundin
 
 The tale of the troll from Strandir is folklore, and the source gives no other version or date. The page cites no geological sources beyond the book mentioned, and the author herself says she is not a specialist. An earthquake of 1963 in Skagafjörður is described as magnitude 7, but without a source. She also does not claim that the story has anything to do with the Viking age. The photos on the page are from 2010, and the state of the concrete and of the stack may have changed.
 
-To run along the Vatnsnes beach to the stack before the sun rises, play [The run before the sun](/game-the-run-before-the-sun-2/).
+To run along the Vatnsnes beach to the stack before the sun rises, play [The run before the sun](/game-the-run-before-the-sun/).

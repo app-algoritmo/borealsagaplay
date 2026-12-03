@@ -45,4 +45,4 @@ Anglo-Saxon Chronicle: a series of annals in Old English, written in several mon
 
 Almost everything we know comes from two texts, the Chronicle and Symeon, and he wrote three centuries later. There are disagreements about which monastery was attacked, Jarrow or Wearmouth, and the date of 794 comes from the Chronicle itself, which does not always get the year right. A page on battle sites gives exact numbers for both sides, 300 to 600 raiders against 50 to 150 defenders, but it cites no sources, and so I do not adopt them here. Nor is it known who the dead chief was, or where the ships came from.
 
-To tell the loot from what can be proven, like a monk sorting what matters, play [The attack of 794](/game-the-attack-of-794-2/).
+To tell the loot from what can be proven, like a monk sorting what matters, play [The attack of 794](/game-the-attack-of-794/).

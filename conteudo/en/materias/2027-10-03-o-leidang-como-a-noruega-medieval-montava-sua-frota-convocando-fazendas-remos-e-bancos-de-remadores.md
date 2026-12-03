@@ -45,4 +45,4 @@ Leiðangr: the Old Norse word for the call-up of the fleet. Skipreide: a distric
 
 The date and form of the Norwegian system are debated. The historians Niels Lund and Sverre Bagge disagree: Lund thinks there was no real leidang in Denmark before 1170, and Bagge disagrees with that view. The numbers of men per farm and of oars vary according to the source, and some claims in the reference works have no citation. The link with Haakon the Good comes from the sagas, which were written much later. As for service in practice, we do not know how many times the fleet was actually summoned in each generation.
 
-To pile up the oars and chests of a leidang ship before the fleet sails, play [The chests of the ship](/game-the-chests-of-the-ship-2/).
+To pile up the oars and chests of a leidang ship before the fleet sails, play [The chests of the ship](/game-the-chests-of-the-ship/).

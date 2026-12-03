@@ -49,4 +49,4 @@ Vida: gênero medieval de biografia de um santo. Oratório: pequena capela. Dona
 
 A vida de Willibald é um texto cristão, escrito para louvar Bonifácio, e a cena é contada do ponto de vista de quem derrubou a árvore. As fontes consultadas não dizem quando Willibald escreveu, e não há prova arqueológica do carvalho. A lenda popular de que dali nasceu a árvore de Natal não aparece nelas. Também não sabemos como os hessianos viam o carvalho: Willibald diz que era alvo de culto, mas é a descrição de um inimigo da religião antiga. O local exato é discutido, e a data de 723 ou 724 é estimativa.
 
-Para empilhar as toras do carvalho e erguer a capela de Bonifácio sem que tombe, jogue [As toras do carvalho](/pt/jogo-as-toras-do-carvalho-2/).
+Para empilhar as toras do carvalho e erguer a capela de Bonifácio sem que tombe, jogue [As toras do carvalho](/pt/jogo-as-toras-do-carvalho/).

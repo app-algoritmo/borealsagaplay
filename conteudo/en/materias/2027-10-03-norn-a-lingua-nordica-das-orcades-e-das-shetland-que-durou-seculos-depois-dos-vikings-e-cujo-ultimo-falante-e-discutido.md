@@ -49,4 +49,4 @@ Norn: the Scandinavian language of Orkney and Shetland. Old Norse: the language 
 
 George Low was not a Norn scholar, and his material may not be representative. Jakobsen's transcriptions are varied, and Rendboe's claim is contested. The terms Norn, Scots and dialect themselves are used vaguely, which makes it hard to say where one language ends and the other begins. Nor do we know exactly how many people spoke Norn in 1700, or whether the language died at the same time on both island groups.
 
-To burst the words that are left instead of letting them vanish, like Norn in the wind, play [The words that were left](/game-the-words-that-were-left-2/).
+To burst the words that are left instead of letting them vanish, like Norn in the wind, play [The words that were left](/game-the-words-that-were-left/).

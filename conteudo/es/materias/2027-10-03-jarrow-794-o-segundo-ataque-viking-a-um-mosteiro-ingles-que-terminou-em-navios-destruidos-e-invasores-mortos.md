@@ -45,4 +45,4 @@ Crónica anglosajona: serie de anales en inglés antiguo, escrita en varios mona
 
 Casi todo lo que sabemos viene de dos textos, la Crónica y Simeón, y él escribió tres siglos después. Hay desacuerdos sobre qué monasterio fue atacado, Jarrow o Wearmouth, y la fecha de 794 viene de la propia Crónica, que no siempre acierta el año. Una página sobre sitios de batalla da cifras exactas para los dos bandos, de 300 a 600 invasores contra 50 a 150 defensores, pero no cita fuentes, y por eso no las adopto aquí. Tampoco se sabe quién era el jefe muerto, ni de dónde venían los barcos.
 
-Para separar el botín de lo que se puede probar, como un monje que clasifica lo que importa, juega [El ataque de 794](/es/juego-el-ataque-de-794-2/).
+Para separar el botín de lo que se puede probar, como un monje que clasifica lo que importa, juega [El ataque de 794](/es/juego-el-ataque-de-794/).

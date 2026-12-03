@@ -45,4 +45,4 @@ Fragment: an incomplete text of which only a part survived. Mimming: the name of
 
 The date of the poem is not known. The reference works say the manuscript is from about the year 1000, but the composition may be earlier. One scholar, Förster, thinks the handwriting is not earlier than the second half of the tenth century, while Keller places it after 1000. We also do not know how long the original poem was or how it ended. The peaceful end of the legend, the marriage of Waldere and Hildegyth, is not in the fragments, and appears in other versions. So it is risky to say that the English poem followed the same plot as Ekkehard: all we have is two scenes.
 
-To parry sword blows like Waldere facing Guthhere, play [The sword Mimming](/game-the-sword-mimming-2/).
+To parry sword blows like Waldere facing Guthhere, play [The sword Mimming](/game-the-sword-mimming/).

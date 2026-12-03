@@ -44,4 +44,4 @@ Frieze: a continuous band of images. Illuminator: an artist who decorated manusc
 
 We do not know where it was made, who commissioned it, who designed it or who stitched it. It is not known who the woman called Ælfgyva is, and the candidate Emma of Normandy is not accepted by everyone. It is not certain which figure in the final scene is Harold, the one on the left, the one on the right or both. And the tapestry is damaged at the end and almost certainly incomplete: some scholars think it ended with William's coronation on Christmas Day 1066.
 
-To embroider stitch by stitch at the right rhythm, like the hands that made the Bayeux Tapestry, play [Stitch by stitch](/game-stitch-by-stitch-2/).
+To embroider stitch by stitch at the right rhythm, like the hands that made the Bayeux Tapestry, play [Stitch by stitch](/game-stitch-by-stitch/).
