@@ -20,9 +20,9 @@ ax:
   novo: "Nuevo"
   jogar: "Jugar"
   pilares:
-    - {i: "📱", t: "Pantalla completa", d: "Funcionan en móvil, tableta y ordenador, en vertical o en horizontal. Un toque abre el juego en toda la pantalla."}
-    - {i: "🔒", t: "Sin registro", d: "Ningún juego pide una cuenta y ninguno recoge datos sobre quién juega."}
-    - {i: "📖", t: "Basados en historias", d: "Cada juego enlaza con una historia del sitio e indica qué es invención y qué procede de las fuentes."}
+    - {ic: ["phone","tablet","laptop"], t: "Pantalla completa", d: "Funcionan en móvil, tableta y ordenador, en vertical o en horizontal. Un toque abre el juego en toda la pantalla."}
+    - {ic: ["cube","ar","vr"], t: "3D, AR y VR", d: "Muchas historias tienen un modelo en 3D que puedes girar en la pantalla, ver en realidad aumentada (AR) en tu espacio o explorar en realidad virtual (VR)."}
+    - {ic: ["gamepad"], t: "Funciona con mando", d: "Conecta un mando al móvil, la tableta o el ordenador y juega con los botones y la cruceta. También puedes jugar con el toque o el teclado."}
   fim_link: "¿Prefieres leer primero? Ver las historias"
   fim_url: "/es/"
 ---

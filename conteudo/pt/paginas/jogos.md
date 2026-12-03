@@ -20,9 +20,9 @@ ax:
   novo: "Novo"
   jogar: "Jogar"
   pilares:
-    - {i: "📱", t: "Tela cheia", d: "Funcionam no celular, no tablet e no computador, em pé ou deitado. Um toque abre o jogo na tela inteira."}
-    - {i: "🔒", t: "Sem cadastro", d: "Nenhum jogo pede conta, e nenhum coleta dados de quem joga."}
-    - {i: "📖", t: "Baseado em histórias", d: "Cada jogo liga a uma história do site e diz o que é invenção e o que vem das fontes."}
+    - {ic: ["phone","tablet","laptop"], t: "Tela cheia", d: "Funcionam no celular, no tablet e no computador, em pé ou deitado. Um toque abre o jogo na tela inteira."}
+    - {ic: ["cube","ar","vr"], t: "3D, AR e VR", d: "Muitas histórias têm um modelo em 3D que você gira na tela, vê em realidade aumentada (AR) no seu espaço ou explora em realidade virtual (VR)."}
+    - {ic: ["gamepad"], t: "Funciona com controle", d: "Conecte um controle ao celular, tablet ou computador e jogue com os botões e o direcional. Também dá para jogar com o toque ou o teclado."}
   fim_link: "Prefere ler primeiro? Veja as histórias"
   fim_url: "/pt/"
 ---

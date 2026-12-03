@@ -4,7 +4,19 @@
 
 {% block conteudo %}
 {% set ax = pagina.ax %}
-<link rel="stylesheet" href="/g/arcade.css?v=1">
+{% macro ico(n) -%}
+<svg viewBox="0 0 48 48" width="54" height="54" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+{%- if n == "phone" %}<rect x="15" y="5" width="18" height="38" rx="4"/><path d="M21 37h6"/>
+{%- elif n == "tablet" %}<rect x="5" y="11" width="38" height="26" rx="4"/><path d="M39 22v4"/>
+{%- elif n == "laptop" %}<rect x="9" y="11" width="30" height="20" rx="2.5"/><path d="M3 37h42l-3-6H6z"/>
+{%- elif n == "cube" %}<path d="M24 5l16 9v20L24 43 8 34V14z"/><path d="M8 14l16 9 16-9M24 23v20"/>
+{%- elif n == "ar" %}<path d="M5 15V7h8M35 7h8v8M43 33v8h-8M13 41H5v-8"/><path d="M24 15l8 4.5v9L24 33l-8-4.5v-9z"/><path d="M16 19.5l8 4.5 8-4.5M24 24v9"/>
+{%- elif n == "vr" %}<path d="M5 17a4 4 0 0 1 4-4h30a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-9l-3-5h-6l-3 5H9a4 4 0 0 1-4-4z"/><circle cx="15.5" cy="24" r="3.5"/><circle cx="32.5" cy="24" r="3.5"/>
+{%- elif n == "gamepad" %}<path d="M13 14h22a9 9 0 0 1 8.8 7.2l2 10A5.5 5.5 0 0 1 35.6 36l-4.4-5H16.8l-4.4 5A5.5 5.5 0 0 1 2.2 31.200l2-10A9 9 0 0 1 13 14z"/><path d="M15 19.500v7M11.500 23h7"/><circle cx="32" cy="21.500" r="1.800"/><circle cx="37" cy="25.500" r="1.800"/>
+{%- endif %}</svg>
+{%- endmacro %}
+
+<link rel="stylesheet" href="/g/arcade.css?v=5">
 <noscript><style>.ax-card{opacity:1!important;transform:none!important}</style></noscript>
 <div class="ax" id="ax">
 
@@ -51,6 +63,10 @@
 
 <section class="ax-corpo">
   <div class="ax-env">
+    <ul class="ax-pilares">
+      {% for p in ax.pilares %}<li class="ax-p ax-p{{ loop.index }}"{% if not p.get('d') %} aria-label="{{ p.t }}" title="{{ p.t }}"{% endif %}><span class="ax-ics" aria-hidden="true">{% for n in p.ic %}<span class="ax-ic">{{ ico(n) }}{% if n in ["cube","ar","vr"] %}<em>{{ {"cube":"3D","ar":"AR","vr":"VR"}[n] }}</em>{% endif %}</span>{% endfor %}</span>{% if p.get('d') %}<b>{{ p.t }}</b><span>{{ p.d }}</span>{% endif %}</li>{% endfor %}
+    </ul>
+
     <div class="ax-filtros" id="ax-filtros" role="group" aria-label="{{ ax.filtro_rotulo }}">
       <button type="button" class="ax-chip ax-ativo" data-filtro="todos" aria-pressed="true">{{ ax.filtro_todos }} <em>{{ cards|length }}</em></button>
       {% for r in reinos %}<button type="button" class="ax-chip ax-c-{{ r.cor }}" data-filtro="{{ r.cor }}" aria-pressed="false"><i></i>{{ r.nome }} <em>{{ r.n }}</em></button>{% endfor %}
@@ -74,10 +90,6 @@
       </a>
       {% endfor %}
     </div>
-
-    <ul class="ax-pilares">
-      {% for p in ax.pilares %}<li><span class="ax-pil-i" aria-hidden="true">{{ p.i }}</span><b>{{ p.t }}</b><span>{{ p.d }}</span></li>{% endfor %}
-    </ul>
 
     <div class="ax-fim">
       <div class="ax-fim-texto">{{ conteudo_html|safe }}</div>

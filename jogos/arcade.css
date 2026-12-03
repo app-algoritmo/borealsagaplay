@@ -107,7 +107,7 @@
 .ax-card.ax-sorte{animation:ax-roleta .22s ease-in-out infinite alternate;border-color:#fff;box-shadow:0 0 0 3px #fff,0 0 60px 6px var(--cor)}
 .ax-card.ax-sorteado{border-color:#fff;box-shadow:0 0 0 4px #fff,0 0 90px 14px var(--cor);transform:scale(1.04) translateY(-6px);animation:none}
 
-.ax-pilares{list-style:none;padding:0;margin:70px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.ax-pilares{list-style:none;padding:0;margin:8px 0 38px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
 .ax-pilares li{display:flex;flex-direction:column;gap:6px;padding:22px;border-radius:16px;background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12)}
 .ax-pil-i{font-size:30px}
 .ax-pilares b{font-family:var(--display,Georgia,serif);font-size:20px;color:#fff}
@@ -142,3 +142,20 @@
 }
 
 body:has(.ax) .rodape{margin-top:0}
+.ax-pilares li.ax-p{border:0;box-shadow:0 10px 26px rgba(0,0,0,.35);color:#fff;justify-content:center;min-height:170px}
+.ax-pilares li.ax-p1{background:linear-gradient(135deg,#ff8a1f,#ff3f86)}
+.ax-pilares li.ax-p2{background:linear-gradient(135deg,#12c7b0,#2f80ff)}
+.ax-pilares li.ax-p3{background:linear-gradient(135deg,#8c5cff,#ff4fd2)}
+.ax-pilares li.ax-p b{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.35)}
+.ax-pilares li.ax-p span:last-child{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.3)}
+.ax-ics{display:flex;gap:16px;align-items:flex-end;flex-wrap:wrap;color:#fff}
+.ax-ic{display:flex;flex-direction:column;align-items:center;gap:4px}
+.ax-ic em{font-style:normal;font-weight:800;font-size:15px;letter-spacing:.06em}
+.ax-p .ax-ic svg{filter:drop-shadow(0 2px 3px rgba(0,0,0,.3))}
+.ax-pilares li.ax-p{min-height:0;padding:18px 20px}
+.ax-p .ax-ic svg{width:40px;height:40px}
+.ax-pilares li.ax-p span:last-child{font-size:14px;line-height:1.45}
+.ax-pilares li.ax-p b{font-size:18px}
+.ax-pilares{margin:0 0 30px}
+.ax-ics{justify-content:center;align-items:center}
+.ax-pilares li.ax-p{align-items:stretch}

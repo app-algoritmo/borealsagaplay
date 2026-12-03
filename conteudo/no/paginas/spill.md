@@ -20,9 +20,9 @@ ax:
   novo: "Ny"
   jogar: "Spill"
   pilares:
-    - {i: "📱", t: "Hel skjerm", d: "De fungerer på mobil, nettbrett og datamaskin, stående eller liggende. Ett trykk åpner spillet på hele skjermen."}
-    - {i: "🔒", t: "Uten registrering", d: "Ingen spill ber om en konto, og ingen samler inn data om hvem som spiller."}
-    - {i: "📖", t: "Bygget på historier", d: "Hvert spill lenker til en historie på nettstedet og sier hva som er diktet opp og hva som kommer fra kildene."}
+    - {ic: ["phone","tablet","laptop"], t: "Hel skjerm", d: "De fungerer på mobil, nettbrett og datamaskin, stående eller liggende. Ett trykk åpner spillet på hele skjermen."}
+    - {ic: ["cube","ar","vr"], t: "3D, AR og VR", d: "Mange historier har en 3D-modell du kan snu på skjermen, se i utvidet virkelighet (AR) i ditt eget rom eller utforske i virtuell virkelighet (VR)."}
+    - {ic: ["gamepad"], t: "Fungerer med spillkontroll", d: "Koble en spillkontroll til mobilen, nettbrettet eller datamaskinen og spill med knappene og retningsknappen. Du kan også spille med berøring eller tastatur."}
   fim_link: "Foretrekker du å lese først? Se historiene"
   fim_url: "/no/"
 ---

@@ -20,9 +20,9 @@ ax:
   novo: "New"
   jogar: "Play"
   pilares:
-    - {i: "📱", t: "Fullscreen", d: "They work on phone, tablet and computer, portrait or landscape. One tap opens the game on the whole screen."}
-    - {i: "🔒", t: "No sign-up", d: "No game asks for an account, and none collects data about who plays."}
-    - {i: "📖", t: "Based on stories", d: "Every game links to a story on the site and says what is invention and what comes from the sources."}
+    - {ic: ["phone","tablet","laptop"], t: "Fullscreen", d: "They work on phone, tablet and computer, portrait or landscape. One tap opens the game on the whole screen."}
+    - {ic: ["cube","ar","vr"], t: "3D, AR and VR", d: "Many stories have a 3D model you can turn on screen, see in augmented reality (AR) in your own space or explore in virtual reality (VR)."}
+    - {ic: ["gamepad"], t: "Works with a game controller", d: "Connect a controller to your phone, tablet or computer and play with the buttons and the D-pad. You can also play by touch or keyboard."}
   fim_link: "Prefer to read first? See the stories"
   fim_url: "/"
 ---
