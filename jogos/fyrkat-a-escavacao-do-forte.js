@@ -49,6 +49,22 @@ BTJogo.registrar({
     "h3": "Tid",
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser."
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La excavación del fuerte",
+    "sub": "El terreno del fuerte está dividido en bloques de tierra. Toca un bloque para excavar. Cada excavación muestra, en número, cuántos hallazgos escondidos hay en los bloques vecinos. Halla todos los objetos escondidos antes de gastar las excavaciones. Completa 3 sitios antes de que se acabe el tiempo. Tres sitios perdidos terminan el juego.",
+    "perdeu": "La excavación terminó sin hallazgos",
+    "v1": "¡Excavación concluida!",
+    "v2": "Fyrkat fue excavado de 1950 a 1958 y tiene 16 casas largas y unas 30 tumbas. Los hallazgos escondidos del juego son invención.",
+    "h1": "Sitios",
+    "h2": "Fallos",
+    "h4": "Excavaciones",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

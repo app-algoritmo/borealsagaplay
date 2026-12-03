@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Nordportalen i Urnes stavkirke har sammenflettede dyr og ga navn til urnesstilen. Å skyve planker i riktig rekkefølge er oppfunnet.",
     "h1": "Portal",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las tablas del portal",
+    "sub": "Las tablas talladas del portal están desordenadas. Deslízalas hasta que queden en secuencia, con la casilla vacía en la esquina de abajo a la derecha. Toca una tabla junto a la casilla vacía para moverla. El tiempo es limitado. Son 3 portales.",
+    "perdeu": "Se acabó el tiempo",
+    "v1": "¡Portal montado!",
+    "v2": "El portal norte de la iglesia de Urnes tiene animales entrelazados y dio nombre al estilo Urnes. Deslizar tablas hasta el orden correcto es invención.",
+    "h1": "Portal",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

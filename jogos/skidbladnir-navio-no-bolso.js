@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I de norrøne kildene kan skipet Skíðblaðnir brettes sammen som tøy og få plass i en lomme, men de sier ikke hvordan. Å passe inn brikkene er oppfunnet.",
     "h1": "Lomme",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El barco en el bolsillo",
+    "sub": "Piezas de formas distintas deben llenar el bolsillo, una cuadrícula, sin que sobren casillas vacías. Toca una pieza para elegirla y después toca la casilla donde debe quedar su punto blanco. Toca una pieza ya colocada para quitarla. El tiempo es limitado. Son 3 bolsillos.",
+    "perdeu": "Se acabó el tiempo",
+    "v1": "¡Bolsillo lleno!",
+    "v2": "En las fuentes nórdicas, el barco Skíðblaðnir se pliega como un paño y cabe en un bolsillo, pero no dicen cómo. El encaje de las piezas es invención.",
+    "h1": "Bolsillo",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

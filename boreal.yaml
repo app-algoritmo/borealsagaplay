@@ -512,6 +512,19 @@ pt:
     jogo_leao: jogo-as-runas-do-leao
     jogo_reykjavik: jogo-a-peneira-dos-achados
     jogo_tratado: jogo-pergaminho-selo-e-pena
+    jogo_hereward: jogo-a-calcada-nos-pantanos
+    jogo_dirraquio: jogo-as-insignias-do-acampamento
+    jogo_sviatoslav: jogo-os-sinais-do-dnieper
+    jogo_khordadbeh: jogo-as-peles-do-mercado
+    jogo_liutprand: jogo-os-tecidos-de-purpura
+    jogo_roger: jogo-os-estandartes-das-cidades
+    jogo_helgea: jogo-a-represa-de-turfa
+    jogo_nisa: jogo-o-tambor-do-drekinn
+    jogo_rus1043: jogo-o-barco-de-tronco
+    jogo_stenkil: jogo-cada-afirmacao-no-seu-tema
+    jogo_ibnrusta: jogo-cada-frase-na-sua-gaveta
+    jogo_caspio: jogo-os-pontos-de-controle
+    jogo_sveinn: jogo-os-decretos-do-rei
     jogo_kotkel: jogo-a-fuga-para-laxardalur
     jogo_tupilaq: jogo-as-figuras-do-gelo
     jogo_lisbetnypan: jogo-o-sal-da-curandeira
@@ -1463,6 +1476,19 @@ en:
     jogo_leao: game-the-runes-of-the-lion
     jogo_reykjavik: game-the-sieve-of-finds
     jogo_tratado: game-scroll-seal-and-quill
+    jogo_hereward: game-the-causeway-in-the-fens
+    jogo_dirraquio: game-the-insignia-of-the-camp
+    jogo_sviatoslav: game-the-signs-of-the-dnieper
+    jogo_khordadbeh: game-the-furs-of-the-market
+    jogo_liutprand: game-the-purple-cloths
+    jogo_roger: game-the-banners-of-the-cities
+    jogo_helgea: game-the-peat-dam
+    jogo_nisa: game-the-drum-of-the-drekinn
+    jogo_rus1043: game-the-log-boat
+    jogo_stenkil: game-every-claim-in-its-theme
+    jogo_ibnrusta: game-every-sentence-in-its-drawer
+    jogo_caspio: game-the-checkpoints
+    jogo_sveinn: game-the-king-s-decrees
     jogo_kotkel: game-the-flight-to-laxardalur
     jogo_tupilaq: game-the-figures-on-the-ice
     jogo_lisbetnypan: game-the-healer-s-salt
@@ -2414,6 +2440,19 @@ en:
     jogo_leao: spill-runene-pa-loven
     jogo_reykjavik: spill-sikten-med-funn
     jogo_tratado: spill-pergament-segl-og-fjaerpenn
+    jogo_hereward: spill-veien-gjennom-myrene
+    jogo_dirraquio: spill-insigniene-i-leiren
+    jogo_sviatoslav: spill-tegnene-ved-dnepr
+    jogo_khordadbeh: spill-pelsene-pa-markedet
+    jogo_liutprand: spill-de-purpurfargede-stoffene
+    jogo_roger: spill-bannerne-til-byene
+    jogo_helgea: spill-torvdemningen
+    jogo_nisa: spill-trommen-pa-drekinn
+    jogo_rus1043: spill-tommerbaten
+    jogo_stenkil: spill-hver-pastand-i-sitt-tema
+    jogo_ibnrusta: spill-hver-setning-i-sin-skuff
+    jogo_caspio: spill-sjekkpunktene
+    jogo_sveinn: spill-kongens-dekreter
     jogo_kotkel: spill-flukten-til-laxardalur
     jogo_tupilaq: spill-figurene-pa-isen
     jogo_lisbetnypan: spill-salt-til-de-syke
@@ -3701,6 +3740,32 @@ es:
     jogo_haraldklak: juego-hasta-la-desembocadura-del-rio
     jogo_hvalsey: juego-el-muro-de-piedras
     jogo_joik: juego-escucha-y-reconoce
+    jogo_hereward: juego-la-calzada-en-los-pantanos
+    jogo_dirraquio: juego-las-insignias-del-campamento
+    jogo_sviatoslav: juego-las-senales-del-dnieper
+    jogo_khordadbeh: juego-las-pieles-del-mercado
+    jogo_liutprand: juego-los-tejidos-de-purpura
+    jogo_roger: juego-los-estandartes-de-las-ciudades
+    jogo_helgea: juego-la-represa-de-turba
+    jogo_nisa: juego-el-tambor-del-drekinn
+    jogo_rus1043: juego-el-barco-de-tronco
+    jogo_stenkil: juego-cada-afirmacion-en-su-tema
+    jogo_ibnrusta: juego-cada-frase-en-su-cajon
+    jogo_caspio: juego-los-puntos-de-control
+    jogo_sveinn: juego-los-decretos-del-rey
+    jogo_recitador: juego-la-roca-de-la-ley
+    jogo_ramsund: juego-la-vuelta-de-la-serpiente
+    jogo_skidbladnir: juego-el-barco-en-el-bolsillo
+    jogo_urnes: juego-las-tablas-del-portal
+    jogo_contraria: juego-contra-la-corriente
+    jogo_aurvandil: juego-el-rio-de-hielo
+    jogo_canuto: juego-la-flota-del-limfjord
+    jogo_floamanna: juego-provisiones-en-groenlandia
+    jogo_fyrkat: juego-la-excavacion-del-fuerte
+    jogo_helgo: juego-donde-esta-el-buda
+    jogo_hlidskjalf: juego-el-trono-de-lo-alto
+    jogo_magnuslyrskov: juego-el-hacha-hel
+    jogo_freddy: juego-el-violin-que-hace-bailar
   curiosidades: []
   interface:
     capa: Portada

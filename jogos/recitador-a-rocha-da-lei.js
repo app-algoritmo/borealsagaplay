@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Lovsigemannen, lagmannen, var et embete i Skandinavia. Å gjette et tall blant steiner er oppfunnet.",
     "h1": "Lov",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La roca de la ley",
+    "sub": "Una sola roca guarda la ley, y tiene un número. Toca un número para intentarlo. El juego dice si la roca correcta está en un número mayor o menor, y los números que ya no sirven quedan apagados. Tocar un número apagado cuenta como error. Haz pocos errores. Son 3 rondas.",
+    "perdeu": "Demasiados intentos",
+    "v1": "¡Ley encontrada!",
+    "v2": "El recitador de la ley, el lagman, fue un cargo de Escandinavia. Adivinar un número entre rocas es invención.",
+    "h1": "Ley",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

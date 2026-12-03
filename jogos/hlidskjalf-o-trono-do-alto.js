@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El trono de lo alto",
+    "sub": "Desde lo alto del trono, vigila las cabañas del valle. Cuando una linterna se encienda, tócala antes de que se apague. Tocar una cabaña apagada es error, y dejar que la luz se apague sola también. Acierta 10 luces antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "La vigilia falló",
+    "v1": "¡Nada escapó del trono!",
+    "v2": "En los textos, Odín ve los mundos desde el asiento Hliðskjálf, y Freyr, al sentarse en él, ve a Gerðr. Las luces del valle son invención.",
+    "h1": "Luces",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

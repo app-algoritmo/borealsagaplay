@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El violín que hace bailar",
+    "sub": "El violín de Freddy hace bailar a todos, pero solo si toca a tiempo. Anillos se encogen alrededor del violín. Toca la pantalla, o usa Espacio, cuando un anillo toque el círculo dorado. Tocar pronto o tarde es error. Acierta 20 notas antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "La música desafinó",
+    "v1": "¡Todos bailan!",
+    "v2": "En el cuento, Freddy gana un violín que hace bailar a todo lo que vive y, junto a la horca, toca hasta que el alguacil, el juez y los soldados bailan. El juego de ritmo es invención.",
+    "h1": "Notas",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

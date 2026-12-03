@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El hacha Hel",
+    "sub": "Defiende la línea de batalla. Guerreros wendos avanzan por tres franjas. Toca el lado izquierdo, el centro o el lado derecho de la pantalla para golpear con el hacha Hel cuando un guerrero se acerque. Un golpe en el vacío y un guerrero que pasa son errores. Derriba 14 guerreros antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "La línea cedió",
+    "v1": "¡La línea resistió!",
+    "v2": "En 1043, en Lyrskov Hede, Magnus el Bueno derrotó a un ejército de wendos, y las fuentes hablan del hacha Hel de San Olaf. Los golpes en fila son invención.",
+    "h1": "Guerreros",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

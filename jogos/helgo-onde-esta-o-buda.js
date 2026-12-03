@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "¿Dónde está el Buda?",
+    "sub": "La estatuilla de Buda está bajo una de las vasijas. Mira dónde está, observa cómo las vasijas cambian de lugar y toca la vasija que la esconde. Acierta 6 rondas antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "La estatuilla se perdió",
+    "v1": "¡Estatuilla hallada!",
+    "v2": "En Helgö, en Suecia, excavaciones de 1954 hallaron una estatuilla de bronce de Buda, del siglo VI y de estilo del norte de la India. El cambio de las vasijas es invención.",
+    "h1": "Rondas",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

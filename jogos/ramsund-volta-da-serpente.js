@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Ramsundristningen i Sverige viser Sigurd-sagnet inne i et slangeband. Å tegne en sløyfe med tall er oppfunnet.",
     "h1": "Rutenett",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La vuelta de la serpiente",
+    "sub": "Los puntos forman una cuadrícula. Toca entre dos puntos para trazar o borrar un trazo. Cierra un único lazo, sin cruces ni cabos sueltos. Cada número dice cuántos lados de esa casilla forman parte del lazo. El tiempo es limitado. Son 3 cuadrículas.",
+    "perdeu": "Se acabó el tiempo",
+    "v1": "¡Serpiente cerrada!",
+    "v2": "El grabado de Ramsund, en Suecia, muestra la leyenda de Sigurd dentro de una banda de serpiente. Trazar un lazo con números es invención.",
+    "h1": "Cuadrícula",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

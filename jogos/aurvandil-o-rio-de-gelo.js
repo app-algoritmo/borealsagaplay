@@ -46,6 +46,21 @@ BTJogo.registrar({
     "h3": "Tid",
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser."
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El río de hielo",
+    "sub": "Cruza el río saltando de bloque en bloque. Toca la pantalla, o usa Espacio, para saltar al siguiente bloque. Solo se puede caer encima de él, así que espera a que el bloque pase justo delante de ti. Llega a la otra orilla 4 veces antes de que se acabe el tiempo. Tres caídas al agua terminan el juego.",
+    "perdeu": "Caíste al río",
+    "v1": "¡Otra orilla!",
+    "v2": "En el mito, Thor cruzó los ríos Élivágar con Aurvandil en una cesta, y un dedo del pie congelado se volvió estrella. El cruce a saltos es invención.",
+    "h1": "Travesías",
+    "h2": "Caídas",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Contra la corriente",
+    "sub": "Rema río arriba, contra la corriente. Toca el lado izquierdo de la pantalla para remar con el remo izquierdo y el lado derecho para el remo derecho. Alterna los lados, uno después del otro: remar dos veces seguidas del mismo lado es error. Avanza 100 metros antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "La corriente venció",
+    "v1": "¡Río arriba!",
+    "v2": "En el cuento, el marido busca a la mujer río arriba y la halla por encima de una cascada, flotando contra la corriente. El remar es invención.",
+    "h1": "Metros",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

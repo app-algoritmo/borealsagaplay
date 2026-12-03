@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La flota del Limfjord",
+    "sub": "Los barcos se encienden uno por uno, en un cierto orden. Cuando terminen, toca los barcos en el mismo orden. Si fallas, la flota repite el orden. Completa 3 convocatorias, cada una con más barcos que la anterior, antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "La flota se dispersó",
+    "v1": "¡La flota está reunida!",
+    "v2": "En 1085, Canuto IV convocó a la flota en el Limfjord para invadir Inglaterra, pero nunca zarpó. El orden de los barcos es invención.",
+    "h1": "Convocatorias",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

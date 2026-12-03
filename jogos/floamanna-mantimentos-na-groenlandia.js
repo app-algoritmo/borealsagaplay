@@ -46,6 +46,21 @@ BTJogo.registrar({
     "h3": "Tid",
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser."
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Provisiones en Groenlandia",
+    "sub": "Toca o arrastra en la pantalla para mover al viajero por la playa. Coge los cajones de provisiones que caen y esquiva los bloques de hielo. Reúne 10 cajones antes de que se acabe el tiempo. Tres impactos de hielo terminan el juego.",
+    "perdeu": "El hielo venció",
+    "v1": "¡Provisiones reunidas!",
+    "v2": "En la Flóamanna saga, Þorgils naufraga en Groenlandia, los compañeros enferman y él se queda con un bebé que criar. La lluvia de hielo y de cajones es invención.",
+    "h1": "Cajones",
+    "h2": "Impactos",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {
