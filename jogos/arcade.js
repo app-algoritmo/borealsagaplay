@@ -48,7 +48,7 @@
       if (raf) return; raf = requestAnimationFrame(function () {
         raf = 0; var y = Math.min(window.scrollY, 900);
         m3.style.transform = 'translateY(' + (y * -0.06) + 'px)'; m2.style.transform = 'translateY(' + (y * -0.03) + 'px)';
-        conteudo.style.transform = 'translateY(' + (y * 0.22) + 'px)'; conteudo.style.opacity = String(Math.max(0, 1 - y / 620));
+        conteudo.style.transform = 'translateY(' + (y * 0.22) + 'px)';
       });
     }, { passive: true });
   }
