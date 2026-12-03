@@ -171,7 +171,7 @@ pt:
     jogo_freyja: jogo-forja-dos-anoes
     jogo_ulfberht: jogo-lamina-ulfberht
     jogo_troll: jogo-askeladden-e-o-troll
-    jogo_sleipnir: jogo-muro-de-asgard
+    jogo_sleipnir_antigo: jogo-muro-de-asgard
     jogo_tafl: jogo-hnefatafl
     jogo_esqui: jogo-travessia-dos-birkebeiner
     jogo_moinho: jogo-moinho-de-sal
@@ -183,13 +183,13 @@ pt:
     jogo_violino: jogo-violino-da-cachoeira
     jogo_ragnarok: jogo-a-ultima-batalha
     jogo_ratatosk: jogo-ratatosk-e-a-arvore
-    jogo_sigyn: jogo-a-tigela-de-sigyn
+    jogo_sigyn_antigo: jogo-a-tigela-de-sigyn
     jogo_ragnar: jogo-o-poco-das-cobras
     jogo_eirik: jogo-vinte-e-cinco-navios
     jogo_kari: jogo-a-fuga-de-kari
     jogo_stamford: jogo-a-ponte-de-stamford
     jogo_berserker: jogo-furia-de-berserker
-    jogo_birka: jogo-os-bens-do-tumulo
+    jogo_birka_antigo: jogo-os-bens-do-tumulo
     jogo_huldra: jogo-quem-tem-cauda
     jogo_kraken: jogo-pesca-sobre-o-kraken
     jogo_valquiria: jogo-a-escolha-da-valquiria
@@ -215,7 +215,7 @@ pt:
     jogo_huldu: jogo-desvie-a-estrada
     jogo_heim: jogo-as-cores-do-bifrost
     jogo_freyr: jogo-salte-o-muro-de-fogo
-    jogo_norn: jogo-o-fio-das-nornas
+    jogo_norn_antigo: jogo-o-fio-das-nornas
     jogo_snor: jogo-os-pares-de-snorri
     jogo_gunn: jogo-o-duelo-de-gunnlaug
     jogo_gudr: jogo-a-rota-de-gudrid
@@ -863,6 +863,58 @@ pt:
     jogo_grobina: jogo-os-montes-de-grobina
     jogo_selkiefocas: jogo-as-focas-das-rochas
     jogo_trow: jogo-a-melodia-dos-trows
+    jogo_o734: jogo-ponto-a-ponto-no-bordado
+    jogo_o648: jogo-a-prova-do-ferro-de-inga
+    jogo_o682: jogo-as-folhas-das-visoes
+    jogo_o683: jogo-o-escudo-de-brunkeberg
+    jogo_o676: jogo-os-pergaminhos-da-lei
+    jogo_o649: jogo-fuga-pelas-florestas-de-viken
+    jogo_o658: jogo-as-provisoes-da-donzela
+    jogo_o657: jogo-a-estrada-para-skara
+    jogo_o737: jogo-a-bandeja-de-tubarao
+    jogo_o669: jogo-a-lei-de-vordingborg
+    jogo_o650: jogo-o-papa-o-cardeal-ou-o-rei
+    jogo_o732: jogo-as-palavras-que-sobraram
+    jogo_o663: jogo-as-tacas-de-roskilde
+    jogo_o654: jogo-a-pena-de-sturla
+    jogo_o733: jogo-o-desenho-no-compasso
+    jogo_o672: jogo-o-selo-da-venda
+    jogo_o729: jogo-o-jato-de-haukadalur
+    jogo_o684: jogo-o-pedestal-do-santo
+    jogo_o730: jogo-as-toras-do-carvalho
+    jogo_o668: jogo-o-escudo-de-bornhoved
+    jogo_o673: jogo-os-barris-do-cais
+    jogo_o664: jogo-o-chifre-de-svantevit
+    jogo_o731: jogo-os-baus-do-navio
+    jogo_o656: jogo-as-moedas-do-arcebispo
+    jogo_o735: jogo-o-que-e-antigo-o-que-e-novo
+    jogo_o728: jogo-o-tolt-nas-pradarias
+    jogo_o726: jogo-a-espada-mimming
+    jogo_o674: jogo-lenda-ossos-ou-incerto
+    jogo_o681: jogo-cronica-castelo-ou-lenda
+    jogo_o736: jogo-a-corrida-antes-do-sol
+    jogo_o727: jogo-o-ataque-de-794
+    jogo_o686: jogo-o-prado-das-pedras
+    jogo_o662: jogo-o-escudo-de-fotevik
+    jogo_o675: jogo-o-gelo-do-lago
+    jogo_o652: jogo-as-pedras-do-grande-salao
+    jogo_o651: jogo-os-peixes-do-urso-branco
+    jogo_o738: jogo-o-rei-no-gramado
+    jogo_o680: jogo-a-corrida-do-rei-crianca
+    jogo_o667: jogo-o-cesto-da-cacada
+    jogo_o677: jogo-os-celeiros-de-ladulas
+    jogo_o665: jogo-a-corrida-de-valdemar
+    jogo_o679: jogo-os-remos-de-noteborg
+    jogo_o670: jogo-os-arados-de-plovpenning
+    jogo_o666: jogo-a-muralha-de-valdemar
+    jogo_o660: jogo-os-navios-do-fiorde
+    jogo_o685: jogo-a-pasta-de-arquivo
+    jogo_o678: jogo-o-balde-de-cobre
+    jogo_o655: jogo-a-travessia-de-tnugdalus
+    jogo_o653: jogo-o-rei-a-islandia-ou-a-duvida
+    jogo_o659: jogo-as-muralhas-de-akershus
+    jogo_o671: jogo-o-pergaminho-do-escrevente
+    jogo_o661: jogo-knud-niels-ou-magnus
   curiosidades:
     - {texto: "O capacete de Gjermundbu, o único capacete viking quase completo já achado, é redondo e não tem chifres.", url: "/pt/capacete-viking-chifres-gjermundbu/"}
     - {texto: "Cerca de 170 espadas medievais trazem o nome Ulfberht gravado na lâmina.", url: "/pt/espadas-ulfberht/"}
@@ -1070,7 +1122,7 @@ en:
     jogo_freyja: game-freyjas-forge
     jogo_ulfberht: game-ulfberht-blade
     jogo_troll: game-askeladden-and-the-troll
-    jogo_sleipnir: game-wall-of-asgard
+    jogo_sleipnir_antigo: game-wall-of-asgard
     jogo_tafl: game-hnefatafl
     jogo_esqui: game-birkebeiner-crossing
     jogo_moinho: game-salt-mill
@@ -1082,13 +1134,13 @@ en:
     jogo_violino: game-the-waterfall-fiddle
     jogo_ragnarok: game-the-last-battle
     jogo_ratatosk: game-ratatoskr-and-the-tree
-    jogo_sigyn: game-sigyns-bowl
+    jogo_sigyn_antigo: game-sigyns-bowl
     jogo_ragnar: game-the-snake-pit
     jogo_eirik: game-twenty-five-ships
     jogo_kari: game-karis-escape
     jogo_stamford: game-stamford-bridge
     jogo_berserker: game-berserker-fury
-    jogo_birka: game-the-grave-goods
+    jogo_birka_antigo: game-the-grave-goods
     jogo_huldra: game-spot-the-tail
     jogo_kraken: game-fishing-over-the-kraken
     jogo_valquiria: game-the-valkyries-choice
@@ -1114,7 +1166,7 @@ en:
     jogo_huldu: game-reroute-the-road
     jogo_heim: game-the-colours-of-bifrost
     jogo_freyr: game-leap-the-wall-of-fire
-    jogo_norn: game-the-threads-of-the-norns
+    jogo_norn_antigo: game-the-threads-of-the-norns
     jogo_snor: game-snorris-pairs
     jogo_gunn: game-gunnlaugs-duel
     jogo_gudr: game-gudrids-route
@@ -1762,6 +1814,58 @@ en:
     jogo_grobina: game-the-mounds-of-grobina
     jogo_selkiefocas: game-the-seals-on-the-rocks
     jogo_trow: game-the-melody-of-the-trows
+    jogo_o734: game-stitch-by-stitch
+    jogo_o648: game-inga-s-iron-ordeal
+    jogo_o682: game-the-sheets-of-the-visions
+    jogo_o683: game-the-shield-of-brunkeberg
+    jogo_o676: game-the-parchments-of-the-law
+    jogo_o649: game-flight-through-the-forests-of-viken
+    jogo_o658: game-the-maid-s-provisions
+    jogo_o657: game-the-road-to-skara
+    jogo_o737: game-the-tray-of-shark
+    jogo_o669: game-the-law-of-vordingborg
+    jogo_o650: game-the-pope-the-cardinal-or-the-king
+    jogo_o732: game-the-words-that-were-left
+    jogo_o663: game-the-cups-of-roskilde
+    jogo_o654: game-sturla-s-quill
+    jogo_o733: game-the-design-in-time
+    jogo_o672: game-the-seal-of-the-sale
+    jogo_o729: game-the-jet-of-haukadalur
+    jogo_o684: game-the-saint-s-pedestal
+    jogo_o730: game-the-logs-of-the-oak
+    jogo_o668: game-the-shield-of-bornhoved
+    jogo_o673: game-the-barrels-on-the-quay
+    jogo_o664: game-svantevit-s-horn
+    jogo_o731: game-the-chests-of-the-ship
+    jogo_o656: game-the-archbishop-s-coins
+    jogo_o735: game-what-is-old-what-is-new
+    jogo_o728: game-the-tolt-across-the-pastures
+    jogo_o726: game-the-sword-mimming
+    jogo_o674: game-legend-bones-or-uncertain
+    jogo_o681: game-chronicle-castle-or-legend
+    jogo_o736: game-the-run-before-the-sun
+    jogo_o727: game-the-attack-of-794
+    jogo_o686: game-the-meadow-of-the-stones
+    jogo_o662: game-the-shield-of-fotevik
+    jogo_o675: game-the-ice-of-the-lake
+    jogo_o652: game-the-stones-of-the-great-hall
+    jogo_o651: game-the-white-bear-s-fish
+    jogo_o738: game-the-king-on-the-lawn
+    jogo_o680: game-the-child-king-s-run
+    jogo_o667: game-the-hunting-basket
+    jogo_o677: game-ladulas-s-barns
+    jogo_o665: game-valdemar-s-run
+    jogo_o679: game-the-oars-of-noteborg
+    jogo_o670: game-plovpenning-s-ploughs
+    jogo_o666: game-valdemar-s-wall
+    jogo_o660: game-the-ships-of-the-fjord
+    jogo_o685: game-the-archive-folder
+    jogo_o678: game-the-copper-bucket
+    jogo_o655: game-the-crossing-of-tnugdalus
+    jogo_o653: game-the-king-iceland-or-the-doubt
+    jogo_o659: game-the-walls-of-akershus
+    jogo_o671: game-the-scribe-s-parchment
+    jogo_o661: game-canute-niels-or-magnus
   curiosidades:
     - {texto: "The Gjermundbu helmet, the only nearly complete Viking helmet ever found, is round and has no horns.", url: "/did-the-vikings-wear-horned-helmets-what-the-gjermundbu/"}
     - {texto: "About 170 medieval swords bear the name Ulfberht engraved on the blade.", url: "/the-ulfberht-swords-the-name-engraved-on-viking-blades/"}
@@ -1969,7 +2073,7 @@ en:
     jogo_freyja: spill-freyjas-smie
     jogo_ulfberht: spill-ulfberht-bladet
     jogo_troll: spill-askeladden-og-trollet
-    jogo_sleipnir: spill-muren-rundt-asgard
+    jogo_sleipnir_antigo: spill-muren-rundt-asgard
     jogo_tafl: spill-hnefatafl
     jogo_esqui: spill-birkebeinerferden
     jogo_moinho: spill-saltkvernen
@@ -1981,13 +2085,13 @@ en:
     jogo_violino: spill-fela-i-fossen
     jogo_ragnarok: spill-den-siste-kampen
     jogo_ratatosk: spill-ratatosk-og-treet
-    jogo_sigyn: spill-sigyns-skal
+    jogo_sigyn_antigo: spill-sigyns-skal
     jogo_ragnar: spill-slangegropen
     jogo_eirik: spill-tjuefem-skip
     jogo_kari: spill-kares-flukt
     jogo_stamford: spill-stamford-bridge
     jogo_berserker: spill-berserkens-raseri
-    jogo_birka: spill-gravgodset
+    jogo_birka_antigo: spill-gravgodset
     jogo_huldra: spill-hvem-har-hale
     jogo_kraken: spill-fiske-over-krakenen
     jogo_valquiria: spill-valkyriens-valg
@@ -2013,7 +2117,7 @@ en:
     jogo_huldu: spill-led-veien-utenom
     jogo_heim: spill-bifrosts-farger
     jogo_freyr: spill-hopp-over-ildmuren
-    jogo_norn: spill-nornenes-trad
+    jogo_norn_antigo: spill-nornenes-trad
     jogo_snor: spill-snorres-par
     jogo_gunn: spill-gunnlaugs-duell
     jogo_gudr: spill-gudrids-rute
@@ -2661,6 +2765,58 @@ en:
     jogo_grobina: spill-haugene-i-grobina
     jogo_selkiefocas: spill-selene-pa-skjaerene
     jogo_trow: spill-trollenes-melodi
+    jogo_o734: spill-sting-for-sting
+    jogo_o648: spill-ingas-jernbyrd
+    jogo_o682: spill-visjonenes-ark
+    jogo_o683: spill-skjoldet-ved-brunkeberg
+    jogo_o676: spill-lovens-pergamenter
+    jogo_o649: spill-flukt-gjennom-skogene-i-viken
+    jogo_o658: spill-jomfruens-proviant
+    jogo_o657: spill-veien-til-skara
+    jogo_o737: spill-brettet-med-hai
+    jogo_o669: spill-loven-fra-vordingborg
+    jogo_o650: spill-paven-kardinalen-eller-kongen
+    jogo_o732: spill-ordene-som-ble-igjen
+    jogo_o663: spill-begrene-i-roskilde
+    jogo_o654: spill-sturlas-fjaerpenn
+    jogo_o733: spill-tegningen-i-takt
+    jogo_o672: spill-salgets-segl
+    jogo_o729: spill-stralen-i-haukadalur
+    jogo_o684: spill-helgenens-sokkel
+    jogo_o730: spill-stokkene-fra-eika
+    jogo_o668: spill-skjoldet-ved-bornhoved
+    jogo_o673: spill-tonnene-pa-kaia
+    jogo_o664: spill-svantevits-horn
+    jogo_o731: spill-kistene-pa-skipet
+    jogo_o656: spill-erkebiskopens-mynter
+    jogo_o735: spill-hva-som-er-gammelt-hva-som-er-nytt
+    jogo_o728: spill-tolt-over-beitemarkene
+    jogo_o726: spill-sverdet-mimming
+    jogo_o674: spill-legende-bein-eller-uvisst
+    jogo_o681: spill-kronike-slott-eller-legende
+    jogo_o736: spill-lopet-for-solen
+    jogo_o727: spill-angrepet-i-794
+    jogo_o686: spill-engen-med-steinene
+    jogo_o662: spill-skjoldet-ved-fotevik
+    jogo_o675: spill-isen-pa-sjoen
+    jogo_o652: spill-steinene-i-storsalen
+    jogo_o651: spill-den-hvite-bjornens-fisk
+    jogo_o738: spill-kongen-pa-plenen
+    jogo_o680: spill-barnekongens-lop
+    jogo_o667: spill-jaktkurven
+    jogo_o677: spill-ladulas-laver
+    jogo_o665: spill-valdemars-lop
+    jogo_o679: spill-arene-til-noteborg
+    jogo_o670: spill-plovpennings-plog
+    jogo_o666: spill-valdemarsmuren
+    jogo_o660: spill-skipene-i-fjorden
+    jogo_o685: spill-arkivmappen
+    jogo_o678: spill-kobberbotta
+    jogo_o655: spill-tnugdalus-reise
+    jogo_o653: spill-kongen-island-eller-tvilen
+    jogo_o659: spill-murene-pa-akershus
+    jogo_o671: spill-skriverens-pergament
+    jogo_o661: spill-knud-niels-eller-magnus
   curiosidades:
     - {texto: "Gjermundbu-hjelmen, den eneste nesten komplette vikinghjelmen som noen gang er funnet, er rund og har ingen horn.", url: "/no/hadde-vikingene-hjelmer-med-horn-hva-gjermundbu-funnet-viser/"}
     - {texto: "Omtrent 170 middelalderske sverd har navnet Ulfberht risset inn i bladet.", url: "/no/ulfberht-sverdene-navnet-risset-inn-pa-vikingblader/"}
@@ -2863,7 +3019,7 @@ es:
     jogo_sankthans: juego-las-brujas-y-la-hoguera
     jogo_svein: juego-el-viento-del-vikingo-de-primavera
     jogo_karlsefni: juego-las-cargas-de-vinland
-    jogo_snorri: juego-cada-acto-en-su-saga
+    jogo_snorri_antigo: juego-cada-acto-en-su-saga
     jogo_uppakra: juego-la-criba-de-las-laminas-de-oro
     jogo_birka: juego-los-barcos-en-el-muelle
     jogo_olof: juego-las-monedas-de-sigtuna
@@ -3423,6 +3579,103 @@ es:
     jogo_vinland: juego-el-mapa-y-la-copia
     jogo_nott: juego-dia-y-noche
     jogo_papar: juego-los-odres-de-los-papar
+    jogo_norn_antigo: juego-el-hilo-de-las-nornas
+    jogo_sleipnir_antigo: juego-el-muro-de-asgard
+    jogo_sigyn_antigo: juego-el-cuenco-de-sigyn
+    jogo_birka_antigo: juego-los-bienes-de-la-tumba
+    jogo_rognvald: juego-la-catedral-de-kirkwall
+    jogo_o734: juego-punto-a-punto-en-el-bordado
+    jogo_jarlshof: juego-la-torre-de-jarlshof
+    jogo_gulating: juego-las-cuentas-del-gulating
+    jogo_o648: juego-la-prueba-del-hierro-de-inga
+    jogo_o682: juego-las-hojas-de-las-visiones
+    jogo_o683: juego-el-escudo-de-brunkeberg
+    jogo_o676: juego-los-pergaminos-de-la-ley
+    jogo_o649: juego-huida-por-los-bosques-de-viken
+    jogo_o658: juego-las-provisiones-de-la-doncella
+    jogo_o657: juego-el-camino-a-skara
+    jogo_o737: juego-la-bandeja-de-tiburon
+    jogo_o669: juego-la-ley-de-vordingborg
+    jogo_sieidi: juego-la-piedra-sagrada
+    jogo_ullr: juego-el-hielo-de-ullr
+    jogo_o650: juego-el-papa-el-cardenal-o-el-rey
+    jogo_o732: juego-las-palabras-que-quedaron
+    jogo_o663: juego-las-copas-de-roskilde
+    jogo_heimskringla: juego-las-clavijas-del-orbe
+    jogo_o654: juego-la-pluma-de-sturla
+    jogo_morkinskinna: juego-los-pergaminos-de-la-morkinskinna
+    jogo_anoes: juego-la-mina-de-los-enanos
+    jogo_backahast: juego-el-vado-del-caballo-del-arroyo
+    jogo_o733: juego-el-dibujo-al-compas
+    jogo_nuckelavee: juego-el-nuckelavee-en-el-brezal
+    jogo_andvari: juego-el-oro-de-andvari
+    jogo_o672: juego-el-sello-de-la-venta
+    jogo_torksey: juego-la-pieza-diferente-de-torksey
+    jogo_o729: juego-el-chorro-de-haukadalur
+    jogo_magnus1103: juego-el-campo-de-emboscadas
+    jogo_julbock: juego-el-codigo-del-cabron-de-paja
+    jogo_o684: juego-el-pedestal-del-santo
+    jogo_wulfstan: juego-las-marcas-de-la-ruta
+    jogo_ahkka: juego-el-tambor-de-las-ahkka
+    jogo_o730: juego-los-troncos-del-roble
+    jogo_jotnar: juego-dioses-y-jotnar-en-el-rio
+    jogo_o668: juego-el-escudo-de-bornhoved
+    jogo_o673: juego-los-barriles-del-muelle
+    jogo_o664: juego-el-cuerno-de-svantevit
+    jogo_conversao: juego-los-cuatro-bloques
+    jogo_o731: juego-los-cofres-del-barco
+    jogo_o656: juego-las-monedas-del-arzobispo
+    jogo_o735: juego-lo-que-es-antiguo-y-lo-que-es-nuevo
+    jogo_o728: juego-el-tolt-por-las-praderas
+    jogo_vidarr: juego-el-zapato-de-vidarr
+    jogo_o726: juego-la-espada-mimming
+    jogo_o674: juego-leyenda-huesos-o-incierto
+    jogo_o681: juego-cronica-castillo-o-leyenda
+    jogo_haakon: juego-el-tablero-de-haakon
+    jogo_njordr: juego-los-dados-del-puerto
+    jogo_york: juego-las-monedas-del-valle-de-york
+    jogo_o736: juego-la-carrera-antes-del-sol
+    jogo_o727: juego-el-ataque-de-794
+    jogo_spillings: juego-las-monedas-de-spillings
+    jogo_o686: juego-el-prado-de-las-piedras
+    jogo_o662: juego-el-escudo-de-fotevik
+    jogo_nerthus: juego-el-carro-de-nerthus
+    jogo_o675: juego-el-hielo-del-lago
+    jogo_mastermyr: juego-las-herramientas-de-mastermyr
+    jogo_o652: juego-las-piedras-del-gran-salon
+    jogo_o651: juego-los-peces-del-oso-blanco
+    jogo_o738: juego-el-rey-en-el-cesped
+    jogo_o680: juego-la-carrera-del-rey-nino
+    jogo_o667: juego-la-cesta-de-la-caceria
+    jogo_hardrada: juego-el-zorro-y-las-ocas
+    jogo_asgardsreia: juego-la-caceria-de-asgardsreia
+    jogo_mylingen: juego-el-camino-de-los-mylingar
+    jogo_o677: juego-los-graneros-de-ladulas
+    jogo_o665: juego-la-carrera-de-valdemar
+    jogo_draugr: juego-las-semillas-del-tumulo
+    jogo_stong: juego-los-bloques-de-turba
+    jogo_o679: juego-los-remos-de-noteborg
+    jogo_o670: juego-los-arados-de-plovpenning
+    jogo_o666: juego-la-muralla-de-valdemar
+    jogo_flatey: juego-las-hojas-de-la-flateyjarbok
+    jogo_o660: juego-los-barcos-del-fiordo
+    jogo_tyr: juego-los-eslabones-de-tyr
+    jogo_thorfinn: juego-los-espejos-de-thorfinn
+    jogo_disir: juego-las-luces-de-las-disir
+    jogo_o685: juego-la-carpeta-de-archivo
+    jogo_frigg_pares: juego-los-pares-de-frigg
+    jogo_o678: juego-el-cubo-de-cobre
+    jogo_beaivi: juego-los-soles-de-beaivi
+    jogo_o655: juego-la-travesia-de-tnugdalus
+    jogo_o653: juego-el-rey-islandia-o-la-duda
+    jogo_landnamabok: juego-aterrizaje-en-la-playa
+    jogo_o659: juego-las-murallas-de-akershus
+    jogo_sigtuna: juego-el-taller-de-sigtuna
+    jogo_bragi: juego-las-runas-de-bragi
+    jogo_olavo: juego-los-remos-de-olaf
+    jogo_o671: juego-el-pergamino-del-escribiente
+    jogo_o661: juego-canuto-niels-o-magnus
+    jogo_codex: juego-las-paginas-del-codex
   curiosidades: []
   interface:
     capa: Portada
