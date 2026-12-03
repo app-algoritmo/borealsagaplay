@@ -3019,7 +3019,7 @@ es:
     jogo_sankthans: juego-las-brujas-y-la-hoguera
     jogo_svein: juego-el-viento-del-vikingo-de-primavera
     jogo_karlsefni: juego-las-cargas-de-vinland
-    jogo_snorri_antigo: juego-cada-acto-en-su-saga
+    jogo_snorri: juego-cada-acto-en-su-saga
     jogo_uppakra: juego-la-criba-de-las-laminas-de-oro
     jogo_birka: juego-los-barcos-en-el-muelle
     jogo_olof: juego-las-monedas-de-sigtuna
@@ -3154,12 +3154,12 @@ es:
     jogo_martelo: juego-donde-esta-el-martillo
     jogo_valquiria: juego-la-eleccion-de-la-valquiria
     jogo_ratatosk: juego-ratatosk-y-el-arbol
-    jogo_althing: juego-el-recitador-de-la-ley
+    jogo_alt: juego-el-recitador-de-la-ley
     jogo_gudrun: juego-los-suenos-de-gudrun
-    jogo_hrafnkell: juego-el-caballo-de-freyr
+    jogo_hraf: juego-el-caballo-de-freyr
     jogo_huldu: juego-desvia-el-camino
-    jogo_lagarfljot: juego-la-serpiente-del-lagarfljot
-    jogo_maldon: juego-la-calzada-de-maldon
+    jogo_lag: juego-la-serpiente-del-lagarfljot
+    jogo_mal: juego-la-calzada-de-maldon
     jogo_mimir: juego-el-pozo-de-mimir
     jogo_rok: juego-descifrar-la-piedra-de-rok
     jogo_skadi: juego-elige-por-los-pies
@@ -3177,15 +3177,15 @@ es:
     jogo_ormurin: juego-el-baile-de-la-balada
     jogo_sigeyst: juego-el-duelo-con-mael-brigte
     jogo_soria: juego-rumbo-a-soria-moria
-    jogo_svolder: juego-la-batalla-de-svolder
+    jogo_svo: juego-la-batalla-de-svolder
     jogo_utgard: juego-los-desafios-de-utgarda-loki
-    jogo_trelleborg: juego-construir-trelleborg
-    jogo_ventonorte: juego-el-viento-del-norte
+    jogo_trel: juego-construir-trelleborg
+    jogo_vento: juego-el-viento-del-norte
     jogo_bolos: juego-los-pasteles-de-alfredo
-    jogo_draugen: juego-la-niebla-del-draugen
+    jogo_draug: juego-la-niebla-del-draugen
     jogo_freyr: juego-salta-el-muro-de-fuego
-    jogo_gudrid: juego-la-ruta-de-gudrid
-    jogo_gunnlaug: juego-el-duelo-de-gunnlaug
+    jogo_gudr: juego-la-ruta-de-gudrid
+    jogo_gunn: juego-el-duelo-de-gunnlaug
     jogo_hedeby: juego-el-puerto-de-hedeby
     jogo_bifrost: juego-los-colores-de-bifrost
     jogo_fadlan: juego-el-relato-de-ibn-fadlan
@@ -3202,9 +3202,8 @@ es:
     jogo_stortebeker: juego-los-golpes-del-abordaje
     jogo_gustavvasa: juego-la-huida-en-esquis
     jogo_odainsakr: juego-la-miel-del-paraiso
-    jogo_nornas: juego-el-hilo-de-las-nornas
     jogo_paris: juego-la-catapulta-de-paris
-    jogo_snorri: juego-los-pares-de-snorri
+    jogo_snor: juego-los-pares-de-snorri
     jogo_trolls: juego-antes-de-que-salga-el-sol
     jogo_audumbla: juego-el-hielo-de-audumbla
     jogo_beowulf: juego-el-brazo-de-grendel
@@ -3213,7 +3212,7 @@ es:
     jogo_hrolf: juego-el-oro-de-hrolf
     jogo_ingolfr: juego-los-pilares-de-ingolfr
     jogo_kennings: juego-adivinanzas-de-kennings
-    jogo_kopakonan: juego-la-piel-de-foca
+    jogo_selkie: juego-la-piel-de-foca
     jogo_lussi: juego-la-llama-de-lussi
     jogo_widsith: juego-el-arpa-del-cantor
     jogo_finnsburg: juego-la-puerta-de-finnsburg
@@ -3235,7 +3234,7 @@ es:
     jogo_amleth: juego-la-carta-cambiada
     jogo_brynhildr: juego-el-circulo-de-fuego
     jogo_cnut: juego-las-olas-de-canuto
-    jogo_groenlandia: juego-la-travesia-del-fiordo
+    jogo_groen: juego-la-travesia-del-fiordo
     jogo_ivar: juego-el-muro-de-escudos
     jogo_magnus: juego-los-barcos-de-magnus
     jogo_mara: juego-el-establo-de-la-mara
@@ -3256,9 +3255,9 @@ es:
     jogo_helhest: juego-avena-para-la-muerte
     jogo_rollo: juego-el-curso-del-sena
     jogo_sampo: juego-los-fragmentos-del-sampo
-    jogo_uphellyaa: juego-la-galera-de-up-helly-aa
+    jogo_helly: juego-la-galera-de-up-helly-aa
     jogo_volund: juego-las-plumas-del-herrero
-    jogo_aesir: juego-la-balanza-de-la-paz
+    jogo_aesirvanir: juego-la-balanza-de-la-paz
     jogo_alfablot: juego-el-alfablot
     jogo_clontarf: juego-la-marea-de-clontarf
     jogo_gefjon: juego-la-tierra-de-gefjon
@@ -3389,7 +3388,7 @@ es:
     jogo_ladoga: juego-las-cuentas-de-ladoga
     jogo_sweyn: juego-la-flota-de-sweyn
     jogo_ansgar: juego-el-tablero-de-birka
-    jogo_conversao-1000: juego-los-cuatro-bloques
+    jogo_conversao: juego-los-cuatro-bloques
     jogo_cuerdale: juego-el-tesoro-de-cuerdale
     jogo_elveskud: juego-la-danza-de-las-elfas
     jogo_erico: juego-los-caminos-de-york
@@ -3411,7 +3410,7 @@ es:
     jogo_jarlmann: juego-el-hringbrot
     jogo_damusta: juego-la-pocion-de-alheimr
     jogo_maeshowe: juego-la-camara-de-maeshowe
-    jogo_magnus-1103: juego-el-campo-de-emboscadas
+    jogo_magnus1103: juego-el-campo-de-emboscadas
     jogo_sigrdrifa: juego-la-runa-de-sigrdrifa
     jogo_uppsala: juego-el-templo-de-uppsala
     jogo_aino: juego-las-piedras-del-lago
@@ -3419,7 +3418,7 @@ es:
     jogo_atli: juego-el-pozo-de-serpientes
     jogo_aud: juego-la-casa-de-aud
     jogo_baldr: juego-los-suenos-de-baldr
-    jogo_sinos: juego-las-campanas-de-constantinopla
+    jogo_constantinopla: juego-las-campanas-de-constantinopla
     jogo_hringhorni: juego-el-barco-hringhorni
     jogo_gestumblindi: juego-los-acertijos-de-gestumblindi
     jogo_guthrum: juego-las-cajas-de-wedmore
@@ -3548,7 +3547,7 @@ es:
     jogo_tettenhall: juego-los-saqueadores-escondidos
     jogo_draumkvedet: juego-el-puente-del-sueno
     jogo_droplaug: juego-los-hermanos-reflejados
-    jogo_fjolsvinnsmal: juego-los-anillos-del-porton
+    jogo_fjolsvinn: juego-los-anillos-del-porton
     jogo_fljotsdaela: juego-las-antorchas-del-valle
     jogo_haensa: juego-los-fardos-de-heno
     jogo_hlodskvida: juego-la-fila-de-guerreros
