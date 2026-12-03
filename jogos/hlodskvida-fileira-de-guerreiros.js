@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Hlöðskviða forteller om krigen mellom brødrene Angantýr og Hlöðr om arven etter gotarkongen Heiðrekr; Hlöðr vokste opp blant hunerne. Diktet er bevart i Hervarar saga. Å ordne krigere er oppfunnet.",
     "h1": "Rekke",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La fila de guerreros",
+    "sub": "Una fila de guerreros de distintas alturas está desordenada. Toca un guerrero y después a su vecino para intercambiar a los dos de lugar. Deja la fila en orden, del más bajo, a la izquierda, al más alto, a la derecha. El número de intercambios y el tiempo son limitados. Son 3 filas, cada una mayor que la anterior.",
+    "perdeu": "Se acabaron los intercambios o el tiempo",
+    "v1": "¡Fila en orden!",
+    "v2": "La Hlöðskviða cuenta la guerra entre los hermanos Angantýr y Hlöðr por la herencia del rey godo Heiðrekr; Hlöðr se crió entre los hunos. El poema se conservó dentro de la Hervarar saga. Ordenar guerreros es invención.",
+    "h1": "Fila",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Droplaugarsona saga bor brødrene Grímr og Helgi, sønner av enken Droplaug, ved Lagarfljót på Øst-Island omkring år 1000. Helgi blir drept, og Grímr hevner ham. Å flytte brødre i speil er oppfunnet.",
     "h1": "Jorde",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los hermanos reflejados",
+    "sub": "Dos hermanos andan al mismo tiempo, cada uno en su campo. Toca la pantalla para mover: el hermano de la izquierda va hacia el lado que tocaste, y el de la derecha va hacia el lado opuesto cuando el movimiento es a la izquierda o a la derecha, y hacia el mismo lado cuando es hacia arriba o hacia abajo. Las piedras bloquean el camino. Lleva a cada hermano a su estrella al mismo tiempo. El número de movimientos y el tiempo son limitados. Son 3 campos. También puedes usar las flechas del teclado.",
+    "perdeu": "Se acabaron los movimientos o el tiempo",
+    "v1": "¡Los dos llegaron juntos!",
+    "v2": "En la Droplaugarsona saga, los hermanos Grímr y Helgi, hijos de la viuda Droplaug, viven cerca del Lagarfljót, en el este de Islandia, hacia el año 1000. Helgi muere y Grímr lo venga. Mover hermanos en espejo es invención.",
+    "h1": "Campo",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

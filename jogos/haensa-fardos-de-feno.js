@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Hœnsa-Þóris saga nekter den rike kjøpmannen Hœnsa-Þórir å selge høy til naboene en vinter; de tar det, og han brenner dem inne på en gård. Å stable baller er oppfunnet.",
     "h1": "Runde",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los fardos de heno",
+    "sub": "Fardos de heno de distintos tipos están mezclados en estacas. Toca una estaca para levantar el fardo de arriba y toca otra para posarlo. Solo se puede posar en un lugar vacío, o sobre un fardo del mismo tipo, y cada estaca admite cuatro fardos. Deja cada estaca con un solo tipo. El número de movimientos y el tiempo son limitados. Son 3 rondas.",
+    "perdeu": "Se acabaron los movimientos o el tiempo",
+    "v1": "¡Heno bien guardado!",
+    "v2": "En la Hœnsa-Þóris saga, el mercader enriquecido Hœnsa-Þórir se niega a venderles heno a los vecinos un invierno; ellos lo toman, y él los quema vivos en una casa de granja. Apilar fardos es invención.",
+    "h1": "Ronda",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

@@ -43,6 +43,20 @@ BTJogo.registrar({
     "h2": "Feil",
     "memo": "Husk stien",
     "vai": "Trykk på steinene, nedenfra og opp"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El puente del sueño",
+    "sub": "Un puente tiene cuatro piedras por fila, pero solo una piedra de cada fila es segura. Las piedras seguras se encienden una a una, de abajo arriba, mostrando el camino. Memoriza el camino. Cuando se apague, toca las piedras en el mismo orden, de abajo arriba. Cada toque equivocado cuenta como un error, y tres errores terminan la partida. En cada ronda el puente es más largo. Son 3 rondas.",
+    "perdeu": "Tres errores",
+    "v1": "¡Puente cruzado!",
+    "v2": "En la balada noruega Draumkvedet, Olav Åsteson duerme desde la noche de Navidad hasta el decimotercer día y, al despertar, cuenta sus sueños, entre ellos un puente muy alto. Memorizar el camino es invención.",
+    "h1": "Puente",
+    "h2": "Errores",
+    "memo": "Memoriza el camino",
+    "vai": "Toca las piedras, de abajo arriba"
   }
 },
   criar: function (api) {

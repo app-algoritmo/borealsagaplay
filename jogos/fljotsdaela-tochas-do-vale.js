@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Fljótsdœla saga forteller på nytt historien om Droplaugarsønnene, med detaljer som avviker fra den andre sagaen; den ble trolig skrevet mye senere, kanskje på 1500- eller 1600-tallet. Å slukke fakler er oppfunnet.",
     "h1": "Brett",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las antorchas del valle",
+    "sub": "Algunas antorchas están encendidas. Al tocar una antorcha, ella y sus cuatro vecinas, de arriba, de abajo, de la izquierda y de la derecha, cambian de estado: las encendidas se apagan y las apagadas se encienden. Apaga todas las antorchas. El número de toques y el tiempo son limitados. Son 3 cuadros, de 3 por 3, 4 por 4 y 5 por 5.",
+    "perdeu": "Se acabaron los toques o el tiempo",
+    "v1": "¡Todas apagadas!",
+    "v2": "La Fljótsdœla saga vuelve a contar la historia de los hermanos Droplaugarsons, con detalles que difieren de la otra saga; se escribió probablemente mucho más tarde, quizá en los siglos XVI o XVII. Apagar antorchas es invención.",
+    "h1": "Cuadro",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

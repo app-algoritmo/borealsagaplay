@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Broen ved Ravning Enge, i Vejle-dalen i Danmark, var omtrent 760 meter lang med 280 spenn i eik; tømmeret ble felt på 980-tallet, og verket tilskrives Harald Blåtann. Å knytte sammen stier er oppfunnet.",
     "h1": "Brett",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los senderos del puente",
+    "sub": "Cada color tiene dos puntas marcadas con un círculo. Arrastra el dedo de una punta a la otra, pasando por casillas vacías, para dibujar el sendero de ese color. Los senderos no pueden cruzarse ni pasar por casillas ocupadas por otro color. Une todos los pares. Para rehacer un sendero, empieza de nuevo por una de sus puntas. El tiempo es limitado. Son 3 cuadros.",
+    "perdeu": "El tiempo se acabó antes de que los senderos quedaran unidos",
+    "v1": "¡Todos los senderos unidos!",
+    "v2": "El puente de Ravning Enge, en el valle del río Vejle, en Dinamarca, tenía unos 760 metros y 280 vanos de roble; la madera se cortó en la década de 980, y la obra se atribuye a Harald Diente Azul. Unir senderos es invención.",
+    "h1": "Cuadro",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

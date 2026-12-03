@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Kensington-runesteinen, meldt funnet i 1898 av Olof Ohman i Minnesota, har en runeinnskrift datert 1362. De fleste forskere mener den er en forfalskning fra 1800-tallet. Å sverte ut tall er oppfunnet.",
     "h1": "Innskrift",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las runas borradas",
+    "sub": "Toca una casilla para oscurecerla, y otra vez para aclararla. Oscurece casillas hasta que ningún número se repita en la misma fila o en la misma columna entre las casillas claras. Las casillas oscuras no pueden ser vecinas por los lados, y las casillas claras deben formar un solo bloque conectado. Son 3 piedras, y el tiempo es limitado.",
+    "perdeu": "Se acabó el tiempo antes de que la piedra quedara descifrada",
+    "v1": "¡Piedra descifrada!",
+    "v2": "La Piedra de Kensington, comunicada en 1898 por Olof Ohman en Minnesota, lleva una inscripción rúnica que habla del año 1362. La mayoría de los estudiosos la considera una falsificación del siglo XIX. Borrar números es invención.",
+    "h1": "Inscripción",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

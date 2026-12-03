@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "5. august 910 beseiret en hær fra Wessex og Mercia vikingene fra Northumbria nær Tettenhall, og tre vikingkonger døde, ifølge beretningen. De skjulte raiderne er oppfunnet.",
     "h1": "Jorde",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los saqueadores escondidos",
+    "sub": "En cada campo hay saqueadores escondidos. Toca una casilla para revelarla: el número muestra cuántos saqueadores hay en las casillas vecinas, contando las diagonales. Si la casilla tiene un saqueador, queda descubierto y cuenta como un error. Revela todas las casillas sin saqueador para ganar. La primera casilla nunca tiene saqueador. Tres errores terminan la partida. Son 3 campos.",
+    "perdeu": "Tres errores",
+    "v1": "¡Campo limpio!",
+    "v2": "El 5 de agosto de 910, un ejército de Wessex y de Mercia venció a los vikingos de Northumbria cerca de Tettenhall, y murieron tres reyes vikingos, según el relato. Los saqueadores escondidos son invención.",
+    "h1": "Campo",
+    "h2": "Errores"
   }
 },
   criar: function (api) {

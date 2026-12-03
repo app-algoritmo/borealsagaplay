@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Bárðar saga Snæfellsáss blir Helga skjøvet ut på havet på en isblokk og havner på Grønland. Bárðr forsvinner inn i breen Snæfellsjökull og blir husket som en vokterånd for halvøya. Å gli på is er oppfunnet.",
     "h1": "Flate",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El hielo a la deriva",
+    "sub": "Estás sobre el hielo y, cuando te mueves, te deslizas en línea recta hasta chocar con una piedra o con el borde. Toca la dirección en la que quieres deslizarte, en relación contigo. Pasa por el agujero de pesca para parar en él y ganar. El número de deslizamientos y el tiempo son limitados. Son 3 campos de hielo.",
+    "perdeu": "Se acabaron los deslizamientos o el tiempo",
+    "v1": "¡Llegaste al agujero!",
+    "v2": "En la Bárðar saga Snæfellsáss, Helga es empujada al mar sobre un bloque de hielo y acaba en Groenlandia. Bárðr desaparece en el glaciar Snæfellsjökull y pasa a ser recordado como espíritu guardián de la península. Deslizarse sobre el hielo es invención.",
+    "h1": "Campo",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

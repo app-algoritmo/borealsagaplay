@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Naglfar er skipet laget av neglene til de døde, som ved Ragnarok fører monstre til slagmarken. Å greie ut tauene er oppfunnet.",
     "h1": "Brett",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las cuerdas de Naglfar",
+    "sub": "Las cuerdas del barco están enredadas. Arrastra cada nudo (con el dedo o el ratón) a otro lugar hasta que ninguna cuerda cruce a otra. Las cuerdas cruzadas aparecen en rojo. Son 3 fases, y el tiempo es limitado.",
+    "perdeu": "Se acabó el tiempo antes de que las cuerdas quedaran sueltas",
+    "v1": "¡Las cuerdas están libres!",
+    "v2": "Naglfar es el barco hecho de las uñas de los muertos que, en el Ragnarök, lleva monstruos al campo de batalla. Desenredar las cuerdas es invención.",
+    "h1": "Fase",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

@@ -512,6 +512,19 @@ pt:
     jogo_leao: jogo-as-runas-do-leao
     jogo_reykjavik: jogo-a-peneira-dos-achados
     jogo_tratado: jogo-pergaminho-selo-e-pena
+    jogo_waldere: jogo-a-espada-mimming-2
+    jogo_jarrow: jogo-o-ataque-de-794-2
+    jogo_cavalo: jogo-o-tolt-nas-pradarias-2
+    jogo_geysir: jogo-o-jato-de-haukadalur-2
+    jogo_geismar: jogo-as-toras-do-carvalho-2
+    jogo_leidang: jogo-os-baus-do-navio-2
+    jogo_norn: jogo-as-palavras-que-sobraram-2
+    jogo_tatuagem: jogo-o-desenho-no-compasso-2
+    jogo_bayeux: jogo-ponto-a-ponto-no-bordado-2
+    jogo_vinlandmap: jogo-o-que-e-antigo-o-que-e-novo-2
+    jogo_hvitserkur: jogo-a-corrida-antes-do-sol-2
+    jogo_hakarl: jogo-a-bandeja-de-tubarao-2
+    jogo_kubb: jogo-o-rei-no-gramado-2
     jogo_skoggangr: jogo-tres-anos-ou-para-sempre
     jogo_cumwhitton: jogo-os-tumulos-de-cumwhitton
     jogo_eyrarland: jogo-o-homem-de-bronze
@@ -1385,6 +1398,19 @@ en:
     jogo_leao: game-the-runes-of-the-lion
     jogo_reykjavik: game-the-sieve-of-finds
     jogo_tratado: game-scroll-seal-and-quill
+    jogo_waldere: game-the-sword-mimming-2
+    jogo_jarrow: game-the-attack-of-794-2
+    jogo_cavalo: game-the-tolt-across-the-pastures-2
+    jogo_geysir: game-the-jet-of-haukadalur-2
+    jogo_geismar: game-the-logs-of-the-oak-2
+    jogo_leidang: game-the-chests-of-the-ship-2
+    jogo_norn: game-the-words-that-were-left-2
+    jogo_tatuagem: game-the-design-in-time-2
+    jogo_bayeux: game-stitch-by-stitch-2
+    jogo_vinlandmap: game-what-is-old-what-is-new-2
+    jogo_hvitserkur: game-the-run-before-the-sun-2
+    jogo_hakarl: game-the-tray-of-shark-2
+    jogo_kubb: game-the-king-on-the-lawn-2
     jogo_skoggangr: game-three-years-or-for-ever
     jogo_cumwhitton: game-the-graves-of-cumwhitton
     jogo_eyrarland: game-the-bronze-man
@@ -2258,6 +2284,19 @@ en:
     jogo_leao: spill-runene-pa-loven
     jogo_reykjavik: spill-sikten-med-funn
     jogo_tratado: spill-pergament-segl-og-fjaerpenn
+    jogo_waldere: spill-sverdet-mimming-2
+    jogo_jarrow: spill-angrepet-i-794-2
+    jogo_cavalo: spill-tolt-over-beitemarkene-2
+    jogo_geysir: spill-stralen-i-haukadalur-2
+    jogo_geismar: spill-stokkene-fra-eika-2
+    jogo_leidang: spill-kistene-pa-skipet-2
+    jogo_norn: spill-ordene-som-ble-igjen-2
+    jogo_tatuagem: spill-tegningen-i-takt-2
+    jogo_bayeux: spill-sting-for-sting-2
+    jogo_vinlandmap: spill-hva-som-er-gammelt-hva-som-er-nytt-2
+    jogo_hvitserkur: spill-lopet-for-solen-2
+    jogo_hakarl: spill-brettet-med-hai-2
+    jogo_kubb: spill-kongen-pa-plenen-2
     jogo_skoggangr: spill-tre-ar-eller-for-alltid
     jogo_cumwhitton: spill-gravene-i-cumwhitton
     jogo_eyrarland: spill-bronsemannen
@@ -3293,6 +3332,32 @@ es:
     jogo_holger: juego-la-forma-que-desaparecio
     jogo_kalevipoeg: juego-las-piedras-de-kalevipoeg
     jogo_knytlinga: juego-el-mapa-de-los-reinos
+    jogo_waldere: juego-la-espada-mimming-2
+    jogo_jarrow: juego-el-ataque-de-794-2
+    jogo_cavalo: juego-el-tolt-por-las-praderas-2
+    jogo_geysir: juego-el-chorro-de-haukadalur-2
+    jogo_geismar: juego-los-troncos-del-roble-2
+    jogo_leidang: juego-los-cofres-del-barco-2
+    jogo_norn: juego-las-palabras-que-quedaron-2
+    jogo_tatuagem: juego-el-dibujo-al-compas-2
+    jogo_bayeux: juego-punto-a-punto-en-el-bordado-2
+    jogo_vinlandmap: juego-lo-que-es-antiguo-y-lo-que-es-nuevo-2
+    jogo_hvitserkur: juego-la-carrera-antes-del-sol-2
+    jogo_hakarl: juego-la-bandeja-de-tiburon-2
+    jogo_kubb: juego-el-rey-en-el-cesped-2
+    jogo_magni: juego-el-giro-de-magni
+    jogo_naglfar: juego-las-cuerdas-de-naglfar
+    jogo_kensington: juego-las-runas-borradas
+    jogo_vigaglums: juego-los-lotes-del-campo
+    jogo_bardar: juego-el-hielo-a-la-deriva
+    jogo_tettenhall: juego-los-saqueadores-escondidos
+    jogo_draumkvedet: juego-el-puente-del-sueno
+    jogo_droplaug: juego-los-hermanos-reflejados
+    jogo_fjolsvinnsmal: juego-los-anillos-del-porton
+    jogo_fljotsdaela: juego-las-antorchas-del-valle
+    jogo_haensa: juego-los-fardos-de-heno
+    jogo_hlodskvida: juego-la-fila-de-guerreros
+    jogo_ravning: juego-los-senderos-del-puente
   curiosidades: []
   interface:
     capa: Portada

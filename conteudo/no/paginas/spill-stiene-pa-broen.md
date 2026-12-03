@@ -15,7 +15,7 @@ card:
 <p class="jogo-nota">Trykk på spillet for å åpne det på hel skjerm. På datamaskin avslutter du med Esc; på mobil bruker du ✕-knappen. 🎮 Fungerer også med spillkontroller: koble den til og trykk på en knapp.</p>
 <noscript>Dette spillet krever JavaScript.</noscript>
 <script src="/g/tela.js?v=32" defer></script>
-<script src="/g/ravning-trilhas-da-ponte.js?v=1" defer></script>
+<script src="/g/ravning-trilhas-da-ponte.js?v=2" defer></script>
 
 ## Slik spiller du
 

@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "Víga-Glúms saga foregår i Eyjafjörður, nord på Island, der Glúmr Eyjólfsson bor på Þverá; en av markene i fortellingen heter Vitazgjafi. Å dele jordet i rektangler er oppfunnet.",
     "h1": "Jorde",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los lotes del campo",
+    "sub": "Divide el campo en rectángulos. Cada rectángulo debe contener exactamente un número, y ese número es la cantidad de casillas del rectángulo. Arrastra de una casilla a otra para dibujar un rectángulo, y toca un rectángulo para borrarlo. Todas las casillas deben quedar cubiertas, sin superposición. Son 3 campos, y el tiempo es limitado.",
+    "perdeu": "Se acabó el tiempo antes de que el campo quedara dividido",
+    "v1": "¡Campo dividido!",
+    "v2": "La Víga-Glúms saga transcurre en el Eyjafjörður, en el norte de Islandia, donde Glúmr Eyjólfsson vive en Þverá; uno de los campos que aparecen en la historia se llama Vitazgjafi. Dividir el campo en rectángulos es invención.",
+    "h1": "Campo",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

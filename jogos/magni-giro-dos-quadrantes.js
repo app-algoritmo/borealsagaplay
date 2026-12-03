@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Snorres Edda er Magni, Tors sønn, tre netter gammel da han løfter foten til jotunen Hrungnir av nakken til faren. Å dreie kvadranter er oppfunnet.",
     "h1": "Runde",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El giro de Magni",
+    "sub": "Nueve piezas numeradas están desordenadas. En cada encuentro de cuatro piezas hay un botón redondo: toca la mitad derecha para girar las cuatro piezas en sentido horario, o la mitad izquierda para girarlas en sentido antihorario. Pon los números en orden, del 1 al 9, fila por fila. El número de giros y el tiempo son limitados. Son 3 rondas.",
+    "perdeu": "Se acabaron los giros o el tiempo",
+    "v1": "¡Todo en orden!",
+    "v2": "En la Edda en prosa, Magni, hijo de Thor, tiene tres noches de vida cuando quita el pie del gigante Hrungnir de encima del cuello de su padre. Girar cuadrantes es invención.",
+    "h1": "Ronda",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {

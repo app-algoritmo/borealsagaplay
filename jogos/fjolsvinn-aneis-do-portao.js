@@ -37,6 +37,18 @@ BTJogo.registrar({
     "v2": "I Fjölsvinnsmál spør vokteren Fjölsviðr om Svipdagrs navn, og Svipdagr skjuler det til slutt; når han sier det, åpner portene seg og Menglöð hilser ham. Å flytte ringer mellom stolper er oppfunnet.",
     "h1": "Runde",
     "h2": "Tid"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los anillos del portón",
+    "sub": "El portón del castillo tiene tres varillas y una pila de anillos de distintos tamaños en la varilla de la izquierda. Lleva toda la pila a la varilla de la derecha. Toca una varilla para tomar el anillo de arriba y toca otra para soltarlo. Nunca pongas un anillo mayor sobre uno menor. El número de movimientos y el tiempo son limitados. Son 3 rondas, con 3, 4 y 5 anillos.",
+    "perdeu": "Se acabaron los movimientos o el tiempo",
+    "v1": "¡El portón se abrió!",
+    "v2": "En Fjölsvinnsmál, el vigía Fjölsviðr pregunta el nombre de Svipdagr, que lo esconde hasta el final; cuando lo dice, los portones se abren y Menglöð lo saluda. Mover anillos entre varillas es invención.",
+    "h1": "Ronda",
+    "h2": "Tiempo"
   }
 },
   criar: function (api) {
