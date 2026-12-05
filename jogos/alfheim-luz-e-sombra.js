@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Luz y sombra",
+    "sub": "Los elfos llegan uno a uno por el sendero. Los claros pertenecen a Álfheimr: toca el lado izquierdo de la pantalla, o pulsa la flecha izquierda, para mandarlos arriba. Los oscuros viven bajo la tierra: toca el lado derecho, o pulsa la flecha derecha, para mandarlos al subsuelo. Cada elfo necesita respuesta antes de llegar hasta ti. Envía 14 elfos al lugar correcto antes de que se acabe el tiempo. Tres errores, o elfos que pasen sin respuesta, terminan el juego.",
+    "perdeu": "Los elfos se perdieron",
+    "v1": "¡Cada elfo en su lugar!",
+    "v2": "En la Edda en prosa, Snorri dice que los elfos claros viven en Álfheimr y los oscuros viven bajo la tierra, más negros que la pez. El sendero y la clasificación son invención.",
+    "h1": "Elfos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

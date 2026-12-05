@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El tejido de lana",
+    "sub": "Una pieza de lana se teje fila por fila. Cada fila muestra, por un instante, cuatro hilos de colores. Cuando los hilos desaparezcan, toca los carretes en el mismo orden. Hilo equivocado es error, y la fila vuelve a aparecer un momento. Teje 12 hilos correctos antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "La trama se deshizo",
+    "v1": "¡El tejido está listo!",
+    "v2": "En 1921, Poul Nørlund excavó el cementerio de Herjólfsnes, en Groenlandia, y halló capuchas, sombreros y vestidos de lana a la moda europea de la época. El tejido por filas es invención.",
+    "h1": "Hilos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

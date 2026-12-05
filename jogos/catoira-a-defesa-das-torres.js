@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La defensa de las torres",
+    "sub": "Barcos enemigos suben por la ría de Arousa. Un medidor de fuerza va y viene en la parte de abajo de la pantalla, y la marca verde muestra el punto justo para el barco. Toca la pantalla, o usa Espacio, cuando el medidor esté sobre la marca, para lanzar la piedra desde la torre. Piedra corta o larga de más es error, y barco que llega a la orilla también. Aleja 8 barcos antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "La defensa falló",
+    "v1": "¡La ría está salvada!",
+    "v2": "En Catoira, en Galicia, las Torres de Oeste guardaban la entrada de la ría de Arousa contra ataques llegados del mar, y cada año, en agosto, la Romería Vikinga recrea el ataque y la defensa. El lanzamiento de piedras es invención.",
+    "h1": "Barcos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

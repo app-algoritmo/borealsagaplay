@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La cadena de la reina",
+    "sub": "La verdadera reina está presa de una cadena de hierro. Un eslabón brillante gira a su alrededor. Toca la pantalla, o usa Espacio, cuando el eslabón brillante pase bajo la espada, en lo alto, para cortarlo. Cortar fuera del punto es error. Corta 9 eslabones antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "La cadena resistió",
+    "v1": "¡La reina está libre!",
+    "v2": "En el cuento islandés, el rey Sigurd corta, la tercera noche, la cadena que retiene a la verdadera reina, sustituida por una troll. Cortar eslabones poco a poco es invención.",
+    "h1": "Eslabones",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los nueve hechizos",
+    "sub": "Sobre la tumba de Gróa surgen, uno a uno, los peligros del viaje de Svipdagr. Entre las nueve piedras de delante, toca la que tiene la misma forma y el mismo color que el peligro, para apartarlo antes de que baje. Acierta 12 hechizos antes de que se acabe el tiempo. Tres errores, o peligros que bajen sin respuesta, terminan el juego.",
+    "perdeu": "Los hechizos fallaron",
+    "v1": "¡Svipdagr sigue su camino!",
+    "v2": "En el poema Grógaldr, la madre muerta de Svipdagr canta nueve hechizos para protegerlo de peligros como aguas, enemigos, cadenas, tormenta, helada, niebla y gigantes. Las formas y los colores de las piedras son invención.",
+    "h1": "Hechizos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

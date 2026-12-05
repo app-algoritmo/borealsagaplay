@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El laberinto de hielo",
+    "sub": "Conduce al oso blanco por el laberinto de hielo hasta el castillo del rincón opuesto. Toca la dirección en que quieres ir, en relación con el oso: arriba, abajo, izquierda o derecha. Chocar contra una pared es error. Atraviesa 3 laberintos antes de que se acabe el tiempo. Cinco errores terminan el juego.",
+    "perdeu": "Te perdiste en el hielo",
+    "v1": "¡El castillo a la vista!",
+    "v2": "En el cuento, la princesa sigue al oso blanco, que es el rey Valemon hechizado, hasta el castillo de una bruja. El laberinto es invención.",
+    "h1": "Laberintos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El rumbo por el sol",
+    "sub": "La sombra del disco muestra hacia dónde apunta el barco. Mantén la sombra sobre la marca del norte. Mantén pulsado el lado izquierdo o el derecho de la pantalla, o usa las flechas, A y D, para corregir el rumbo. Quédate en el rumbo correcto durante 40 segundos antes de que se acabe el tiempo. Si la sombra se aleja demasiado de la marca, es un error. Tres errores terminan el juego.",
+    "perdeu": "El barco perdió el rumbo",
+    "v1": "¡Rumbo mantenido!",
+    "v2": "En Uunartoq, en Groenlandia, se halló el fragmento de un disco de madera que, según una hipótesis, era una brújula solar. El juego es invención.",
+    "h1": "Rumbo",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

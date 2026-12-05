@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La cena de los trolls",
+    "sub": "Es Nochebuena, y los trolls han llegado a la cena. El oso duerme junto a la cocina. Cuando un troll levante el tenedor con la salchicha para pinchar al oso, tócalo antes de que el tenedor llegue. Tocar a un troll que solo está comiendo es error. Espanta a 12 trolls antes de que se acabe el tiempo. Tres errores, o tres pinchazos al oso, terminan el juego.",
+    "perdeu": "Pincharon al oso",
+    "v1": "¡Los trolls se fueron!",
+    "v2": "En el cuento de Asbjørnsen y Moe, los trolls toman la casa de Halvor en Nochebuena, uno de ellos pincha al oso blanco con una salchicha, y el oso los echa a correr. El juego de espantar trolls es invención.",
+    "h1": "Trolls",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

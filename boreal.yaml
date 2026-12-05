@@ -512,6 +512,19 @@ pt:
     jogo_leao: jogo-as-runas-do-leao
     jogo_reykjavik: jogo-a-peneira-dos-achados
     jogo_tratado: jogo-pergaminho-selo-e-pena
+    jogo_ismantorp: jogo-as-marcas-dos-nove-portoes
+    jogo_gudme: jogo-o-ouro-do-grande-salao
+    jogo_woodstown: jogo-os-vestigios-do-longphort
+    jogo_blomsholm: jogo-as-pedras-do-navio
+    jogo_westness: jogo-as-pecas-do-tumulo
+    jogo_glaumbaer: jogo-a-madeira-da-casa
+    jogo_hemings: jogo-as-nozes-do-rei
+    jogo_fotevik: jogo-o-escudo-na-praia
+    jogo_curonios: jogo-a-prata-do-resgate
+    jogo_anundshog: jogo-as-pedras-do-monte
+    jogo_gettlinge: jogo-o-granito-e-o-calcario
+    jogo_sparlosa: jogo-ler-ver-e-propor
+    jogo_ledberg: jogo-inscricao-formula-e-imagem
     jogo_hereward: jogo-a-calcada-nos-pantanos
     jogo_dirraquio: jogo-as-insignias-do-acampamento
     jogo_sviatoslav: jogo-os-sinais-do-dnieper
@@ -1476,6 +1489,19 @@ en:
     jogo_leao: game-the-runes-of-the-lion
     jogo_reykjavik: game-the-sieve-of-finds
     jogo_tratado: game-scroll-seal-and-quill
+    jogo_ismantorp: game-the-marks-of-the-nine-gates
+    jogo_gudme: game-the-gold-of-the-great-hall
+    jogo_woodstown: game-the-traces-of-the-longphort
+    jogo_blomsholm: game-the-stones-of-the-ship
+    jogo_westness: game-the-pieces-of-the-grave
+    jogo_glaumbaer: game-the-timber-of-the-house
+    jogo_hemings: game-the-king-s-nuts
+    jogo_fotevik: game-the-shield-on-the-beach
+    jogo_curonios: game-the-ransom-silver
+    jogo_anundshog: game-the-stones-of-the-mound
+    jogo_gettlinge: game-the-granite-and-the-limestone
+    jogo_sparlosa: game-read-see-and-propose
+    jogo_ledberg: game-inscription-formula-and-image
     jogo_hereward: game-the-causeway-in-the-fens
     jogo_dirraquio: game-the-insignia-of-the-camp
     jogo_sviatoslav: game-the-signs-of-the-dnieper
@@ -2440,6 +2466,19 @@ en:
     jogo_leao: spill-runene-pa-loven
     jogo_reykjavik: spill-sikten-med-funn
     jogo_tratado: spill-pergament-segl-og-fjaerpenn
+    jogo_ismantorp: spill-merkene-ved-de-ni-portene
+    jogo_gudme: spill-gullet-i-den-store-hallen
+    jogo_woodstown: spill-sporene-etter-longphorten
+    jogo_blomsholm: spill-steinene-i-skipet
+    jogo_westness: spill-delene-fra-graven
+    jogo_glaumbaer: spill-tommeret-til-huset
+    jogo_hemings: spill-kongens-notter
+    jogo_fotevik: spill-skjoldet-pa-stranden
+    jogo_curonios: spill-losepengene-i-solv
+    jogo_anundshog: spill-steinene-i-haugen
+    jogo_gettlinge: spill-granitten-og-kalksteinen
+    jogo_sparlosa: spill-lese-se-og-foresla
+    jogo_ledberg: spill-innskrift-formel-og-bilde
     jogo_hereward: spill-veien-gjennom-myrene
     jogo_dirraquio: spill-insigniene-i-leiren
     jogo_sviatoslav: spill-tegnene-ved-dnepr
@@ -3766,6 +3805,32 @@ es:
     jogo_hlidskjalf: juego-el-trono-de-lo-alto
     jogo_magnuslyrskov: juego-el-hacha-hel
     jogo_freddy: juego-el-violin-que-hace-bailar
+    jogo_ismantorp: juego-las-marcas-de-las-nueve-puertas
+    jogo_gudme: juego-el-oro-del-gran-salon
+    jogo_woodstown: juego-los-vestigios-del-longphort
+    jogo_blomsholm: juego-las-piedras-del-barco
+    jogo_westness: juego-las-piezas-de-la-tumba
+    jogo_glaumbaer: juego-la-madera-de-la-casa
+    jogo_hemings: juego-las-nueces-del-rey
+    jogo_fotevik: juego-el-escudo-en-la-playa
+    jogo_curonios: juego-la-plata-del-rescate
+    jogo_anundshog: juego-las-piedras-del-monticulo
+    jogo_gettlinge: juego-el-granito-y-la-caliza
+    jogo_sparlosa: juego-leer-ver-y-proponer
+    jogo_ledberg: juego-inscripcion-formula-e-imagen
+    jogo_valemon: juego-el-laberinto-de-hielo
+    jogo_scar: juego-el-recinto-de-piedras
+    jogo_tanngrisnir: juego-el-carro-de-los-machos-cabrios
+    jogo_uunartoq: juego-el-rumbo-por-el-sol
+    jogo_barcodepedra: juego-la-cadena-de-la-reina
+    jogo_absalon: juego-piedras-para-havn
+    jogo_alfheim: juego-luz-y-sombra
+    jogo_catoira: juego-la-defensa-de-las-torres
+    jogo_grogaldr: juego-los-nueve-hechizos
+    jogo_herjolfsnes: juego-el-tejido-de-lana
+    jogo_floki: juego-heno-antes-del-invierno
+    jogo_dovregato: juego-la-cena-de-los-trolls
+    jogo_kylver: juego-el-orden-del-futhark
   curiosidades: []
   interface:
     capa: Portada

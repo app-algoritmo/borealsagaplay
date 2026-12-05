@@ -46,6 +46,21 @@ BTJogo.registrar({
     "h3": "Tid",
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser."
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Piedras para Havn",
+    "sub": "Conduce el barco de Absalón por el estrecho. Toca el lado izquierdo o derecho de la pantalla, o usa las flechas, para cambiar de carril. Recoge los bloques de piedra que flotan y esquiva los bajíos. Reúne 14 bloques para el castillo antes de que se acabe el tiempo. Tres varadas terminan el juego.",
+    "perdeu": "El barco varó",
+    "v1": "¡El castillo está en pie!",
+    "v2": "En 1167, según Saxo, el obispo Absalón fundó un castillo en Havn, en la isla de Slotsholmen, y la ciudad de Copenhague creció a su alrededor. El estrecho lleno de bajíos es invención.",
+    "h1": "Bloques",
+    "h2": "Varadas",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

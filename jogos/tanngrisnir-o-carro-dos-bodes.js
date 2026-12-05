@@ -46,6 +46,21 @@ BTJogo.registrar({
     "h3": "Tid",
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser."
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El carro de los machos cabríos",
+    "sub": "Conduce el carro de Thor por el camino de roca. Toca la pantalla, o usa Espacio, para saltar las piedras. No saltes bajo las vigas: quédate en el suelo. Recoge huesos, los del suelo y los de lo alto, sin dejar ninguno roto. Reúne 16 huesos antes de que se acabe el tiempo. Tres choques terminan el juego.",
+    "perdeu": "El carro volcó",
+    "v1": "¡Huesos a salvo!",
+    "v2": "En la Edda en prosa, Thor se come a los machos cabríos por la noche y los trae de vuelta al amanecer, y no se puede romper ningún hueso. La carrera del carro es invención.",
+    "h1": "Huesos",
+    "h2": "Choques",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

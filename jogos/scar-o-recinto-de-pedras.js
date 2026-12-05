@@ -46,6 +46,21 @@ BTJogo.registrar({
     "h3": "Tid",
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser."
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El recinto de piedras",
+    "sub": "Levanta el recinto de piedras dentro del barco. Una losa se desliza de un lado a otro. Toca la pantalla, o usa Espacio, para soltarla justo encima de la anterior. Lo que sobresalga del borde se corta, y la siguiente losa queda más estrecha. Coloca 12 capas antes de que se acabe el tiempo. Tres caídas terminan el juego.",
+    "perdeu": "El recinto se derrumbó",
+    "v1": "¡Recinto levantado!",
+    "v2": "En Scar, en las Órcadas, un barco de 6,5 m guardaba tres cuerpos en un recinto amurallado de piedras, fechado entre 875 y 950. La pila de losas es invención.",
+    "h1": "Capas",
+    "h2": "Caídas",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

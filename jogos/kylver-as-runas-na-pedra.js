@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El orden del futhark",
+    "sub": "Una losa de caliza trae doce runas. Mira la hilera de runas en la parte de abajo de la pantalla y toca las piedras en el mismo orden. En la primera ronda vienen las seis primeras runas del futhark, f, u, þ, a, r, k; en la segunda, las seis siguientes. Runa fuera de orden es error. Acierta las 12 runas antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "El orden se perdió",
+    "v1": "¡El futhark está grabado!",
+    "v2": "La Piedra de Kylver, de Gotland, de hacia el año 400, trae el futhark antiguo entero en orden, la secuencia así más antigua conocida. El juego con doce runas es invención.",
+    "h1": "Runas",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

@@ -46,6 +46,21 @@ BTJogo.registrar({
     "h3": "Tid",
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser."
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Heno antes del invierno",
+    "sub": "Toca o arrastra en la pantalla para mover a Flóki por el campo. Coge las pacas de heno que caen y deja pasar los peces: pez en la mano distrae y cuenta como error. Reúne 14 pacas antes de que se acabe el tiempo. Tres peces cogidos terminan el juego.",
+    "perdeu": "Llegó el invierno",
+    "v1": "¡El heno está guardado!",
+    "v2": "Según el Landnámabók, Flóki pescó tanto que olvidó reunir heno, y las ovejas murieron en invierno; en primavera, al ver un fiordo lleno de hielo, dio a la tierra el nombre de Ísland. La cosecha de heno es invención.",
+    "h1": "Pacas",
+    "h2": "Distracciones",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {
