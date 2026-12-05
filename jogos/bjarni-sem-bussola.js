@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Sin brújula",
+    "sub": "Bjarni va rumbo a Groenlandia sin mapa ni brújula, y el viento empuja el barco hacia los lados. La flecha de arriba muestra hacia dónde sopla el viento. Toca el lado izquierdo de la pantalla, o pulsa la flecha izquierda, para girar el timón a la izquierda, y el lado derecho, o la flecha derecha, para girar a la derecha. Mantén el barco dentro de la franja verde. Salirse de ella es un error, y el barco vuelve al centro. Navega 14 tramos antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "El barco se perdió",
+    "v1": "¡En rumbo!",
+    "v2": "Según la Saga de los Groenlandeses, Bjarni se desvió del rumbo a Groenlandia, sin mapa ni brújula, y avistó tres tierras sin desembarcar. Los vientos y los tramos del juego son invención.",
+    "h1": "Tramos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

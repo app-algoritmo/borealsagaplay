@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las cuerdas del violín",
+    "sub": "En el sótano de la boda, las notas de la Fanitullen bajan por las cuatro cuerdas del violín. Toca la cuerda, o usa las teclas del 1 al 4, en el instante en que la nota pase por la línea brillante. Tocar a destiempo es un error, y dejar pasar la nota también. Toca 16 notas a tiempo antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "La melodía se desafinó",
+    "v1": "¡Notas a tiempo!",
+    "v2": "Según el artículo del Norsk Kornølfestival, la Fanitullen es una melodía de violín ligada a la leyenda de un violinista diabólico en una boda en Hol, en 1724. Las notas que bajan por las cuerdas son invención.",
+    "h1": "Notas",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

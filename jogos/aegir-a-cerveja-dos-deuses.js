@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La cerveza de los dioses",
+    "sub": "En la fiesta de Ægir, los dioses beben deprisa. Cinco cuernos están sobre la mesa y se van vaciando. Cuando un cuerno esté vacío, se pone rojo: tócalo, o usa las teclas del 1 al 5, para llenarlo. Llenar un cuerno que aún tiene cerveza lo derrama todo y es un error. Un cuerno vacío demasiado tiempo también es un error. Llena 12 cuernos vacíos antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "La fiesta se secó",
+    "v1": "¡Cuernos llenos!",
+    "v2": "En la introducción en prosa de la Lokasenna, Ægir recibe a los dioses en una fiesta en la que la cerveza se sirve sola y se elogia a los criados Eldir y Fimafeng. Los cuernos que se vacían y el ritmo del juego son invención.",
+    "h1": "Cuernos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los amuletos del lago",
+    "sub": "Ocho pares de objetos de ofrenda están boca abajo sobre la mesa. Toca una carta para darle la vuelta y luego otra: si son iguales, el par se queda. Las cartas distintas se vuelven a girar y cuentan como error. Encuentra los 8 pares antes de que se acabe el tiempo. Seis errores terminan el juego.",
+    "perdeu": "El lago guardó el secreto",
+    "v1": "¡Todos los pares encontrados!",
+    "v2": "En Tissø, en Dinamarca, las excavaciones hallaron martillos de Thor, fíbulas en forma de valquiria y armas y joyas arrojadas al lago. Los pares de cartas son invención.",
+    "h1": "Pares",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

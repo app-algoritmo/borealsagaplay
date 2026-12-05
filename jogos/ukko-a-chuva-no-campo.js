@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La lluvia en el campo",
+    "sub": "Ukko pasa sobre los sembrados en una nube de trueno. Toca la pantalla, o usa Espacio, para soltar la lluvia cuando la nube esté justo encima de un campo. La lluvia fuera del campo es un error. Después de cada lluvia, la nube tarda un instante en cargarse. Riega 10 campos antes de que se acabe el tiempo. Tres lluvias perdidas terminan el juego.",
+    "perdeu": "La cosecha se secó",
+    "v1": "¡Campos regados!",
+    "v2": "En 1551, el reformador Mikael Agricola dejó por escrito el culto a Ukko, dios del trueno y del tiempo, y la fiesta de primavera de la vasija, la Ukon vakat. La nube que guías es invención.",
+    "h1": "Campos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

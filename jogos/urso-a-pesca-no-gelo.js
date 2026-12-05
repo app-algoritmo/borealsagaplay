@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La pesca en el hielo",
+    "sub": "El oso quiere pescar en el hielo, como le enseñó la zorra. Toca la pantalla, o usa Espacio, para meter el rabo en el agujero. Cuando el agua burbujee, toca de nuevo para tirar y coger el pez. Tirar sin pez es un error, y dejar el rabo demasiado tiempo lo congela y lo rompe. Pesca 6 peces antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "El rabo se rompió",
+    "v1": "¡Peces pescados!",
+    "v2": "En el cuento de Asbjørnsen y Moe, la zorra convence al oso de que pesque con el rabo en un agujero del hielo, y el rabo se congela y se rompe. Así, dice el cuento, el oso se quedó con el rabo corto. La pesca por rondas es invención.",
+    "h1": "Peces",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

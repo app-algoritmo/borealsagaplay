@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La bajada de la colina",
+    "sub": "La tortita rueda colina abajo y los animales del camino quieren comérsela. En cada fila hay dos animales y un carril libre. Toca el lado izquierdo de la pantalla, o pulsa la flecha izquierda, para ir al carril de la izquierda, y el lado derecho, o la flecha derecha, para ir al de la derecha. Chocar con un animal es un error. Pasa 10 filas antes de que se acabe el tiempo. Tres golpes terminan el juego.",
+    "perdeu": "Se comieron la tortita",
+    "v1": "¡Carril libre!",
+    "v2": "En el cuento de Asbjørnsen en la traducción de Dasent, la tortita huye de una familia y de varios animales antes de que se la trague un cerdo. Los carriles y las filas de animales son invención.",
+    "h1": "Esquivas",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

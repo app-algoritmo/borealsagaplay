@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La novena noche",
+    "sub": "El anillo Draupnir solo suelta sus ocho anillos cada novena noche. Mira cómo pasa la cuenta de las noches en lo alto de la pantalla. Toca la pantalla, o usa Espacio, solo cuando la cuenta llegue al número 9. Tocar en otra noche es un error, y dejar pasar la novena sin tocar también. Suelta los anillos en 10 novenas noches antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "El anillo se quedó quieto",
+    "v1": "¡Los anillos cayeron!",
+    "v2": "En la Edda en prosa, Snorri dice que cada novena noche caen de Draupnir ocho anillos de oro del mismo peso. La cuenta rápida de las noches y el ritmo del juego son invención.",
+    "h1": "Anillos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

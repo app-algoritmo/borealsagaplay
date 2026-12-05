@@ -46,6 +46,21 @@ BTJogo.registrar({
     "h3": "Tid",
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser."
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La espada en el tronco",
+    "sub": "En el gran salón, una espada está clavada en el tronco del Barnstokkr. Para sacarla, alterna las manos: toca el lado izquierdo y luego el derecho, o usa las flechas izquierda y derecha. Dos toques seguidos del mismo lado hacen resbalar la mano y cuentan como error. Si te paras demasiado tiempo, la espada se hunde un poco. Haz 18 tirones antes de que se acabe el tiempo. Tres resbalones terminan el juego.",
+    "perdeu": "La espada no salió",
+    "v1": "¡La espada salió!",
+    "v2": "En la Saga de los Volsungos, un viejo de un solo ojo clava una espada en el tronco del salón y solo Sigmund consigue arrancarla. Los tirones alternados son invención.",
+    "h1": "Tirones",
+    "h2": "Resbalones",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

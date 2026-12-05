@@ -85,6 +85,34 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los palos de runas",
+    "sub": "En el muelle de Bergen, los comerciantes traen palos con runas. Lee el texto del palo, en lo alto de la pantalla, y toca la caja correcta: Dueño, para etiquetas de nombre, Recado, para mensajes, o Rezo, para textos religiosos. También puedes usar las teclas 1, 2 y 3. Una caja equivocada es un error, y un palo sin destino cuando se acaba el tiempo de la ronda también lo es. Separa 12 palos antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "Los palos se mezclaron",
+    "v1": "¡Palos separados!",
+    "v2": "En las inscripciones rúnicas de Bryggen, en Bergen, hay etiquetas como «Eysteinn á mik», recados como «Ást min, kyss mik» y textos en latín como «Ave Maria». Algunas frases del juego se inspiran en ellas, y la separación en cajas es invención.",
+    "h1": "Palos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador.",
+    "bins": [
+      "Dueño",
+      "Recado",
+      "Rezo"
+    ],
+    "it": [
+      "Eysteinn es mi dueño",
+      "Gyða es mi dueña",
+      "Amor mío, bésame",
+      "Gyða dice que te vayas a casa",
+      "Ave Maria",
+      "En el nombre del Padre"
+    ]
   }
 },
   criar: function (api) {

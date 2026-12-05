@@ -512,6 +512,19 @@ pt:
     jogo_leao: jogo-as-runas-do-leao
     jogo_reykjavik: jogo-a-peneira-dos-achados
     jogo_tratado: jogo-pergaminho-selo-e-pena
+    jogo_thorvald: jogo-os-marcos-do-cabo
+    jogo_birsay: jogo-as-pecas-de-metal-da-ilha
+    jogo_hofstadir: jogo-as-tochas-do-grande-salao
+    jogo_tuneskipet: jogo-as-tabuas-do-casco-2
+    jogo_balladoole: jogo-as-pecas-do-arreio
+    jogo_gardar: jogo-os-blocos-de-arenito-vermelho
+    jogo_seastallion: jogo-no-compasso-dos-sessenta-remos
+    jogo_islandbridge: jogo-o-escudo-no-vale-do-liffey
+    jogo_linn-duachaill: jogo-o-ferro-da-margem-do-glyde
+    jogo_nidstong: jogo-as-runas-da-vara
+    jogo_snorralaug: jogo-as-pedras-do-tanque
+    jogo_gragas: jogo-recitacao-assembleia-e-banimento
+    jogo_tunesteinen: jogo-o-monte-da-pedra-runica
     jogo_ismantorp: jogo-as-marcas-dos-nove-portoes
     jogo_gudme: jogo-o-ouro-do-grande-salao
     jogo_woodstown: jogo-os-vestigios-do-longphort
@@ -1489,6 +1502,19 @@ en:
     jogo_leao: game-the-runes-of-the-lion
     jogo_reykjavik: game-the-sieve-of-finds
     jogo_tratado: game-scroll-seal-and-quill
+    jogo_thorvald: game-the-markers-of-the-cape
+    jogo_birsay: game-the-metal-pieces-of-the-island
+    jogo_hofstadir: game-the-torches-of-the-great-hall
+    jogo_tuneskipet: game-the-planks-of-the-hull-2
+    jogo_balladoole: game-the-pieces-of-the-harness
+    jogo_gardar: game-the-blocks-of-red-sandstone
+    jogo_seastallion: game-in-time-with-sixty-oars
+    jogo_islandbridge: game-the-shield-in-the-liffey-valley
+    jogo_linn-duachaill: game-the-iron-of-the-glyde-bank
+    jogo_nidstong: game-the-runes-of-the-pole
+    jogo_snorralaug: game-the-stones-of-the-pool
+    jogo_gragas: game-recital-assembly-and-outlawry
+    jogo_tunesteinen: game-the-mound-of-the-runestone
     jogo_ismantorp: game-the-marks-of-the-nine-gates
     jogo_gudme: game-the-gold-of-the-great-hall
     jogo_woodstown: game-the-traces-of-the-longphort
@@ -2466,6 +2492,19 @@ en:
     jogo_leao: spill-runene-pa-loven
     jogo_reykjavik: spill-sikten-med-funn
     jogo_tratado: spill-pergament-segl-og-fjaerpenn
+    jogo_thorvald: spill-merkene-pa-neset
+    jogo_birsay: spill-metallstykkene-pa-oya
+    jogo_hofstadir: spill-faklene-i-den-store-hallen
+    jogo_tuneskipet: spill-plankene-i-skroget
+    jogo_balladoole: spill-delene-av-seletoyet
+    jogo_gardar: spill-blokkene-av-rod-sandstein
+    jogo_seastallion: spill-i-takt-med-seksti-arer
+    jogo_islandbridge: spill-skjoldet-i-liffey-dalen
+    jogo_linn-duachaill: spill-jernet-pa-glyde-bredden
+    jogo_nidstong: spill-runene-pa-staven
+    jogo_snorralaug: spill-steinene-i-bassenget
+    jogo_gragas: spill-resitasjon-ting-og-fredloshet
+    jogo_tunesteinen: spill-haugen-rundt-runesteinen
     jogo_ismantorp: spill-merkene-ved-de-ni-portene
     jogo_gudme: spill-gullet-i-den-store-hallen
     jogo_woodstown: spill-sporene-etter-longphorten
@@ -3831,6 +3870,32 @@ es:
     jogo_floki: juego-heno-antes-del-invierno
     jogo_dovregato: juego-la-cena-de-los-trolls
     jogo_kylver: juego-el-orden-del-futhark
+    jogo_thorvald: juego-los-mojones-del-cabo
+    jogo_birsay: juego-las-piezas-de-metal-de-la-isla
+    jogo_hofstadir: juego-las-antorchas-del-gran-salon
+    jogo_tuneskipet: juego-las-tablas-del-casco-2
+    jogo_balladoole: juego-las-piezas-del-arreo
+    jogo_gardar: juego-los-bloques-de-arenisca-roja
+    jogo_seastallion: juego-al-compas-de-sesenta-remos
+    jogo_islandbridge: juego-el-escudo-en-el-valle-del-liffey
+    jogo_linn-duachaill: juego-el-hierro-de-la-orilla-del-glyde
+    jogo_nidstong: juego-las-runas-del-poste
+    jogo_snorralaug: juego-las-piedras-de-la-poza
+    jogo_gragas: juego-recitacion-asamblea-y-proscripcion
+    jogo_tunesteinen: juego-el-monticulo-de-la-piedra-runica
+    jogo_ursocauda: juego-la-pesca-en-el-hielo
+    jogo_sigmundgram: juego-la-espada-en-el-tronco
+    jogo_tisso: juego-los-amuletos-del-lago
+    jogo_ukko: juego-la-lluvia-en-el-campo
+    jogo_osborn: juego-las-liebres-del-rey
+    jogo_panqueca: juego-la-bajada-de-la-colina
+    jogo_aegir: juego-la-cerveza-de-los-dioses
+    jogo_bifrost: juego-los-tres-colores
+    jogo_bjarni: juego-sin-brujula
+    jogo_bryggen: juego-los-palos-de-runas
+    jogo_draupnir: juego-la-novena-noche
+    jogo_fanitullen: juego-las-cuerdas-del-violin
+    jogo_haraldgille: juego-las-nueve-rejas
   curiosidades: []
   interface:
     capa: Portada

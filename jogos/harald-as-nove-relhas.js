@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las nueve rejas",
+    "sub": "Harald Gille tiene que caminar descalzo sobre nueve rejas de arado que se calientan y se enfrían. Cada reja brilla en rojo cuando está caliente y se queda oscura cuando se enfría. Toca la pantalla, o usa Espacio, para dar el paso a la siguiente reja solo cuando esté oscura. Pisar una reja caliente quema y es un error. Llega a las 9 rejas antes de que se acabe el tiempo. Tres quemaduras terminan el juego.",
+    "perdeu": "Harald se quemó",
+    "v1": "¡Paso seguro!",
+    "v2": "En la Heimskringla, Harald Gille prueba ser hijo del rey Magnus el Descalzo caminando sobre nueve rejas de arado al rojo, en presencia de dos obispos. Las rejas que se calientan y se enfrían en ciclos son invención.",
+    "h1": "Pasos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

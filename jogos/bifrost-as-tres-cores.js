@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los tres colores",
+    "sub": "El puente Bifröst tiene tres colores, y los dioses solo lo cruzan si enciendes los colores en el orden correcto. Mira la secuencia de colores que se enciende y, cuando termine, toca los colores en el mismo orden, o usa las teclas 1, 2 y 3. En cada ronda la secuencia crece en un color. Un color equivocado es un error, y la secuencia se muestra de nuevo. Acierta 10 colores antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "El puente se apagó",
+    "v1": "¡El puente brilla!",
+    "v2": "En la Edda en prosa de Snorri, escrita en el siglo XIII, el puente Bifröst tiene tres colores, y los dioses lo cruzan cada día, menos Thor. La secuencia de colores que repites es invención.",
+    "h1": "Colores",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

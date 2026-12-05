@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las liebres del rey",
+    "sub": "Osborn guarda las liebres del rey en el campo. De vez en cuando una liebre se pone anaranjada y corre hacia el borde del campo. Tócala, o usa las teclas del 1 al 5, para llamarla de vuelta con la flauta. Tocar una liebre que está quieta espanta al rebaño y es un error. Una liebre que llega al borde del campo también es un error. Llama de vuelta a 12 liebres antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "Las liebres huyeron",
+    "v1": "¡Liebres de vuelta!",
+    "v2": "En el cuento de Asbjørnsen en la traducción de Dasent, Osborn guarda las liebres del rey con una flauta mágica que dispersa y reúne lo que él quiera. Las liebres que huyen hacia el borde del campo son invención.",
+    "h1": "Liebres",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {
