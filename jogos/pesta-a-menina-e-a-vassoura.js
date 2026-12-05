@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La niña y la escoba",
+    "sub": "Pesta, la vieja de la peste, viaja de granja en granja con escoba y rastrillo. La niña tiene que escapar y juntar pan. Panes y herramientas caen desde lo alto. Toca el lado izquierdo o derecho de la pantalla para cambiar de carril, o usa las flechas del teclado. Coge los panes dorados y esquiva las escobas y los rastrillos. Coger una herramienta es un error. Junta 14 panes antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "La vieja alcanzó a la niña",
+    "v1": "¡La niña escapó!",
+    "v2": "En las leyendas noruegas, Pesta viaja de granja en granja con una escoba y un rastrillo, y en varias leyendas una niña escapa, como en Jostedalen. Los panes que caen, los carriles y el ritmo del juego son invención.",
+    "h1": "Panes",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

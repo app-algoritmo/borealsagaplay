@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La criba de los hallazgos",
+    "sub": "En un sótano de Reikiavik, la excavación halló los restos de un salón de la era de los colonos. Los hallazgos pasan por la criba. Toca los hallazgos dorados para guardarlos en la caja. Las piedras grises no valen nada: no las toques. Tocar una piedra es un error. Guarda 14 hallazgos antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "Los hallazgos se perdieron",
+    "v1": "¡Los hallazgos están guardados!",
+    "v2": "En Aðalstræti 16, en Reikiavik, la excavación del salón de la era de los colonos halló una capa de ceniza fechada en 871, con un margen de dos años. Los hallazgos que pasan por la criba y el ritmo del juego son invención.",
+    "h1": "Hallazgos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

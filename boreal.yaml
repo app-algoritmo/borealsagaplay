@@ -530,6 +530,19 @@ pt:
     jogo_gunnerside: jogo-as-cargas-da-usina
     jogo_rasmussen: jogo-os-cadernos-do-iglu
     jogo_baardsen: jogo-os-livros-e-as-cancoes
+    jogo_sandhaugar: jogo-as-tochas-da-barricada
+    jogo_baejarmagn: jogo-os-presentes-do-anao
+    jogo_skrimsl: jogo-os-rastros-da-costa
+    jogo_geirmund: jogo-os-baus-de-geirmundr
+    jogo_haddingr: jogo-as-joias-da-giganta
+    jogo_qiviuq: jogo-os-peixes-e-as-peles
+    jogo_cimbros: jogo-as-provisoes-do-caminho
+    jogo_gandreid: jogo-a-cavalgada-da-noite
+    jogo_lurs: jogo-no-compasso-dos-lurs
+    jogo_billingr: jogo-as-tochas-do-salao
+    jogo_sedna: jogo-os-animais-do-mar
+    jogo_hrutr: jogo-noruega-laxardalur-e-althing
+    jogo_ljotr: jogo-o-circulo-de-pedras
     jogo_kontiki: jogo-os-peixes-voadores-do-conves
     jogo_amundsen: jogo-as-bandeirinhas-da-neve
     jogo_eldfell: jogo-os-cobertores-para-os-barcos
@@ -1546,6 +1559,19 @@ en:
     jogo_gunnerside: game-the-charges-of-the-plant
     jogo_rasmussen: game-the-notebooks-of-the-igloo
     jogo_baardsen: game-the-books-and-the-songs
+    jogo_sandhaugar: game-the-torches-of-the-barricade
+    jogo_baejarmagn: game-the-gifts-of-the-dwarf
+    jogo_skrimsl: game-the-tracks-on-the-coast
+    jogo_geirmund: game-the-chests-of-geirmundr
+    jogo_haddingr: game-the-jewels-of-the-giantess
+    jogo_qiviuq: game-the-fish-and-the-skins
+    jogo_cimbros: game-the-provisions-of-the-road
+    jogo_gandreid: game-the-ride-of-the-night
+    jogo_lurs: game-in-time-with-the-lurs
+    jogo_billingr: game-the-torches-of-the-hall
+    jogo_sedna: game-the-animals-of-the-sea
+    jogo_hrutr: game-norway-laxardalur-and-the-althing
+    jogo_ljotr: game-the-circle-of-stones
     jogo_kontiki: game-the-flying-fish-of-the-deck
     jogo_amundsen: game-the-small-flags-of-the-snow
     jogo_eldfell: game-the-blankets-for-the-boats
@@ -2562,6 +2588,19 @@ en:
     jogo_gunnerside: spill-ladningene-i-anlegget
     jogo_rasmussen: spill-notatbokene-i-iglooen
     jogo_baardsen: spill-bokene-og-visene
+    jogo_sandhaugar: spill-faklene-til-barrikaden
+    jogo_baejarmagn: spill-dvergens-gaver
+    jogo_skrimsl: spill-sporene-pa-kysten
+    jogo_geirmund: spill-geirmundrs-kister
+    jogo_haddingr: spill-juvelene-til-jotunkvinnen
+    jogo_qiviuq: spill-fiskene-og-skinnene
+    jogo_cimbros: spill-proviantene-pa-veien
+    jogo_gandreid: spill-ferden-i-natta
+    jogo_lurs: spill-i-takt-med-lurene
+    jogo_billingr: spill-faklene-i-salen
+    jogo_sedna: spill-havets-dyr
+    jogo_hrutr: spill-norge-laxardalur-og-alltinget
+    jogo_ljotr: spill-steinringen
     jogo_kontiki: spill-flyvefiskene-pa-dekket
     jogo_amundsen: spill-de-sma-flaggene-i-snoen
     jogo_eldfell: spill-teppene-til-batene
@@ -4026,6 +4065,23 @@ es:
     jogo_leao: juego-las-runas-del-leon
     jogo_marbendill: juego-el-marbendill-en-el-agua
     jogo_tratado: juego-pergamino-sello-y-pluma
+    jogo_sandhaugar: juego-las-antorchas-de-la-barricada
+    jogo_baejarmagn: juego-los-regalos-del-enano
+    jogo_skrimsl: juego-los-rastros-de-la-costa
+    jogo_geirmund: juego-los-baules-de-geirmundr
+    jogo_haddingr: juego-las-joyas-de-la-giganta
+    jogo_qiviuq: juego-los-peces-y-las-pieles
+    jogo_cimbros: juego-las-provisiones-del-camino
+    jogo_gandreid: juego-la-cabalgata-de-la-noche
+    jogo_lurs: juego-al-compas-de-los-lurs
+    jogo_billingr: juego-las-antorchas-del-salon
+    jogo_sedna: juego-los-animales-del-mar
+    jogo_hrutr: juego-noruega-laxardalur-y-althing
+    jogo_ljotr: juego-el-circulo-de-piedras
+    jogo_olkofra: juego-las-chispas-en-el-bosque
+    jogo_pesta: juego-la-nina-y-la-escoba
+    jogo_reykjavik: juego-la-criba-de-los-hallazgos
+    jogo_vili: juego-los-dones-de-los-hermanos
   curiosidades: []
   interface:
     capa: Portada

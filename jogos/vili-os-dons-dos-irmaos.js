@@ -94,6 +94,37 @@ BTJogo.registrar({
       "Gir synet."
     ],
     "dica": "Trykk på en boks eller bruk ← → og 1-2-3"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los dones de los hermanos",
+    "sub": "Odín, Vili y Vé dieron dones a la primera pareja, Ask y Embla. Cada frase cae desde lo alto. Guíala hasta la caja correcta: toca la caja, o usa las flechas y las teclas 1, 2 y 3 (Espacio la hace caer más rápido). Una caja equivocada, o una frase que llega sin rumbo, es un error. Acierta 10 antes de que se acabe el tiempo. 3 errores terminan el juego.",
+    "perdeu": "Los dones se mezclaron",
+    "v1": "¡Cada don con su hermano!",
+    "v2": "En la Gylfaginning, Odín da el aliento y la vida, Vili da el entendimiento y el movimiento o la sensación, y Vé da el rostro, el habla, el oído y la vista. La fila de dones, las tres cajas y el ritmo del juego son invención.",
+    "h1": "Dones",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador.",
+    "bins": [
+      "Odín",
+      "Vili",
+      "Vé"
+    ],
+    "frases": [
+      "Da el aliento.",
+      "Da la vida.",
+      "Da el entendimiento.",
+      "Da el movimiento o la sensación.",
+      "Da el rostro.",
+      "Da el habla.",
+      "Da el oído.",
+      "Da la vista."
+    ],
+    "dica": "Toca una caja o usa ← → y 1-2-3"
   }
 },
   criar: function (api) {

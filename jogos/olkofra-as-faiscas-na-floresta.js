@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las chispas en el bosque",
+    "sub": "Ölkofri se durmió junto al carbón, y el fuego se extendió por el bosque de los seis caudillos. Tres tramos de bosque están ante ti. Espera en silencio. Cuando aparezcan chispas ante un tramo, tócalo para apagarlas antes de que el fuego se extienda, o usa las teclas 1, 2 y 3. Tocar antes de que aparezcan las chispas, tocar el tramo equivocado o dejar que el fuego se extienda sin tocar es un error. Apaga 10 focos antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "El bosque se quemó",
+    "v1": "¡El bosque está a salvo!",
+    "v2": "En el Ölkofra þáttr, Ölkofri quema carbón, se duerme, y el fuego se extiende hasta el bosque de seis caudillos. Los tres tramos de bosque, las chispas y el ritmo del juego son invención.",
+    "h1": "Focos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {
