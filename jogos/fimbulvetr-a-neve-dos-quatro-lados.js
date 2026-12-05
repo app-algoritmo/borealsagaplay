@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La nieve de los cuatro lados",
+    "sub": "En el Fimbulvetr la nieve llega de todos lados. Cuatro montones de nieve crecen alrededor de la casa, uno cada vez. Toca el montón para barrerlo cuando su barra pase de la marca, o usa las flechas del teclado. Tocar un lado sin nieve, o barrer demasiado pronto, es un error. Si la nieve pasa de la barra llena, invade la casa y también es un error. Barre 12 montones antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "La nieve cubrió la casa",
+    "v1": "¡La casa está limpia!",
+    "v2": "En la Edda en prosa, Snorri dice que el Fimbulvetr trae tres inviernos seguidos sin verano y que la nieve viene de todos lados. Los montones que barrer y el ritmo del juego son invención.",
+    "h1": "Nieve barrida",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los tres varðar",
+    "sub": "Tres hombres levantan tres montones de piedras en lo alto de una isla. Una piedra va y viene sobre el montón. Toca la pantalla, o usa Espacio, cuando esté justo encima del montón, para soltarla. Una piedra soltada fuera de la alineación cae y es un error. Cada montón lleva 4 piedras. Levanta los 3 montones, 12 piedras, antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "El montón se derrumbó",
+    "v1": "¡Montón en pie!",
+    "v2": "La piedra de Kingittorsuaq, hallada en 1824 en una isla del noroeste de Groenlandia, dice que tres hombres hicieron montones de piedras. La forma de apilar y la cuenta de piedras del juego son invención.",
+    "h1": "Capas",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las tejas de piedra",
+    "sub": "El escultor está cubriendo el tejado de un hogback con tejas en patrón repetido. Mira la fila de piezas: falta la última. Toca, en la mesa, la pieza que continúa el patrón, o usa las teclas 1, 2 y 3. Una pieza equivocada es un error, y dejar que se acabe el tiempo de la ronda también es un error. Completa 12 filas antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "El tejado quedó torcido",
+    "v1": "¡Patrón correcto!",
+    "v2": "Los hogbacks son lápidas en forma de casa hechas entre los siglos X y XII en el norte de Inglaterra y el suroeste de Escocia, muchas con tejas esculpidas en los lados. Los patrones de piezas del juego son invención.",
+    "h1": "Filas",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

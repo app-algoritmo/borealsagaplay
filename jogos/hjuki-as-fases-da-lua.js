@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las fases de la luna",
+    "sub": "Máni conduce la Luna, y Hjúki y Bil la siguen. Cinco lunas están en fila, y la última es un signo de interrogación. Las fases siguen siempre el mismo orden: la Luna crece por la derecha, se llena y mengua. Toca la luna de abajo que viene a continuación en la fila, o usa las teclas 1, 2 y 3. Una luna equivocada es un error. Acierta 10 fases antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "La Luna se perdió",
+    "v1": "¡La Luna sigue su curso!",
+    "v2": "En la Edda en prosa, Snorri dice que Hjúki y Bil siguen a la Luna y que Máni conduce su crecer y su menguar. La fila de fases del juego es invención.",
+    "h1": "Fases",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

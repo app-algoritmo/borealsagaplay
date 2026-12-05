@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La réplica",
+    "sub": "En la corte de Harald, los insultos vuelan en dos niveles, el de arriba y el de abajo, hacia Halli. Toca el nivel por el que llega el insulto, o usa las flechas arriba y abajo, cuando entre en la zona brillante, para devolverlo. Devolver sin insulto en la zona es un error. Un insulto que pasa es un error. Devuelve 14 insultos antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "Halli se quedó sin respuesta",
+    "v1": "¡Réplica certera!",
+    "v2": "El Sneglu-Halla þáttr cuenta que el islandés Halli se enfrenta al rey Harald y al poeta Thjodolf con respuestas hirientes, en una senna. Los insultos que vuelan y la zona de devolución son invención.",
+    "h1": "Respuestas",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

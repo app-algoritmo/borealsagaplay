@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los enanos del mercado",
+    "sub": "En Ribe, un amuleto de hueso con runas pedía protección contra un enano. Enanos de sombrero verde y mercaderes de manto azul caminan hacia los puestos del mercado. Toca a los enanos para detenerlos antes de que lleguen a los puestos. No toques a los mercaderes, que son gente de paz. Un enano que llega al puesto es un error, y tocar a un mercader también. Detén a 14 enanos antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "El mercado fue invadido",
+    "v1": "¡El mercado está a salvo!",
+    "v2": "El cráneo de Ribe, de hacia 725, lleva runas que parecen invocar a Odín y proteger contra un enano. Los enanos que invaden el mercado y el ritmo del juego son invención.",
+    "h1": "Enanos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

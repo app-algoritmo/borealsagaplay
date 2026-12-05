@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las tarjetas de Pascua",
+    "sub": "Los niños vestidos de brujas de Pascua llevan tarjetas para cambiarlas por dulces. Dieciséis tarjetas aparecen abiertas unos segundos y luego se dan la vuelta. Toca dos tarjetas para abrirlas: si son iguales, la pareja se queda abierta. Si son distintas, las dos se cierran y eso es un error. Encuentra las 8 parejas antes de que se acabe el tiempo. Nueve errores terminan el juego.",
+    "perdeu": "Las tarjetas se perdieron",
+    "v1": "¡Todas las parejas encontradas!",
+    "v2": "Según el Nordiska museet, los niños suecos se visten de brujas de Pascua y desean feliz Pascua con tarjetas, esperando dulces o una moneda. Las tarjetas del juego y las parejas son invención.",
+    "h1": "Parejas",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

@@ -64,6 +64,27 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La cena guardada",
+    "sub": "Los Jólasveinar llegan por la ventana, uno por vez, y cada uno quiere robar una sola cosa. Su nombre aparece arriba en la pantalla, con lo que roba. Toca, en la mesa, el objeto que quiere, para esconderlo antes de que llegue. Un objeto equivocado es un error, y un chico que llega hasta la mesa también es un error. Protege la cena de 13 chicos antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "Se llevaron la cena",
+    "v1": "¡Cena guardada!",
+    "v2": "Según las fuentes, los Jólasveinar llegan uno por noche en las trece noches antes de Navidad, y cada uno tiene un nombre ligado a lo que hace, como Bjúgnakrækir, el ladrón de salchichas. Esta cena y los órdenes de llegada son invención.",
+    "h1": "Protegidos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador.",
+    "lad": [
+      "Bjúgnakrækir, el ladrón de salchichas",
+      "Kertasníkir, el ladrón de velas",
+      "Skyrgámur, el devorador de skyr",
+      "Pottaskefill, el rascador de ollas"
+    ]
   }
 },
   criar: function (api) {

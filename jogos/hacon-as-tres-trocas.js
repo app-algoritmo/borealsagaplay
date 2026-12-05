@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los tres trueques",
+    "sub": "Disfrazado de mendigo, Hacon cambia tres objetos de oro con la princesa. Mira el orden en que se levantan y brillan los tres objetos. Después cambian de sitio. Cuando aparezca la flecha, toca los objetos en el mismo orden en que brillaron, o usa las teclas 1, 2 y 3 para los lugares de izquierda a derecha. Un objeto equivocado es un error, y el orden se muestra de nuevo. Acierta 8 órdenes antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "La princesa no reconoció el trueque",
+    "v1": "¡Los tres trueques hechos!",
+    "v2": "En el cuento, el mendigo Hacon cambia una rueca dorada, su soporte y un ovillador de lana de oro por noches cerca de la princesa. El orden que repites y los cambios de sitio son invención.",
+    "h1": "Trueques",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

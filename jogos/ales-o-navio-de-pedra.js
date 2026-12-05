@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El barco de piedra",
+    "sub": "En Ales stenar, 59 bloques dibujan un barco de 67 metros. Doce lugares forman el contorno del barco, y un marcador de oro lo recorre sin parar. Uno de los lugares brilla. Toca la pantalla, o usa Espacio, cuando el marcador esté sobre el lugar que brilla, para levantar el bloque allí. Tocar fuera del lugar es un error. Levanta 10 bloques antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "El barco quedó incompleto",
+    "v1": "¡El barco está en pie!",
+    "v2": "En Kåseberga, en Escania, 59 bloques de hasta 1.800 kilos dibujan un barco de 67 metros, que el radiocarbono data de hace unos 1.400 años. Los doce lugares del juego, el marcador y el ritmo son invención.",
+    "h1": "Bloques",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

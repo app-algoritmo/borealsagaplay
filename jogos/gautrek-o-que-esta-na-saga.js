@@ -97,6 +97,38 @@ BTJogo.registrar({
       "I 2019 viser filmen Midsommar en seremoni av dette slaget."
     ],
     "dica": "Trykk på en boks eller bruk ← → og 1-2-3"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Lo que está en la saga",
+    "sub": "La ättestupa es una palabra que nació de una saga y ganó otras historias con el tiempo. Cada frase cae desde lo alto. Guíala hasta la caja correcta: toca la caja, o usa las flechas y las teclas 1, 2 y 3 (Espacio la hace caer más rápido). Una caja equivocada, o una frase que llega sin rumbo, es un error. Acierta 10 antes de que se acabe el tiempo. 3 errores terminan el juego.",
+    "perdeu": "Las frases se mezclaron",
+    "v1": "¡Cada frase en su sitio!",
+    "v2": "En la Gautreks saga, el rey Gauti se pierde y pasa la noche en la casa del granjero Roñoso, y el lugar se llama Ættarstapi. El acantilado de la ättestupa vino después, y la práctica nunca se comprobó. La división en tres cajas y el ritmo del juego son invención.",
+    "h1": "Separadas",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador.",
+    "bins": [
+      "En la saga",
+      "Siglos XVII a XIX",
+      "Siglos XX y XXI"
+    ],
+    "frases": [
+      "El rey Gauti se pierde en una cacería y pasa la noche en una casa aislada.",
+      "El granjero avaro se llama Roñoso, en nórdico antiguo Skafnörtungr.",
+      "El lugar de la familia se llama Ættarstapi, el acantilado de la familia.",
+      "En 1664, Olaus Verelius publica la saga en sueco.",
+      "Anticuarios suecos empiezan a llamar ättestupa a acantilados, como el de Omberg.",
+      "A finales del siglo XIX, Adolf Noreen empieza a cuestionar el mito.",
+      "En 1996, Birgitta Odén defiende que la práctica nunca existió.",
+      "En 2018, Jonathan York Heng Hui presenta en Cambridge una tesis que también niega la práctica.",
+      "En 2019, la película Midsommar muestra una ceremonia de ese tipo."
+    ],
+    "dica": "Toca una caja o usa ← → y 1-2-3"
   }
 },
   criar: function (api) {

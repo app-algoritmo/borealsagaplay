@@ -512,6 +512,19 @@ pt:
     jogo_leao: jogo-as-runas-do-leao
     jogo_reykjavik: jogo-a-peneira-dos-achados
     jogo_tratado: jogo-pergaminho-selo-e-pena
+    jogo_pytheas: jogo-o-ambar-da-costa-de-tule
+    jogo_gullthori: jogo-as-moedas-de-ouro-do-dragao
+    jogo_audun: jogo-as-moedas-de-prata-do-porto
+    jogo_eymund: jogo-as-peles-do-deposito
+    jogo_gjoa: jogo-as-caixas-de-mantimentos
+    jogo_kringen: jogo-as-pedras-do-desfiladeiro
+    jogo_flobardagi: jogo-as-pedras-do-barco
+    jogo_viking1893: jogo-no-compasso-do-capitao
+    jogo_chartres: jogo-os-escudos-do-cerco
+    jogo_asselt: jogo-as-toras-da-palicada
+    jogo_kroka: jogo-islandia-groenlandia-noruega-e-dinamarca
+    jogo_hemmingstedt: jogo-o-escudo-na-estrada-estreita
+    jogo_munk: jogo-lenha-sobre-o-gelo
     jogo_thorvald: jogo-os-marcos-do-cabo
     jogo_birsay: jogo-as-pecas-de-metal-da-ilha
     jogo_hofstadir: jogo-as-tochas-do-grande-salao
@@ -1502,6 +1515,19 @@ en:
     jogo_leao: game-the-runes-of-the-lion
     jogo_reykjavik: game-the-sieve-of-finds
     jogo_tratado: game-scroll-seal-and-quill
+    jogo_pytheas: game-the-amber-of-the-thule-coast
+    jogo_gullthori: game-the-gold-coins-of-the-dragon
+    jogo_audun: game-the-silver-coins-of-the-harbour
+    jogo_eymund: game-the-furs-of-the-depot
+    jogo_gjoa: game-the-crates-of-supplies
+    jogo_kringen: game-the-stones-of-the-pass
+    jogo_flobardagi: game-the-stones-of-the-boat
+    jogo_viking1893: game-in-time-with-the-captain
+    jogo_chartres: game-the-shields-of-the-siege
+    jogo_asselt: game-the-logs-of-the-palisade
+    jogo_kroka: game-iceland-greenland-norway-and-denmark
+    jogo_hemmingstedt: game-the-shield-on-the-narrow-road
+    jogo_munk: game-firewood-over-the-ice
     jogo_thorvald: game-the-markers-of-the-cape
     jogo_birsay: game-the-metal-pieces-of-the-island
     jogo_hofstadir: game-the-torches-of-the-great-hall
@@ -2492,6 +2518,19 @@ en:
     jogo_leao: spill-runene-pa-loven
     jogo_reykjavik: spill-sikten-med-funn
     jogo_tratado: spill-pergament-segl-og-fjaerpenn
+    jogo_pytheas: spill-ravet-pa-thule-kysten
+    jogo_gullthori: spill-gullmyntene-til-dragen
+    jogo_audun: spill-solvmyntene-i-havnen
+    jogo_eymund: spill-skinnene-i-lageret
+    jogo_gjoa: spill-kassene-med-forsyninger
+    jogo_kringen: spill-steinene-i-skaret
+    jogo_flobardagi: spill-steinene-i-baten
+    jogo_viking1893: spill-i-takt-med-kapteinen
+    jogo_chartres: spill-skjoldene-under-beleiringen
+    jogo_asselt: spill-stokkene-i-palisaden
+    jogo_kroka: spill-island-gronland-norge-og-danmark
+    jogo_hemmingstedt: spill-skjoldet-pa-den-smale-veien
+    jogo_munk: spill-ved-over-isen
     jogo_thorvald: spill-merkene-pa-neset
     jogo_birsay: spill-metallstykkene-pa-oya
     jogo_hofstadir: spill-faklene-i-den-store-hallen
@@ -3896,6 +3935,32 @@ es:
     jogo_draupnir: juego-la-novena-noche
     jogo_fanitullen: juego-las-cuerdas-del-violin
     jogo_haraldgille: juego-las-nueve-rejas
+    jogo_pytheas: juego-el-ambar-de-la-costa-de-tule
+    jogo_gullthori: juego-las-monedas-de-oro-del-dragon
+    jogo_audun: juego-las-monedas-de-plata-del-puerto
+    jogo_eymund: juego-las-pieles-del-deposito
+    jogo_gjoa: juego-las-cajas-de-provisiones
+    jogo_kringen: juego-las-piedras-del-desfiladero
+    jogo_flobardagi: juego-las-piedras-del-barco-2
+    jogo_viking1893: juego-al-compas-del-capitan
+    jogo_chartres: juego-los-escudos-del-asedio
+    jogo_asselt: juego-los-troncos-de-la-empalizada
+    jogo_kroka: juego-islandia-groenlandia-noruega-y-dinamarca
+    jogo_hemmingstedt: juego-el-escudo-en-el-camino-estrecho
+    jogo_munk: juego-lena-sobre-el-hielo
+    jogo_hogbacks: juego-las-tejas-de-piedra
+    jogo_jolasveinar: juego-la-cena-guardada
+    jogo_kingittorsuaq: juego-los-tres-vardar
+    jogo_halli: juego-la-replica
+    jogo_ales: juego-el-barco-de-piedra
+    jogo_paskkarringar: juego-las-tarjetas-de-pascua
+    jogo_brand: juego-lo-que-pide-el-rey
+    jogo_fimbulvetr: juego-la-nieve-de-los-cuatro-lados
+    jogo_gautrek: juego-lo-que-esta-en-la-saga
+    jogo_hacon: juego-los-tres-trueques
+    jogo_hjuki: juego-las-fases-de-la-luna
+    jogo_lejre: juego-el-tumulo-de-grydehoj
+    jogo_ribecranio: juego-los-enanos-del-mercado
   curiosidades: []
   interface:
     capa: Portada

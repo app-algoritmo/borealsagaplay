@@ -64,6 +64,27 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Lo que pide el rey",
+    "sub": "El rey Harald quiere poner a prueba la generosidad de Brand. El pedido del rey aparece arriba en la pantalla. Toca el objeto pedido, entre la capa, el hacha y la túnica, antes de que se acabe el tiempo del pedido, o usa las teclas 1, 2 y 3 para los lugares de izquierda a derecha. Después de cada pedido, los objetos cambian de sitio. Un objeto equivocado, o un pedido sin respuesta, es un error. Da 10 regalos antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "El rey se quedó sin respuesta",
+    "v1": "¡El rey está satisfecho!",
+    "v2": "En el cuento de Brand el Generoso, el rey Harald pide la capa, el hacha y la túnica de Brand, y Brand se los da, quedándose solo con una manga de la túnica. El orden aleatorio de los pedidos y los cambios de sitio son invención.",
+    "h1": "Regalos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador.",
+    "itens": [
+      "la capa",
+      "el hacha",
+      "la túnica"
+    ],
+    "pede": "El rey pide:"
   }
 },
   criar: function (api) {

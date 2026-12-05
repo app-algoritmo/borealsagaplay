@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El túmulo de Grydehøj",
+    "sub": "En Lejre, el túmulo de Grydehøj guardaba hilos de oro y piezas de bronce. Nueve montículos de tierra están ante ti. Un brillo aparece en un montículo cada vez, de oro o de bronce. Toca el montículo que brilla antes de que se apague el brillo, o usa las teclas del 1 al 9. Tocar un montículo sin brillo, o dejar que un brillo se apague, es un error. Recoge 12 hallazgos antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "El brillo se apagó",
+    "v1": "¡Los hallazgos están guardados!",
+    "v2": "Según la página de la UCLA sobre Lejre, el túmulo de Grydehøj, de hacia 550, tenía hilos de oro y piezas de bronce. Los montículos con brillo y el ritmo del juego son invención.",
+    "h1": "Hallazgos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {
