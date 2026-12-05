@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los huesos sobre la piel",
+    "sub": "Thor pidió que los huesos de los machos cabríos se pusieran sobre las pieles. Los huesos pasan por la mesa. Toca los huesos cortos y blancos para ponerlos sobre la piel. El hueso del muslo es el largo, con las puntas rojas: no lo toques, porque Thjálfi lo rompió. Tocar el hueso del muslo es un error. Pon 14 huesos sobre la piel antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "El hueso se rompió",
+    "v1": "¡Las pieles están cubiertas!",
+    "v2": "En la Edda en prosa, Thjálfi rompe el hueso del muslo de uno de los machos cabríos de Thor, y por eso Thor se lleva a Thjálfi y a Röskva como siervos. Los huesos que pasan por la mesa y el ritmo del juego son invención.",
+    "h1": "Huesos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

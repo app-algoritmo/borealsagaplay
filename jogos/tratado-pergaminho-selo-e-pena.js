@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Pergamino, sello y pluma",
+    "sub": "El tratado de 911 entre los rus y Bizancio llegó hasta nosotros en la Crónica Primaria. Mira el orden en que el pergamino, el sello y la pluma se levantan y brillan. Después cambian de sitio. Cuando aparezca la flecha, toca los objetos en el mismo orden en que brillaron, o usa las teclas 1, 2 y 3 para los lugares de izquierda a derecha. Un objeto equivocado es un error, y el orden se muestra de nuevo. Acierta 8 órdenes antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "El tratado no fue sellado",
+    "v1": "¡El tratado está sellado!",
+    "v2": "La Crónica Primaria guarda un tratado de 911 entre los rus y Bizancio. El pergamino, el sello, la pluma, el orden en que brillan y los cambios de sitio son invención.",
+    "h1": "Órdenes",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

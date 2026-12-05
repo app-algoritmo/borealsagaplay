@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La llama de la vela",
+    "sub": "En la cuna de Norna-Gest, su vida dura mientras la vela no se acabe. Aquí, cuatro vientos llegan de todos lados para apagar la llama. Un viento crece cada vez. Toca el viento para disiparlo cuando su barra pase de la marca, o usa las flechas del teclado. Tocar un lado sin viento, o actuar demasiado pronto, es un error. Si el viento pasa de la barra llena, alcanza la llama y también es un error. Aleja 12 vientos antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "La llama se apagó",
+    "v1": "¡La vela sigue encendida!",
+    "v2": "En el Norna-Gests þáttr, una norna dice que Gest solo vivirá mientras la vela junto a la cuna siga encendida; la mayor apaga la llama y la madre esconde la vela. Los cuatro vientos, las barras y el ritmo del juego son invención.",
+    "h1": "Vientos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

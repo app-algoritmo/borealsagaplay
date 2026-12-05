@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las ráfagas de viento",
+    "sub": "La vela de Thorvard corría por delante de todas las demás. Ráfagas de viento cruzan el mar. Las azules apuntan hacia la proa del barco y llenan la vela: tócalas para cogerlas. Las rojas apuntan hacia atrás, contra la vela: déjalas pasar. Tocar una ráfaga roja es un error. Coge 14 ráfagas azules antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "La vela se quedó quieta",
+    "v1": "¡La vela corre por delante!",
+    "v2": "En el cuento islandés, el rey Harald rechaza la vela de Thorvard, y después la vela de Eystein corre por delante del barco del rey. Las ráfagas de viento del juego y el ritmo son invención.",
+    "h1": "Ráfagas",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

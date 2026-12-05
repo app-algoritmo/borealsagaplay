@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El marbendill en el agua",
+    "sub": "Un campesino pesca un marbendill, el hombre del mar. Nueve puntos de agua están ante ti. El marbendill aparece en un punto cada vez, con un brillo verdeazulado. Toca el punto en que aparece antes de que se sumerja, o usa las teclas del 1 al 9. Tocar el agua vacía, o dejar que el marbendill se sumerja, es un error. Pesca 12 apariciones antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "El marbendill se sumergió",
+    "v1": "¡El marbendill fue pescado!",
+    "v2": "En el cuento de Jón Árnason, un campesino pesca un marbendill, que ríe tres veces y se libera explicando el porqué. Los puntos de agua, las apariciones y el ritmo del juego son invención.",
+    "h1": "Apariciones",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El cardo en silencio",
+    "sub": "La hermana debe recoger el vilano de los cardos sin hablar, reír ni llorar. Cardos morados y burbujas rojas caen desde lo alto. Toca el lado izquierdo o derecho de la pantalla para cambiar de carril, o usa las flechas del teclado. Coge los cardos morados y esquiva las burbujas rojas, que son las palabras, las risas y el llanto. Coger una burbuja es un error. Recoge 14 cardos antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "La hermana rompió el silencio",
+    "v1": "¡Los hermanos son libres!",
+    "v2": "En el cuento de Asbjørnsen y Moe, la hermana debe recoger cardos y hacer doce camisas sin hablar, reír ni llorar. La lluvia de cardos y de burbujas y el ritmo del juego son invención.",
+    "h1": "Cardos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Los pasos antes de la persona",
+    "sub": "En la creencia noruega, el vardøger se oye antes de que llegue la persona. Tres puertas están ante ti. Espera en silencio. Cuando surjan huellas y pasos ante una puerta, toca esa puerta antes de que llegue la persona, o usa las teclas 1, 2 y 3. Tocar antes de que surjan los pasos, tocar la puerta equivocada o dejar que la persona llegue sin tocar es un error. Recibe 10 visitas antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "Nadie abrió la puerta",
+    "v1": "¡Todos fueron recibidos!",
+    "v2": "Según el Store norske leksikon, el vardøger es un espíritu que anuncia y que se oye, más raramente se ve, antes de que llegue la persona. Las tres puertas y el ritmo del juego son invención.",
+    "h1": "Visitas",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

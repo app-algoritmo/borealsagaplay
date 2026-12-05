@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El oro en la brasa",
+    "sub": "Ilmarinen forja una novia de oro, y los sirvientes soplan los fuelles. Doce brasas forman un círculo, y un cazo de metal lo recorre sin parar. Una de las brasas brilla en naranja. Toca la pantalla, o usa Espacio, cuando el cazo esté sobre la brasa que brilla, para echar oro allí. Tocar fuera de la brasa es un error, porque el oro se quema o se enfría. Echa 10 pedazos de oro antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "El oro se perdió",
+    "v1": "¡El oro está en la brasa!",
+    "v2": "En la runa 37 del Kalevala, Ilmarinen forja una novia de oro y plata, con sirvientes que soplan los fuelles, y la encuentra fría y sin vida. Las doce brasas, el cazo y el ritmo del juego son invención.",
+    "h1": "Oro",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

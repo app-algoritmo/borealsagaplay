@@ -97,6 +97,38 @@ BTJogo.registrar({
       "Halldórr hadde reist med kongen."
     ],
     "dica": "Trykk på en boks eller bruk ← → og 1-2-3"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las escenas del relato",
+    "sub": "En el relato del islandés que sabía sagas, todo ocurre en orden. Cada frase cae desde lo alto. Guíala hasta la caja correcta: toca la caja, o usa las flechas y las teclas 1, 2 y 3 (Espacio la hace caer más rápido). Una caja equivocada, o una frase que llega sin rumbo, es un error. Acierta 10 antes de que se acabe el tiempo. 3 errores terminan el juego.",
+    "perdeu": "Las escenas se mezclaron",
+    "v1": "¡El relato está en orden!",
+    "v2": "En el Íslendings þáttr sögufróða, el joven islandés cuenta sagas al rey Harald, teme contar la de los viajes de este en Navidad y después dice que la aprendió de Halldórr Snorrason. Las tres cajas y el ritmo del juego son invención.",
+    "h1": "Escenas",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador.",
+    "bins": [
+      "Principio",
+      "Medio",
+      "Final"
+    ],
+    "frases": [
+      "Un joven islandés entretiene a la guardia del rey Harald contando sagas.",
+      "Se acerca la Navidad, y el islandés se pone triste.",
+      "Le dice al rey que solo falta una saga, la de los viajes del propio rey.",
+      "El rey manda que la cuente en la fiesta de Navidad.",
+      "El islandés cuenta la saga de los viajes del rey.",
+      "El rey dice que la saga fue fiel a los hechos.",
+      "El rey pregunta cómo sabe el muchacho la saga.",
+      "El muchacho responde que la aprendió de Halldórr Snorrason.",
+      "Halldórr había viajado con el rey."
+    ],
+    "dica": "Toca una caja o usa ← → y 1-2-3"
   }
 },
   criar: function (api) {

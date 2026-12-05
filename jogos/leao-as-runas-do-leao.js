@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "Las runas del león",
+    "sub": "Escandinavos del siglo XI grabaron runas en un león de mármol, hoy ante el Arsenal de Venecia. Dieciséis piedras con runas aparecen abiertas unos segundos y luego se dan la vuelta. Toca dos piedras para abrirlas: si tienen la misma runa, el par se queda abierto. Si son distintas, las dos se cierran y eso es un error. Encuentra los 8 pares antes de que se acabe el tiempo. Nueve errores terminan el juego.",
+    "perdeu": "Las runas se borraron",
+    "v1": "¡Todos los pares encontrados!",
+    "v2": "El león de mármol del Pireo, en Venecia, tiene tres inscripciones rúnicas del siglo XI. Las runas de las piedras del juego, los pares y el ritmo son invención.",
+    "h1": "Pares",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

@@ -524,6 +524,19 @@ pt:
     jogo_asselt: jogo-as-toras-da-palicada
     jogo_kroka: jogo-islandia-groenlandia-noruega-e-dinamarca
     jogo_hemmingstedt: jogo-o-escudo-na-estrada-estreita
+    jogo_nansen: jogo-os-pacotes-de-carne-seca
+    jogo_surtsey: jogo-os-marcos-de-pedra-da-ilha-nova
+    jogo_vega: jogo-as-amostras-da-costa-gelada
+    jogo_gunnerside: jogo-as-cargas-da-usina
+    jogo_rasmussen: jogo-os-cadernos-do-iglu
+    jogo_baardsen: jogo-os-livros-e-as-cancoes
+    jogo_kontiki: jogo-os-peixes-voadores-do-conves
+    jogo_amundsen: jogo-as-bandeirinhas-da-neve
+    jogo_eldfell: jogo-os-cobertores-para-os-barcos
+    jogo_norge: jogo-noruega-estados-unidos-e-italia
+    jogo_maud: jogo-noruega-siberia-e-canada
+    jogo_sverdrup: jogo-as-toras-e-caixas-do-fram
+    jogo_gran: jogo-no-compasso-do-motor
     jogo_munk: jogo-lenha-sobre-o-gelo
     jogo_thorvald: jogo-os-marcos-do-cabo
     jogo_birsay: jogo-as-pecas-de-metal-da-ilha
@@ -1527,6 +1540,19 @@ en:
     jogo_asselt: game-the-logs-of-the-palisade
     jogo_kroka: game-iceland-greenland-norway-and-denmark
     jogo_hemmingstedt: game-the-shield-on-the-narrow-road
+    jogo_nansen: game-the-packets-of-dried-meat
+    jogo_surtsey: game-the-stone-markers-of-the-new-island
+    jogo_vega: game-the-samples-of-the-frozen-coast
+    jogo_gunnerside: game-the-charges-of-the-plant
+    jogo_rasmussen: game-the-notebooks-of-the-igloo
+    jogo_baardsen: game-the-books-and-the-songs
+    jogo_kontiki: game-the-flying-fish-of-the-deck
+    jogo_amundsen: game-the-small-flags-of-the-snow
+    jogo_eldfell: game-the-blankets-for-the-boats
+    jogo_norge: game-norway-the-united-states-and-italy
+    jogo_maud: game-norway-siberia-and-canada
+    jogo_sverdrup: game-the-logs-and-crates-of-the-fram
+    jogo_gran: game-in-time-with-the-engine
     jogo_munk: game-firewood-over-the-ice
     jogo_thorvald: game-the-markers-of-the-cape
     jogo_birsay: game-the-metal-pieces-of-the-island
@@ -2530,6 +2556,19 @@ en:
     jogo_asselt: spill-stokkene-i-palisaden
     jogo_kroka: spill-island-gronland-norge-og-danmark
     jogo_hemmingstedt: spill-skjoldet-pa-den-smale-veien
+    jogo_nansen: spill-pakkene-med-torket-kjott
+    jogo_surtsey: spill-steinmerkene-pa-den-nye-oya
+    jogo_vega: spill-provene-fra-den-islagte-kysten
+    jogo_gunnerside: spill-ladningene-i-anlegget
+    jogo_rasmussen: spill-notatbokene-i-iglooen
+    jogo_baardsen: spill-bokene-og-visene
+    jogo_kontiki: spill-flyvefiskene-pa-dekket
+    jogo_amundsen: spill-de-sma-flaggene-i-snoen
+    jogo_eldfell: spill-teppene-til-batene
+    jogo_norge: spill-norge-usa-og-italia
+    jogo_maud: spill-norge-sibir-og-canada
+    jogo_sverdrup: spill-stokkene-og-kassene-pa-fram
+    jogo_gran: spill-i-takt-med-motoren
     jogo_munk: spill-ved-over-isen
     jogo_thorvald: spill-merkene-pa-neset
     jogo_birsay: spill-metallstykkene-pa-oya
@@ -3961,6 +4000,32 @@ es:
     jogo_hjuki: juego-las-fases-de-la-luna
     jogo_lejre: juego-el-tumulo-de-grydehoj
     jogo_ribecranio: juego-los-enanos-del-mercado
+    jogo_nansen: juego-los-paquetes-de-carne-seca
+    jogo_surtsey: juego-los-mojones-de-piedra-de-la-isla-nueva
+    jogo_vega: juego-las-muestras-de-la-costa-helada
+    jogo_gunnerside: juego-las-cargas-de-la-central
+    jogo_rasmussen: juego-los-cuadernos-del-iglu
+    jogo_baardsen: juego-los-libros-y-las-canciones
+    jogo_kontiki: juego-los-peces-voladores-de-la-cubierta
+    jogo_amundsen: juego-las-banderitas-de-la-nieve
+    jogo_eldfell: juego-las-mantas-para-los-barcos
+    jogo_norge: juego-noruega-estados-unidos-e-italia
+    jogo_maud: juego-noruega-siberia-y-canada
+    jogo_sverdrup: juego-los-troncos-y-cajas-del-fram
+    jogo_gran: juego-al-compas-del-motor
+    jogo_patos: juego-el-cardo-en-silencio
+    jogo_thjalfi: juego-los-huesos-sobre-la-piel
+    jogo_thorvard: juego-las-rafagas-de-viento
+    jogo_vardoger: juego-los-pasos-antes-de-la-persona
+    jogo_princesa: juego-la-respuesta-a-cada-frase
+    jogo_hraesvelgr: juego-el-viento-de-las-alas
+    jogo_ilmarinen: juego-el-oro-en-la-brasa
+    jogo_nornagest: juego-la-llama-de-la-vela
+    jogo_carneiro: juego-el-lobo-en-la-puerta
+    jogo_islandes: juego-las-escenas-del-relato
+    jogo_leao: juego-las-runas-del-leon
+    jogo_marbendill: juego-el-marbendill-en-el-agua
+    jogo_tratado: juego-pergamino-sello-y-pluma
   curiosidades: []
   interface:
     capa: Portada

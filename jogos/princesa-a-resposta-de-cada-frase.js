@@ -79,6 +79,32 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "La respuesta a cada frase",
+    "sub": "La princesa responde a todo y quiere siempre la última palabra. El menor recogió cosas por el camino. Una frase de la princesa aparece arriba en la pantalla. Toca el objeto que le responde, o usa las teclas 1, 2 y 3 para los lugares de izquierda a derecha: la cuña responde a flojo, el trozo de platillo responde a grasa y el cuerno responde a torcido. Después de cada frase, los objetos cambian de sitio. Un objeto equivocado, o una frase sin respuesta, es un error. Responde a 10 frases antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "La princesa tuvo la última palabra",
+    "v1": "¡La princesa se quedó sin palabras!",
+    "v2": "En el cuento de Asbjørnsen y Moe, el menor responde a las frases de la princesa con lo que halló en el camino: la cuña, el trozo de platillo y el cuerno de cabra. El orden de las frases y los cambios de sitio son invención.",
+    "h1": "Respuestas",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador.",
+    "itens": [
+      "«¡Está flojo!»",
+      "«¡La grasa va a gotear!»",
+      "«¡Hablas torcido!»"
+    ],
+    "nomes": [
+      "la cuña",
+      "el trozo de platillo",
+      "el cuerno"
+    ],
+    "pede": "La princesa dice:"
   }
 },
   criar: function (api) {

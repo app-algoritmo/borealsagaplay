@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El lobo en la puerta",
+    "sub": "El carnero y el cerdo construyeron una casa en el bosque con el ganso, la liebre y el gallo. Lobos grises y animales blancos de la casa caminan hasta la puerta. Toca a los lobos para espantarlos antes de que lleguen a la puerta. No toques a los animales de la casa. Un lobo que llega a la puerta es un error, y tocar a un animal de la casa también. Espanta a 14 lobos antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "El lobo entró en la casa",
+    "v1": "¡La casa está a salvo!",
+    "v2": "En el cuento de Asbjørnsen y Moe, el carnero, el cerdo, el ganso, la liebre y el gallo construyen una casa en el bosque y espantan a dos lobos, cada uno a su manera. Los lobos que llegan en fila y el ritmo del juego son invención.",
+    "h1": "Lobos",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {

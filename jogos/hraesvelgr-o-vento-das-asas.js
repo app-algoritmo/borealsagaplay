@@ -46,6 +46,21 @@ BTJogo.registrar({
     "carregando": "Laster 3D…",
     "sem3d": "Denne enheten kunne ikke vise 3D-grafikk. Prøv en annen nettleser.",
     "h2": "Feil"
+  },
+  "es": {
+    "toque": "Toca para empezar",
+    "de_novo": "Toca para intentarlo de nuevo",
+    "jogar": "Toca para jugar otra vez",
+    "titulo": "El viento de las alas",
+    "sub": "En el extremo del cielo, el gigante Hræsvelgr, con forma de águila, bate las alas, y el viento nace debajo de ellas. Ráfagas de viento cruzan la pantalla. Las azules siguen hacia la derecha, hacia los pueblos: tócalas para empujarlas hacia delante. Las rojas vuelven contra las alas: déjalas pasar. Tocar una ráfaga roja es un error. Empuja 14 ráfagas azules antes de que se acabe el tiempo. Tres errores terminan el juego.",
+    "perdeu": "El viento murió",
+    "v1": "¡El viento corre sobre los pueblos!",
+    "v2": "En la Vafþrúðnismál y en la Gylfaginning, el gigante Hræsvelgr, con forma de águila, se sienta en el extremo del cielo, y el viento viene de sus alas. Las ráfagas azules y rojas y el ritmo del juego son invención.",
+    "h1": "Ráfagas",
+    "h2": "Errores",
+    "h3": "Tiempo",
+    "carregando": "Cargando el 3D…",
+    "sem3d": "Este dispositivo no pudo mostrar gráficos 3D. Prueba en otro navegador."
   }
 },
   criar: function (api) {
