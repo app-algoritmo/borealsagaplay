@@ -543,6 +543,19 @@ pt:
     jogo_sedna: jogo-os-animais-do-mar
     jogo_hrutr: jogo-noruega-laxardalur-e-althing
     jogo_ljotr: jogo-o-circulo-de-pedras
+    jogo_utilegumenn: jogo-as-ovelhas-do-vale-escondido
+    jogo_cudit: jogo-os-bens-escondidos
+    jogo_ljungby: jogo-os-pilares-dourados
+    jogo_haltija: jogo-as-oferendas-da-terra-nova
+    jogo_johan: jogo-as-roupas-de-johan
+    jogo_katrineholm: jogo-as-caixas-de-joias-da-rainha
+    jogo_nattroll: jogo-a-corrida-contra-o-sol
+    jogo_ahti: jogo-a-rede-de-ahti
+    jogo_sjora: jogo-as-conchas-da-dona-do-mar
+    jogo_mielikki: jogo-as-bagas-da-floresta
+    jogo_julebukk: jogo-cabeca-de-bode-disfarces-e-visitas
+    jogo_tungustapi: jogo-a-missa-dos-elfos
+    jogo_kveldulf: jogo-o-conves-de-hallvardr
     jogo_kontiki: jogo-os-peixes-voadores-do-conves
     jogo_amundsen: jogo-as-bandeirinhas-da-neve
     jogo_eldfell: jogo-os-cobertores-para-os-barcos
@@ -1572,6 +1585,19 @@ en:
     jogo_sedna: game-the-animals-of-the-sea
     jogo_hrutr: game-norway-laxardalur-and-the-althing
     jogo_ljotr: game-the-circle-of-stones
+    jogo_utilegumenn: game-the-sheep-of-the-hidden-valley
+    jogo_cudit: game-the-hidden-goods
+    jogo_ljungby: game-the-golden-pillars
+    jogo_haltija: game-the-offerings-for-the-new-land
+    jogo_johan: game-johan-s-clothes
+    jogo_katrineholm: game-the-queen-s-boxes-of-jewels
+    jogo_nattroll: game-the-race-against-the-sun
+    jogo_ahti: game-ahti-s-net
+    jogo_sjora: game-the-shells-of-the-lady-of-the-sea
+    jogo_mielikki: game-the-berries-of-the-forest
+    jogo_julebukk: game-goat-head-disguises-and-visits
+    jogo_tungustapi: game-the-elves-mass
+    jogo_kveldulf: game-hallvardr-s-deck
     jogo_kontiki: game-the-flying-fish-of-the-deck
     jogo_amundsen: game-the-small-flags-of-the-snow
     jogo_eldfell: game-the-blankets-for-the-boats
@@ -2601,6 +2627,19 @@ en:
     jogo_sedna: spill-havets-dyr
     jogo_hrutr: spill-norge-laxardalur-og-alltinget
     jogo_ljotr: spill-steinringen
+    jogo_utilegumenn: spill-sauene-i-den-skjulte-dalen
+    jogo_cudit: spill-de-skjulte-eiendelene
+    jogo_ljungby: spill-de-gylne-pilarene
+    jogo_haltija: spill-offergavene-til-den-nye-jorda
+    jogo_johan: spill-johans-klaer
+    jogo_katrineholm: spill-dronningens-juvelskrin
+    jogo_nattroll: spill-lopet-mot-sola
+    jogo_ahti: spill-ahtis-garn
+    jogo_sjora: spill-skjellene-til-havets-frue
+    jogo_mielikki: spill-baerene-i-skogen
+    jogo_julebukk: spill-bukkehode-utkledning-og-besok
+    jogo_tungustapi: spill-alvenes-messe
+    jogo_kveldulf: spill-hallvardrs-dekk
     jogo_kontiki: spill-flyvefiskene-pa-dekket
     jogo_amundsen: spill-de-sma-flaggene-i-snoen
     jogo_eldfell: spill-teppene-til-batene
@@ -4082,6 +4121,19 @@ es:
     jogo_pesta: juego-la-nina-y-la-escoba
     jogo_reykjavik: juego-la-criba-de-los-hallazgos
     jogo_vili: juego-los-dones-de-los-hermanos
+    jogo_utilegumenn: juego-las-ovejas-del-valle-escondido
+    jogo_cudit: juego-los-bienes-escondidos
+    jogo_ljungby: juego-los-pilares-dorados
+    jogo_haltija: juego-las-ofrendas-de-la-tierra-nueva
+    jogo_johan: juego-la-ropa-de-johan
+    jogo_katrineholm: juego-las-cajas-de-joyas-de-la-reina
+    jogo_nattroll: juego-la-carrera-contra-el-sol
+    jogo_ahti: juego-la-red-de-ahti
+    jogo_sjora: juego-las-conchas-de-la-senora-del-mar
+    jogo_mielikki: juego-las-bayas-del-bosque
+    jogo_julebukk: juego-cabeza-de-cabra-disfraces-y-visitas
+    jogo_tungustapi: juego-la-misa-de-los-elfos
+    jogo_kveldulf: juego-la-cubierta-de-hallvardr
   curiosidades: []
   interface:
     capa: Portada
