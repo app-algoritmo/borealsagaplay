@@ -543,6 +543,19 @@ pt:
     jogo_sedna: jogo-os-animais-do-mar
     jogo_hrutr: jogo-noruega-laxardalur-e-althing
     jogo_ljotr: jogo-o-circulo-de-pedras
+    jogo_gunrod: jogo-as-tochas-da-costa-da-galiza
+    jogo_flugumyri: jogo-os-baldes-de-soro-de-flugumyri
+    jogo_ormung: jogo-as-runas-da-espada-birting
+    jogo_hygelac: jogo-os-fardos-do-saque-da-frisia
+    jogo_svadilfari: jogo-as-pedras-da-muralha-de-asgard
+    jogo_marskstig: jogo-os-barris-de-hjelm
+    jogo_lonbridge: jogo-o-telhado-de-vime-sob-a-ponte
+    jogo_sigurdjor: jogo-os-tesouros-da-caverna-de-formentera
+    jogo_ongentheow: jogo-os-suecos-de-hrefnesholt
+    jogo_klaufi: jogo-as-tochas-de-svarfadardalur
+    jogo_diassemana: jogo-os-dias-dos-deuses
+    jogo_einherjar: jogo-as-espadas-do-patio-de-valholl
+    jogo_ramund: jogo-as-espadas-do-jovem-ramund
     jogo_jomali: jogo-as-moedas-do-recinto
     jogo_thorleifr: jogo-as-runas-de-thingvellir
     jogo_bilskirnir: jogo-as-faiscas-do-salao-de-thor
@@ -1598,6 +1611,19 @@ en:
     jogo_sedna: game-the-animals-of-the-sea
     jogo_hrutr: game-norway-laxardalur-and-the-althing
     jogo_ljotr: game-the-circle-of-stones
+    jogo_gunrod: game-the-torches-of-the-galician-coast
+    jogo_flugumyri: game-the-buckets-of-whey-at-flugumyri
+    jogo_ormung: game-the-runes-of-the-sword-birting
+    jogo_hygelac: game-the-bundles-of-the-frisian-loot
+    jogo_svadilfari: game-the-stones-of-the-wall-of-asgard
+    jogo_marskstig: game-the-barrels-of-hjelm
+    jogo_lonbridge: game-the-wicker-roof-under-the-bridge
+    jogo_sigurdjor: game-the-treasures-of-the-cave-of-formentera
+    jogo_ongentheow: game-the-swedes-of-hrefnesholt
+    jogo_klaufi: game-the-torches-of-svarfadardalur
+    jogo_diassemana: game-the-days-of-the-gods
+    jogo_einherjar: game-the-swords-of-the-courtyard-of-valholl
+    jogo_ramund: game-the-swords-of-young-ramund
     jogo_jomali: game-the-coins-of-the-enclosure
     jogo_thorleifr: game-the-runes-of-thingvellir
     jogo_bilskirnir: game-the-sparks-of-thor-s-hall
@@ -2653,6 +2679,19 @@ en:
     jogo_sedna: spill-havets-dyr
     jogo_hrutr: spill-norge-laxardalur-og-alltinget
     jogo_ljotr: spill-steinringen
+    jogo_gunrod: spill-faklene-pa-kysten-av-galicia
+    jogo_flugumyri: spill-mysebottene-pa-flugumyri
+    jogo_ormung: spill-runene-pa-sverdet-birting
+    jogo_hygelac: spill-byttet-fra-frisland
+    jogo_svadilfari: spill-steinene-i-muren-rundt-asgard
+    jogo_marskstig: spill-tonnene-pa-hjelm
+    jogo_lonbridge: spill-vimetaket-under-broen
+    jogo_sigurdjor: spill-skattene-i-hulen-pa-formentera
+    jogo_ongentheow: spill-svearne-ved-hrefnesholt
+    jogo_klaufi: spill-faklene-i-svarfadardalur
+    jogo_diassemana: spill-gudenes-dager
+    jogo_einherjar: spill-sverdene-pa-tunet-i-valhall
+    jogo_ramund: spill-sverdene-til-unge-ramund
     jogo_jomali: spill-myntene-i-inngjerdingen
     jogo_thorleifr: spill-runene-pa-thingvellir
     jogo_bilskirnir: spill-gnistene-fra-thors-hall
@@ -4186,6 +4225,19 @@ es:
     jogo_thidreks: juego-los-remos-de-vilkinus
     jogo_slidr: juego-el-rio-y-el-salon-de-los-muertos
     jogo_vardtrad: juego-las-jarras-del-arbol-guardian
+    jogo_gunrod: juego-las-antorchas-de-la-costa-de-galicia
+    jogo_flugumyri: juego-los-cubos-de-suero-de-flugumyri
+    jogo_ormung: juego-las-runas-de-la-espada-birting
+    jogo_hygelac: juego-los-fardos-del-botin-de-frisia
+    jogo_svadilfari: juego-las-piedras-de-la-muralla-de-asgard
+    jogo_marskstig: juego-los-barriles-de-hjelm
+    jogo_lonbridge: juego-el-techo-de-mimbre-bajo-el-puente
+    jogo_sigurdjor: juego-los-tesoros-de-la-cueva-de-formentera
+    jogo_ongentheow: juego-los-suecos-de-hrefnesholt
+    jogo_klaufi: juego-las-antorchas-de-svarfadardalur
+    jogo_diassemana: juego-los-dias-de-los-dioses
+    jogo_einherjar: juego-las-espadas-del-patio-de-valholl
+    jogo_ramund: juego-las-espadas-del-joven-ramund
   curiosidades: []
   interface:
     capa: Portada
