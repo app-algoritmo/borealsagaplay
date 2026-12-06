@@ -543,6 +543,19 @@ pt:
     jogo_sedna: jogo-os-animais-do-mar
     jogo_hrutr: jogo-noruega-laxardalur-e-althing
     jogo_ljotr: jogo-o-circulo-de-pedras
+    jogo_jomali: jogo-as-moedas-do-recinto
+    jogo_thorleifr: jogo-as-runas-de-thingvellir
+    jogo_bilskirnir: jogo-as-faiscas-do-salao-de-thor
+    jogo_dnieper: jogo-os-fardos-das-corredeiras
+    jogo_hnoss: jogo-os-tesouros-da-filha-de-freyja
+    jogo_elveskud: jogo-os-presentes-dos-elfos
+    jogo_yngvar: jogo-os-aneis-das-serpentes
+    jogo_skuggabaldur: jogo-a-corrida-dos-peixes-secos
+    jogo_fostbraedra: jogo-os-homens-de-thorarinn
+    jogo_heidarviga: jogo-a-compensacao-da-charneca
+    jogo_thidreks: jogo-os-remos-de-vilkinus
+    jogo_slidr: jogo-o-rio-e-o-salao-dos-mortos
+    jogo_vardtrad: jogo-as-jarras-da-arvore-guardia
     jogo_utilegumenn: jogo-as-ovelhas-do-vale-escondido
     jogo_cudit: jogo-os-bens-escondidos
     jogo_ljungby: jogo-os-pilares-dourados
@@ -1585,6 +1598,19 @@ en:
     jogo_sedna: game-the-animals-of-the-sea
     jogo_hrutr: game-norway-laxardalur-and-the-althing
     jogo_ljotr: game-the-circle-of-stones
+    jogo_jomali: game-the-coins-of-the-enclosure
+    jogo_thorleifr: game-the-runes-of-thingvellir
+    jogo_bilskirnir: game-the-sparks-of-thor-s-hall
+    jogo_dnieper: game-the-bundles-of-the-rapids
+    jogo_hnoss: game-the-treasures-of-freyja-s-daughter
+    jogo_elveskud: game-the-gifts-of-the-elves
+    jogo_yngvar: game-the-rings-of-the-serpents
+    jogo_skuggabaldur: game-the-run-of-the-dried-fish
+    jogo_fostbraedra: game-thorarinn-s-men
+    jogo_heidarviga: game-the-compensation-of-the-moor
+    jogo_thidreks: game-the-oars-of-vilkinus
+    jogo_slidr: game-the-river-and-the-hall-of-the-dead
+    jogo_vardtrad: game-the-jugs-of-the-guardian-tree
     jogo_utilegumenn: game-the-sheep-of-the-hidden-valley
     jogo_cudit: game-the-hidden-goods
     jogo_ljungby: game-the-golden-pillars
@@ -2627,6 +2653,19 @@ en:
     jogo_sedna: spill-havets-dyr
     jogo_hrutr: spill-norge-laxardalur-og-alltinget
     jogo_ljotr: spill-steinringen
+    jogo_jomali: spill-myntene-i-inngjerdingen
+    jogo_thorleifr: spill-runene-pa-thingvellir
+    jogo_bilskirnir: spill-gnistene-fra-thors-hall
+    jogo_dnieper: spill-sekkene-ved-stryene
+    jogo_hnoss: spill-skattene-til-freyjas-datter
+    jogo_elveskud: spill-gavene-fra-alvene
+    jogo_yngvar: spill-ringene-til-ormene
+    jogo_skuggabaldur: spill-lopet-med-torrfisken
+    jogo_fostbraedra: spill-thorarinns-menn
+    jogo_heidarviga: spill-botene-fra-heia
+    jogo_thidreks: spill-arene-til-vilkinus
+    jogo_slidr: spill-elva-og-hallen-til-de-dode
+    jogo_vardtrad: spill-krukkene-til-vokter-treet
     jogo_utilegumenn: spill-sauene-i-den-skjulte-dalen
     jogo_cudit: spill-de-skjulte-eiendelene
     jogo_ljungby: spill-de-gylne-pilarene
@@ -4134,6 +4173,19 @@ es:
     jogo_julebukk: juego-cabeza-de-cabra-disfraces-y-visitas
     jogo_tungustapi: juego-la-misa-de-los-elfos
     jogo_kveldulf: juego-la-cubierta-de-hallvardr
+    jogo_jomali: juego-las-monedas-del-recinto
+    jogo_thorleifr: juego-las-runas-de-thingvellir
+    jogo_bilskirnir: juego-las-chispas-del-salon-de-thor
+    jogo_dnieper: juego-los-fardos-de-los-rapidos
+    jogo_hnoss: juego-los-tesoros-de-la-hija-de-freyja
+    jogo_elveskud: juego-los-regalos-de-los-elfos
+    jogo_yngvar: juego-los-anillos-de-las-serpientes
+    jogo_skuggabaldur: juego-la-carrera-de-los-pescados-secos
+    jogo_fostbraedra: juego-los-hombres-de-thorarinn
+    jogo_heidarviga: juego-la-compensacion-del-paramo
+    jogo_thidreks: juego-los-remos-de-vilkinus
+    jogo_slidr: juego-el-rio-y-el-salon-de-los-muertos
+    jogo_vardtrad: juego-las-jarras-del-arbol-guardian
   curiosidades: []
   interface:
     capa: Portada
