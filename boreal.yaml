@@ -543,6 +543,19 @@ pt:
     jogo_sedna: jogo-os-animais-do-mar
     jogo_hrutr: jogo-noruega-laxardalur-e-althing
     jogo_ljotr: jogo-o-circulo-de-pedras
+    jogo_confey: jogo-as-moedas-do-saque-de-cenn-fuait
+    jogo_humber1069: jogo-as-tochas-do-estuario
+    jogo_rastarkalv: jogo-os-fogos-de-sinal-de-frei
+    jogo_buttington: jogo-os-sacos-de-comida-do-forte
+    jogo_glenmama: jogo-o-escudo-do-vau-do-liffey
+    jogo_corbridge: jogo-as-tres-caixas-de-918
+    jogo_englefield: jogo-a-corrida-dos-sacos-de-graos
+    jogo_norwich1004: jogo-a-cesta-dos-graos-da-fome
+    jogo_londres994: jogo-o-ritmo-dos-remos-ate-londres
+    jogo_strangford: jogo-os-escudos-claros-e-escuros
+    jogo_hedeby1050: jogo-as-tochas-do-cais-de-hedeby
+    jogo_florvag: jogo-o-escudo-entre-os-navios
+    jogo_lena: jogo-as-lancas-na-neve-de-1208
     jogo_swanage: jogo-os-aneis-sagrados-da-costa
     jogo_sigurd: jogo-as-tochas-de-mael-brigte
     jogo_benfleet: jogo-os-fardos-do-butim-do-acampamento
@@ -1637,6 +1650,19 @@ en:
     jogo_sedna: game-the-animals-of-the-sea
     jogo_hrutr: game-norway-laxardalur-and-the-althing
     jogo_ljotr: game-the-circle-of-stones
+    jogo_confey: game-the-coins-of-the-plunder-at-cenn-fuait
+    jogo_humber1069: game-the-torches-of-the-estuary
+    jogo_rastarkalv: game-the-signal-fires-of-frei
+    jogo_buttington: game-the-food-sacks-of-the-fort
+    jogo_glenmama: game-the-shield-at-the-liffey-ford
+    jogo_corbridge: game-the-three-boxes-of-918
+    jogo_englefield: game-the-run-of-the-grain-sacks
+    jogo_norwich1004: game-the-basket-of-the-famine-grain
+    jogo_londres994: game-the-rhythm-of-the-oars-to-london
+    jogo_strangford: game-the-pale-and-dark-shields
+    jogo_hedeby1050: game-the-torches-of-the-quay-of-hedeby
+    jogo_florvag: game-the-shield-between-the-ships
+    jogo_lena: game-the-spears-in-the-snow-of-1208
     jogo_swanage: game-the-holy-rings-of-the-coast
     jogo_sigurd: game-the-torches-of-mael-brigte
     jogo_benfleet: game-the-bundles-of-booty-from-the-camp
@@ -2731,6 +2757,19 @@ en:
     jogo_sedna: spill-havets-dyr
     jogo_hrutr: spill-norge-laxardalur-og-alltinget
     jogo_ljotr: spill-steinringen
+    jogo_confey: spill-myntene-fra-plyndringen-ved-cenn-fuait
+    jogo_humber1069: spill-faklene-i-elvemunningen
+    jogo_rastarkalv: spill-vardene-pa-frei
+    jogo_buttington: spill-matsekkene-i-borgen
+    jogo_glenmama: spill-skjoldet-ved-liffey-vadet
+    jogo_corbridge: spill-de-tre-boksene-fra-918
+    jogo_englefield: spill-lopet-med-kornsekkene
+    jogo_norwich1004: spill-kurven-med-hungerkornet
+    jogo_londres994: spill-arenes-takt-til-london
+    jogo_strangford: spill-de-lyse-og-morke-skjoldene
+    jogo_hedeby1050: spill-faklene-pa-kaia-i-hedeby
+    jogo_florvag: spill-skjoldet-mellom-skipene
+    jogo_lena: spill-spydene-i-snoen-i-1208
     jogo_swanage: spill-de-hellige-ringene-pa-kysten
     jogo_sigurd: spill-faklene-til-mael-brigte
     jogo_benfleet: spill-byttebyltene-fra-leiren
@@ -4342,6 +4381,19 @@ es:
     jogo_godfred: juego-el-muro-y-la-empalizada-del-rey
     jogo_dublin1171: juego-el-escudo-de-la-puerta-oriental
     jogo_islandbridge: juego-los-escudos-del-campo-del-liffey
+    jogo_confey: juego-las-monedas-del-saqueo-de-cenn-fuait
+    jogo_humber1069: juego-las-antorchas-del-estuario
+    jogo_rastarkalv: juego-las-almenaras-de-frei
+    jogo_buttington: juego-los-sacos-de-comida-del-fuerte
+    jogo_glenmama: juego-el-escudo-del-vado-del-liffey
+    jogo_corbridge: juego-las-tres-cajas-de-918
+    jogo_englefield: juego-la-carrera-de-los-sacos-de-grano
+    jogo_norwich1004: juego-la-cesta-de-los-granos-del-hambre
+    jogo_londres994: juego-el-ritmo-de-los-remos-hasta-londres
+    jogo_strangford: juego-los-escudos-claros-y-oscuros
+    jogo_hedeby1050: juego-las-antorchas-del-muelle-de-hedeby
+    jogo_florvag: juego-el-escudo-entre-los-barcos
+    jogo_lena: juego-las-lanzas-en-la-nieve-de-1208
   curiosidades: []
   interface:
     capa: Portada
