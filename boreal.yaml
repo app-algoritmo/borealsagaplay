@@ -543,6 +543,19 @@ pt:
     jogo_sedna: jogo-os-animais-do-mar
     jogo_hrutr: jogo-noruega-laxardalur-e-althing
     jogo_ljotr: jogo-o-circulo-de-pedras
+    jogo_basing: jogo-as-runas-da-propriedade-real
+    jogo_brissarthe: jogo-as-tochas-da-igreja
+    jogo_grathe: jogo-as-runas-do-pantano
+    jogo_ilevollene: jogo-as-toras-da-palicada-2
+    jogo_sherston: jogo-o-escudo-das-colinas-de-wiltshire
+    jogo_brentford: jogo-a-corrida-pela-margem-do-tamisa
+    jogo_farnham: jogo-a-cesta-do-butim-recuperado
+    jogo_alton: jogo-as-tres-caixas-de-1001
+    jogo_ebstorf: jogo-a-corrida-pela-charneca-gelada
+    jogo_thimeon: jogo-os-escudos-dos-invasores
+    jogo_nordnes: jogo-o-ritmo-dos-remos-em-bergen
+    jogo_hova: jogo-o-escudo-do-duque-magnus
+    jogo_sparrsatra: jogo-os-elmos-dos-cavaleiros
     jogo_confey: jogo-as-moedas-do-saque-de-cenn-fuait
     jogo_humber1069: jogo-as-tochas-do-estuario
     jogo_rastarkalv: jogo-os-fogos-de-sinal-de-frei
@@ -1650,6 +1663,19 @@ en:
     jogo_sedna: game-the-animals-of-the-sea
     jogo_hrutr: game-norway-laxardalur-and-the-althing
     jogo_ljotr: game-the-circle-of-stones
+    jogo_basing: game-the-runes-of-the-royal-estate
+    jogo_brissarthe: game-the-torches-of-the-church
+    jogo_grathe: game-the-runes-of-the-marsh
+    jogo_ilevollene: game-the-logs-of-the-palisade-2
+    jogo_sherston: game-the-shield-of-the-wiltshire-hills
+    jogo_brentford: game-the-run-along-the-thames-bank
+    jogo_farnham: game-the-basket-of-the-recovered-plunder
+    jogo_alton: game-the-three-boxes-of-1001
+    jogo_ebstorf: game-the-run-across-the-frozen-heath
+    jogo_thimeon: game-the-invaders-shields
+    jogo_nordnes: game-the-rhythm-of-the-oars-at-bergen
+    jogo_hova: game-the-shield-of-duke-magnus
+    jogo_sparrsatra: game-the-knights-helmets
     jogo_confey: game-the-coins-of-the-plunder-at-cenn-fuait
     jogo_humber1069: game-the-torches-of-the-estuary
     jogo_rastarkalv: game-the-signal-fires-of-frei
@@ -2757,6 +2783,19 @@ en:
     jogo_sedna: spill-havets-dyr
     jogo_hrutr: spill-norge-laxardalur-og-alltinget
     jogo_ljotr: spill-steinringen
+    jogo_basing: spill-runene-pa-kongsgarden
+    jogo_brissarthe: spill-faklene-ved-kirken
+    jogo_grathe: spill-runene-i-sumpen
+    jogo_ilevollene: spill-tommerstokkene-til-palisaden
+    jogo_sherston: spill-skjoldet-pa-asene-i-wiltshire
+    jogo_brentford: spill-lopet-langs-themsen
+    jogo_farnham: spill-kurven-med-det-gjenvunne-byttet
+    jogo_alton: spill-de-tre-boksene-fra-1001
+    jogo_ebstorf: spill-lopet-over-den-frosne-heia
+    jogo_thimeon: spill-inntrengernes-skjold
+    jogo_nordnes: spill-arenes-takt-ved-bergen
+    jogo_hova: spill-hertug-magnus-skjold
+    jogo_sparrsatra: spill-ridernes-hjelmer
     jogo_confey: spill-myntene-fra-plyndringen-ved-cenn-fuait
     jogo_humber1069: spill-faklene-i-elvemunningen
     jogo_rastarkalv: spill-vardene-pa-frei
@@ -4394,6 +4433,19 @@ es:
     jogo_hedeby1050: juego-las-antorchas-del-muelle-de-hedeby
     jogo_florvag: juego-el-escudo-entre-los-barcos
     jogo_lena: juego-las-lanzas-en-la-nieve-de-1208
+    jogo_basing: juego-las-runas-de-la-finca-real
+    jogo_brissarthe: juego-las-antorchas-de-la-iglesia
+    jogo_grathe: juego-las-runas-del-pantano
+    jogo_ilevollene: juego-los-troncos-de-la-empalizada-2
+    jogo_sherston: juego-el-escudo-de-las-colinas-de-wiltshire
+    jogo_brentford: juego-la-carrera-por-la-orilla-del-tamesis
+    jogo_farnham: juego-la-cesta-del-botin-recuperado
+    jogo_alton: juego-las-tres-cajas-de-1001
+    jogo_ebstorf: juego-la-carrera-por-el-brezal-helado
+    jogo_thimeon: juego-los-escudos-de-los-invasores
+    jogo_nordnes: juego-el-ritmo-de-los-remos-en-bergen
+    jogo_hova: juego-el-escudo-del-duque-magnus
+    jogo_sparrsatra: juego-los-yelmos-de-los-jinetes
   curiosidades: []
   interface:
     capa: Portada
