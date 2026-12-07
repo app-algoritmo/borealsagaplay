@@ -543,6 +543,19 @@ pt:
     jogo_sedna: jogo-os-animais-do-mar
     jogo_hrutr: jogo-noruega-laxardalur-e-althing
     jogo_ljotr: jogo-o-circulo-de-pedras
+    jogo_swanage: jogo-os-aneis-sagrados-da-costa
+    jogo_sigurd: jogo-as-tochas-de-mael-brigte
+    jogo_benfleet: jogo-os-fardos-do-butim-do-acampamento
+    jogo_cynwit: jogo-os-corvos-do-estandarte
+    jogo_hingston: jogo-a-corrida-pela-colina-de-hingston
+    jogo_aclea: jogo-as-tres-caixas-de-851
+    jogo_londres1016: jogo-o-fosso-em-volta-de-londres
+    jogo_menai: jogo-o-escudo-do-estreito
+    jogo_turgeis: jogo-o-barco-do-lago-owel
+    jogo_paris845: jogo-as-barras-de-prata-do-sena
+    jogo_godfred: jogo-o-muro-e-a-palicada-do-rei
+    jogo_dublin1171: jogo-o-escudo-do-portao-oriental
+    jogo_islandbridge: jogo-os-escudos-do-campo-do-liffey
     jogo_svartedauen: jogo-as-tochas-do-cais-deserto
     jogo_gufihtar: jogo-as-luzes-escondidas-nos-montes
     jogo_crovan: jogo-as-tochas-da-colina-de-skyhill
@@ -1624,6 +1637,19 @@ en:
     jogo_sedna: game-the-animals-of-the-sea
     jogo_hrutr: game-norway-laxardalur-and-the-althing
     jogo_ljotr: game-the-circle-of-stones
+    jogo_swanage: game-the-holy-rings-of-the-coast
+    jogo_sigurd: game-the-torches-of-mael-brigte
+    jogo_benfleet: game-the-bundles-of-booty-from-the-camp
+    jogo_cynwit: game-the-ravens-of-the-banner
+    jogo_hingston: game-the-run-across-hingston-down
+    jogo_aclea: game-the-three-boxes-of-851
+    jogo_londres1016: game-the-ditch-around-london
+    jogo_menai: game-the-shield-of-the-strait
+    jogo_turgeis: game-the-boat-on-lough-owel
+    jogo_paris845: game-the-silver-bars-of-the-seine
+    jogo_godfred: game-the-king-s-wall-and-palisade
+    jogo_dublin1171: game-the-shield-of-the-eastern-gate
+    jogo_islandbridge: game-the-shields-on-the-field-of-the-liffey
     jogo_svartedauen: game-the-torches-of-the-deserted-quay
     jogo_gufihtar: game-the-lights-hidden-in-the-mounds
     jogo_crovan: game-the-torches-of-sky-hill
@@ -2705,6 +2731,19 @@ en:
     jogo_sedna: spill-havets-dyr
     jogo_hrutr: spill-norge-laxardalur-og-alltinget
     jogo_ljotr: spill-steinringen
+    jogo_swanage: spill-de-hellige-ringene-pa-kysten
+    jogo_sigurd: spill-faklene-til-mael-brigte
+    jogo_benfleet: spill-byttebyltene-fra-leiren
+    jogo_cynwit: spill-krakene-pa-banneret
+    jogo_hingston: spill-lopet-over-hingston-down
+    jogo_aclea: spill-de-tre-boksene-fra-851
+    jogo_londres1016: spill-grofta-rundt-london
+    jogo_menai: spill-skjoldet-i-sundet
+    jogo_turgeis: spill-baten-pa-lough-owel
+    jogo_paris845: spill-solvbarrene-ved-seinen
+    jogo_godfred: spill-kongens-mur-og-palisade
+    jogo_dublin1171: spill-skjoldet-ved-ostporten
+    jogo_islandbridge: spill-skjoldene-pa-marka-ved-liffey
     jogo_svartedauen: spill-faklene-pa-den-ode-kaia
     jogo_gufihtar: spill-lysene-skjult-i-haugene
     jogo_crovan: spill-faklene-pa-skyhill
@@ -4290,6 +4329,19 @@ es:
     jogo_paskkarring: juego-las-tarjetas-de-pascua-en-la-calle
     jogo_tonttu: juego-el-cuenco-de-papilla-del-tonttu
     jogo_sauna: juego-las-piedras-calientes-y-el-loyly
+    jogo_swanage: juego-los-anillos-sagrados-de-la-costa
+    jogo_sigurd: juego-las-antorchas-de-mael-brigte
+    jogo_benfleet: juego-los-fardos-del-botin-del-campamento
+    jogo_cynwit: juego-los-cuervos-del-estandarte
+    jogo_hingston: juego-la-carrera-por-la-colina-de-hingston
+    jogo_aclea: juego-las-tres-cajas-de-851
+    jogo_londres1016: juego-el-foso-alrededor-de-londres
+    jogo_menai: juego-el-escudo-del-estrecho
+    jogo_turgeis: juego-el-barco-del-lago-owel
+    jogo_paris845: juego-las-barras-de-plata-del-sena
+    jogo_godfred: juego-el-muro-y-la-empalizada-del-rey
+    jogo_dublin1171: juego-el-escudo-de-la-puerta-oriental
+    jogo_islandbridge: juego-los-escudos-del-campo-del-liffey
   curiosidades: []
   interface:
     capa: Portada
