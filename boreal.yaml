@@ -543,6 +543,19 @@ pt:
     jogo_sedna: jogo-os-animais-do-mar
     jogo_hrutr: jogo-noruega-laxardalur-e-althing
     jogo_ljotr: jogo-o-circulo-de-pedras
+    jogo_svartedauen: jogo-as-tochas-do-cais-deserto
+    jogo_gufihtar: jogo-as-luzes-escondidas-nos-montes
+    jogo_crovan: jogo-as-tochas-da-colina-de-skyhill
+    jogo_kontor: jogo-os-fardos-de-peixe-seco-do-cais
+    jogo_runediktet: jogo-as-pedras-de-runas-do-templo
+    jogo_cuaran: jogo-a-corrida-do-rei-de-dublin
+    jogo_gestilren: jogo-o-escudo-do-campo-de-1210
+    jogo_birkarlar: jogo-a-cesta-do-comerciante-da-laponia
+    jogo_birgitta: jogo-as-tres-caixas-de-vadstena
+    jogo_valborg: jogo-as-fogueiras-nas-colinas
+    jogo_paskkarring: jogo-os-cartoes-de-pascoa-na-rua
+    jogo_tonttu: jogo-a-tigela-de-mingau-do-tonttu
+    jogo_sauna: jogo-as-pedras-quentes-e-o-loyly
     jogo_gunrod: jogo-as-tochas-da-costa-da-galiza
     jogo_flugumyri: jogo-os-baldes-de-soro-de-flugumyri
     jogo_ormung: jogo-as-runas-da-espada-birting
@@ -1611,6 +1624,19 @@ en:
     jogo_sedna: game-the-animals-of-the-sea
     jogo_hrutr: game-norway-laxardalur-and-the-althing
     jogo_ljotr: game-the-circle-of-stones
+    jogo_svartedauen: game-the-torches-of-the-deserted-quay
+    jogo_gufihtar: game-the-lights-hidden-in-the-mounds
+    jogo_crovan: game-the-torches-of-sky-hill
+    jogo_kontor: game-the-bundles-of-dried-fish-on-the-quay
+    jogo_runediktet: game-the-rune-stones-of-the-temple
+    jogo_cuaran: game-the-run-of-the-king-of-dublin
+    jogo_gestilren: game-the-shield-on-the-field-of-1210
+    jogo_birkarlar: game-the-merchant-s-basket-of-lapland
+    jogo_birgitta: game-the-three-boxes-of-vadstena
+    jogo_valborg: game-the-bonfires-on-the-hills
+    jogo_paskkarring: game-the-easter-cards-in-the-street
+    jogo_tonttu: game-the-tonttu-s-bowl-of-porridge
+    jogo_sauna: game-the-hot-stones-and-the-loyly
     jogo_gunrod: game-the-torches-of-the-galician-coast
     jogo_flugumyri: game-the-buckets-of-whey-at-flugumyri
     jogo_ormung: game-the-runes-of-the-sword-birting
@@ -2679,6 +2705,19 @@ en:
     jogo_sedna: spill-havets-dyr
     jogo_hrutr: spill-norge-laxardalur-og-alltinget
     jogo_ljotr: spill-steinringen
+    jogo_svartedauen: spill-faklene-pa-den-ode-kaia
+    jogo_gufihtar: spill-lysene-skjult-i-haugene
+    jogo_crovan: spill-faklene-pa-skyhill
+    jogo_kontor: spill-torrfiskbyltene-pa-kaia
+    jogo_runediktet: spill-runesteinene-i-tempelet
+    jogo_cuaran: spill-lopet-til-kongen-av-dublin
+    jogo_gestilren: spill-skjoldet-pa-marka-i-1210
+    jogo_birkarlar: spill-kjopmannens-kurv-i-lappland
+    jogo_birgitta: spill-de-tre-boksene-i-vadstena
+    jogo_valborg: spill-balene-pa-asene
+    jogo_paskkarring: spill-paskekortene-i-gata
+    jogo_tonttu: spill-tonttuens-grotbolle
+    jogo_sauna: spill-de-varme-steinene-og-loyly
     jogo_gunrod: spill-faklene-pa-kysten-av-galicia
     jogo_flugumyri: spill-mysebottene-pa-flugumyri
     jogo_ormung: spill-runene-pa-sverdet-birting
@@ -4238,6 +4277,19 @@ es:
     jogo_diassemana: juego-los-dias-de-los-dioses
     jogo_einherjar: juego-las-espadas-del-patio-de-valholl
     jogo_ramund: juego-las-espadas-del-joven-ramund
+    jogo_svartedauen: juego-las-antorchas-del-muelle-desierto
+    jogo_gufihtar: juego-las-luces-escondidas-en-los-monticulos
+    jogo_crovan: juego-las-antorchas-de-skyhill
+    jogo_kontor: juego-los-fardos-de-pescado-seco-del-muelle
+    jogo_runediktet: juego-las-piedras-de-runas-del-templo
+    jogo_cuaran: juego-la-carrera-del-rey-de-dublin
+    jogo_gestilren: juego-el-escudo-del-campo-de-1210
+    jogo_birkarlar: juego-la-cesta-del-comerciante-de-laponia
+    jogo_birgitta: juego-las-tres-cajas-de-vadstena
+    jogo_valborg: juego-las-hogueras-en-las-colinas
+    jogo_paskkarring: juego-las-tarjetas-de-pascua-en-la-calle
+    jogo_tonttu: juego-el-cuenco-de-papilla-del-tonttu
+    jogo_sauna: juego-las-piedras-calientes-y-el-loyly
   curiosidades: []
   interface:
     capa: Portada
