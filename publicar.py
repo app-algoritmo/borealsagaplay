@@ -512,6 +512,7 @@ def construir():
         # como a mesma página.
         chave_da_pagina = {apelido: chave
                            for chave, apelido in t["paginas"].items()}
+        materia_do_jogo = {m_["jogo_url"]: m_ for m_, _ in materias if m_.get("jogo_url")}
         for arquivo in sorted(pasta.glob("paginas/*.md")):
             meta, html = ler_markdown(arquivo)
             slug = arquivo.stem
@@ -524,6 +525,7 @@ def construir():
             meta.setdefault("atualizado", "")
             modelo = meta.get("template", "pagina") + ".html"
             ctx = dict(base, pagina=meta, conteudo_html=html,
+                       materia_do_jogo=(materia_do_jogo.get(meta["url"]) if meta.get("card") else None),
                        cards=cards, reinos=reinos,
                        n_historias=len(materias), n_reinos=len(secoes),
                        alternativas=alternativas_de(

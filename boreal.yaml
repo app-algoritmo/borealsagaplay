@@ -1153,6 +1153,8 @@ pt:
     ouvir_continuar: Continuar
     ouvir_parar: Parar
     compartilhar: Compartilhar
+    abrir_historia: Ler a história
+    jogar_cheia: Jogar em tela cheia
     ver_ar: Ver em 3D e AR
     ver_vr: Ver em VR
     ver_ar_mesa: Ver na sua mesa
@@ -2280,6 +2282,8 @@ en:
     ouvir_continuar: Resume
     ouvir_parar: Stop
     compartilhar: Share
+    abrir_historia: Read the story
+    jogar_cheia: Play fullscreen
     ver_ar: View in 3D and AR
     ver_vr: View in VR
     ver_ar_mesa: View on your table
@@ -3407,6 +3411,8 @@ en:
     ouvir_continuar: Fortsett
     ouvir_parar: Stopp
     compartilhar: Del
+    abrir_historia: Les historien
+    jogar_cheia: Spill på hel skjerm
     ver_ar: Se i 3D og AR
     ver_vr: Se i VR
     ver_ar_mesa: Se på bordet ditt
@@ -4527,6 +4533,8 @@ es:
     ouvir_continuar: Continuar
     ouvir_parar: Detener
     compartilhar: Compartir
+    abrir_historia: Leer la historia
+    jogar_cheia: Jugar a pantalla completa
     ver_ar: Ver en 3D y RA
     ver_vr: Ver en VR
     ver_ar_mesa: Verlo en tu mesa
