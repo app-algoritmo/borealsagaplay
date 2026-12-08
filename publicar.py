@@ -561,7 +561,7 @@ def construir():
     if (RAIZ / "admin").exists():
         shutil.copytree(RAIZ / "admin", SAIDA / "admin")
 
-    for extra in ("_headers", "_redirects"):
+    for extra in ("_headers", "_redirects", "sw.js"):
         if (RAIZ / extra).exists():
             shutil.copy(RAIZ / extra, SAIDA / extra)
 

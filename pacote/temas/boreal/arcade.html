@@ -1,0 +1,138 @@
+{% extends "base.html" %}
+{% block titulo %}{{ pagina.titulo }} — {{ site.nome }}{% endblock %}
+{% block descricao %}{{ pagina.resumo|default(t.descricao) }}{% endblock %}
+
+{% block conteudo %}
+{% set ax = pagina.ax %}
+{% macro ico(n) -%}
+<svg viewBox="0 0 48 48" width="54" height="54" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+{%- if n == "phone" %}<rect x="15" y="5" width="18" height="38" rx="4"/><path d="M21 37h6"/>
+{%- elif n == "tablet" %}<rect x="5" y="11" width="38" height="26" rx="4"/><path d="M39 22v4"/>
+{%- elif n == "laptop" %}<rect x="9" y="11" width="30" height="20" rx="2.5"/><path d="M3 37h42l-3-6H6z"/>
+{%- elif n == "cube" %}<path d="M24 5l16 9v20L24 43 8 34V14z"/><path d="M8 14l16 9 16-9M24 23v20"/>
+{%- elif n == "ar" %}<path d="M5 15V7h8M35 7h8v8M43 33v8h-8M13 41H5v-8"/><path d="M24 15l8 4.5v9L24 33l-8-4.5v-9z"/><path d="M16 19.5l8 4.5 8-4.5M24 24v9"/>
+{%- elif n == "vr" %}<path d="M5 17a4 4 0 0 1 4-4h30a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-9l-3-5h-6l-3 5H9a4 4 0 0 1-4-4z"/><circle cx="15.5" cy="24" r="3.5"/><circle cx="32.5" cy="24" r="3.5"/>
+{%- elif n == "gamepad" %}<path d="M13 14h22a9 9 0 0 1 8.8 7.2l2 10A5.5 5.5 0 0 1 35.6 36l-4.4-5H16.8l-4.4 5A5.5 5.5 0 0 1 2.2 31.200l2-10A9 9 0 0 1 13 14z"/><path d="M15 19.500v7M11.500 23h7"/><circle cx="32" cy="21.500" r="1.800"/><circle cx="37" cy="25.500" r="1.800"/>
+{%- endif %}</svg>
+{%- endmacro %}
+
+<link rel="stylesheet" href="/g/arcade.css?v=11">
+<noscript><style>.ax-card{opacity:1!important;transform:none!important}</style></noscript>
+<div class="ax" id="ax">
+
+<section class="ax-hero" id="ax-hero">
+  <div class="ax-ceu" aria-hidden="true"></div>
+  <div class="ax-estrelas" aria-hidden="true"></div>
+  <div class="ax-aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="ax-lua" aria-hidden="true"></div>
+  <canvas class="ax-neve" aria-hidden="true"></canvas>
+  <div class="ax-hero-in">
+    <p class="ax-runas" aria-hidden="true">ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ ᚷ ᚹ</p>
+    <p class="ax-chapeu">{{ pagina.olho }}</p>
+    <h1 class="ax-titulo">{{ pagina.titulo }}</h1>
+    <p class="ax-lead">{{ ax.lead }}</p>
+    <div class="ax-cta">
+      <button type="button" class="ax-btn ax-btn-sorteio" id="ax-sorteio" data-sorteando="{{ ax.sorteando }}">
+        <span class="ax-dado" aria-hidden="true">🎲</span> {{ ax.btn_sorteio }}
+      </button>
+      <a class="ax-btn ax-btn-sec" href="#ax-grade">{{ ax.btn_ver }}</a>
+      {% if ax.progresso_url %}<a class="ax-btn ax-btn-sec" href="{{ ax.progresso_url }}">{{ ax.progresso }}</a>{% endif %}
+    </div>
+    <ul class="ax-stats">
+      <li><b data-conta="{{ cards|length }}">{{ cards|length }}</b><span>{{ ax.stat_jogos }}</span></li>
+      <li><b data-conta="{{ n_historias }}">{{ n_historias }}</b><span>{{ ax.stat_historias }}</span></li>
+      <li><b data-conta="{{ n_reinos }}">{{ n_reinos }}</b><span>{{ ax.stat_reinos }}</span></li>
+    </ul>
+  </div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+    <linearGradient id="ax-dkh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2a867"/><stop offset=".55" stop-color="#b9743a"/><stop offset="1" stop-color="#7a4520"/></linearGradient>
+    <linearGradient id="ax-dks" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9c496"/><stop offset=".5" stop-color="#f6ead0"/><stop offset="1" stop-color="#d9c496"/></linearGradient>
+    <symbol id="ax-dk" viewBox="-10 -14 320 206">
+      <path d="M30 178 C80 188 220 188 266 174" fill="none" stroke="#bfe6ff" stroke-width="3" stroke-linecap="round" opacity=".4"/>
+      <g stroke="#3a2410" stroke-width="1.3" opacity=".85"><path d="M150 -8 L58 26"/><path d="M150 -8 L242 26"/></g>
+      <path d="M36 120 L262 120 C254 148 232 166 204 172 C164 180 118 180 84 172 C58 166 42 144 36 120 Z" fill="url(#ax-dkh)" stroke="#4a2c12" stroke-width="2.5" stroke-linejoin="round"/>
+      <g fill="none" stroke="#6b3f1c" stroke-width="2"><path d="M44 138 C90 156 210 156 256 136"/><path d="M58 152 C100 166 200 166 240 150"/><path d="M40 128 C90 142 210 142 258 126"/></g>
+      <path d="M36 120 L262 120" stroke="#f0c060" stroke-width="4"/>
+      <g stroke="#4a2c12" stroke-width="6" stroke-linecap="round"><path d="M74 134 L50 176"/><path d="M112 134 L88 176"/><path d="M150 134 L126 176"/><path d="M188 134 L164 176"/><path d="M226 134 L202 176"/></g>
+      <g stroke="#e0b878" stroke-width="3" stroke-linecap="round"><path d="M74 134 L50 176"/><path d="M112 134 L88 176"/><path d="M150 134 L126 176"/><path d="M188 134 L164 176"/><path d="M226 134 L202 176"/></g>
+      <rect x="147" y="-8" width="7" height="130" rx="2" fill="#6b3f1c"/>
+      <clipPath id="ax-velac"><path d="M84 4 C74 44 80 90 100 118 L200 118 C220 90 226 44 216 4 Z"/></clipPath>
+      <g clip-path="url(#ax-velac)"><rect x="70" y="0" width="26" height="124" fill="#b02a1e"/><rect x="96" y="0" width="26" height="124" fill="#f1e8d2"/><rect x="122" y="0" width="26" height="124" fill="#b02a1e"/><rect x="148" y="0" width="26" height="124" fill="#f1e8d2"/><rect x="174" y="0" width="26" height="124" fill="#b02a1e"/><rect x="200" y="0" width="26" height="124" fill="#f1e8d2"/><rect x="226" y="0" width="26" height="124" fill="#b02a1e"/><path d="M84 4 C74 44 80 90 100 118 L200 118 C220 90 226 44 216 4 Z" fill="url(#ax-dks)" opacity=".22"/></g>
+      <path d="M84 4 C74 44 80 90 100 118 L200 118 C220 90 226 44 216 4 Z" fill="none" stroke="#6e2a1c" stroke-width="2" stroke-linejoin="round"/>
+      <rect x="74" y="-2" width="152" height="9" rx="4" fill="#6b3f1c"/>
+      <g><circle cx="62" cy="121" r="11.5" fill="#b02a1e"/><path d="M62 110.5 V131.5 M51.5 121 H72.5" stroke="#f1e8d2" stroke-width="3" fill="none"/><circle cx="62" cy="121" r="3.2" fill="#e6b43c" stroke="#4a2c12" stroke-width="1"/><circle cx="62" cy="121" r="11.5" fill="none" stroke="#4a2c12" stroke-width="1.6"/></g><g><circle cx="81" cy="122" r="11.5" fill="#2f5f8a"/><circle cx="81" cy="122" r="8" fill="none" stroke="#e6b43c" stroke-width="1.8"/><circle cx="81" cy="122" r="3.2" fill="#9a9a9a" stroke="#4a2c12" stroke-width="1"/><circle cx="81" cy="122" r="11.5" fill="none" stroke="#4a2c12" stroke-width="1.6"/></g><g><circle cx="100" cy="121" r="11.5" fill="#e6b43c"/><path d="M100 109.5 A11.5 11.5 0 0 0 100 132.5 Z" fill="#2a2420"/><circle cx="100" cy="121" r="3.2" fill="#9a9a9a" stroke="#4a2c12" stroke-width="1"/><circle cx="100" cy="121" r="11.5" fill="none" stroke="#4a2c12" stroke-width="1.6"/></g><g><circle cx="119" cy="122" r="11.5" fill="#2f7a4a"/><g stroke="#f1e8d2" stroke-width="1.6" stroke-linecap="round"><path d="M119 122 L129.6 122.0"/><path d="M119 122 L126.5 129.5"/><path d="M119 122 L119.0 132.6"/><path d="M119 122 L111.5 129.5"/><path d="M119 122 L108.4 122.0"/><path d="M119 122 L111.5 114.5"/><path d="M119 122 L119.0 111.4"/><path d="M119 122 L126.5 114.5"/></g><circle cx="119" cy="122" r="3.2" fill="#e6b43c" stroke="#4a2c12" stroke-width="1"/><circle cx="119" cy="122" r="11.5" fill="none" stroke="#4a2c12" stroke-width="1.6"/></g><g><circle cx="138" cy="121" r="11.5" fill="#f1e8d2"/><circle cx="138" cy="121" r="8" fill="none" stroke="#b02a1e" stroke-width="1.8"/><circle cx="138" cy="121" r="3.2" fill="#b02a1e" stroke="#4a2c12" stroke-width="1"/><circle cx="138" cy="121" r="11.5" fill="none" stroke="#4a2c12" stroke-width="1.6"/></g><g><circle cx="157" cy="122" r="11.5" fill="#b02a1e"/><path d="M157 122 L157 110.5 A11.5 11.5 0 0 1 168.5 122 Z" fill="#f1e8d2"/><path d="M157 122 L157 133.5 A11.5 11.5 0 0 1 145.5 122 Z" fill="#f1e8d2"/><circle cx="157" cy="122" r="3.2" fill="#9a9a9a" stroke="#4a2c12" stroke-width="1"/><circle cx="157" cy="122" r="11.5" fill="none" stroke="#4a2c12" stroke-width="1.6"/></g><g><circle cx="176" cy="121" r="11.5" fill="#2a2420"/><circle cx="176" cy="121" r="8" fill="none" stroke="#e6b43c" stroke-width="1.8"/><circle cx="176" cy="121" r="3.2" fill="#e6b43c" stroke="#4a2c12" stroke-width="1"/><circle cx="176" cy="121" r="11.5" fill="none" stroke="#4a2c12" stroke-width="1.6"/></g><g><circle cx="195" cy="122" r="11.5" fill="#2f5f8a"/><path d="M195 110.5 A11.5 11.5 0 0 1 195 133.5 Z" fill="#f1e8d2"/><circle cx="195" cy="122" r="3.2" fill="#9a9a9a" stroke="#4a2c12" stroke-width="1"/><circle cx="195" cy="122" r="11.5" fill="none" stroke="#4a2c12" stroke-width="1.6"/></g><g><circle cx="214" cy="121" r="11.5" fill="#e6b43c"/><path d="M214 110.5 V131.5 M203.5 121 H224.5" stroke="#b02a1e" stroke-width="3" fill="none"/><circle cx="214" cy="121" r="3.2" fill="#b02a1e" stroke="#4a2c12" stroke-width="1"/><circle cx="214" cy="121" r="11.5" fill="none" stroke="#4a2c12" stroke-width="1.6"/></g><g><circle cx="233" cy="122" r="11.5" fill="#b02a1e"/><g stroke="#e6b43c" stroke-width="1.6" stroke-linecap="round"><path d="M233 122 L243.6 122.0"/><path d="M233 122 L240.5 129.5"/><path d="M233 122 L233.0 132.6"/><path d="M233 122 L225.5 129.5"/><path d="M233 122 L222.4 122.0"/><path d="M233 122 L225.5 114.5"/><path d="M233 122 L233.0 111.4"/><path d="M233 122 L240.5 114.5"/></g><circle cx="233" cy="122" r="3.2" fill="#f1e8d2" stroke="#4a2c12" stroke-width="1"/><circle cx="233" cy="122" r="11.5" fill="none" stroke="#4a2c12" stroke-width="1.6"/></g><g><circle cx="252" cy="121" r="11.5" fill="#2f7a4a"/><path d="M252 121 L263.5 121 A11.5 11.5 0 0 1 252 132.5 Z" fill="#e6b43c"/><path d="M252 121 L240.5 121 A11.5 11.5 0 0 1 252 109.5 Z" fill="#e6b43c"/><circle cx="252" cy="121" r="3.2" fill="#9a9a9a" stroke="#4a2c12" stroke-width="1"/><circle cx="252" cy="121" r="11.5" fill="none" stroke="#4a2c12" stroke-width="1.6"/></g>
+      <g id="ax-dr" transform="translate(6,18.9) scale(.85)">
+      <path d="M46 40 C28 52 22 72 32 90 C36 100 38 112 40 126 L74 126 C62 106 62 86 68 68 C71 56 67 40 64 18 Z" fill="#6e2f1d" stroke="#3a1409" stroke-width="2.5" stroke-linejoin="round"/>
+      <g fill="none" stroke="#f0b070" stroke-width="2" stroke-linecap="round"><path d="M44 66 C50 58 58 60 60 66"/><path d="M42 90 C50 86 58 88 60 94"/><path d="M44 112 C36 100 40 88 50 84 C58 82 60 90 54 92"/><path d="M52 108 C56 100 62 100 64 106"/><path d="M40 78 C48 74 56 76 60 82"/></g>
+      <g fill="none" stroke="#a5502e" stroke-width="1.4"><path d="M38 96 C44 98 50 98 56 96"/><path d="M38 104 C46 106 54 106 62 104"/></g>
+      <g transform="translate(0,-32)">
+      <path d="M62 40 C72 24 88 20 98 24 C88 26 80 32 74 42 Z" fill="#6e2f1d" stroke="#3a1409" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M64 50 C76 40 90 40 98 46 C88 46 80 50 72 56 Z" fill="#6e2f1d" stroke="#3a1409" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M6 54 L40 56 C48 58 54 64 50 72 C36 70 20 66 6 54 Z" fill="#6e2f1d" stroke="#3a1409" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M2 46 L44 50 L40 56 L8 54 Z" fill="#8c1c14"/>
+      <path d="M12 52 C22 58 32 56 42 60 C34 64 22 62 12 52 Z" fill="#e0483c" stroke="#7a1a12" stroke-width="1"/>
+      <path d="M66 50 C68 30 54 20 38 24 C24 27 12 34 2 42 C-3 44 -4 38 0 35 C-5 34 -4 28 2 28 L6 46 L46 52 Z" fill="#6e2f1d" stroke="#3a1409" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M16 32 C28 28 44 28 56 34" fill="none" stroke="#f0b070" stroke-width="1.6" stroke-linecap="round"/>
+      <g fill="#f8f1da" stroke="#3a1409" stroke-width=".8"><path d="M9 46 L13 46.5 L11 52 Z"/><path d="M17 47 L21 47.4 L19 53 Z"/><path d="M25 47.6 L29 48 L27 53.6 Z"/><path d="M33 48.4 L37 48.8 L35 54 Z"/><path d="M12 55 L16 55 L14 49 Z"/><path d="M22 56 L26 56 L24 50 Z"/></g>
+      <ellipse cx="9" cy="35" rx="2.4" ry="1.6" fill="#2a0d06"/>
+      <path d="M30 34 C36 28 48 29 54 36 C46 40 36 40 30 34 Z" fill="#f4bf4a" stroke="#3a1409" stroke-width="1.4"/><ellipse cx="42" cy="34.5" rx="1.6" ry="4" fill="#1a0a05"/>
+      <path d="M28 30 L56 33" stroke="#3a1409" stroke-width="2.6" stroke-linecap="round"/>
+      </g>
+      </g>
+      <use href="#ax-dr" transform="translate(300,0) scale(-1,1)"/>
+    </symbol></defs></svg>
+  <div class="ax-navio ax-n1" aria-hidden="true"><svg viewBox="-10 -14 320 206"><use href="#ax-dk"/></svg></div>
+  <div class="ax-navio ax-n2" aria-hidden="true"><svg viewBox="-10 -14 320 206"><use href="#ax-dk"/></svg></div>
+  <div class="ax-navio ax-n3" aria-hidden="true"><svg viewBox="-10 -14 320 206"><use href="#ax-dk"/></svg></div>
+  <svg class="ax-montes ax-m3" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path d="M0 220V120L120 70 230 130 360 40 520 140 640 80 780 150 930 60 1080 140 1220 90 1340 130 1440 100V220Z"/></svg>
+  <svg class="ax-montes ax-m2" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 200V110L90 140 210 70 330 130 470 60 600 130 760 90 900 150 1040 80 1190 140 1320 100 1440 130V200Z"/></svg>
+  <svg class="ax-montes ax-m1" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true"><path d="M0 160V90L140 120 260 60 400 120 560 70 720 130 880 80 1020 125 1180 70 1320 115 1440 90V160Z"/></svg>
+</section>
+
+<section class="ax-corpo">
+  <div class="ax-env">
+    <ul class="ax-pilares">
+      {% for p in ax.pilares %}<li class="ax-p ax-p{{ loop.index }}"{% if not p.get('d') %} aria-label="{{ p.t }}" title="{{ p.t }}"{% endif %}><span class="ax-ics" aria-hidden="true">{% for n in p.ic %}<span class="ax-ic">{{ ico(n) }}{% if n in ["cube","ar","vr"] %}<em>{{ {"cube":"3D","ar":"AR","vr":"VR"}[n] }}</em>{% endif %}</span>{% endfor %}</span>{% if p.get('d') %}<b>{{ p.t }}</b><span>{{ p.d }}</span>{% endif %}</li>{% endfor %}
+    </ul>
+
+    <div class="bj-slot" data-desafio></div>
+
+    <div class="ax-filtros" id="ax-filtros" role="group" aria-label="{{ ax.filtro_rotulo }}">
+      <button type="button" class="ax-chip ax-ativo" data-filtro="todos" aria-pressed="true">{{ ax.filtro_todos }} <em>{{ cards|length }}</em></button>
+{% set fx = {'pt': {'n': 'Novos', 'p': 'Para vencer'}, 'en': {'n': 'New', 'p': 'Still to win'}, 'no': {'n': 'Nye', 'p': 'Ikke vunnet'}, 'es': {'n': 'Nuevos', 'p': 'Por superar'}}[idioma.curto] %}
+      {% for r in reinos %}<button type="button" class="ax-chip ax-c-{{ r.cor }}" data-filtro="{{ r.cor }}" aria-pressed="false"><i></i>{{ r.nome }} <em>{{ r.n }}</em></button>{% endfor %}
+      <button type="button" class="ax-chip" data-filtro="novos" aria-pressed="false">✨ {{ fx.n }}</button>
+      <button type="button" class="ax-chip" data-filtro="pendentes" aria-pressed="false">🎯 {{ fx.p }}</button>
+    </div>
+
+    <h2 class="ax-h2" id="ax-grade">{{ ax.grade_titulo }}</h2>
+    <div class="ax-grade" id="ax-cards">
+      {% for c in cards %}
+      <a class="ax-card ax-c-{{ c.cor }}" data-reino="{{ c.cor }}"{% if c.novo %} data-novo="1"{% endif %} href="{{ c.url }}" style="--i:{{ loop.index0 }}">
+        <span class="ax-img"><img src="/estatico/img/materias/mini/{{ c.imagem }}.webp" alt="" width="640" height="360" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/estatico/img/materias/{{ c.imagem }}.webp'"></span>
+        <span class="ax-veu"></span>
+        <span class="ax-brilho"></span>
+        <span class="ax-tag">{{ c.secao }}</span>
+        <span class="ax-tipo">{{ c.tipo }}</span>
+        {% if c.novo %}<span class="ax-novo">{{ ax.novo }}</span>{% endif %}
+        <span class="ax-info">
+          <b class="ax-tit">{{ c.titulo }}</b>
+          <span class="ax-desc">{{ c.desc }}</span>
+          <span class="ax-jogar">{{ ax.jogar }} <i aria-hidden="true">▶</i></span>
+        </span>
+      </a>
+      {% endfor %}
+    </div>
+
+    <div class="ax-fim">
+      <div class="ax-fim-texto">{{ conteudo_html|safe }}</div>
+      <a class="ax-btn ax-btn-sorteio" href="{{ ax.fim_url }}">{{ ax.fim_link }}</a>
+    </div>
+  </div>
+</section>
+</div>
+<link rel="stylesheet" href="/g/oficina.css?v=1">
+<script src="/g/progresso-dados.js?v=1" defer></script>
+<script src="/g/jogador.js?v=1" defer></script>
+<script src="/g/arcade.js?v=4" defer></script>
+{% endblock %}

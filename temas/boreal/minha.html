@@ -10,10 +10,14 @@
     <h1>{{ pagina.titulo }}</h1>
     {% if pagina.resumo %}<p class="linha-fina">{{ pagina.resumo }}</p>{% endif %}
   </div>
+  <div class="bj-slot" data-desafio></div>
   <div id="minha" class="mp" data-lang="{{ idioma.curto }}" data-album="{{ idioma.prefixo }}/{{ t.paginas.album }}/" data-prog="{{ idioma.prefixo }}/{{ t.paginas.progresso }}/">
     <noscript><p>{{ conteudo_html|striptags }}</p></noscript>
   </div>
 </article>
 <script src="/g/catalogo-{{ idioma.curto }}.js?v={{ css_v }}" defer></script>
+<link rel="stylesheet" href="/g/oficina.css?v=1">
+<script src="/g/progresso-dados.js?v=1" defer></script>
+<script src="/g/jogador.js?v=1" defer></script>
 <script src="/g/minha.js?v=1" defer></script>
 {% endblock %}

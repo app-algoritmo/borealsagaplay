@@ -3,8 +3,32 @@ titulo: Nyheter
 resumo: 'Hva som er nytt på Boreal Saga Play: spill, historier, språk og funksjoner. Oppdateres for hver nyhet.'
 olho: Nytt fra Boreal Saga Play
 template: novidades
-atualizado: 03-12-2026
+atualizado: 08-12-2026
 itens:
+- id: desafio-do-dia
+  iso: '2026-12-08'
+  data: 8. desember 2026
+  tag: Funksjon
+  titulo: 'Dagens utfordring, rekke og ukens mål'
+  texto: 'Hver dag velges ett spill for alle lesere (dagen skifter ved midnatt i Norge). Vinn det og få en klistremerkepakke; for hver 7. dag på rad kommer to til. Å vinne 5 ulike spill i uka gir en pakke til. Kortet vises på spillsiden og på Min side.'
+  link: /no/spill/
+  rotulo: 'Se utfordringen'
+- id: oficina-viking
+  iso: '2026-12-08'
+  data: 8. desember 2026
+  tag: Funksjon
+  titulo: 'Vikingverksted'
+  texto: 'Skriv navnet ditt i runer, finn vikingnavnet ditt, se hvilken norrøn gud du er, og utforsk vikingverdenens kart og tidslinjen over historiene. Du kan laste ned og dele bildet av resultatet.'
+  link: /no/vikingverksted/
+  rotulo: 'Åpne verkstedet'
+- id: descobrir-instalar
+  iso: '2026-12-08'
+  data: 8. desember 2026
+  tag: Funksjon
+  titulo: 'Oppdag spill, omgivelseslyd og installerbar app'
+  texto: 'Spillsiden har fått filtrene «Nye» og «Ikke vunnet». Sjeldne klistremerker får effekter og lyd når de åpnes. Det finnes en knapp for omgivelseslyd (nordavind), og nettstedet kan installeres som app på telefonen. En ukentlig poengliste er der for spillere med konto.'
+  link: /no/spill/
+  rotulo: 'Se spillene'
 - id: jogos-explorar-alcancar
   iso: '2026-12-03'
   data: 3. desember 2026

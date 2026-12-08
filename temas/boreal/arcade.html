@@ -95,15 +95,20 @@
       {% for p in ax.pilares %}<li class="ax-p ax-p{{ loop.index }}"{% if not p.get('d') %} aria-label="{{ p.t }}" title="{{ p.t }}"{% endif %}><span class="ax-ics" aria-hidden="true">{% for n in p.ic %}<span class="ax-ic">{{ ico(n) }}{% if n in ["cube","ar","vr"] %}<em>{{ {"cube":"3D","ar":"AR","vr":"VR"}[n] }}</em>{% endif %}</span>{% endfor %}</span>{% if p.get('d') %}<b>{{ p.t }}</b><span>{{ p.d }}</span>{% endif %}</li>{% endfor %}
     </ul>
 
+    <div class="bj-slot" data-desafio></div>
+
     <div class="ax-filtros" id="ax-filtros" role="group" aria-label="{{ ax.filtro_rotulo }}">
       <button type="button" class="ax-chip ax-ativo" data-filtro="todos" aria-pressed="true">{{ ax.filtro_todos }} <em>{{ cards|length }}</em></button>
+{% set fx = {'pt': {'n': 'Novos', 'p': 'Para vencer'}, 'en': {'n': 'New', 'p': 'Still to win'}, 'no': {'n': 'Nye', 'p': 'Ikke vunnet'}, 'es': {'n': 'Nuevos', 'p': 'Por superar'}}[idioma.curto] %}
       {% for r in reinos %}<button type="button" class="ax-chip ax-c-{{ r.cor }}" data-filtro="{{ r.cor }}" aria-pressed="false"><i></i>{{ r.nome }} <em>{{ r.n }}</em></button>{% endfor %}
+      <button type="button" class="ax-chip" data-filtro="novos" aria-pressed="false">✨ {{ fx.n }}</button>
+      <button type="button" class="ax-chip" data-filtro="pendentes" aria-pressed="false">🎯 {{ fx.p }}</button>
     </div>
 
     <h2 class="ax-h2" id="ax-grade">{{ ax.grade_titulo }}</h2>
     <div class="ax-grade" id="ax-cards">
       {% for c in cards %}
-      <a class="ax-card ax-c-{{ c.cor }}" data-reino="{{ c.cor }}" href="{{ c.url }}" style="--i:{{ loop.index0 }}">
+      <a class="ax-card ax-c-{{ c.cor }}" data-reino="{{ c.cor }}"{% if c.novo %} data-novo="1"{% endif %} href="{{ c.url }}" style="--i:{{ loop.index0 }}">
         <span class="ax-img"><img src="/estatico/img/materias/mini/{{ c.imagem }}.webp" alt="" width="640" height="360" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/estatico/img/materias/{{ c.imagem }}.webp'"></span>
         <span class="ax-veu"></span>
         <span class="ax-brilho"></span>
@@ -126,5 +131,8 @@
   </div>
 </section>
 </div>
-<script src="/g/arcade.js?v=3" defer></script>
+<link rel="stylesheet" href="/g/oficina.css?v=1">
+<script src="/g/progresso-dados.js?v=1" defer></script>
+<script src="/g/jogador.js?v=1" defer></script>
+<script src="/g/arcade.js?v=4" defer></script>
 {% endblock %}

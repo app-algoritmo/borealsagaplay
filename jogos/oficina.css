@@ -1,0 +1,79 @@
+/* Desafio do dia (cartão) e Oficina Viking (runas, nome viking, qual deus, mapa, linha do tempo) */
+.bj-slot{margin:0 0 20px}
+.bj-card{box-sizing:border-box;max-width:760px;margin:0 auto;padding:16px 18px;border-radius:16px;color:#fff;border:2px solid #f5a800;
+  background:linear-gradient(135deg,#4b2a7b,#8a2be2 55%,#d4208f);box-shadow:0 10px 28px -10px rgba(75,42,123,.7);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.bj-topo{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.bj-sel{font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:12px;color:#ffd77a}
+.bj-seq{font-weight:800;font-size:14px;background:rgba(0,0,0,.28);padding:3px 10px;border-radius:99px}
+.bj-jogo{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.14);color:#fff;text-decoration:none;transition:background .2s,transform .2s}
+.bj-jogo:hover{background:rgba(255,255,255,.26);transform:translateY(-1px)}
+.bj-jogo b{font-size:17px;line-height:1.25}
+.bj-jogo span{font-weight:800;font-size:13px;white-space:nowrap;color:#ffd77a}
+.bj-jogo.bj-ok{background:rgba(61,214,140,.25)}.bj-jogo.bj-ok span{color:#9bffcb}
+.bj-semana{margin-top:12px}
+.bj-barra{height:9px;border-radius:99px;background:rgba(0,0,0,.3);overflow:hidden}
+.bj-barra i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#ffd77a,#ff8a3d)}
+.bj-semana p{margin:6px 0 0;font-size:13.5px;font-weight:700}
+.bj-nota{margin:8px 0 0;font-size:12px;opacity:.85}
+.bj-pend,.bj-cont{display:inline-block;margin:10px 8px 0 0;padding:7px 14px;border-radius:99px;font-weight:800;font-size:13px;text-decoration:none;color:#2a1a55;background:#ffd77a}
+.bj-cont{background:rgba(255,255,255,.2);color:#fff}
+@media(max-width:520px){.bj-jogo{flex-direction:column;align-items:flex-start}}
+
+/* Oficina */
+.of{max-width:760px;margin:0 auto;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--tinta,#2a1a14)}
+.of label{display:block;font-weight:800;margin:0 0 6px}
+.of input[type=text]{box-sizing:border-box;width:100%;padding:13px 16px;font-size:20px;border-radius:12px;border:2px solid #4b2a7b;background:#fffdf7;color:#2a1a14}
+.of input[type=text]:focus{outline:3px solid #f5a800;outline-offset:2px}
+.of-btn{display:inline-flex;align-items:center;gap:8px;margin:10px 8px 0 0;padding:11px 20px;border-radius:99px;border:0;cursor:pointer;font-weight:800;font-size:15px;color:#fff;background:#4b2a7b;text-decoration:none}
+.of-btn:hover{background:#6a3ab0}.of-btn.of-b2{background:#d4208f}.of-btn[disabled]{opacity:.5;cursor:default}
+.of-res{margin-top:22px;text-align:center}
+.of-runas{font-family:"Noto Sans Runic","Segoe UI Historic","Segoe UI Symbol","Arial Unicode MS",serif;font-size:clamp(34px,9vw,64px);letter-spacing:.12em;line-height:1.3;word-break:break-word;color:#4b2a7b;text-shadow:0 2px 0 rgba(245,168,0,.5)}
+.of-nome{font-family:var(--display,Georgia,serif);font-weight:800;font-size:clamp(28px,7vw,46px);line-height:1.15;color:#4b2a7b}
+.of-sub{margin:6px 0 0;font-size:16px;opacity:.85}
+.of-canvas{display:block;max-width:100%;height:auto;margin:16px auto 0;border-radius:16px;box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}
+.of-ajuda{font-size:14px;opacity:.8;margin-top:10px}
+/* quiz */
+.of-q{margin:0 0 18px;padding:16px;border-radius:14px;background:rgba(255,255,255,.55);border:2px solid rgba(75,42,123,.25)}
+.of-q h3{margin:0 0 10px;font-size:18px}
+.of-op{display:block;width:100%;text-align:left;margin:6px 0;padding:11px 14px;border-radius:10px;border:2px solid rgba(75,42,123,.3);background:#fffdf7;font-size:16px;cursor:pointer;color:#2a1a14}
+.of-op:hover{border-color:#d4208f}.of-op.on{background:#4b2a7b;color:#fff;border-color:#4b2a7b}
+.of-prog{height:8px;border-radius:99px;background:rgba(75,42,123,.15);overflow:hidden;margin-bottom:14px}.of-prog i{display:block;height:100%;background:#d4208f;transition:width .3s}
+/* mapa */
+.of-mapa{position:relative;border-radius:16px;overflow:hidden;background:linear-gradient(180deg,#1b2a5a,#2a4a8a);border:2px solid #4b2a7b}
+.of-mapa svg{display:block;width:100%;height:auto}
+.of-mapa .terra{fill:#e8d9a8;stroke:#a98c4b;stroke-width:.6}
+.of-pin{cursor:pointer}.of-pin circle{fill:#d4208f;stroke:#fff;stroke-width:2.5;transition:r .15s}.of-pin:hover circle,.of-pin:focus circle,.of-pin.on circle{fill:#f5a800;r:11}
+.of-pin text{font:700 15px system-ui,sans-serif;fill:#fff;paint-order:stroke;stroke:#14224a;stroke-width:3.5px;pointer-events:none}
+.of-lista{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.of-lista a{display:block;padding:12px 14px;border-radius:12px;background:#fffdf7;border:2px solid rgba(75,42,123,.25);color:#2a1a14;text-decoration:none;font-weight:700;line-height:1.3}
+.of-lista a:hover{border-color:#d4208f}
+.of-lista small{display:block;margin-top:3px;font-weight:400;opacity:.75}
+.of-h{margin:22px 0 8px;font-size:20px}
+/* linha do tempo */
+.of-tl{position:relative;margin:18px 0 0;padding:0 0 0 22px;border-left:4px solid #d4208f}
+.of-sec{margin:26px 0 8px -22px;padding:4px 14px;display:inline-block;border-radius:99px;background:#4b2a7b;color:#fff;font-weight:800}
+.of-ev{position:relative;margin:0 0 12px}
+.of-ev::before{content:"";position:absolute;left:-30px;top:12px;width:12px;height:12px;border-radius:50%;background:#f5a800;border:3px solid #4b2a7b}
+.of-ev a{display:block;padding:10px 14px;border-radius:12px;background:#fffdf7;border:2px solid rgba(75,42,123,.25);color:#2a1a14;text-decoration:none;line-height:1.3}
+.of-ev a:hover{border-color:#d4208f}.of-ev b{color:#d4208f;margin-right:6px}
+/* hub */
+.of-hub{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:20px 0}
+.of-hub a{display:block;padding:18px;border-radius:16px;text-decoration:none;color:#fff;background:linear-gradient(135deg,#4b2a7b,#d4208f);box-shadow:0 8px 22px -10px rgba(75,42,123,.8)}
+.of-hub a:nth-child(2n){background:linear-gradient(135deg,#00a3c7,#4b2a7b)}.of-hub a:nth-child(3n){background:linear-gradient(135deg,#e5322d,#f5a800)}
+.of-hub b{display:block;font-size:18px;margin:6px 0 4px}.of-hub span{font-size:30px}.of-hub small{opacity:.9;font-size:14px;line-height:1.35;display:block}
+/* placar */
+.of-placar{margin:14px 0;padding:0;list-style:none;counter-reset:p}
+.of-placar li{display:flex;justify-content:space-between;gap:10px;padding:9px 14px;margin:6px 0;border-radius:10px;background:#fffdf7;border:2px solid rgba(75,42,123,.2);font-weight:700}
+.of-placar li::before{counter-increment:p;content:counter(p) "º";color:#d4208f;margin-right:8px}
+.of-placar li span:first-of-type{flex:1}
+/* som ambiente */
+.amb-bt{position:fixed;left:14px;bottom:14px;z-index:2147482000;width:44px;height:44px;border-radius:50%;border:2px solid #f5a800;background:#2a1a55;color:#fff;font-size:20px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.amb-bt[aria-pressed=true]{background:#d4208f}
+.of-pin text{display:none}.of-pin:hover text,.of-pin:focus text,.of-pin.on text{display:block}
+.of-pin:focus{outline:none}
+.of-ac{text-align:center}
+.of-nav{margin:6px 0 0}
+.of-mapa .terra{stroke-width:.3}
+.bj-card .bj-jogo,.bj-card .bj-jogo b{color:#fff}.bj-card .bj-jogo span{color:#ffd77a}.bj-card .bj-jogo.bj-ok span{color:#9bffcb}
+.bj-card .bj-pend{color:#2a1a55}.bj-card .bj-cont{color:#fff}
+.bj-card p{color:#fff}

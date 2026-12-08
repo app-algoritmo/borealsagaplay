@@ -3,8 +3,32 @@ titulo: Novidades
 resumo: 'O que há de novo no Boreal Saga Play: jogos, histórias, idiomas e recursos. Atualizado a cada novidade.'
 olho: Boletim do Boreal Saga Play
 template: novidades
-atualizado: 03-12-2026
+atualizado: 08-12-2026
 itens:
+- id: desafio-do-dia
+  iso: '2026-12-08'
+  data: 8 de dezembro de 2026
+  tag: Recurso
+  titulo: 'Desafio do dia, sequência e meta da semana'
+  texto: 'Todo dia há um jogo escolhido para todos os leitores (o dia muda à meia-noite da Noruega). Vença-o e ganhe um pacote de figurinhas; a cada 7 dias seguidos, mais dois. Vencer 5 jogos diferentes na semana rende outro pacote. O cartão aparece na vitrine de jogos e na Minha Página.'
+  link: /pt/jogos/
+  rotulo: 'Ver o desafio'
+- id: oficina-viking
+  iso: '2026-12-08'
+  data: 8 de dezembro de 2026
+  tag: Recurso
+  titulo: 'Oficina Viking'
+  texto: 'Escreva seu nome em runas, descubra seu nome viking, veja qual deus nórdico você é, explore o mapa do mundo viking e a linha do tempo das histórias. Dá para baixar e compartilhar a imagem do resultado.'
+  link: /pt/oficina-viking/
+  rotulo: 'Abrir a Oficina'
+- id: descobrir-instalar
+  iso: '2026-12-08'
+  data: 8 de dezembro de 2026
+  tag: Recurso
+  titulo: 'Descobrir jogos, som ambiente e app instalável'
+  texto: 'A vitrine de jogos ganhou os filtros “Novos” e “Para vencer”. As figurinhas raras agora têm efeitos e som ao abrir. Há um botão de som ambiente (vento do norte) e o site pode ser instalado como app no celular. Também há um placar semanal para quem tem conta.'
+  link: /pt/jogos/
+  rotulo: 'Ver os jogos'
 - id: jogos-explorar-alcancar
   iso: '2026-12-03'
   data: 3 de dezembro de 2026

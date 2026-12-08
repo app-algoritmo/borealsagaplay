@@ -111,6 +111,7 @@
     function comecar() {
       score = 0; combo = 0; comboT = 0; tPlay = 0; novo = false; mist = 0; medal = 0; prev = {}; grace = 0.5;
       var h = api.h; burst(api.w / 2, h / 2, 26, CORES.concat(['#ffe9a8']), 220, 40, 0.8, 3); SOM.inicio();
+      try { lsSet('bt_ult', JSON.stringify({ id: id, u: location.pathname, t: Date.now() })); } catch (e) {}
     }
     function vencer() {
       var b = Math.round((500 + Math.max(0, 60 - tPlay) * 10) * mult()); score += b;
@@ -118,6 +119,7 @@
       flash = { c: '255,216,138', a: 0.35 }; SOM.vitoria(); fecharPts();
       medal = mist === 0 ? (dif >= 1 ? 3 : 2) : mist <= 1 ? 2 : 1;
       if (medal > med(dif)) lsSet('bt_med_' + id + '_' + dif, String(medal));
+      try { document.dispatchEvent(new CustomEvent('bt:vitoria', { detail: { id: id, medal: medal, dif: dif, score: score } })); } catch (e) {}
     }
     function perder() {
       shake = 0.7; shT = 0.7; flash = { c: '255,50,40', a: 0.4 };
@@ -520,4 +522,6 @@
     window['__jogo_' + def.canvas] = { fx: fx, api: api, jogo: jogo, entrar: entrar, sair: sair, estado: function () { var e = fx._dbg(); e.pausa = pausado; return e; } };
   }
   window.BTJogo = { registrar: registrar };
+  /* Desafio do dia, sequência e meta da semana: um módulo só, carregado junto de qualquer jogo. */
+  (function () { if (window.BTJog || document.querySelector('script[data-jogador]')) return; var s = document.createElement('script'); s.src = '/g/jogador.js?v=1'; s.defer = true; s.setAttribute('data-jogador', '1'); document.head.appendChild(s); })();
 })();

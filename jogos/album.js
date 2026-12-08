@@ -349,6 +349,11 @@
         S.won[id] = 1; S.wpk++; ganhos++;
       }
     } catch (e) {}
+    /* Desafio do dia, sequência e meta da semana (jogador.js) deixam pacotes em bt_jog_v1.pend. */
+    try {
+      var J = JSON.parse(lsGet('bt_jog_v1') || 'null');
+      if (J && J.pend > 0) { var q = Math.min(J.pend, 20); S.wpk += q; ganhos += q; J.pend = 0; lsSet('bt_jog_v1', JSON.stringify(J)); }
+    } catch (e) {}
     salvar();
     return ganhos;
   }
@@ -942,6 +947,34 @@
     }
     function tudo() { desenharTopo(); desenharBolsa(); desenharTabs(); desenharPagina(); desenharRep(); desenharTr(); desenharRodape(); }
 
+    /* Figurinha rara ou melhor: raios, fagulhas, som e vibração (nada disso com movimento reduzido). */
+    var ACX = null;
+    function somRaro(q) {
+      if (lsGet('bt_mudo') === '1') return;
+      try {
+        var C = window.AudioContext || window.webkitAudioContext; if (!C) return; ACX = ACX || new C(); if (ACX.state === 'suspended') ACX.resume();
+        var notas = q === 3 ? [523, 659, 784, 1047, 1319] : [523, 659, 784];
+        notas.forEach(function (f, i) {
+          var o = ACX.createOscillator(), g = ACX.createGain(), t0 = ACX.currentTime + i * 0.09;
+          o.type = q === 3 ? 'triangle' : 'sine'; o.frequency.value = f;
+          g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(0.14, t0 + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t0 + (q === 3 ? 0.9 : 0.5));
+          o.connect(g); g.connect(ACX.destination); o.start(t0); o.stop(t0 + 1);
+        });
+      } catch (e) {}
+    }
+    function efeitoRaro(b, q) {
+      somRaro(q);
+      if (q === 3 && navigator.vibrate) { try { navigator.vibrate([40, 40, 90]); } catch (e) {} }
+      if (RM) return;
+      b.classList.add('raro-fx');
+      var cores = q === 3 ? ['#f0c15a', '#fff2b8', '#ffd84a'] : ['#c27cff', '#e6c8ff', '#ffffff'];
+      for (var i = 0; i < (q === 3 ? 18 : 10); i++) {
+        var s = document.createElement('i'); s.className = 'sg-fagulha';
+        var ang = Math.random() * 6.283, d = 60 + Math.random() * 90;
+        s.style.cssText = '--dx:' + Math.round(Math.cos(ang) * d) + 'px;--dy:' + Math.round(Math.sin(ang) * d) + 'px;background:' + cores[i % cores.length] + ';animation-delay:' + Math.round(Math.random() * 180) + 'ms';
+        b.appendChild(s); setTimeout((function (n) { return function () { n.remove(); }; })(s), 1500);
+      }
+    }
     /* --- pacote --- */
     function onAbrir() {
       var cartas = abrirPacote(); if (!cartas) return;
@@ -961,6 +994,7 @@
         b.classList.add('virada'); vistas++;
         var c = cartas[+b.getAttribute('data-i')], x = c.x;
         b.setAttribute('aria-label', TX.num + ' ' + pad(x.n) + ' — ' + x.t + ', ' + TX.rar[x.q] + ', ' + (c.nova ? TX.nova : TX.repetida));
+        if (x.q >= 2) efeitoRaro(b, x.q);
         if (vistas === 3) { rev.hidden = true; ok.hidden = false; ok.focus(); }
       }
       dlg.querySelectorAll('.sg-pc').forEach(function (b) { b.onclick = function () { virar(b); }; });

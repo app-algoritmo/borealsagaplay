@@ -230,5 +230,11 @@
   var n = 0, t = setInterval(function () { if (ajustar() || ++n > 20) clearInterval(t); }, 500);
 })();
 </script>
+<script defer src="/g/ambiente.js?v=1"></script>
+<script>
+/* App instalável: o service worker só guarda cópias; as páginas sempre vêm da rede primeiro. */
+window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); window.__btInstalar = e; document.dispatchEvent(new Event('bt:instalar')); });
+if ('serviceWorker' in navigator && location.protocol === 'https:') window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+</script>
 </body>
 </html>

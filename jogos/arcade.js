@@ -79,6 +79,16 @@
     });
   }
 
+  /* ── Já venci este jogo? (qualquer dificuldade) ── */
+  var LG = /^\/(pt|no|es)\//.exec(location.pathname); LG = LG ? LG[1] : 'en';
+  function venceu(c) {
+    var lst = (window.BT_JOGOS || {})[LG] || [], u = c.getAttribute('href'), id = null;
+    for (var i = 0; i < lst.length; i++) if (lst[i][2] === u) { id = lst[i][0]; break; }
+    if (!id) return false;
+    try { for (var d = 0; d < 4; d++) if (parseInt(localStorage.getItem('bt_med_' + id + '_' + d), 10) > 0) return true; } catch (e) {}
+    return false;
+  }
+
   /* ── Filtros por reino ── */
   var chips = Array.prototype.slice.call(document.querySelectorAll('.ax-chip'));
   chips.forEach(function (ch) {
@@ -87,7 +97,7 @@
       chips.forEach(function (o) { var on = o === ch; o.classList.toggle('ax-ativo', on); o.setAttribute('aria-pressed', on ? 'true' : 'false'); });
       var k = 0;
       cards.forEach(function (c) {
-        var mostra = f === 'todos' || c.getAttribute('data-reino') === f; c.hidden = !mostra;
+        var mostra = f === 'todos' || (f === 'novos' ? !!c.getAttribute('data-novo') : f === 'pendentes' ? !venceu(c) : c.getAttribute('data-reino') === f); c.hidden = !mostra;
         if (mostra) { c.classList.remove('ax-in'); void c.offsetWidth; c.style.setProperty('--i', k++); c.classList.add('ax-in'); }
       });
     });

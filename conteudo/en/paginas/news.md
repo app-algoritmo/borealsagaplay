@@ -3,8 +3,32 @@ titulo: News
 resumo: 'What is new at Boreal Saga Play: games, stories, languages and features. Updated with each piece of news.'
 olho: Boreal Saga Play bulletin
 template: novidades
-atualizado: 03-12-2026
+atualizado: 08-12-2026
 itens:
+- id: desafio-do-dia
+  iso: '2026-12-08'
+  data: December 8, 2026
+  tag: Feature
+  titulo: 'Daily challenge, streak and weekly goal'
+  texto: 'Every day one game is picked for all readers (the day changes at midnight in Norway). Win it and get a sticker pack; every 7 days in a row, two more. Winning 5 different games in a week earns another pack. The card appears on the games page and on My Page.'
+  link: /games/
+  rotulo: 'See the challenge'
+- id: oficina-viking
+  iso: '2026-12-08'
+  data: December 8, 2026
+  tag: Feature
+  titulo: 'Viking Workshop'
+  texto: 'Write your name in runes, find your Viking name, see which Norse god you are, and explore the Viking world map and the timeline of stories. You can download and share the result image.'
+  link: /viking-workshop/
+  rotulo: 'Open the Workshop'
+- id: descobrir-instalar
+  iso: '2026-12-08'
+  data: December 8, 2026
+  tag: Feature
+  titulo: 'Discover games, ambient sound and an installable app'
+  texto: 'The games page now has “New” and “Still to win” filters. Rare stickers get effects and sound when opened. There is an ambient sound button (northern wind), and the site can be installed as a phone app. A weekly leaderboard is there for players with an account.'
+  link: /games/
+  rotulo: 'See the games'
 - id: jogos-explorar-alcancar
   iso: '2026-12-03'
   data: December 3, 2026

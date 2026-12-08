@@ -119,6 +119,7 @@ pt:
       - { rotulo: Fale conosco, url: /pt/contato/ }
       - { rotulo: Novidades, url: /pt/novidades/ }
       - { rotulo: Minha Página, url: /pt/minha-pagina/ }
+      - { rotulo: Oficina Viking, url: /pt/oficina-viking/ }
       - { rotulo: Perguntas frequentes, url: /pt/perguntas-frequentes/ }
       - { rotulo: Apoie o site, url: /pt/apoie/ }
     links_legal:
@@ -148,6 +149,12 @@ pt:
     minha: minha-pagina
     galeria: galeria
     album: album
+    of_hub: oficina-viking
+    of_runas: seu-nome-em-runas
+    of_nome: seu-nome-viking
+    of_deus: qual-deus-nordico-voce-e
+    of_mapa: mapa-do-mundo-viking
+    of_linha: linha-do-tempo-viking
     vr: vr
     headsets: headsets-compativeis
     reinos: reinos
@@ -1242,6 +1249,7 @@ en:
       - { rotulo: Contact us, url: /contact/ }
       - { rotulo: News, url: /news/ }
       - { rotulo: My Page, url: /my-page/ }
+      - { rotulo: Viking Workshop, url: /viking-workshop/ }
       - { rotulo: FAQ, url: /faq/ }
       - { rotulo: Support the site, url: /support/ }
     links_legal:
@@ -1268,6 +1276,12 @@ en:
     minha: my-page
     galeria: gallery
     album: album
+    of_hub: viking-workshop
+    of_runas: your-name-in-runes
+    of_nome: your-viking-name
+    of_deus: which-norse-god-are-you
+    of_mapa: viking-world-map
+    of_linha: viking-timeline
     vr: vr
     headsets: compatible-headsets
     reinos: realms
@@ -2362,6 +2376,7 @@ en:
       - { rotulo: Kontakt oss, url: /no/kontakt/ }
       - { rotulo: Nyheter, url: /no/nyheter/ }
       - { rotulo: Min side, url: /no/min-side/ }
+      - { rotulo: Vikingverksted, url: /no/vikingverksted/ }
       - { rotulo: Spørsmål og svar, url: /no/sporsmal-og-svar/ }
       - { rotulo: Støtt nettstedet, url: /no/stott/ }
     links_legal:
@@ -2388,6 +2403,12 @@ en:
     minha: min-side
     galeria: galleri
     album: album
+    of_hub: vikingverksted
+    of_runas: navnet-ditt-i-runer
+    of_nome: vikingnavnet-ditt
+    of_deus: hvilken-norron-gud-er-du
+    of_mapa: vikingverdenens-kart
+    of_linha: vikingtidens-tidslinje
     vr: vr
     headsets: kompatible-vr-briller
     reinos: rikene
@@ -3482,6 +3503,7 @@ es:
       - { rotulo: Contacto, url: /es/contacto/ }
       - { rotulo: Novedades, url: /es/novedades/ }
       - { rotulo: Mi página, url: /es/mi-pagina/ }
+      - { rotulo: Taller vikingo, url: /es/taller-vikingo/ }
       - { rotulo: Preguntas frecuentes, url: /es/preguntas-frecuentes/ }
       - { rotulo: Apoya el sitio, url: /es/apoya/ }
     links_legal:
@@ -3508,6 +3530,12 @@ es:
     minha: mi-pagina
     galeria: galeria
     album: album
+    of_hub: taller-vikingo
+    of_runas: tu-nombre-en-runas
+    of_nome: tu-nombre-vikingo
+    of_deus: que-dios-nordico-eres
+    of_mapa: mapa-del-mundo-vikingo
+    of_linha: linea-del-tiempo-vikinga
     vr: vr
     headsets: visores-compatibles
     reinos: reinos

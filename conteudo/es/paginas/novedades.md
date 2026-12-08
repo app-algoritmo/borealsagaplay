@@ -3,8 +3,32 @@ titulo: Novedades
 resumo: 'Qué hay de nuevo en Boreal Saga Play: juegos, historias, idiomas y funciones. Se actualiza con cada novedad.'
 olho: Boletín de Boreal Saga Play
 template: novidades
-atualizado: 03-12-2026
+atualizado: 08-12-2026
 itens:
+- id: desafio-do-dia
+  iso: '2026-12-08'
+  data: 8 de diciembre de 2026
+  tag: Función
+  titulo: 'Reto del día, racha y meta de la semana'
+  texto: 'Cada día se elige un juego para todos los lectores (el día cambia a medianoche en Noruega). Supéralo y consigue un sobre de cromos; cada 7 días seguidos, dos más. Superar 5 juegos distintos en la semana da otro sobre. La tarjeta aparece en la página de juegos y en Mi página.'
+  link: /es/juegos/
+  rotulo: 'Ver el reto'
+- id: oficina-viking
+  iso: '2026-12-08'
+  data: 8 de diciembre de 2026
+  tag: Función
+  titulo: 'Taller vikingo'
+  texto: 'Escribe tu nombre en runas, descubre tu nombre vikingo, mira qué dios nórdico eres y explora el mapa del mundo vikingo y la línea del tiempo de las historias. Puedes descargar y compartir la imagen del resultado.'
+  link: /es/taller-vikingo/
+  rotulo: 'Abrir el taller'
+- id: descobrir-instalar
+  iso: '2026-12-08'
+  data: 8 de diciembre de 2026
+  tag: Función
+  titulo: 'Descubrir juegos, sonido ambiente y app instalable'
+  texto: 'La página de juegos tiene ahora los filtros «Nuevos» y «Por superar». Los cromos raros tienen efectos y sonido al abrirse. Hay un botón de sonido ambiente (viento del norte) y el sitio se puede instalar como app en el móvil. Hay también una clasificación semanal para quien tiene cuenta.'
+  link: /es/juegos/
+  rotulo: 'Ver los juegos'
 - id: jogos-explorar-alcancar
   iso: '2026-12-03'
   data: 3 de diciembre de 2026
