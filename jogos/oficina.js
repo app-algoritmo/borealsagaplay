@@ -5,35 +5,35 @@
   var P = location.pathname, L = P.indexOf('/pt/') === 0 ? 'pt' : P.indexOf('/no/') === 0 ? 'no' : P.indexOf('/es/') === 0 ? 'es' : 'en';
   var PRE = { pt: '/pt/', en: '/', no: '/no/', es: '/es/' }[L];
   var SLUG = {
-    pt: { hub: 'oficina-viking', runas: 'seu-nome-em-runas', nome: 'seu-nome-viking', deus: 'qual-deus-nordico-voce-e', mapa: 'mapa-do-mundo-viking', linha: 'linha-do-tempo-viking' },
-    en: { hub: 'viking-workshop', runas: 'your-name-in-runes', nome: 'your-viking-name', deus: 'which-norse-god-are-you', mapa: 'viking-world-map', linha: 'viking-timeline' },
-    no: { hub: 'vikingverksted', runas: 'navnet-ditt-i-runer', nome: 'vikingnavnet-ditt', deus: 'hvilken-norron-gud-er-du', mapa: 'vikingverdenens-kart', linha: 'vikingtidens-tidslinje' },
-    es: { hub: 'taller-vikingo', runas: 'tu-nombre-en-runas', nome: 'tu-nombre-vikingo', deus: 'que-dios-nordico-eres', mapa: 'mapa-del-mundo-vikingo', linha: 'linea-del-tiempo-vikinga' }
+    pt: { hub: 'oficina-viking', runas: 'seu-nome-em-runas', nome: 'seu-nome-viking', deus: 'qual-deus-nordico-voce-e', mapa: 'mapa-do-mundo-viking', linha: 'linha-do-tempo-viking', retrato: 'retrato-viking' },
+    en: { hub: 'viking-workshop', runas: 'your-name-in-runes', nome: 'your-viking-name', deus: 'which-norse-god-are-you', mapa: 'viking-world-map', linha: 'viking-timeline', retrato: 'viking-portrait' },
+    no: { hub: 'vikingverksted', runas: 'navnet-ditt-i-runer', nome: 'vikingnavnet-ditt', deus: 'hvilken-norron-gud-er-du', mapa: 'vikingverdenens-kart', linha: 'vikingtidens-tidslinje', retrato: 'vikingportrett' },
+    es: { hub: 'taller-vikingo', runas: 'tu-nombre-en-runas', nome: 'tu-nombre-vikingo', deus: 'que-dios-nordico-eres', mapa: 'mapa-del-mundo-vikingo', linha: 'linea-del-tiempo-vikinga', retrato: 'retrato-vikingo' }
   }[L];
   function url(k) { return PRE + SLUG[k] + '/'; }
   var TX = {
-    pt: { instalar: 'Instalar o app no celular', hub: [['runas', '🪨', 'Seu nome em runas', 'Escreva seu nome no alfabeto dos vikings e baixe a imagem.'], ['nome', '⚔️', 'Seu nome viking', 'Descubra como você seria chamado numa saga.'], ['deus', '⚡', 'Qual deus nórdico é você?', 'Sete perguntas e um resultado entre dez deuses.'], ['mapa', '🗺️', 'Mapa do mundo viking', 'Toque num lugar e veja as histórias que passam por ele.'], ['linha', '⏳', 'Linha do tempo', 'Das primeiras incursões ao fim da Idade Média.']],
+    pt: { instalar: 'Instalar o app no celular', hub: [['runas', '🪨', 'Seu nome em runas', 'Escreva seu nome no alfabeto dos vikings e baixe a imagem.'], ['nome', '⚔️', 'Seu nome viking', 'Descubra como você seria chamado numa saga.'], ['deus', '⚡', 'Qual deus nórdico é você?', 'Sete perguntas e um resultado entre dez deuses.'], ['mapa', '🗺️', 'Mapa do mundo viking', 'Toque num lugar e veja as histórias que passam por ele.'], ['linha', '⏳', 'Linha do tempo', 'Das primeiras incursões ao fim da Idade Média.'], ['retrato', '🛡️', 'Retrato viking', 'Selfie ou foto da galeria: capacete, barba e pintura de guerra.']],
       seuNome: 'Seu nome', seuNomeDica: 'Digite seu nome…', antigo: 'Futhark Antigo (24 runas)', novo: 'Futhark Recente (16 runas, Era Viking)', fazer: 'Escrever em runas', baixar: 'Baixar imagem', compartilhar: 'Compartilhar', copiado: 'Link copiado',
       aviso: 'Transliteração aproximada: os vikings escreviam como falavam, sem regras fixas de ortografia.', masc: 'Masculino', fem: 'Feminino', gerar: 'Gerar meu nome', outro: 'Outro nome', filho: function (n, f) { return n + (f ? 'dóttir' : 'son'); },
       jogar: 'Fazer de novo', resultado: 'Seu resultado', pergunta: function (i, n) { return 'Pergunta ' + i + ' de ' + n; },
       semHist: 'Nenhuma história com este lugar ainda.', hist: function (n) { return n + (n === 1 ? ' história' : ' histórias'); }, toque: 'Toque num ponto do mapa.', mais: function (n) { return '+ ' + n + ' outras'; },
       sec: function (c) { return 'Século ' + rom(c); }, anos: function (n) { return n + ' histórias com data no título'; }, ir: 'Ir para',
       placar: 'Placar da semana', jogoSem: 'Jogo da semana', semConta: 'Entre na conta do Álbum para aparecer no placar.', semApelido: 'Escolha um apelido nas Trocas do Álbum para aparecer no placar.', vazio: 'Ninguém pontuou ainda. Seja o primeiro!', voce: 'você', pts: 'pts', jogarAgora: 'Jogar agora', erro: 'Placar indisponível agora.', aviso2: 'As pontuações vêm do aparelho de cada jogador: é uma brincadeira, sem prêmio.' },
-    en: { instalar: 'Install the app on your phone', hub: [['runas', '🪨', 'Your name in runes', 'Write your name in the Viking alphabet and download the image.'], ['nome', '⚔️', 'Your Viking name', 'Find out what a saga would call you.'], ['deus', '⚡', 'Which Norse god are you?', 'Seven questions and a result among ten gods.'], ['mapa', '🗺️', 'Viking world map', 'Tap a place to see the stories that pass through it.'], ['linha', '⏳', 'Timeline', 'From the first raids to the end of the Middle Ages.']],
+    en: { instalar: 'Install the app on your phone', hub: [['runas', '🪨', 'Your name in runes', 'Write your name in the Viking alphabet and download the image.'], ['nome', '⚔️', 'Your Viking name', 'Find out what a saga would call you.'], ['deus', '⚡', 'Which Norse god are you?', 'Seven questions and a result among ten gods.'], ['mapa', '🗺️', 'Viking world map', 'Tap a place to see the stories that pass through it.'], ['linha', '⏳', 'Timeline', 'From the first raids to the end of the Middle Ages.'], ['retrato', '🛡️', 'Viking portrait', 'Selfie or gallery photo: helmet, beard and war paint.']],
       seuNome: 'Your name', seuNomeDica: 'Type your name…', antigo: 'Elder Futhark (24 runes)', novo: 'Younger Futhark (16 runes, Viking Age)', fazer: 'Write in runes', baixar: 'Download image', compartilhar: 'Share', copiado: 'Link copied',
       aviso: 'Approximate transliteration: Vikings wrote the way they spoke, with no fixed spelling rules.', masc: 'Male', fem: 'Female', gerar: 'Get my name', outro: 'Another name', filho: function (n, f) { return n + (f ? 'dottir' : 'son'); },
       jogar: 'Do it again', resultado: 'Your result', pergunta: function (i, n) { return 'Question ' + i + ' of ' + n; },
       semHist: 'No stories with this place yet.', hist: function (n) { return n + (n === 1 ? ' story' : ' stories'); }, toque: 'Tap a point on the map.', mais: function (n) { return '+ ' + n + ' more'; },
       sec: function (c) { return ord(c) + ' century'; }, anos: function (n) { return n + ' stories with a date in the title'; }, ir: 'Jump to',
       placar: 'Weekly leaderboard', jogoSem: 'Game of the week', semConta: 'Sign in to your Album account to appear on the leaderboard.', semApelido: 'Pick a nickname in the Album Trades to appear on the leaderboard.', vazio: 'Nobody has scored yet. Be the first!', voce: 'you', pts: 'pts', jogarAgora: 'Play now', erro: 'Leaderboard unavailable right now.', aviso2: 'Scores come from each player’s device: it is just for fun, with no prize.' },
-    no: { instalar: 'Installer appen på telefonen', hub: [['runas', '🪨', 'Navnet ditt i runer', 'Skriv navnet ditt med vikingenes alfabet og last ned bildet.'], ['nome', '⚔️', 'Vikingnavnet ditt', 'Finn ut hva en saga ville kalt deg.'], ['deus', '⚡', 'Hvilken norrøn gud er du?', 'Sju spørsmål og et resultat blant ti guder.'], ['mapa', '🗺️', 'Vikingverdenens kart', 'Trykk på et sted og se historiene som går innom.'], ['linha', '⏳', 'Tidslinje', 'Fra de første raidene til slutten av middelalderen.']],
+    no: { instalar: 'Installer appen på telefonen', hub: [['runas', '🪨', 'Navnet ditt i runer', 'Skriv navnet ditt med vikingenes alfabet og last ned bildet.'], ['nome', '⚔️', 'Vikingnavnet ditt', 'Finn ut hva en saga ville kalt deg.'], ['deus', '⚡', 'Hvilken norrøn gud er du?', 'Sju spørsmål og et resultat blant ti guder.'], ['mapa', '🗺️', 'Vikingverdenens kart', 'Trykk på et sted og se historiene som går innom.'], ['linha', '⏳', 'Tidslinje', 'Fra de første raidene til slutten av middelalderen.'], ['retrato', '🛡️', 'Vikingportrett', 'Selfie eller galleribilde: hjelm, skjegg og krigsmaling.']],
       seuNome: 'Navnet ditt', seuNomeDica: 'Skriv navnet ditt …', antigo: 'Eldre futhark (24 runer)', novo: 'Yngre futhark (16 runer, vikingtid)', fazer: 'Skriv i runer', baixar: 'Last ned bilde', compartilhar: 'Del', copiado: 'Lenken er kopiert',
       aviso: 'Omtrentlig translitterasjon: vikingene skrev slik de snakket, uten faste rettskrivingsregler.', masc: 'Mann', fem: 'Kvinne', gerar: 'Lag navnet mitt', outro: 'Et annet navn', filho: function (n, f) { return n + (f ? 'sdatter' : 'sson'); },
       jogar: 'Gjør det på nytt', resultado: 'Resultatet ditt', pergunta: function (i, n) { return 'Spørsmål ' + i + ' av ' + n; },
       semHist: 'Ingen historier med dette stedet ennå.', hist: function (n) { return n + (n === 1 ? ' historie' : ' historier'); }, toque: 'Trykk på et punkt på kartet.', mais: function (n) { return '+ ' + n + ' til'; },
       sec: function (c) { return (c * 100) + '-tallet'; }, anos: function (n) { return n + ' historier med årstall i tittelen'; }, ir: 'Gå til',
       placar: 'Ukens poengliste', jogoSem: 'Ukens spill', semConta: 'Logg inn på albumkontoen for å være med på listen.', semApelido: 'Velg et kallenavn i albumets bytter for å være med på listen.', vazio: 'Ingen har poeng ennå. Bli den første!', voce: 'deg', pts: 'p', jogarAgora: 'Spill nå', erro: 'Poenglisten er utilgjengelig akkurat nå.', aviso2: 'Poengene kommer fra hver spillers enhet: det er bare for moro skyld, uten premie.' },
-    es: { instalar: 'Instalar la app en el móvil', hub: [['runas', '🪨', 'Tu nombre en runas', 'Escribe tu nombre con el alfabeto vikingo y descarga la imagen.'], ['nome', '⚔️', 'Tu nombre vikingo', 'Descubre cómo te llamaría una saga.'], ['deus', '⚡', '¿Qué dios nórdico eres?', 'Siete preguntas y un resultado entre diez dioses.'], ['mapa', '🗺️', 'Mapa del mundo vikingo', 'Toca un lugar y mira las historias que pasan por él.'], ['linha', '⏳', 'Línea del tiempo', 'De las primeras incursiones al fin de la Edad Media.']],
+    es: { instalar: 'Instalar la app en el móvil', hub: [['runas', '🪨', 'Tu nombre en runas', 'Escribe tu nombre con el alfabeto vikingo y descarga la imagen.'], ['nome', '⚔️', 'Tu nombre vikingo', 'Descubre cómo te llamaría una saga.'], ['deus', '⚡', '¿Qué dios nórdico eres?', 'Siete preguntas y un resultado entre diez dioses.'], ['mapa', '🗺️', 'Mapa del mundo vikingo', 'Toca un lugar y mira las historias que pasan por él.'], ['linha', '⏳', 'Línea del tiempo', 'De las primeras incursiones al fin de la Edad Media.'], ['retrato', '🛡️', 'Retrato vikingo', 'Selfie o foto de la galería: casco, barba y pintura de guerra.']],
       seuNome: 'Tu nombre', seuNomeDica: 'Escribe tu nombre…', antigo: 'Futhark antiguo (24 runas)', novo: 'Futhark reciente (16 runas, Era Vikinga)', fazer: 'Escribir en runas', baixar: 'Descargar imagen', compartilhar: 'Compartir', copiado: 'Enlace copiado',
       aviso: 'Transliteración aproximada: los vikingos escribían como hablaban, sin reglas fijas de ortografía.', masc: 'Masculino', fem: 'Femenino', gerar: 'Obtener mi nombre', outro: 'Otro nombre', filho: function (n, f) { return n + (f ? 'dóttir' : 'son'); },
       jogar: 'Hacerlo otra vez', resultado: 'Tu resultado', pergunta: function (i, n) { return 'Pregunta ' + i + ' de ' + n; },
@@ -317,6 +317,166 @@
     var n = 0, t = setInterval(function () { if ((window.BT_JOGOS && J.jogoSemana()) || ++n > 40) { clearInterval(t); if (J.jogoSemana()) desenhar(); } }, 150);
   }
 
+  /* ---------- retrato viking (a foto fica no aparelho: nada é enviado) ---------- */
+  var TR = {
+    pt: { tirar: '📷 Tirar selfie', escolher: '🖼️ Escolher foto', priv: 'A foto fica no seu aparelho: nada é enviado a nenhum servidor.', dica: 'Arraste o capacete até a sua cabeça. Com dois dedos (ou o controle de tamanho) ajuste o encaixe.', capacete: 'Capacete', capOp: ['Ferro', 'Pele', 'Faixa', 'Nenhum'], barba: 'Barba', barOp: ['Nenhuma', 'Curta', 'Longa', 'Tranças'], cor: 'Cor do cabelo e da barba', corOp: ['Loiro', 'Ruivo', 'Castanho', 'Preto', 'Grisalho'], guerra: 'Pintura de guerra', filtro: 'Estilo', filOp: ['Cor', 'Gravura', 'Gelo'], tam: 'Tamanho', giro: 'Girar', hor: 'Esquerda / direita', ver: 'Cima / baixo', nome: 'Seu nome (opcional, vai na faixa de baixo)', gen: 'Nome viking para', trocar: 'Trocar foto', erro: 'Não consegui abrir essa imagem.' },
+    en: { tirar: '📷 Take a selfie', escolher: '🖼️ Choose a photo', priv: 'Your photo stays on your device: nothing is uploaded to any server.', dica: 'Drag the helmet onto your head. Use two fingers (or the size slider) to fit it.', capacete: 'Helmet', capOp: ['Iron', 'Fur', 'Headband', 'None'], barba: 'Beard', barOp: ['None', 'Short', 'Long', 'Braided'], cor: 'Hair and beard color', corOp: ['Blond', 'Red', 'Brown', 'Black', 'Grey'], guerra: 'War paint', filtro: 'Style', filOp: ['Color', 'Engraving', 'Frost'], tam: 'Size', giro: 'Rotate', hor: 'Left / right', ver: 'Up / down', nome: 'Your name (optional, goes on the bottom banner)', gen: 'Viking name for', trocar: 'Change photo', erro: 'I could not open that image.' },
+    no: { tirar: '📷 Ta en selfie', escolher: '🖼️ Velg et bilde', priv: 'Bildet blir på enheten din: ingenting lastes opp til noen server.', dica: 'Dra hjelmen på plass over hodet. Bruk to fingre (eller størrelsesglideren) for å justere.', capacete: 'Hjelm', capOp: ['Jern', 'Pels', 'Pannebånd', 'Ingen'], barba: 'Skjegg', barOp: ['Ingen', 'Kort', 'Langt', 'Flettet'], cor: 'Hår- og skjeggfarge', corOp: ['Blond', 'Rød', 'Brun', 'Svart', 'Grå'], guerra: 'Krigsmaling', filtro: 'Stil', filOp: ['Farge', 'Gravyr', 'Frost'], tam: 'Størrelse', giro: 'Roter', hor: 'Venstre / høyre', ver: 'Opp / ned', nome: 'Navnet ditt (valgfritt, kommer på banneret nederst)', gen: 'Vikingnavn for', trocar: 'Bytt bilde', erro: 'Jeg kunne ikke åpne det bildet.' },
+    es: { tirar: '📷 Hacerme un selfie', escolher: '🖼️ Elegir una foto', priv: 'La foto se queda en tu dispositivo: no se sube a ningún servidor.', dica: 'Arrastra el casco hasta tu cabeza. Con dos dedos (o el control de tamaño) ajústalo.', capacete: 'Casco', capOp: ['Hierro', 'Piel', 'Cinta', 'Ninguno'], barba: 'Barba', barOp: ['Ninguna', 'Corta', 'Larga', 'Trenzas'], cor: 'Color del pelo y la barba', corOp: ['Rubio', 'Pelirrojo', 'Castaño', 'Negro', 'Canoso'], guerra: 'Pintura de guerra', filtro: 'Estilo', filOp: ['Color', 'Grabado', 'Hielo'], tam: 'Tamaño', giro: 'Girar', hor: 'Izquierda / derecha', ver: 'Arriba / abajo', nome: 'Tu nombre (opcional, va en la franja inferior)', gen: 'Nombre vikingo para', trocar: 'Cambiar foto', erro: 'No pude abrir esa imagen.' }
+  }[L];
+  var RW = 1080, RH = 1350, HAIR = ['#e3bf72', '#b5461f', '#6b4423', '#1f1b1b', '#b9b9b9'];
+  function tom(hex, f) { var n = parseInt(hex.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255; function c(v) { return Math.max(0, Math.min(255, Math.round(v * f))); } return 'rgb(' + c(r) + ',' + c(g) + ',' + c(b) + ')'; }
+  function alea(i) { var t = (i * 1831565813 + 1) | 0; t = Math.imul(t ^ (t >>> 15), 1 | t); t ^= t + Math.imul(t ^ (t >>> 7), 61 | t); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }
+  function aco(x) { var g = x.createLinearGradient(-58, 0, 58, 0); g.addColorStop(0, '#5a626e'); g.addColorStop(.3, '#d9dee5'); g.addColorStop(.6, '#8d96a2'); g.addColorStop(1, '#4a525d'); return g; }
+
+  /* tudo é desenhado numa unidade em que o rosto tem 100 de largura; (0,0) é o meio do rosto */
+  function rtCabelo(x, cor, topo) {
+    x.fillStyle = cor; x.strokeStyle = tom(cor, .6); x.lineWidth = 2;
+    [-1, 1].forEach(function (s) {
+      x.save(); x.scale(s, 1); x.beginPath(); x.moveTo(50, -40); x.bezierCurveTo(68, -6, 66, 60, 60, 118); x.lineTo(44, 112); x.bezierCurveTo(48, 60, 48, 0, 47, -40); x.closePath(); x.fill(); x.stroke(); x.restore();
+    });
+    if (topo) { x.beginPath(); x.moveTo(-56, -26); x.bezierCurveTo(-64, -84, -34, -96, 0, -96); x.bezierCurveTo(34, -96, 64, -84, 56, -26); x.bezierCurveTo(44, -50, 20, -58, 0, -58); x.bezierCurveTo(-20, -58, -44, -50, -56, -26); x.closePath(); x.fill(); x.stroke(); }
+  }
+  function rtFerro(x) {
+    x.lineJoin = 'round'; x.lineWidth = 2.4; x.strokeStyle = '#262a31'; x.fillStyle = aco(x);
+    x.beginPath(); x.moveTo(-58, -40); x.bezierCurveTo(-60, -74, -32, -94, 0, -94); x.bezierCurveTo(32, -94, 60, -74, 58, -40); x.closePath(); x.fill(); x.stroke();
+    x.beginPath(); x.moveTo(0, -94); x.lineTo(0, -41); x.lineWidth = 3; x.stroke(); x.strokeStyle = 'rgba(255,255,255,.35)'; x.lineWidth = 1.2; x.beginPath(); x.moveTo(-3, -90); x.lineTo(-3, -44); x.stroke();
+    x.lineWidth = 2.4; x.strokeStyle = '#262a31'; x.fillStyle = aco(x); x.beginPath(); x.rect(-60, -43, 120, 14); x.fill(); x.stroke();
+    x.fillStyle = '#f5d98a'; for (var i = -48; i <= 48; i += 16) { x.beginPath(); x.arc(i, -36, 2.6, 0, 7); x.fill(); }
+    x.fillStyle = aco(x); x.beginPath(); x.moveTo(-6, -29); x.lineTo(6, -29); x.lineTo(3.6, 12); x.lineTo(-3.6, 12); x.closePath(); x.fill(); x.lineWidth = 2; x.stroke();
+  }
+  function rtPele(x) {
+    var g = x.createLinearGradient(0, -100, 0, -30); g.addColorStop(0, '#9a7b55'); g.addColorStop(1, '#5a432b');
+    x.lineJoin = 'round'; x.lineWidth = 2.2; x.strokeStyle = '#3a2a1a'; x.fillStyle = g;
+    x.beginPath(); x.moveTo(-62, -34); x.bezierCurveTo(-68, -88, -34, -104, 0, -104); x.bezierCurveTo(34, -104, 68, -88, 62, -34);
+    for (var xx = 62; xx > -62; xx -= 12.4) x.quadraticCurveTo(xx - 6.2, -22, xx - 12.4, -34);
+    x.closePath(); x.fill(); x.stroke();
+    x.save(); x.clip(); for (var i = 0; i < 90; i++) { var px = -64 + alea(i) * 128, py = -108 + alea(i + 200) * 84, a = alea(i + 400) * 1.2 - .6; x.strokeStyle = i % 3 ? 'rgba(230,205,160,.55)' : 'rgba(40,26,14,.5)'; x.lineWidth = 1.6; x.beginPath(); x.moveTo(px, py); x.lineTo(px + Math.sin(a) * 7, py + Math.cos(a) * 7); x.stroke(); } x.restore();
+  }
+  function rtFaixa(x) {
+    x.lineJoin = 'round'; x.fillStyle = '#a3201f'; x.strokeStyle = '#4a0c0c'; x.lineWidth = 2;
+    x.beginPath(); x.moveTo(-58, -44); x.quadraticCurveTo(0, -52, 58, -44); x.lineTo(58, -30); x.quadraticCurveTo(0, -38, -58, -30); x.closePath(); x.fill(); x.stroke();
+    x.strokeStyle = '#f5c04a'; x.lineWidth = 2; x.beginPath(); for (var i = -50; i <= 50; i += 10) { x.lineTo(i, -39 + (i / 10 % 2 ? -3 : 3) + Math.abs(i) * .02); } x.stroke();
+    x.fillStyle = '#a3201f'; x.strokeStyle = '#4a0c0c'; x.lineWidth = 2;
+    x.beginPath(); x.moveTo(56, -38); x.lineTo(72, -10); x.lineTo(62, -8); x.lineTo(50, -32); x.closePath(); x.fill(); x.stroke();
+    x.beginPath(); x.moveTo(56, -38); x.lineTo(80, -24); x.lineTo(72, -16); x.lineTo(50, -34); x.closePath(); x.fill(); x.stroke();
+  }
+  function rtBarba(x, tipo, cor) {
+    var oy = tipo === 2 ? 152 : tipo === 3 ? 96 : 84, escuro = tom(cor, .6);
+    x.lineJoin = 'round'; x.fillStyle = cor; x.strokeStyle = escuro; x.lineWidth = 2;
+    x.beginPath(); x.moveTo(-50, -4); x.bezierCurveTo(-56, 40, tipo === 2 ? -48 : -46, tipo === 2 ? 110 : 76, tipo === 2 ? 0 : -18, oy);
+    if (tipo !== 2) x.quadraticCurveTo(0, oy + 8, 18, oy);
+    x.bezierCurveTo(tipo === 2 ? 48 : 46, tipo === 2 ? 110 : 76, 56, 40, 50, -4);
+    x.bezierCurveTo(44, 12, 36, 22, 32, 34); x.quadraticCurveTo(0, 52, -32, 34); x.bezierCurveTo(-36, 22, -44, 12, -50, -4); x.closePath(); x.fill(); x.stroke();
+    x.save(); x.clip(); x.lineWidth = 1.4;
+    for (var i = 0; i < 110; i++) { var px = -56 + alea(i + 7) * 112, py = 0 + alea(i + 300) * (oy + 6), l = 10 + alea(i + 600) * 16; x.strokeStyle = i % 2 ? tom(cor, .78) : tom(cor, 1.2); x.globalAlpha = .55; x.beginPath(); x.moveTo(px, py); x.quadraticCurveTo(px + (px > 0 ? 2 : -2), py + l / 2, px * .94, py + l); x.stroke(); }
+    x.restore(); x.globalAlpha = 1;
+    [-1, 1].forEach(function (s) { x.save(); x.scale(s, 1); x.fillStyle = cor; x.strokeStyle = escuro; x.lineWidth = 2; x.beginPath(); x.moveTo(0, 19); x.bezierCurveTo(10, 15, 24, 18, 36, 31); x.bezierCurveTo(40, 38, 33, 42, 27, 35); x.bezierCurveTo(19, 28, 9, 28, 0, 28); x.closePath(); x.fill(); x.stroke(); x.restore(); });
+    if (tipo === 3) { [-14, 14].forEach(function (bx) { for (var k = 0; k < 6; k++) { x.fillStyle = k % 2 ? tom(cor, .8) : cor; x.strokeStyle = escuro; x.lineWidth = 1.5; x.beginPath(); x.ellipse(bx + (k % 2 ? -1.5 : 1.5), 90 + k * 8, 7, 5.2, 0, 0, 7); x.fill(); x.stroke(); } x.fillStyle = '#f5c04a'; x.strokeStyle = '#8a5a00'; x.beginPath(); x.arc(bx, 141, 5.5, 0, 7); x.fill(); x.stroke(); }); }
+  }
+  function rtGuerra(x) {
+    x.save(); x.lineCap = 'round'; x.strokeStyle = 'rgba(22,72,150,.78)'; x.lineWidth = 6;
+    for (var i = 0; i < 3; i++) { x.beginPath(); x.moveTo(14 + i * 9, -6 + i * 1); x.lineTo(26 + i * 9, 26 + i * 1); x.stroke(); }
+    x.restore();
+  }
+  function rtFiltro(c, f) {
+    var x = c.getContext('2d'), d = x.getImageData(0, 0, c.width, c.height), p = d.data, i, r, g, b, l;
+    for (i = 0; i < p.length; i += 4) {
+      r = p[i]; g = p[i + 1]; b = p[i + 2]; l = .3 * r + .59 * g + .11 * b;
+      if (f === 0) { r = l + (r - l) * 1.12; g = l + (g - l) * 1.12; b = l + (b - l) * 1.12; r = (r - 128) * 1.07 + 132; g = (g - 128) * 1.07 + 130; b = (b - 128) * 1.07 + 126; }
+      else if (f === 1) { l = (l - 128) * 1.25 + 126; r = l * 1.08 + 10; g = l * .97 + 4; b = l * .78; }
+      else { r = l + (r - l) * .45; g = l + (g - l) * .45; b = l + (b - l) * .45; r = ((r - 128) * 1.1 + 128) * .9; g = ((g - 128) * 1.1 + 128) * .99; b = ((b - 128) * 1.1 + 128) * 1.14 + 6; }
+      p[i] = r < 0 ? 0 : r > 255 ? 255 : r; p[i + 1] = g < 0 ? 0 : g > 255 ? 255 : g; p[i + 2] = b < 0 ? 0 : b > 255 ? 255 : b;
+    }
+    x.putImageData(d, 0, 0);
+    var v = x.createRadialGradient(RW / 2, RH * .42, RW * .35, RW / 2, RH * .5, RW * .95); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(10,6,30,.55)'); x.fillStyle = v; x.fillRect(0, 0, RW, RH);
+  }
+  function rtBase(im, f) {
+    var c = document.createElement('canvas'); c.width = RW; c.height = RH; var x = c.getContext('2d'), s = Math.max(RW / im.naturalWidth, RH / im.naturalHeight), w = im.naturalWidth * s, h = im.naturalHeight * s;
+    x.imageSmoothingQuality = 'high'; x.drawImage(im, (RW - w) / 2, (RH - h) / 2, w, h); rtFiltro(c, f); return c;
+  }
+  function rtFit(x, t, max, px, fam, peso) { var s = px; x.font = peso + ' ' + s + 'px ' + fam; while (x.measureText(t).width > max && s > 20) { s -= 2; x.font = peso + ' ' + s + 'px ' + fam; } }
+  function rtDesenhar(c, S, base) {
+    var x = c.getContext('2d'); x.clearRect(0, 0, RW, RH); x.drawImage(base, 0, 0);
+    x.save(); x.translate(S.x, S.y); x.rotate(S.rot * Math.PI / 180); var k = S.w / 100; x.scale(k, k);
+    var cor = HAIR[S.cor];
+    if (S.guerra) rtGuerra(x);
+    rtCabelo(x, cor, S.cap >= 2);
+    if (S.bar) rtBarba(x, S.bar, cor);
+    if (S.cap === 0) rtFerro(x); else if (S.cap === 1) rtPele(x); else if (S.cap === 2) rtFaixa(x);
+    x.restore();
+    x.strokeStyle = '#f5a800'; x.lineWidth = 10; x.strokeRect(30, 30, RW - 60, RH - 60);
+    var g = x.createLinearGradient(0, RH - 260, 0, RH - 30); g.addColorStop(0, 'rgba(42,26,85,.0)'); g.addColorStop(.25, 'rgba(42,26,85,.88)'); g.addColorStop(1, 'rgba(42,26,85,.96)'); x.fillStyle = g; x.fillRect(35, RH - 260, RW - 70, 225);
+    x.textAlign = 'center'; var nome = (S.nome || '').trim(), viking = nome ? nomeViking(nome, S.gen === 'f').nome : TX.hub[5][2], rn = runas(nome || 'boreal saga', false);
+    x.fillStyle = '#ffd77a'; rtFit(x, rn, 900, 58, RUNEFONT, 700); x.fillText(rn, RW / 2, RH - 168);
+    x.fillStyle = '#fff'; rtFit(x, viking, 900, 62, 'Georgia,serif', 800); x.fillText(viking, RW / 2, RH - 98);
+    x.fillStyle = 'rgba(255,255,255,.9)'; x.font = '800 30px system-ui,sans-serif'; x.fillText('borealsagaplay.com', RW / 2, RH - 54);
+  }
+  function ferramentaRetrato(box) {
+    var S = { x: RW / 2, y: RH * .4, w: RW * .42, rot: 0, cap: 0, bar: 1, cor: 1, guerra: false, fil: 0, gen: 'm', nome: '' }, img = null, base = null, cv, pend = false, pts = {}, d0 = 0, w0 = 0;
+    function grupo(id, rot, ops, atual, extra) {
+      return '<div class="rt-g" role="radiogroup" aria-label="' + esc(rot) + '"><span class="rt-l">' + esc(rot) + '</span>' + ops.map(function (o, i) {
+        return '<button type="button" role="radio" class="rt-c' + (extra === 'cor' ? ' rt-sw' : '') + (i === atual ? ' on' : '') + '" aria-checked="' + (i === atual) + '" data-g="' + id + '" data-v="' + i + '"' + (extra === 'cor' ? ' style="background:' + HAIR[i] + '" aria-label="' + esc(o) + '" title="' + esc(o) + '"' : '') + '>' + (extra === 'cor' ? '' : esc(o)) + '</button>';
+      }).join('') + '</div>';
+    }
+    function sld(id, rot, mn, mx, st) { return '<label class="rt-s"><span>' + esc(rot) + '</span><input type="range" data-s="' + id + '" min="' + mn + '" max="' + mx + '" step="' + st + '"></label>'; }
+    box.innerHTML = '<div class="rt"><div class="rt-ini"><button type="button" class="of-btn rt-cam">' + esc(TR.tirar) + '</button><button type="button" class="of-btn of-b2 rt-gal">' + esc(TR.escolher) + '</button>' +
+      '<input type="file" accept="image/*" capture="user" hidden class="rt-fc"><input type="file" accept="image/*" hidden class="rt-fg"></div><p class="of-ajuda rt-priv">' + esc(TR.priv) + '</p><p class="of-ajuda rt-erro" role="alert" hidden>' + esc(TR.erro) + '</p>' +
+      '<div class="rt-ed" hidden><div class="rt-cv"><canvas width="' + RW + '" height="' + RH + '"></canvas></div><p class="of-ajuda">' + esc(TR.dica) + '</p><div class="rt-ctl">' +
+      grupo('cap', TR.capacete, TR.capOp, S.cap) + grupo('bar', TR.barba, TR.barOp, S.bar) + grupo('cor', TR.cor, TR.corOp, S.cor, 'cor') +
+      '<div class="rt-g"><label class="rt-ck"><input type="checkbox" data-g="guerra"> ' + esc(TR.guerra) + '</label></div>' + grupo('fil', TR.filtro, TR.filOp, S.fil) +
+      sld('w', TR.tam, 160, 1000, 2) + sld('rot', TR.giro, -35, 35, 1) + sld('x', TR.hor, 0, RW, 2) + sld('y', TR.ver, 0, RH, 2) +
+      '<div class="rt-g"><label class="rt-l" for="rt-n">' + esc(TR.nome) + '</label><input type="text" id="rt-n" maxlength="40" autocomplete="off"></div>' + grupo('gen', TR.gen, [TX.masc, TX.fem], 0) +
+      '</div><div class="of-ac rt-ac"><button type="button" class="of-btn of-bd">' + esc(TX.baixar) + '</button><button type="button" class="of-btn of-b2 of-bs">' + esc(TX.compartilhar) + '</button><button type="button" class="of-btn rt-tr" style="background:#555">' + esc(TR.trocar) + '</button></div></div></div>';
+    cv = box.querySelector('canvas');
+    function sync() { box.querySelectorAll('[data-s]').forEach(function (s) { s.value = S[s.getAttribute('data-s')]; }); }
+    function pedir() { if (pend || !base) return; pend = true; requestAnimationFrame(function () { pend = false; rtDesenhar(cv, S, base); }); }
+    function nova() { if (img) { base = rtBase(img, S.fil); pedir(); } }
+    function carregar(f) {
+      if (!f) return; var u = URL.createObjectURL(f), im = new Image(), er = box.querySelector('.rt-erro'); er.hidden = true;
+      im.onload = function () {
+        URL.revokeObjectURL(u); img = im; S.x = RW / 2; S.y = RH * .4; S.w = RW * .42; S.rot = 0;
+        box.querySelector('.rt-ini').hidden = true; box.querySelector('.rt-ed').hidden = false; box.querySelector('.rt-priv').hidden = false; nova(); sync();
+        try { if ('FaceDetector' in window) new window.FaceDetector({ maxDetectedFaces: 1, fastMode: true }).detect(im).then(function (r) { var b = r && r[0] && r[0].boundingBox; if (!b) return; var s = Math.max(RW / im.naturalWidth, RH / im.naturalHeight), ox = (RW - im.naturalWidth * s) / 2, oy = (RH - im.naturalHeight * s) / 2; S.x = ox + (b.x + b.width / 2) * s; S.y = oy + (b.y + b.height * .48) * s; S.w = Math.max(160, Math.min(1000, b.width * s)); sync(); pedir(); }).catch(function () {}); } catch (e) {}
+      };
+      im.onerror = function () { URL.revokeObjectURL(u); er.hidden = false; };
+      im.src = u;
+    }
+    var fc = box.querySelector('.rt-fc'), fg = box.querySelector('.rt-fg');
+    box.querySelector('.rt-cam').onclick = function () { fc.value = ''; fc.click(); }; box.querySelector('.rt-gal').onclick = function () { fg.value = ''; fg.click(); };
+    fc.onchange = function () { carregar(fc.files && fc.files[0]); }; fg.onchange = function () { carregar(fg.files && fg.files[0]); };
+    box.querySelector('.rt-tr').onclick = function () { box.querySelector('.rt-ed').hidden = true; box.querySelector('.rt-ini').hidden = false; img = null; base = null; };
+    box.querySelectorAll('.rt-c').forEach(function (b) { b.onclick = function () {
+      var g = b.getAttribute('data-g'), v = +b.getAttribute('data-v'); if (g === 'gen') S.gen = v ? 'f' : 'm'; else S[g] = v;
+      b.parentNode.querySelectorAll('.rt-c').forEach(function (o) { var on = o === b; o.classList.toggle('on', on); o.setAttribute('aria-checked', on); });
+      if (g === 'fil') nova(); else pedir();
+    }; });
+    box.querySelector('[data-g=guerra]').onchange = function (e) { S.guerra = e.target.checked; pedir(); };
+    box.querySelectorAll('[data-s]').forEach(function (s) { s.oninput = function () { S[s.getAttribute('data-s')] = +s.value; pedir(); }; });
+    box.querySelector('#rt-n').oninput = function (e) { S.nome = e.target.value; pedir(); };
+    function pos(e) { var r = cv.getBoundingClientRect(); return { x: (e.clientX - r.left) * RW / r.width, y: (e.clientY - r.top) * RH / r.height }; }
+    function dist() { var k = Object.keys(pts); return k.length === 2 ? Math.hypot(pts[k[0]].x - pts[k[1]].x, pts[k[0]].y - pts[k[1]].y) : 0; }
+    cv.addEventListener('pointerdown', function (e) { try { cv.setPointerCapture(e.pointerId); } catch (x) {} pts[e.pointerId] = pos(e); if (Object.keys(pts).length === 2) { d0 = dist(); w0 = S.w; } e.preventDefault(); });
+    cv.addEventListener('pointermove', function (e) {
+      if (!pts[e.pointerId]) return; var p = pos(e), o = pts[e.pointerId], n = Object.keys(pts).length;
+      if (n === 1) { S.x = Math.max(0, Math.min(RW, S.x + p.x - o.x)); S.y = Math.max(0, Math.min(RH, S.y + p.y - o.y)); }
+      pts[e.pointerId] = p; if (n === 2 && d0) S.w = Math.max(160, Math.min(1000, w0 * dist() / d0));
+      sync(); pedir();
+    });
+    function fim(e) { delete pts[e.pointerId]; }
+    cv.addEventListener('pointerup', fim); cv.addEventListener('pointercancel', fim);
+    cv.addEventListener('wheel', function (e) { e.preventDefault(); S.w = Math.max(160, Math.min(1000, S.w * (e.deltaY < 0 ? 1.05 : .95))); sync(); pedir(); }, { passive: false });
+    function blob(cb) { rtDesenhar(cv, S, base); cv.toBlob(cb, 'image/png'); }
+    box.querySelector('.of-bd').onclick = function () { try { document.dispatchEvent(new CustomEvent('bt:oficina', { detail: { ferramenta: 'retrato' } })); } catch (e) {} blob(function (b) { var u = URL.createObjectURL(b), l = document.createElement('a'); l.href = u; l.download = 'retrato-viking.png'; document.body.appendChild(l); l.click(); l.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 3000); }); };
+    box.querySelector('.of-bs').onclick = function () {
+      blob(function (b) {
+        try { var f = new File([b], 'retrato-viking.png', { type: 'image/png' }); if (navigator.canShare && navigator.canShare({ files: [f] })) { navigator.share({ files: [f], title: document.title, url: location.href }).catch(function () {}); return; } } catch (e) {}
+        if (navigator.share) { navigator.share({ title: document.title, url: location.href }).catch(function () {}); return; }
+        try { navigator.clipboard.writeText(location.href); var t = box.querySelector('.of-bs'), v = t.textContent; t.textContent = TX.copiado; setTimeout(function () { t.textContent = v; }, 1800); } catch (e) {}
+      });
+    };
+  }
+
   /* ---------- hub ---------- */
   function hub(box) {
     box.innerHTML = '<div class="bj-slot" data-desafio></div><div class="of-hub">' + TX.hub.map(function (x) { return '<a href="' + url(x[0]) + '"><span>' + x[1] + '</span><b>' + esc(x[2]) + '</b><small>' + esc(x[3]) + '</small></a>'; }).join('') + '</div><div class="of-pl"></div>';
@@ -326,7 +486,7 @@
     inst(); document.addEventListener('bt:instalar', inst);
   }
 
-  var FERR = { hub: hub, runas: ferramentaRunas, nome: ferramentaNome, deus: ferramentaDeus, mapa: ferramentaMapa, linha: ferramentaLinha };
+  var FERR = { hub: hub, runas: ferramentaRunas, nome: ferramentaNome, deus: ferramentaDeus, mapa: ferramentaMapa, linha: ferramentaLinha, retrato: ferramentaRetrato };
   function iniciar() { document.querySelectorAll('[data-of]').forEach(function (b) { var f = FERR[b.getAttribute('data-of')]; if (f) f(b); }); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
 })();

@@ -87,3 +87,19 @@
 .texto .bj-card .bj-pend{color:#2a1a55!important}
 .texto .bj-card .bj-jogo,.texto .bj-card .bj-jogo b{color:#fff!important}
 .texto .bj-card .bj-jogo span{color:#ffd77a!important}
+/* retrato viking */
+.rt-cv{max-width:480px;margin:14px auto 0}
+.rt-cv canvas{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 10px 30px -10px rgba(0,0,0,.5);touch-action:none;cursor:grab;background:#2a1a55}
+.rt-g{margin:14px 0 0}
+.rt-l{display:block;font-weight:800;margin:0 0 6px}
+.rt-c{margin:0 6px 6px 0;padding:8px 14px;border-radius:99px;border:2px solid rgba(75,42,123,.35);background:#fffdf7;color:#2a1a14;font-weight:700;font-size:14.5px;cursor:pointer}
+.rt-c.on{background:#4b2a7b;color:#fff;border-color:#4b2a7b}
+.rt-sw{width:36px;height:36px;padding:0;border-radius:50%;border:3px solid #fffdf7;box-shadow:0 0 0 2px rgba(75,42,123,.35)}
+.rt-sw.on{box-shadow:0 0 0 3px #d4208f;background-clip:padding-box}
+.rt-ck{display:inline-flex;gap:8px;align-items:center;font-weight:700}
+.rt-s{display:flex;align-items:center;gap:10px;margin:12px 0 0;font-weight:700}
+.rt-s span{flex:0 0 120px}
+.rt-s input{flex:1;min-width:0}
+.rt-ac{margin-top:18px}
+.rt-ini{text-align:center;margin:10px 0}
+.rt-ini[hidden],.rt-ed[hidden],.rt-erro[hidden]{display:none}

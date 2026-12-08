@@ -155,6 +155,7 @@ pt:
     of_deus: qual-deus-nordico-voce-e
     of_mapa: mapa-do-mundo-viking
     of_linha: linha-do-tempo-viking
+    of_retrato: retrato-viking
     vr: vr
     headsets: headsets-compativeis
     reinos: reinos
@@ -1284,6 +1285,7 @@ en:
     of_deus: which-norse-god-are-you
     of_mapa: viking-world-map
     of_linha: viking-timeline
+    of_retrato: viking-portrait
     vr: vr
     headsets: compatible-headsets
     reinos: realms
@@ -2413,6 +2415,7 @@ en:
     of_deus: hvilken-norron-gud-er-du
     of_mapa: vikingverdenens-kart
     of_linha: vikingtidens-tidslinje
+    of_retrato: vikingportrett
     vr: vr
     headsets: kompatible-vr-briller
     reinos: rikene
@@ -3542,6 +3545,7 @@ es:
     of_deus: que-dios-nordico-eres
     of_mapa: mapa-del-mundo-vikingo
     of_linha: linea-del-tiempo-vikinga
+    of_retrato: retrato-vikingo
     vr: vr
     headsets: visores-compatibles
     reinos: reinos
