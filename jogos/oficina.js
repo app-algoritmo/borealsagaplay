@@ -319,10 +319,10 @@
 
   /* ---------- retrato viking (a foto fica no aparelho: nada é enviado) ---------- */
   var TR = {
-    pt: { tirar: '📷 Tirar selfie', escolher: '🖼️ Escolher foto', priv: 'A foto fica no seu aparelho: nada é enviado a nenhum servidor.', dica: 'Arraste o capacete até a sua cabeça. Com dois dedos (ou o controle de tamanho) ajuste o encaixe.', capacete: 'Capacete', capOp: ['Ferro', 'Pele', 'Faixa', 'Nenhum'], barba: 'Barba', barOp: ['Nenhuma', 'Curta', 'Longa', 'Tranças'], cor: 'Cor do cabelo e da barba', corOp: ['Loiro', 'Ruivo', 'Castanho', 'Preto', 'Grisalho'], guerra: 'Pintura de guerra', filtro: 'Estilo', filOp: ['Cor', 'Gravura', 'Gelo'], tam: 'Tamanho', giro: 'Girar', hor: 'Esquerda / direita', ver: 'Cima / baixo', nome: 'Seu nome (opcional, vai na faixa de baixo)', gen: 'Nome viking para', trocar: 'Trocar foto', erro: 'Não consegui abrir essa imagem.' },
-    en: { tirar: '📷 Take a selfie', escolher: '🖼️ Choose a photo', priv: 'Your photo stays on your device: nothing is uploaded to any server.', dica: 'Drag the helmet onto your head. Use two fingers (or the size slider) to fit it.', capacete: 'Helmet', capOp: ['Iron', 'Fur', 'Headband', 'None'], barba: 'Beard', barOp: ['None', 'Short', 'Long', 'Braided'], cor: 'Hair and beard color', corOp: ['Blond', 'Red', 'Brown', 'Black', 'Grey'], guerra: 'War paint', filtro: 'Style', filOp: ['Color', 'Engraving', 'Frost'], tam: 'Size', giro: 'Rotate', hor: 'Left / right', ver: 'Up / down', nome: 'Your name (optional, goes on the bottom banner)', gen: 'Viking name for', trocar: 'Change photo', erro: 'I could not open that image.' },
-    no: { tirar: '📷 Ta en selfie', escolher: '🖼️ Velg et bilde', priv: 'Bildet blir på enheten din: ingenting lastes opp til noen server.', dica: 'Dra hjelmen på plass over hodet. Bruk to fingre (eller størrelsesglideren) for å justere.', capacete: 'Hjelm', capOp: ['Jern', 'Pels', 'Pannebånd', 'Ingen'], barba: 'Skjegg', barOp: ['Ingen', 'Kort', 'Langt', 'Flettet'], cor: 'Hår- og skjeggfarge', corOp: ['Blond', 'Rød', 'Brun', 'Svart', 'Grå'], guerra: 'Krigsmaling', filtro: 'Stil', filOp: ['Farge', 'Gravyr', 'Frost'], tam: 'Størrelse', giro: 'Roter', hor: 'Venstre / høyre', ver: 'Opp / ned', nome: 'Navnet ditt (valgfritt, kommer på banneret nederst)', gen: 'Vikingnavn for', trocar: 'Bytt bilde', erro: 'Jeg kunne ikke åpne det bildet.' },
-    es: { tirar: '📷 Hacerme un selfie', escolher: '🖼️ Elegir una foto', priv: 'La foto se queda en tu dispositivo: no se sube a ningún servidor.', dica: 'Arrastra el casco hasta tu cabeza. Con dos dedos (o el control de tamaño) ajústalo.', capacete: 'Casco', capOp: ['Hierro', 'Piel', 'Cinta', 'Ninguno'], barba: 'Barba', barOp: ['Ninguna', 'Corta', 'Larga', 'Trenzas'], cor: 'Color del pelo y la barba', corOp: ['Rubio', 'Pelirrojo', 'Castaño', 'Negro', 'Canoso'], guerra: 'Pintura de guerra', filtro: 'Estilo', filOp: ['Color', 'Grabado', 'Hielo'], tam: 'Tamaño', giro: 'Girar', hor: 'Izquierda / derecha', ver: 'Arriba / abajo', nome: 'Tu nombre (opcional, va en la franja inferior)', gen: 'Nombre vikingo para', trocar: 'Cambiar foto', erro: 'No pude abrir esa imagen.' }
+    pt: { tirar: '📷 Tirar selfie', escolher: '🖼️ Escolher foto', priv: 'A foto fica no seu aparelho: nada é enviado a nenhum servidor.', dica: 'Arraste o capacete até a sua cabeça. Com dois dedos (ou o controle de tamanho) ajuste o encaixe.', capacete: 'Capacete', capOp: ['Ferro', 'Pele', 'Faixa', 'Nenhum'], barba: 'Barba', barOp: ['Nenhuma', 'Curta', 'Longa', 'Tranças'], cor: 'Cor do cabelo e da barba', corOp: ['Loiro', 'Ruivo', 'Castanho', 'Preto', 'Grisalho'], guerra: 'Pintura de guerra', cic: 'Cicatriz', tat: 'Tatuagem', tatOp: ['Nenhuma', 'Runas', 'Valknut', 'Tribal'], filtro: 'Estilo', filOp: ['Ilustração', 'Cor', 'Gravura', 'Gelo'], tam: 'Tamanho', giro: 'Girar', hor: 'Esquerda / direita', ver: 'Cima / baixo', nome: 'Seu nome (opcional, vai na faixa de baixo)', gen: 'Nome viking para', trocar: 'Trocar foto', erro: 'Não consegui abrir essa imagem.' },
+    en: { tirar: '📷 Take a selfie', escolher: '🖼️ Choose a photo', priv: 'Your photo stays on your device: nothing is uploaded to any server.', dica: 'Drag the helmet onto your head. Use two fingers (or the size slider) to fit it.', capacete: 'Helmet', capOp: ['Iron', 'Fur', 'Headband', 'None'], barba: 'Beard', barOp: ['None', 'Short', 'Long', 'Braided'], cor: 'Hair and beard color', corOp: ['Blond', 'Red', 'Brown', 'Black', 'Grey'], guerra: 'War paint', cic: 'Scar', tat: 'Tattoo', tatOp: ['None', 'Runes', 'Valknut', 'Tribal'], filtro: 'Style', filOp: ['Illustration', 'Color', 'Engraving', 'Frost'], tam: 'Size', giro: 'Rotate', hor: 'Left / right', ver: 'Up / down', nome: 'Your name (optional, goes on the bottom banner)', gen: 'Viking name for', trocar: 'Change photo', erro: 'I could not open that image.' },
+    no: { tirar: '📷 Ta en selfie', escolher: '🖼️ Velg et bilde', priv: 'Bildet blir på enheten din: ingenting lastes opp til noen server.', dica: 'Dra hjelmen på plass over hodet. Bruk to fingre (eller størrelsesglideren) for å justere.', capacete: 'Hjelm', capOp: ['Jern', 'Pels', 'Pannebånd', 'Ingen'], barba: 'Skjegg', barOp: ['Ingen', 'Kort', 'Langt', 'Flettet'], cor: 'Hår- og skjeggfarge', corOp: ['Blond', 'Rød', 'Brun', 'Svart', 'Grå'], guerra: 'Krigsmaling', cic: 'Arr', tat: 'Tatovering', tatOp: ['Ingen', 'Runer', 'Valknut', 'Tribal'], filtro: 'Stil', filOp: ['Illustrasjon', 'Farge', 'Gravyr', 'Frost'], tam: 'Størrelse', giro: 'Roter', hor: 'Venstre / høyre', ver: 'Opp / ned', nome: 'Navnet ditt (valgfritt, kommer på banneret nederst)', gen: 'Vikingnavn for', trocar: 'Bytt bilde', erro: 'Jeg kunne ikke åpne det bildet.' },
+    es: { tirar: '📷 Hacerme un selfie', escolher: '🖼️ Elegir una foto', priv: 'La foto se queda en tu dispositivo: no se sube a ningún servidor.', dica: 'Arrastra el casco hasta tu cabeza. Con dos dedos (o el control de tamaño) ajústalo.', capacete: 'Casco', capOp: ['Hierro', 'Piel', 'Cinta', 'Ninguno'], barba: 'Barba', barOp: ['Ninguna', 'Corta', 'Larga', 'Trenzas'], cor: 'Color del pelo y la barba', corOp: ['Rubio', 'Pelirrojo', 'Castaño', 'Negro', 'Canoso'], guerra: 'Pintura de guerra', cic: 'Cicatriz', tat: 'Tatuaje', tatOp: ['Ninguno', 'Runas', 'Valknut', 'Tribal'], filtro: 'Estilo', filOp: ['Ilustración', 'Color', 'Grabado', 'Hielo'], tam: 'Tamaño', giro: 'Girar', hor: 'Izquierda / derecha', ver: 'Arriba / abajo', nome: 'Tu nombre (opcional, va en la franja inferior)', gen: 'Nombre vikingo para', trocar: 'Cambiar foto', erro: 'No pude abrir esa imagen.' }
   }[L];
   var RW = 1080, RH = 1350, HAIR = ['#e3bf72', '#b5461f', '#6b4423', '#1f1b1b', '#b9b9b9'];
   function tom(hex, f) { var n = parseInt(hex.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255; function c(v) { return Math.max(0, Math.min(255, Math.round(v * f))); } return 'rgb(' + c(r) + ',' + c(g) + ',' + c(b) + ')'; }
@@ -379,9 +379,56 @@
     for (var i = 0; i < 3; i++) { x.beginPath(); x.moveTo(14 + i * 9, -6 + i * 1); x.lineTo(26 + i * 9, 26 + i * 1); x.stroke(); }
     x.restore();
   }
+  function rtBlur(p, w, h, r) {
+    var t = new Uint8ClampedArray(p.length), n = 2 * r + 1, x, y, k, o, s0, s1, s2, a, b;
+    for (y = 0; y < h; y++) {
+      o = y * w * 4; s0 = s1 = s2 = 0;
+      for (k = -r; k <= r; k++) { x = k < 0 ? 0 : k >= w ? w - 1 : k; s0 += p[o + x * 4]; s1 += p[o + x * 4 + 1]; s2 += p[o + x * 4 + 2]; }
+      for (x = 0; x < w; x++) { t[o + x * 4] = s0 / n; t[o + x * 4 + 1] = s1 / n; t[o + x * 4 + 2] = s2 / n; a = x - r < 0 ? 0 : x - r; b = x + r + 1 >= w ? w - 1 : x + r + 1; s0 += p[o + b * 4] - p[o + a * 4]; s1 += p[o + b * 4 + 1] - p[o + a * 4 + 1]; s2 += p[o + b * 4 + 2] - p[o + a * 4 + 2]; }
+    }
+    for (x = 0; x < w; x++) {
+      s0 = s1 = s2 = 0;
+      for (k = -r; k <= r; k++) { y = k < 0 ? 0 : k >= h ? h - 1 : k; o = (y * w + x) * 4; s0 += t[o]; s1 += t[o + 1]; s2 += t[o + 2]; }
+      for (y = 0; y < h; y++) { o = (y * w + x) * 4; p[o] = s0 / n; p[o + 1] = s1 / n; p[o + 2] = s2 / n; a = y - r < 0 ? 0 : y - r; b = y + r + 1 >= h ? h - 1 : y + r + 1; s0 += t[(b * w + x) * 4] - t[(a * w + x) * 4]; s1 += t[(b * w + x) * 4 + 1] - t[(a * w + x) * 4 + 1]; s2 += t[(b * w + x) * 4 + 2] - t[(a * w + x) * 4 + 2]; }
+    }
+  }
+  /* estilo ilustração: suaviza a pele, achata os tons em faixas e desenha contornos, para a foto combinar com o capacete e a barba */
+  function rtIlustra(c) {
+    var x = c.getContext('2d'), w = c.width, h = c.height, d = x.getImageData(0, 0, w, h), p = d.data, q = new Uint8ClampedArray(p), i, r, g, b, l, lq, f, gx, gy, m, e = new Float32Array(w * h), step = 255 / 6;
+    rtBlur(p, w, h, 5); rtBlur(p, w, h, 5); rtBlur(q, w, h, 2);
+    for (i = 0; i < e.length; i++) e[i] = .3 * q[i * 4] + .59 * q[i * 4 + 1] + .11 * q[i * 4 + 2];
+    for (i = 0; i < w * h; i++) {
+      var o = i * 4; r = p[o]; g = p[o + 1]; b = p[o + 2]; l = .3 * r + .59 * g + .11 * b;
+      lq = (Math.floor(l / step) + .5) * step; f = lq / Math.max(l, 8); lq = .6 * lq + .4 * l; f = lq / Math.max(l, 8);
+      r = l + (r * f - lq) * 1.08; g = l + (g * f - lq) * 1.08; b = l + (b * f - lq) * 1.08;
+      r = r * f; g = g * f; b = b * f;
+      r = (r - 120) * 1.06 + 124; g = (g - 120) * 1.06 + 119; b = (b - 120) * 1.06 + 110;
+      var x1 = i % w, y1 = (i / w) | 0;
+      if (x1 > 0 && y1 > 0 && x1 < w - 1 && y1 < h - 1) {
+        gx = e[i - w + 1] + 2 * e[i + 1] + e[i + w + 1] - e[i - w - 1] - 2 * e[i - 1] - e[i + w - 1]; gy = e[i + w - 1] + 2 * e[i + w] + e[i + w + 1] - e[i - w - 1] - 2 * e[i - w] - e[i - w + 1];
+        m = Math.sqrt(gx * gx + gy * gy);
+        if (m > 55) { m = 1 - Math.min(.82, (m - 55) / 160); r *= m; g *= m; b *= m; }
+      }
+      p[o] = r < 0 ? 0 : r > 255 ? 255 : r; p[o + 1] = g < 0 ? 0 : g > 255 ? 255 : g; p[o + 2] = b < 0 ? 0 : b > 255 ? 255 : b;
+    }
+    x.putImageData(d, 0, 0);
+  }
+  function rtTatuagem(x, t) {
+    x.save(); x.strokeStyle = 'rgba(18,38,92,.82)'; x.fillStyle = 'rgba(18,38,92,.82)'; x.lineCap = 'round'; x.lineJoin = 'round'; x.lineWidth = 2.2;
+    if (t === 1) { x.font = '700 10px ' + RUNEFONT; x.textAlign = 'center'; 'ᛟᚦᛁᚾ'.split('').forEach(function (ch, i) { x.fillText(ch, -26, 1 + i * 9.5); }); 'ᚦᛟᚱ'.split('').forEach(function (ch, i) { x.fillText(ch, 26, 4 + i * 9.5); }); }
+    else if (t === 2) { [-26, 26].forEach(function (cx) { for (var k = 0; k < 3; k++) { x.save(); x.translate(cx, 12); x.rotate(k * 2.0944); x.beginPath(); x.moveTo(0, -9); x.lineTo(7.8, 4.5); x.lineTo(-7.8, 4.5); x.closePath(); x.stroke(); x.restore(); } }); }
+    else if (t === 3) { [-1, 1].forEach(function (s) { x.beginPath(); x.moveTo(s * 12, 2); x.quadraticCurveTo(s * 26, -5, s * 38, 6); x.stroke(); x.beginPath(); x.moveTo(s * 14, 12); x.quadraticCurveTo(s * 27, 5, s * 39, 18); x.stroke(); x.beginPath(); x.arc(s * 24, 21, 1.8, 0, 7); x.fill(); x.beginPath(); x.arc(s * 31, 24, 1.8, 0, 7); x.fill(); }); }
+    x.restore();
+  }
+  function rtCicatriz(x) {
+    x.save(); x.lineCap = 'round'; x.strokeStyle = 'rgba(150,34,48,.9)'; x.lineWidth = 3.2; x.beginPath(); x.moveTo(36, -28); x.quadraticCurveTo(41, -10, 34, 8); x.stroke();
+    x.strokeStyle = 'rgba(255,225,215,.8)'; x.lineWidth = 1.2; for (var i = 0; i < 5; i++) { var t = i / 4, px = 36 + (41 - 36) * 2 * t * (1 - t) * 1.0 + (34 - 36) * t * t, py = -28 + 36 * t; x.beginPath(); x.moveTo(px - 4, py - 1.5); x.lineTo(px + 4, py + 1.5); x.stroke(); }
+    x.restore();
+  }
   function rtFiltro(c, f) {
+    var ilus = f === 0; if (ilus) rtIlustra(c); else f--;
     var x = c.getContext('2d'), d = x.getImageData(0, 0, c.width, c.height), p = d.data, i, r, g, b, l;
-    for (i = 0; i < p.length; i += 4) {
+    for (i = 0; !ilus && i < p.length; i += 4) {
       r = p[i]; g = p[i + 1]; b = p[i + 2]; l = .3 * r + .59 * g + .11 * b;
       if (f === 0) { r = l + (r - l) * 1.12; g = l + (g - l) * 1.12; b = l + (b - l) * 1.12; r = (r - 128) * 1.07 + 132; g = (g - 128) * 1.07 + 130; b = (b - 128) * 1.07 + 126; }
       else if (f === 1) { l = (l - 128) * 1.25 + 126; r = l * 1.08 + 10; g = l * .97 + 4; b = l * .78; }
@@ -401,6 +448,8 @@
     x.save(); x.translate(S.x, S.y); x.rotate(S.rot * Math.PI / 180); var k = S.w / 100; x.scale(k, k);
     var cor = HAIR[S.cor];
     if (S.guerra) rtGuerra(x);
+    if (S.tat) rtTatuagem(x, S.tat);
+    if (S.cic) rtCicatriz(x);
     rtCabelo(x, cor, S.cap >= 2);
     if (S.bar) rtBarba(x, S.bar, cor);
     if (S.cap === 0) rtFerro(x); else if (S.cap === 1) rtPele(x); else if (S.cap === 2) rtFaixa(x);
@@ -413,7 +462,7 @@
     x.fillStyle = 'rgba(255,255,255,.9)'; x.font = '800 30px system-ui,sans-serif'; x.fillText('borealsagaplay.com', RW / 2, RH - 54);
   }
   function ferramentaRetrato(box) {
-    var S = { x: RW / 2, y: RH * .4, w: RW * .42, rot: 0, cap: 0, bar: 1, cor: 1, guerra: false, fil: 0, gen: 'm', nome: '' }, img = null, base = null, cv, pend = false, pts = {}, d0 = 0, w0 = 0;
+    var S = { x: RW / 2, y: RH * .4, w: RW * .42, rot: 0, cap: 0, bar: 1, cor: 1, guerra: false, fil: 0, cic: false, tat: 0, gen: 'm', nome: '' }, img = null, base = null, cv, pend = false, pts = {}, d0 = 0, w0 = 0;
     function grupo(id, rot, ops, atual, extra) {
       return '<div class="rt-g" role="radiogroup" aria-label="' + esc(rot) + '"><span class="rt-l">' + esc(rot) + '</span>' + ops.map(function (o, i) {
         return '<button type="button" role="radio" class="rt-c' + (extra === 'cor' ? ' rt-sw' : '') + (i === atual ? ' on' : '') + '" aria-checked="' + (i === atual) + '" data-g="' + id + '" data-v="' + i + '"' + (extra === 'cor' ? ' style="background:' + HAIR[i] + '" aria-label="' + esc(o) + '" title="' + esc(o) + '"' : '') + '>' + (extra === 'cor' ? '' : esc(o)) + '</button>';
@@ -423,8 +472,8 @@
     box.innerHTML = '<div class="rt"><div class="rt-ini"><button type="button" class="of-btn rt-cam">' + esc(TR.tirar) + '</button><button type="button" class="of-btn of-b2 rt-gal">' + esc(TR.escolher) + '</button>' +
       '<input type="file" accept="image/*" capture="user" hidden class="rt-fc"><input type="file" accept="image/*" hidden class="rt-fg"></div><p class="of-ajuda rt-priv">' + esc(TR.priv) + '</p><p class="of-ajuda rt-erro" role="alert" hidden>' + esc(TR.erro) + '</p>' +
       '<div class="rt-ed" hidden><div class="rt-cv"><canvas width="' + RW + '" height="' + RH + '"></canvas></div><p class="of-ajuda">' + esc(TR.dica) + '</p><div class="rt-ctl">' +
-      grupo('cap', TR.capacete, TR.capOp, S.cap) + grupo('bar', TR.barba, TR.barOp, S.bar) + grupo('cor', TR.cor, TR.corOp, S.cor, 'cor') +
-      '<div class="rt-g"><label class="rt-ck"><input type="checkbox" data-g="guerra"> ' + esc(TR.guerra) + '</label></div>' + grupo('fil', TR.filtro, TR.filOp, S.fil) +
+      grupo('cap', TR.capacete, TR.capOp, S.cap) + grupo('bar', TR.barba, TR.barOp, S.bar) + grupo('cor', TR.cor, TR.corOp, S.cor, 'cor') + grupo('tat', TR.tat, TR.tatOp, S.tat) +
+      '<div class="rt-g"><label class="rt-ck"><input type="checkbox" data-g="guerra"> ' + esc(TR.guerra) + '</label> <label class="rt-ck" style="margin-left:16px"><input type="checkbox" data-g="cic"> ' + esc(TR.cic) + '</label></div>' + grupo('fil', TR.filtro, TR.filOp, S.fil) +
       sld('w', TR.tam, 160, 1000, 2) + sld('rot', TR.giro, -35, 35, 1) + sld('x', TR.hor, 0, RW, 2) + sld('y', TR.ver, 0, RH, 2) +
       '<div class="rt-g"><label class="rt-l" for="rt-n">' + esc(TR.nome) + '</label><input type="text" id="rt-n" maxlength="40" autocomplete="off"></div>' + grupo('gen', TR.gen, [TX.masc, TX.fem], 0) +
       '</div><div class="of-ac rt-ac"><button type="button" class="of-btn of-bd">' + esc(TX.baixar) + '</button><button type="button" class="of-btn of-b2 of-bs">' + esc(TX.compartilhar) + '</button><button type="button" class="of-btn rt-tr" style="background:#555">' + esc(TR.trocar) + '</button></div></div></div>';
@@ -452,6 +501,7 @@
       if (g === 'fil') nova(); else pedir();
     }; });
     box.querySelector('[data-g=guerra]').onchange = function (e) { S.guerra = e.target.checked; pedir(); };
+    box.querySelector('[data-g=cic]').onchange = function (e) { S.cic = e.target.checked; pedir(); };
     box.querySelectorAll('[data-s]').forEach(function (s) { s.oninput = function () { S[s.getAttribute('data-s')] = +s.value; pedir(); }; });
     box.querySelector('#rt-n').oninput = function (e) { S.nome = e.target.value; pedir(); };
     function pos(e) { var r = cv.getBoundingClientRect(); return { x: (e.clientX - r.left) * RW / r.width, y: (e.clientY - r.top) * RH / r.height }; }
