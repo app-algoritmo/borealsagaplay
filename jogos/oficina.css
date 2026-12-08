@@ -77,3 +77,13 @@
 .bj-card .bj-jogo,.bj-card .bj-jogo b{color:#fff}.bj-card .bj-jogo span{color:#ffd77a}.bj-card .bj-jogo.bj-ok span{color:#9bffcb}
 .bj-card .bj-pend{color:#2a1a55}.bj-card .bj-cont{color:#fff}
 .bj-card p{color:#fff}
+/* texto legível sobre os fundos coloridos (vence o estilo de links do artigo) */
+.texto .of-hub a,.texto .of-hub a:hover,.of-hub a,.of-hub a *{color:#fff!important;text-decoration:none!important;border-bottom:0!important}
+.of-hub a small{color:rgba(255,255,255,.95)!important;font-size:14.5px}
+.of-hub a{text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.of-hub a:nth-child(3n){background:linear-gradient(135deg,#d62d28,#c26a00)}
+.texto .of-btn,.of .of-btn,.of-btn:hover{color:#fff!important;text-decoration:none!important;border-bottom:0!important}
+.texto .bj-card a,.bj-card a{text-decoration:none!important;border-bottom:0!important}
+.texto .bj-card .bj-pend{color:#2a1a55!important}
+.texto .bj-card .bj-jogo,.texto .bj-card .bj-jogo b{color:#fff!important}
+.texto .bj-card .bj-jogo span{color:#ffd77a!important}
