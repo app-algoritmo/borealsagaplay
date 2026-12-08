@@ -13,7 +13,7 @@ fontes:
 tags: [gudbrand i lia, asbjørnsen og moe, folkeeventyr, bytte, veddemål, andersen]
 ---
 
-*Gudbrand i Lia*, på engelsk *Gudbrand on the Hill-side*, er et norsk folkeeventyr samlet inn av Asbjørnsen og Moe. Kilden som er brukt til denne saken, beskriver handlingen, oversettelsene og gjenfortellingene til andre forfattere. Saken skiller mellom det eventyret forteller, og det som er tolkning.
+*Gudbrand i Lia*, på engelsk *Gudbrand on the Hill-side*, er et norsk folkeeventyr samlet inn av Asbjørnsen og Moe. Kilden som er brukt til denne saken, beskriver handlingen, oversettelsene og gjenfortellingene til andre forfattere. Historien skiller mellom det eventyret forteller, og det som er tolkning.
 
 ## Handlingen
 

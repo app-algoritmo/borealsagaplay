@@ -29,7 +29,7 @@ Depois que valas de teste foram abertas, testes de carbono radioativo em objetos
 
 ## As opiniões
 
-Brian Walsh, do museu do condado, disse que o sítio era dos mais importantes do mundo para esse período. Essa afirmação é uma opinião dele, e a reportagem a apresenta como tal. A própria reportagem diz que o sítio era «considerado» perdido e passou a ter a existência confirmada. A matéria não dá o número de navios, nem o tamanho da vala, nem os detalhes das camadas, e este texto não os inventa.
+Brian Walsh, do museu do condado, disse que o sítio era dos mais importantes do mundo para esse período. Essa afirmação é uma opinião dele, e a reportagem a apresenta como tal. A própria reportagem diz que o sítio era «considerado» perdido e passou a ter a existência confirmada. Esta história não dá o número de navios, nem o tamanho da vala, nem os detalhes das camadas, e este texto não os inventa.
 
 ## Um acampamento entre outros
 

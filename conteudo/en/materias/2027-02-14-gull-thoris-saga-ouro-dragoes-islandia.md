@@ -14,7 +14,7 @@ fontes:
 tags: [gull-þóris saga, þorskfirðinga saga, dragons, iceland, settlement, gold]
 ---
 
-*Gull-Þóris saga*, also called *Þorskfirðinga saga*, is a saga of Icelanders about an ambitious settler who grows rich on the gold of dragons and pays dearly for it. This piece uses two sources, an encyclopaedia in English and the entry of the Danmarks Nationalleksikon, and separates what they state from what they leave open.
+*Gull-Þóris saga*, also called *Þorskfirðinga saga*, is a saga of Icelanders about an ambitious settler who grows rich on the gold of dragons and pays dearly for it. This story uses two sources, an encyclopaedia in English and the entry of the Danmarks Nationalleksikon, and separates what they state from what they leave open.
 
 ## The setting
 

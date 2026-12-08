@@ -14,7 +14,7 @@ fontes:
 tags: [trow, trows, órcades, shetland, violino, haltadans, hogboon, draugr]
 ---
 
-Os trows são espíritos do folclore das Órcades e das Shetland. A matéria usa duas fontes, um verbete de uma enciclopédia em inglês e um texto em PDF do site medievalists.net. Ideias de origem que são interpretação de um autor vêm marcadas.
+Os trows são espíritos do folclore das Órcades e das Shetland. Esta história usa duas fontes, um verbete de uma enciclopédia em inglês e um texto em PDF do site medievalists.net. Ideias de origem que são interpretação de um autor vêm marcadas.
 
 ## Quem são
 

@@ -15,7 +15,7 @@ fontes:
 tags: [mulher contrária, kjerringa mot strømmen, conto norueguês, asbjørnsen e moe, teimosia, folclore]
 ---
 
-A Mulher Contrária, em norueguês Kjerringa mot strømmen, é um conto curto e seco, colhido por Asbjørnsen e Moe. O verbete que serve de base cita Norske Folkeeventyr, Ny Samling, de 1852. A coleção foi inspirada nos irmãos Grimm e refletia uma cultura norueguesa própria depois de a Noruega conseguir uma independência parcial em 1814. Esta matéria resume o enredo, que tem uma morte, e por isso o tom é de relato.
+A Mulher Contrária, em norueguês Kjerringa mot strømmen, é um conto curto e seco, colhido por Asbjørnsen e Moe. O verbete que serve de base cita Norske Folkeeventyr, Ny Samling, de 1852. A coleção foi inspirada nos irmãos Grimm e refletia uma cultura norueguesa própria depois de a Noruega conseguir uma independência parcial em 1814. Esta história resume o enredo, que tem uma morte, e por isso o tom é de relato.
 
 ## O enredo
 

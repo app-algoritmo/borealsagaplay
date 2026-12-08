@@ -14,7 +14,7 @@ fontes:
 tags: [ratatoskr, esquilo, yggdrasil, níðhöggr, veðrfölnir, grímnismál, gylfaginning]
 ---
 
-Ratatoskr es una ardilla de la mitología nórdica que vive en el árbol Yggdrasil. El artículo usa dos fuentes, una entrada de una enciclopedia en inglés y un texto del sitio Skjalden sobre el árbol. Lo que es teoría de estudiosos se dice como teoría.
+Ratatoskr es una ardilla de la mitología nórdica que vive en el árbol Yggdrasil. La historia usa dos fuentes, una entrada de una enciclopedia en inglés y un texto del sitio Skjalden sobre el árbol. Lo que es teoría de estudiosos se dice como teoría.
 
 ## Lo que dicen los textos
 

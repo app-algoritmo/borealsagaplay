@@ -14,7 +14,7 @@ fontes:
 tags: [draumkvedet, olav åsteson, norwegian ballad, telemark, vision, middle ages]
 ---
 
-*Draumkvedet*, the "Dream Poem", is a Norwegian ballad of oral tradition, from the late Middle Ages, preserved in many versions from Telemark. The protagonist is Olav Åsteson, who sleeps for a long time and, on waking, tells what he saw in the other world. This piece uses two sources, an encyclopaedia in English and the Store norske leksikon, and separates what they state from what they leave open.
+*Draumkvedet*, the "Dream Poem", is a Norwegian ballad of oral tradition, from the late Middle Ages, preserved in many versions from Telemark. The protagonist is Olav Åsteson, who sleeps for a long time and, on waking, tells what he saw in the other world. This story uses two sources, an encyclopaedia in English and the Store norske leksikon, and separates what they state from what they leave open.
 
 ## What the ballad is
 

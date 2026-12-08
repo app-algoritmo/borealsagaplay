@@ -13,7 +13,7 @@ fontes:
 tags: [kormáks saga, kormákr, steingerðr, escaldos, möðruvallabók]
 ---
 
-A *Kormáks saga* é uma saga dos islandeses sobre um poeta do século X. A fonte consultada resume o enredo, o lugar dos versos e o que se sabe do texto, e a matéria segue esse resumo. Ela não conta episódios que o artigo não traz.
+A *Kormáks saga* é uma saga dos islandeses sobre um poeta do século X. A fonte consultada resume o enredo, o lugar dos versos e o que se sabe do texto, e esta história segue esse resumo. Ela não conta episódios que o artigo não traz.
 
 ## Um poeta e uma noiva
 
@@ -21,7 +21,7 @@ A saga trata de Kormák Ögmundarson, um poeta islandês do século X. A mulher 
 
 ## A maldição e o casamento
 
-Por causa de uma maldição, Kormákr chega tarde demais ao próprio casamento, e Steingerðr se casa com outro homem. Essa é a virada da história: o noivado existe, mas o casamento não acontece como o poeta esperava. O artigo não diz quem lançou a maldição, e a matéria não o inventa.
+Por causa de uma maldição, Kormákr chega tarde demais ao próprio casamento, e Steingerðr se casa com outro homem. Essa é a virada da história: o noivado existe, mas o casamento não acontece como o poeta esperava. O artigo não diz quem lançou a maldição, e esta história não o inventa.
 
 ## O exílio e a morte
 

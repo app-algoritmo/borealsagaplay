@@ -33,7 +33,7 @@ O livro era originalmente um só volume, mas hoje está dividido em três partes
 
 ## Uma coletânea de gêneros
 
-Olhando a lista, o que se vê é um livro que mistura história, saga, poesia, matemática e enciclopédia. A *Landnámabók* e a *Kristni saga* tratam do povoamento e da conversão da Islândia; a *Völuspá* é poesia; o *Algorismus* é aritmética; as *Breta sögur* e a *Trójumanna saga* trazem matéria de fora da Islândia; os diálogos entre alma e corpo são textos religiosos. O artigo não diz por que Haukr juntou tudo isso, e esta matéria não tenta adivinhar.
+Olhando a lista, o que se vê é um livro que mistura história, saga, poesia, matemática e enciclopédia. A *Landnámabók* e a *Kristni saga* tratam do povoamento e da conversão da Islândia; a *Völuspá* é poesia; o *Algorismus* é aritmética; as *Breta sögur* e a *Trójumanna saga* trazem matéria de fora da Islândia; os diálogos entre alma e corpo são textos religiosos. O artigo não diz por que Haukr juntou tudo isso, e esta história não tenta adivinhar.
 
 ## Um livro, três partes
 
@@ -41,6 +41,6 @@ Ao dizer que o livro era um volume e hoje são três partes, o artigo lembra que
 
 ## O que fica incerto
 
-Partes importantes se perderam. Haukr copiou sobretudo de manuscritos mais antigos, hoje perdidos, e tendia a reescrever e encurtar as sagas, de modo que os textos dele podem diferir dos originais. O artigo liga o livro a Haukr Erlendsson, mas descreve a ligação como uma "associação", e não afirma sem ressalvas que ele tenha sido o autor de tudo. Por fim, as indicações de folhas na lista de conteúdo do artigo não são consistentes entre si, e por isso esta matéria não as repete.
+Partes importantes se perderam. Haukr copiou sobretudo de manuscritos mais antigos, hoje perdidos, e tendia a reescrever e encurtar as sagas, de modo que os textos dele podem diferir dos originais. O artigo liga o livro a Haukr Erlendsson, mas descreve a ligação como uma "associação", e não afirma sem ressalvas que ele tenha sido o autor de tudo. Por fim, as indicações de folhas na lista de conteúdo do artigo não são consistentes entre si, e por isso esta história não as repete.
 
 Para somar números até a conta pedida, como num trecho do *Algorismus*, jogue [O algorismo de Haukr](/pt/jogo-o-algorismo-de-haukr/).

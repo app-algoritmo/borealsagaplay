@@ -13,7 +13,7 @@ fontes:
 tags: [hiisi, kalevala, bosque sagrado, lemminkäinen, mitologia finlandesa]
 ---
 
-Hiisi es un término de las mitologías fínicas. La fuente consultada dice que designó primero lugares sagrados y luego pasó a nombrar seres míticos de varios tipos. Ese camino del lugar al ser, y después al diablo, es el hilo de esta materia, que se apoya en ese único artículo y marca lo que él trata como especulación.
+Hiisi es un término de las mitologías fínicas. La fuente consultada dice que designó primero lugares sagrados y luego pasó a nombrar seres míticos de varios tipos. Ese camino del lugar al ser, y después al diablo, es el hilo de esta historia, que se apoya en ese único artículo y marca lo que él trata como especulación.
 
 ## Un lugar antes que un ser
 

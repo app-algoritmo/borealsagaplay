@@ -14,7 +14,7 @@ fontes:
 tags: [urnes, igreja de madeira, estilo urnes, luster, sognefjord, unesco]
 ---
 
-A igreja de madeira de Urnes, na Noruega, é conhecida pelo desenho de animais entrelaçados no portal do lado norte. A matéria usa duas fontes, um verbete de uma enciclopédia em inglês e o texto do Centro do Patrimônio Mundial da UNESCO. As leituras míticas do portal vêm marcadas como interpretação.
+A igreja de madeira de Urnes, na Noruega, é conhecida pelo desenho de animais entrelaçados no portal do lado norte. Esta história usa duas fontes, um verbete de uma enciclopédia em inglês e o texto do Centro do Patrimônio Mundial da UNESCO. As leituras míticas do portal vêm marcadas como interpretação.
 
 ## Onde fica
 

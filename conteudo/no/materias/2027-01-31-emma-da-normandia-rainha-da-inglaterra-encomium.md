@@ -13,7 +13,7 @@ fontes:
 tags: [emma av normandie, ælfgifu, æthelred, knut, encomium emmae reginae, england]
 ---
 
-Emma av Normandie var dronning av England, gift med to konger, og mor til to andre. Født omkring 984, datter av Rikard I av Normandie og av Gunnor, levde hun i en tid med invasjoner, eksil og skifter av dynasti. Kilden som er brukt til denne saken, oppsummerer livet hennes og verket som roser henne. Saken skiller mellom det kilden sier, og det den framstiller som omdiskutert eller som sent sagn.
+Emma av Normandie var dronning av England, gift med to konger, og mor til to andre. Født omkring 984, datter av Rikard I av Normandie og av Gunnor, levde hun i en tid med invasjoner, eksil og skifter av dynasti. Kilden som er brukt til denne saken, oppsummerer livet hennes og verket som roser henne. Historien skiller mellom det kilden sier, og det den framstiller som omdiskutert eller som sent sagn.
 
 ## To kroner, to konger
 

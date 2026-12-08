@@ -13,7 +13,7 @@ fontes:
 tags: [höðr, baldr, loki, váli, visco, edda]
 ---
 
-Höðr, en nórdico antiguo *Höðr*, es un dios ciego de la mitología nórdica, hijo de Odín. Es conocido por un único acto, que lo vincula con el final de Baldr, el más querido de los dioses. La fuente consultada para esta materia reúne lo que la Edda en prosa, la Edda poética y la obra de Saxo Gramático dicen sobre él. La materia separa lo que cada texto afirma de lo que los estudiosos solo suponen.
+Höðr, en nórdico antiguo *Höðr*, es un dios ciego de la mitología nórdica, hijo de Odín. Es conocido por un único acto, que lo vincula con el final de Baldr, el más querido de los dioses. La fuente consultada para esta historia reúne lo que la Edda en prosa, la Edda poética y la obra de Saxo Gramático dicen sobre él. La historia separa lo que cada texto afirma de lo que los estudiosos solo suponen.
 
 ## El dardo de muérdago
 
@@ -33,7 +33,7 @@ En el libro 3 de la *Gesta Danorum*, Saxo cuenta algo muy diferente. Hotherus es
 
 ## Otras menciones
 
-El texto *Hversu Noregr byggðist* hace de Höðr gobernante de Haðaland, en Noruega. El nombre se vincula con la palabra *höð*, que quiere decir «batalla». La fuente también cita una hipótesis de Rydberg sobre el poema Húsdrápa, de Ulfr Uggason, compuesto hacia 990, pero la materia no entra en sus detalles.
+El texto *Hversu Noregr byggðist* hace de Höðr gobernante de Haðaland, en Noruega. El nombre se vincula con la palabra *höð*, que quiere decir «batalla». La fuente también cita una hipótesis de Rydberg sobre el poema Húsdrápa, de Ulfr Uggason, compuesto hacia 990, pero la historia no entra en sus detalles.
 
 ## Términos
 

@@ -15,7 +15,7 @@ fontes:
 tags: [fyrkat, hobro, ring fortress, harald bluetooth, denmark, archaeology]
 ---
 
-Fyrkat is a former Viking ring fortress near Hobro, in northern Jutland, Denmark. It sits on a narrow strip of land, with a stream on one side and a swamp on the other, a short distance from the end of the Mariager Fjord. This piece follows the article on Fyrkat, with support from the article on the ring fortresses.
+Fyrkat is a former Viking ring fortress near Hobro, in northern Jutland, Denmark. It sits on a narrow strip of land, with a stream on one side and a swamp on the other, a short distance from the end of the Mariager Fjord. This story follows the article on Fyrkat, with support from the article on the ring fortresses.
 
 ## The date and the purpose
 

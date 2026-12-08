@@ -14,7 +14,7 @@ fontes:
 tags: [gull-þóris saga, þorskfirðinga saga, dragões, islândia, colonização, ouro]
 ---
 
-La *Gull-Þóris saga*, llamada también *Þorskfirðinga saga*, es una saga de islandeses sobre un colonizador ambicioso que se enriquece con el oro de dragones y lo paga caro. El artículo usa dos fuentes, una enciclopedia en inglés y la entrada de la Danmarks Nationalleksikon, y separa lo que afirman de lo que dejan abierto.
+La *Gull-Þóris saga*, llamada también *Þorskfirðinga saga*, es una saga de islandeses sobre un colonizador ambicioso que se enriquece con el oro de dragones y lo paga caro. La historia usa dos fuentes, una enciclopedia en inglés y la entrada de la Danmarks Nationalleksikon, y separa lo que afirman de lo que dejan abierto.
 
 ## El escenario
 

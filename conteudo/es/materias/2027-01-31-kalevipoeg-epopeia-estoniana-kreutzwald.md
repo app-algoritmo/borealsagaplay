@@ -13,7 +13,7 @@ fontes:
 tags: [kalevipoeg, kreutzwald, epopeia estoniana, estônia, faehlmann, folclore]
 ---
 
-El *Kalevipoeg* es la epopeya nacional de Estonia, organizada por Friedrich Reinhold Kreutzwald después de 1850. Cuenta las hazañas de un héroe gigante, hijo de Kalev. La fuente consultada para esta materia describe cómo nació la obra, sus versiones y su uso en la historia del país. La materia separa lo que la fuente afirma de lo que deja como opinión o como duda.
+El *Kalevipoeg* es la epopeya nacional de Estonia, organizada por Friedrich Reinhold Kreutzwald después de 1850. Cuenta las hazañas de un héroe gigante, hijo de Kalev. La fuente consultada para esta historia describe cómo nació la obra, sus versiones y su uso en la historia del país. La historia separa lo que la fuente afirma de lo que deja como opinión o como duda.
 
 ## Cómo nació
 

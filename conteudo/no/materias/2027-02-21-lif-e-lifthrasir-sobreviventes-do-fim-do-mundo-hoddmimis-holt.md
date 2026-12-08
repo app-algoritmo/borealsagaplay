@@ -14,7 +14,7 @@ fontes:
 tags: [líf, lífþrasir, hoddmímis holt, fimbulvetr, vafþrúðnismál, gylfaginning, yggdrasil]
 ---
 
-Líf og Lífþrasir er et par i norrøn mytologi som ifølge tekstene overlever verdens ende skjult i en skog. Artikkelen bruker to oppslag i et leksikon på engelsk, ett om paret og ett om skogen, og det de gjengir av middelalderkildene. Når noe bare er én forskers tolkning, blir det sagt.
+Líf og Lífþrasir er et par i norrøn mytologi som ifølge tekstene overlever verdens ende skjult i en skog. Historien bruker to oppslag i et leksikon på engelsk, ett om paret og ett om skogen, og det de gjengir av middelalderkildene. Når noe bare er én forskers tolkning, blir det sagt.
 
 ## Hva tekstene sier
 

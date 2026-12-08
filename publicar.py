@@ -744,9 +744,9 @@ def gerar_llms(cfg):
 
 > {t['descricao']}
 
-Site editado por {s['editora']}, org.nr {s['organizacao_nr']}.
+Site de responsabilidade de {s['editora']}, org.nr {s['organizacao_nr']}.
 Editor responsável: {s['editor']}. Sede: {s['local']['cidade']}, Noruega.
-Cobertura: {s['cobertura']}.
+Temas: {s['cobertura']}.
 
 Desenvolvido por {s['publicacao_de']} ({s['publicacao_de_url']}), post@borealsagaplay.com.
 

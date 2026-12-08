@@ -15,7 +15,7 @@ fontes:
 tags: [tanngrisnir, tanngnjóstr, thor, bodes, þjálfi, mitologia nórdica]
 ---
 
-Tanngrisnir e Tanngnjóstr são os dois bodes que puxam o carro do deus Thor. Os nomes são geralmente traduzidos como "o que mostra os dentes" ou "o que rosna" e "o que range os dentes". Segundo o verbete que serve de base a esta matéria, Rudolf Simek observa que esses nomes são recentes nas fontes e talvez tenham sido inventados por Snorri Sturluson.
+Tanngrisnir e Tanngnjóstr são os dois bodes que puxam o carro do deus Thor. Os nomes são geralmente traduzidos como "o que mostra os dentes" ou "o que rosna" e "o que range os dentes". Segundo o verbete que serve de base a esta história, Rudolf Simek observa que esses nomes são recentes nas fontes e talvez tenham sido inventados por Snorri Sturluson.
 
 ## Onde aparecem
 

@@ -15,7 +15,7 @@ fontes:
 tags: [tettenhall, 910, edward o velho, æthelflæd, mércia, danelaw]
 ---
 
-A batalha de Tettenhall foi travada em 5 de agosto de 910, perto de Tettenhall, em Staffordshire, na Inglaterra. É conhecida também como batalha de Wednesfield ou Wōdnesfeld. De um lado estava um exército aliado de Wessex, sob o rei Edward, e da Mércia, sob a irmã dele, Æthelflæd. Do outro, vikings do norte, da Nortúmbria. A matéria usa três fontes, duas de referência e uma de divulgação, e separa o que elas afirmam do que deixam em aberto.
+A batalha de Tettenhall foi travada em 5 de agosto de 910, perto de Tettenhall, em Staffordshire, na Inglaterra. É conhecida também como batalha de Wednesfield ou Wōdnesfeld. De um lado estava um exército aliado de Wessex, sob o rei Edward, e da Mércia, sob a irmã dele, Æthelflæd. Do outro, vikings do norte, da Nortúmbria. Esta história usa três fontes, duas de referência e uma de divulgação, e separa o que elas afirmam do que deixam em aberto.
 
 ## O contexto
 

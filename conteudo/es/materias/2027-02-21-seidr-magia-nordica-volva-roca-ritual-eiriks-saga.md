@@ -14,7 +14,7 @@ fontes:
 tags: [seiðr, völva, magia nórdica, freyja, óðinn, eiríks saga rauða, þorbjörg]
 ---
 
-El seiðr era una práctica mágica del mundo nórdico, y quien la ejercía, en la imagen de las fuentes, entraba en trance con un objeto ritual en la mano. El artículo usa dos fuentes, una entrada del sitio norse-mythology.org y una entrada de HandWiki sobre las völur, las videntes. Las fuentes antiguas sobre el tema son pocas, y las dudas están indicadas.
+El seiðr era una práctica mágica del mundo nórdico, y quien la ejercía, en la imagen de las fuentes, entraba en trance con un objeto ritual en la mano. La historia usa dos fuentes, una entrada del sitio norse-mythology.org y una entrada de HandWiki sobre las völur, las videntes. Las fuentes antiguas sobre el tema son pocas, y las dudas están indicadas.
 
 ## La palabra y la práctica
 

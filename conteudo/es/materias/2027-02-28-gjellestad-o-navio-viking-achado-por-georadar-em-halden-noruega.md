@@ -15,7 +15,7 @@ fontes:
 tags: [gjellestad, navio viking, georadar, halden, østfold, arqueologia]
 ---
 
-En Gjellestad, cerca de Halden, en el condado de Østfold, en el este de Noruega, unos arqueólogos hallaron un barco vikingo enterrado sin tocar el suelo: fue el georradar el que lo mostró. El artículo usa tres fuentes, textos del instituto noruego de investigación del patrimonio cultural NIKU, del museo de historia cultural de la Universidad de Oslo y del sitio The Past. Las cifras cambian de una fuente a otra, y eso va marcado.
+En Gjellestad, cerca de Halden, en el condado de Østfold, en el este de Noruega, unos arqueólogos hallaron un barco vikingo enterrado sin tocar el suelo: fue el georradar el que lo mostró. La historia usa tres fuentes, textos del instituto noruego de investigación del patrimonio cultural NIKU, del museo de historia cultural de la Universidad de Oslo y del sitio The Past. Las cifras cambian de una fuente a otra, y eso va marcado.
 
 ## Dónde está y cómo se halló
 

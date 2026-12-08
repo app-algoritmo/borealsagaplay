@@ -13,7 +13,7 @@ fontes:
 tags: [knýtlinga saga, danmark, harald blåtann, valdemar, óláfr þórðarson, venderne]
 ---
 
-*Knýtlinga saga* er en saga om Danmarks konger, skrevet på Island i 1250-årene. Kilden som er brukt til denne saken, beskriver hva den dekker, hvem som kan ha skrevet den, hvordan den forholder seg til *Heimskringla*, og hva den har om venderne, slaviske folk ved Østersjøkysten. Saken skiller mellom det kilden sier, og det den anser som sannsynlig.
+*Knýtlinga saga* er en saga om Danmarks konger, skrevet på Island i 1250-årene. Kilden som er brukt til denne saken, beskriver hva den dekker, hvem som kan ha skrevet den, hvordan den forholder seg til *Heimskringla*, og hva den har om venderne, slaviske folk ved Østersjøkysten. Historien skiller mellom det kilden sier, og det den anser som sannsynlig.
 
 ## Hva sagaen dekker
 

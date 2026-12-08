@@ -15,7 +15,7 @@ fontes:
 tags: [vittra, vetter, svensk folklore, nord-sverige, fe, underjordiske vesener]
 ---
 
-Vittra er et vesen i svensk folklore, knyttet særlig til Nord-Sverige. Artikkelen bruker tre kilder: et leksikon på engelsk, en turisttekst om landets folklore og et åpent leksikon. Den første bygger på akademiske forfattere, de to andre oppgir ingen kilder. Derfor blir alt her framstilt som det som fortelles, ikke som historiske fakta.
+Vittra er et vesen i svensk folklore, knyttet særlig til Nord-Sverige. Historien bruker tre kilder: et leksikon på engelsk, en turisttekst om landets folklore og et åpent leksikon. Den første bygger på akademiske forfattere, de to andre oppgir ingen kilder. Derfor blir alt her framstilt som det som fortelles, ikke som historiske fakta.
 
 ## Hvem vittra er
 

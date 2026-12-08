@@ -41,6 +41,6 @@ Los *æsir* son el grupo principal de dioses, y los *vanir* son el otro grupo, c
 
 ## Qué queda incierto
 
-La idea de que Hœnir y Vili serían el mismo dios es una posibilidad planteada a partir del conocimiento que Snorri tenía de la *Völuspá*, y nada más. La relación del nombre con la cigüeña es una hipótesis de estudiosos, defendida por Rydberg en 1886, y el artículo la presenta como hipótesis. Tampoco hay aquí manuscritos ni ediciones comentadas de los poemas: la materia se apoya en un único artículo enciclopédico, y quien quiera ir más allá tiene que abrir la *Völuspá*, la *Ynglinga saga* y la balada feroesa.
+La idea de que Hœnir y Vili serían el mismo dios es una posibilidad planteada a partir del conocimiento que Snorri tenía de la *Völuspá*, y nada más. La relación del nombre con la cigüeña es una hipótesis de estudiosos, defendida por Rydberg en 1886, y el artículo la presenta como hipótesis. Tampoco hay aquí manuscritos ni ediciones comentadas de los poemas: la historia se apoya en un único artículo enciclopédico, y quien quiera ir más allá tiene que abrir la *Völuspá*, la *Ynglinga saga* y la balada feroesa.
 
 Para vivir, en miniatura, la situación de quien negocia sin poder decidir solo, juega a [El rehén y los intercambios](/es/juego-el-rehen-y-los-intercambios/).

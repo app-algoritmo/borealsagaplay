@@ -13,7 +13,7 @@ fontes:
 tags: [batalha de fulford, 1066, harald hardrada, tostig, york, edwin e morcar]
 ---
 
-La batalla de Fulford se libró el 20 de septiembre de 1066, al sur de York, en Inglaterra. De un lado estaba el ejército noruego de Harald Hardrada, aliado con Tostig. Del otro, las fuerzas de los condes Edwin y Morcar. La fuente consultada para esta materia describe el terreno, las fuerzas y las consecuencias. La materia separa lo que la fuente afirma de lo que marca como incierto.
+La batalla de Fulford se libró el 20 de septiembre de 1066, al sur de York, en Inglaterra. De un lado estaba el ejército noruego de Harald Hardrada, aliado con Tostig. Del otro, las fuerzas de los condes Edwin y Morcar. La fuente consultada para esta historia describe el terreno, las fuerzas y las consecuencias. La historia separa lo que la fuente afirma de lo que marca como incierto.
 
 ## El terreno
 
@@ -21,7 +21,7 @@ La batalla fue junto al río Ouse, en un lugar con un pantano llamado Fordland. 
 
 ## Las fuerzas
 
-La fuente estima a los noruegos en unos 10.000 hombres, de los cuales unos 6.000 se habrían colocado para la lucha. Del lado inglés, las estimaciones son de 3.000 más 1.800 hombres, o de 5.000. Esas cifras son estimaciones, y no recuentos. Sumando las partes, las estimaciones sitúan a los dos bandos en un orden de magnitud parecido en el campo: unos 6.000 noruegos en formación contra 4.800 o 5.000 ingleses. Por eso la fuente habla de cifras inciertas, y esta materia no decide quién tenía la ventaja numérica.
+La fuente estima a los noruegos en unos 10.000 hombres, de los cuales unos 6.000 se habrían colocado para la lucha. Del lado inglés, las estimaciones son de 3.000 más 1.800 hombres, o de 5.000. Esas cifras son estimaciones, y no recuentos. Sumando las partes, las estimaciones sitúan a los dos bandos en un orden de magnitud parecido en el campo: unos 6.000 noruegos en formación contra 4.800 o 5.000 ingleses. Por eso la fuente habla de cifras inciertas, y esta historia no decide quién tenía la ventaja numérica.
 
 ## El resultado
 

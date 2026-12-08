@@ -14,7 +14,7 @@ fontes:
 tags: [hogboon, hogboy, maeshowe, orkney, haug-búi, folklore, sanday]
 ---
 
-The hogboon, also written hogboy, is a character of the folklore of Orkney, in Scotland, the spirit that dwells in a burial mound. The name comes from Old Norse *haug-búi*, "the mound-dweller". This piece uses two sources, a text from Digit Scotland and another from the site Ness of Brodgar, and separates what they state from what they leave open.
+The hogboon, also written hogboy, is a character of the folklore of Orkney, in Scotland, the spirit that dwells in a burial mound. The name comes from Old Norse *haug-búi*, "the mound-dweller". This story uses two sources, a text from Digit Scotland and another from the site Ness of Brodgar, and separates what they state from what they leave open.
 
 ## What the hogboon does
 

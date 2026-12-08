@@ -14,7 +14,7 @@ fontes:
 tags: [hvalsey, greenland, church, 1408 wedding, norse, qaqortoq]
 ---
 
-The church of Hvalsey is near Qaqortoq, in southern Greenland. This piece uses two sources, an entry of an encyclopaedia in English and an article of the newspaper Nunatsiaq News. The dates of the two do not coincide, and this is marked.
+The church of Hvalsey is near Qaqortoq, in southern Greenland. This story uses two sources, an entry of an encyclopaedia in English and an article of the newspaper Nunatsiaq News. The dates of the two do not coincide, and this is marked.
 
 ## The church
 

@@ -14,7 +14,7 @@ fontes:
 tags: [thorkell o alto, canterbury, ælfheah, canuto, æthelred, anglia oriental]
 ---
 
-Thorkell, o Alto, foi um chefe de guerra dinamarquês ativo no fim do século X e no início do século XI, e é uma figura histórica. Ele aparece no cerco de Canterbury, na morte do arcebispo Ælfheah e, depois, a serviço de dois reis ingleses de origens muito diferentes. A matéria usa duas fontes, uma enciclopédia em inglês e a Encyclopaedia Britannica, e separa o que elas afirmam do que deixam em aberto.
+Thorkell, o Alto, foi um chefe de guerra dinamarquês ativo no fim do século X e no início do século XI, e é uma figura histórica. Ele aparece no cerco de Canterbury, na morte do arcebispo Ælfheah e, depois, a serviço de dois reis ingleses de origens muito diferentes. Esta história usa duas fontes, uma enciclopédia em inglês e a Encyclopaedia Britannica, e separa o que elas afirmam do que deixam em aberto.
 
 ## Origem e os Jomsvikings
 

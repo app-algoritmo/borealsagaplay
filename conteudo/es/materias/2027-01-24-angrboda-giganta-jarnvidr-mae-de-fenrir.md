@@ -13,7 +13,7 @@ fontes:
 tags: [angrboða, járnviðr, fenrir, loki, völuspá]
 ---
 
-Angrboða es una giganta, una *jötunn*, de la mitología nórdica, presentada como compañera de Loki y madre de monstruos. La fuente consultada muestra que las fuentes hablan poco de ella, y que parte de lo que se dice es inferencia. La materia separa lo que está atestiguado de lo que los estudiosos deducen.
+Angrboða es una giganta, una *jötunn*, de la mitología nórdica, presentada como compañera de Loki y madre de monstruos. La fuente consultada muestra que las fuentes hablan poco de ella, y que parte de lo que se dice es inferencia. La historia separa lo que está atestiguado de lo que los estudiosos deducen.
 
 ## Qué dicen los textos
 

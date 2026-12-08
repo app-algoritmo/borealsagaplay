@@ -13,7 +13,7 @@ fontes:
 tags: [eiríksmál, eirik blodøks, valhall, odin, skaldediktning, gunnhild]
 ---
 
-Eiríksmál er et skaldekvad, det vil si et dikt som handler om en historisk person. Denne saken bruker én kilde, et oppslag i et leksikon på engelsk, og peker på hvor den selv er ufullstendig.
+Eiríksmál er et skaldekvad, det vil si et dikt som handler om en historisk person. Denne historien bruker én kilde, et oppslag i et leksikon på engelsk, og peker på hvor den selv er ufullstendig.
 
 ## Diktet og dronningens ønske
 

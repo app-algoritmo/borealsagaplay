@@ -13,7 +13,7 @@ fontes:
 tags: [vatnsdæla saga, ingimundr, vatnsdalur, saga dos islandeses, manuscritos]
 ---
 
-A *Vatnsdæla saga* é uma das sagas dos islandeses, e a fonte consultada a descreve, em essência, como uma crônica de família sobre os moradores de Vatnsdalur. O vale corre para o sul a partir de Húnaflói, uma grande baía no norte da Islândia. O artigo é curto, e a matéria se limita ao que ele traz, sem acrescentar episódios que ele não menciona.
+A *Vatnsdæla saga* é uma das sagas dos islandeses, e a fonte consultada a descreve, em essência, como uma crônica de família sobre os moradores de Vatnsdalur. O vale corre para o sul a partir de Húnaflói, uma grande baía no norte da Islândia. O artigo é curto, e esta história se limita ao que ele traz, sem acrescentar episódios que ele não menciona.
 
 ## Uma crônica de família
 
@@ -25,7 +25,7 @@ O protagonista principal é Ingimundr Þorsteinsson. Ele lutou por Haroldo Cabel
 
 ## A feiticeira e a mudança
 
-Por instigação de uma feiticeira, Ingimundr se mudou para a Islândia e se estabeleceu em Vatnsdalur, em Húnaþing. O artigo não dá detalhes da conversa nem do que a feiticeira disse, e a matéria não os inventa.
+Por instigação de uma feiticeira, Ingimundr se mudou para a Islândia e se estabeleceu em Vatnsdalur, em Húnaþing. O artigo não dá detalhes da conversa nem do que a feiticeira disse, e esta história não os inventa.
 
 ## Os manuscritos
 
@@ -45,6 +45,6 @@ O artigo lista a tradução de Jane Smiley de 2001, na Penguin Classics, dentro 
 
 ## O que fica incerto
 
-Não se sabe qual das datas, fim do século XIII ou século XIV, é a certa para a composição original, e o artigo não resolve a questão. As versões completas são de papel e tardias, e o fragmento antigo é pequeno. O artigo não discute outros personagens, episódios e lugares da saga, e a matéria não pode dizer o que ele não diz.
+Não se sabe qual das datas, fim do século XIII ou século XIV, é a certa para a composição original, e o artigo não resolve a questão. As versões completas são de papel e tardias, e o fragmento antigo é pequeno. O artigo não discute outros personagens, episódios e lugares da saga, e esta história não pode dizer o que ele não diz.
 
 Para preencher um quadro de pedras claras e escuras, como quem povoa um vale, jogue [As pedras do vale](/pt/jogo-as-pedras-do-vale/).

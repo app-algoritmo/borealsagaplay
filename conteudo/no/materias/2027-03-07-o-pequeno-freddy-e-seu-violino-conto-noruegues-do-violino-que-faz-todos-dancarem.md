@@ -15,7 +15,7 @@ fontes:
 tags: [lille frikk, fele, folkeeventyr, asbjørnsen og moe, tre ønsker, folketro]
 ---
 
-Little Freddy with his Fiddle er et norsk eventyr, samlet inn av Asbjørnsen og Moe og oversatt til engelsk av George Webbe Dasent i Tales from the Fjeld. Denne saken gjengir handlingen etter den engelske oversettelsen jeg konsulterte, og derfor følger navnene engelsk. Her kalles gutten Frikk.
+Little Freddy with his Fiddle er et norsk eventyr, samlet inn av Asbjørnsen og Moe og oversatt til engelsk av George Webbe Dasent i Tales from the Fjeld. Denne historien gjengir handlingen etter den engelske oversettelsen jeg konsulterte, og derfor følger navnene engelsk. Her kalles gutten Frikk.
 
 ## En fattig gutt
 

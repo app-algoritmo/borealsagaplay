@@ -13,7 +13,7 @@ fontes:
 tags: [borgring, køge, fortalezas circulares, harald dente azul, trelleborg]
 ---
 
-Borgring es un fuerte circular cerca de Køge, en la isla de Selandia, en Dinamarca, en la parroquia de Højelse y próximo a Lellinge. La fuente consultada cuenta cómo se encontró, cómo era y qué sigue siendo incierto. La materia sigue ese artículo, que advierte de que solo se han excavado pequeñas partes del yacimiento.
+Borgring es un fuerte circular cerca de Køge, en la isla de Selandia, en Dinamarca, en la parroquia de Højelse y próximo a Lellinge. La fuente consultada cuenta cómo se encontró, cómo era y qué sigue siendo incierto. La historia sigue ese artículo, que advierte de que solo se han excavado pequeñas partes del yacimiento.
 
 ## Dónde está
 

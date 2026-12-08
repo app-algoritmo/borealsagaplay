@@ -13,7 +13,7 @@ fontes:
 tags: [valsgärde, túmulos de barco, vendel, uppsala, arqueologia]
 ---
 
-Valsgärde é um cemitério da época Vendel e da Era Viking, a cerca de 3 km ao norte de Gamla Uppsala, na Suécia. As escavações foram feitas por arqueólogos da Universidade de Uppsala, e a página do Museu Gustavianum consultada é a fonte desta matéria.
+Valsgärde é um cemitério da época Vendel e da Era Viking, a cerca de 3 km ao norte de Gamla Uppsala, na Suécia. As escavações foram feitas por arqueólogos da Universidade de Uppsala, e a página do Museu Gustavianum consultada é a fonte desta história.
 
 ## As campanhas
 
@@ -37,7 +37,7 @@ O projeto de pesquisa *Vikingafenomenet*, "O Fenômeno Viking", usa as coleçõe
 
 ## O que o texto não diz
 
-A página não descreve quem eram os enterrados, não dá datas para cada túmulo e não diz o que havia dentro de cada barco, além dos achados citados. Seria um erro imaginar uma lista de chefes com nomes ou títulos: o que há são cemitérios com barcos e objetos, e a leitura social desses enterros cabe aos estudos, e não a esta matéria.
+A página não descreve quem eram os enterrados, não dá datas para cada túmulo e não diz o que havia dentro de cada barco, além dos achados citados. Seria um erro imaginar uma lista de chefes com nomes ou títulos: o que há são cemitérios com barcos e objetos, e a leitura social desses enterros cabe aos estudos, e não a esta história.
 
 ## O que fica incerto
 

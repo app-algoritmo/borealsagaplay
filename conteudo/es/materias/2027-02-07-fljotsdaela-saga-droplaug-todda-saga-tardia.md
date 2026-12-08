@@ -13,7 +13,7 @@ fontes:
 tags: [fljótsdœla saga, droplaug, þórdís, islândia, saga tardia]
 ---
 
-La Fljótsdœla saga es una de las sagas de los islandeses y, según la fuente consultada, probablemente la última en haberse escrito. Se concentra en las gentes de Fljótsdalur, en el este de Islandia, y la fuente la describe como una continuación de la Hrafnkels saga. Una parte grande del texto trata de familias del noreste de Islandia que se casan con familias locales. El artículo separa lo que la fuente afirma de lo que presenta solo como posibilidad.
+La Fljótsdœla saga es una de las sagas de los islandeses y, según la fuente consultada, probablemente la última en haberse escrito. Se concentra en las gentes de Fljótsdalur, en el este de Islandia, y la fuente la describe como una continuación de la Hrafnkels saga. Una parte grande del texto trata de familias del noreste de Islandia que se casan con familias locales. La historia separa lo que la fuente afirma de lo que presenta solo como posibilidad.
 
 ## Fecha y manuscritos
 

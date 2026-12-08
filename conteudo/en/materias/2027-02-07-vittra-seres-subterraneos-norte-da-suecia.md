@@ -15,7 +15,7 @@ fontes:
 tags: [vittra, vättar, swedish folklore, northern sweden, cattle, underground beings]
 ---
 
-The vittra is a being of Swedish folklore, associated mainly with northern Sweden. This piece uses three sources: an encyclopaedia in English, a tourism text on the country's folklore and an open-access encyclopaedia. The first relies on academic authors, the other two cite no sources. For that reason, everything here is presented as what is told, not as historical fact.
+The vittra is a being of Swedish folklore, associated mainly with northern Sweden. This story uses three sources: an encyclopaedia in English, a tourism text on the country's folklore and an open-access encyclopaedia. The first relies on academic authors, the other two cite no sources. For that reason, everything here is presented as what is told, not as historical fact.
 
 ## Who the vittra is
 

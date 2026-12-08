@@ -13,7 +13,7 @@ fontes:
 tags: [skíðblaðnir, freyr, navio, ivaldi, edda, anões]
 ---
 
-Skíðblaðnir é um navio da mitologia nórdica. A matéria usa uma fonte, um verbete de uma enciclopédia em inglês, que reúne o que a Edda Poética, a Edda em Prosa e a Heimskringla dizem sobre ele. Quando as fontes divergem, a matéria aponta a divergência.
+Skíðblaðnir é um navio da mitologia nórdica. Esta história usa uma fonte, um verbete de uma enciclopédia em inglês, que reúne o que a Edda Poética, a Edda em Prosa e a Heimskringla dizem sobre ele. Quando as fontes divergem, esta história aponta a divergência.
 
 ## O nome e as fontes
 

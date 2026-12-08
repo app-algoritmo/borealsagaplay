@@ -13,7 +13,7 @@ fontes:
 tags: [lagmann, lovsigemann, island, sverige, norge, ting]
 ---
 
-Lovsigemannen, eller *lagmannen*, var et embete som oppslaget kaller enestående for Skandinavia. Denne saken bruker én kilde, et oppslag i et leksikon på engelsk, og noterer hvor oppslaget selv advarer om at det trenger flere kildehenvisninger.
+Lovsigemannen, eller *lagmannen*, var et embete som oppslaget kaller enestående for Skandinavia. Denne historien bruker én kilde, et oppslag i et leksikon på engelsk, og noterer hvor oppslaget selv advarer om at det trenger flere kildehenvisninger.
 
 ## Hva embetet var
 

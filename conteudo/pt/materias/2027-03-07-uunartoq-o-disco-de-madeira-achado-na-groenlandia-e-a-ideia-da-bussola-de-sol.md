@@ -15,7 +15,7 @@ fontes:
 tags: [uunartoq, disco, bússola solar, groenlândia, navegação viking, arqueologia]
 ---
 
-O disco de Uunartoq é o fragmento de um disco de madeira, com entalhes triangulares na borda e um furo no centro. Esta matéria segue o verbete "Uunartoq Disc", que usa linguagem cuidadosa, com expressões como "geralmente aceito" e "parece", e isso aparece aqui também.
+O disco de Uunartoq é o fragmento de um disco de madeira, com entalhes triangulares na borda e um furo no centro. Esta história segue o verbete "Uunartoq Disc", que usa linguagem cuidadosa, com expressões como "geralmente aceito" e "parece", e isso aparece aqui também.
 
 ## O achado
 

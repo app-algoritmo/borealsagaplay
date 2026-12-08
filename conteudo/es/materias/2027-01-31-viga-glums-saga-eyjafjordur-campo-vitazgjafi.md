@@ -13,7 +13,7 @@ fontes:
 tags: [víga-glúms saga, glúmr eyjólfsson, eyjafjörður, þverá, freyr, vitazgjafi]
 ---
 
-La *Víga-Glúms saga*, la «saga de Glúmr, el matador», es una saga de los islandeses sobre Glúmr Eyjólfsson. La fuente consultada para este artículo describe el argumento, el manuscrito en que se conserva la saga, la fecha probable de composición y la discusión entre estudiosos sobre lo que muestra del paganismo. El artículo separa lo que la fuente afirma de lo que considera debatido.
+La *Víga-Glúms saga*, la «saga de Glúmr, el matador», es una saga de los islandeses sobre Glúmr Eyjólfsson. La fuente consultada para este artículo describe el argumento, el manuscrito en que se conserva la saga, la fecha probable de composición y la discusión entre estudiosos sobre lo que muestra del paganismo. La historia separa lo que la fuente afirma de lo que considera debatido.
 
 ## El escenario y el argumento
 

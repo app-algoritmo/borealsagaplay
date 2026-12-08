@@ -15,7 +15,7 @@ fontes:
 tags: [helgö, buddha, mälaren, sweden, trade, archaeology]
 ---
 
-Helgö is an island in Lake Mälaren, in Ekerö municipality, Stockholm County, Sweden. It is about 5 km long, up to 1.5 km wide and covers 48 hectares. This piece uses two articles: the one on the site and the one on the Buddha statuette found there.
+Helgö is an island in Lake Mälaren, in Ekerö municipality, Stockholm County, Sweden. It is about 5 km long, up to 1.5 km wide and covers 48 hectares. This story uses two articles: the one on the site and the one on the Buddha statuette found there.
 
 ## The site
 

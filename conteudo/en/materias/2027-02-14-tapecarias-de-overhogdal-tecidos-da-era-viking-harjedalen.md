@@ -14,7 +14,7 @@ fontes:
 tags: [överhogdal, tapestries, härjedalen, textiles, viking age, ragnarök, jamtli]
 ---
 
-The Överhogdal tapestries are woven textiles found in Sweden, in Härjedalen, and are among the most important textiles of the Viking Age. This piece uses two sources, an entry of an encyclopaedia in English and a text from the site medieval.eu, and separates what they state from what they leave open.
+The Överhogdal tapestries are woven textiles found in Sweden, in Härjedalen, and are among the most important textiles of the Viking Age. This story uses two sources, an entry of an encyclopaedia in English and a text from the site medieval.eu, and separates what they state from what they leave open.
 
 ## The find
 

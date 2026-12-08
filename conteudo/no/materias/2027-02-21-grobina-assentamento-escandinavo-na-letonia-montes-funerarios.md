@@ -14,7 +14,7 @@ fontes:
 tags: [grobiņa, latvia, liepāja, gotland, priediens, seeburg, rimbert]
 ---
 
-Grobiņa er et sted i Latvia, nær Liepāja, der det var en skandinavisk bosetning. Artikkelen bruker to kilder, et oppslag i et leksikon på engelsk og skjemaet fra UNESCOs tentative liste. Tolkninger og påstander er merket.
+Grobiņa er et sted i Latvia, nær Liepāja, der det var en skandinavisk bosetning. Historien bruker to kilder, et oppslag i et leksikon på engelsk og skjemaet fra UNESCOs tentative liste. Tolkninger og påstander er merket.
 
 ## Stedet og utgravingene
 

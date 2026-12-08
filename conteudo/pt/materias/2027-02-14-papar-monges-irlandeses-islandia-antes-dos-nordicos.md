@@ -14,7 +14,7 @@ fontes:
 tags: [papar, monges irlandeses, islândia, landnámabók, íslendingabók, povoamento, ingólfur]
 ---
 
-Os papar são "homens cristãos" mencionados nas fontes medievais da Islândia como habitantes da ilha antes da chegada dos nórdicos. A matéria usa duas fontes, um verbete de uma enciclopédia em inglês e um texto do site Hurstwic sobre o povoamento da Islândia, e separa o que elas afirmam do que deixam em aberto.
+Os papar são "homens cristãos" mencionados nas fontes medievais da Islândia como habitantes da ilha antes da chegada dos nórdicos. Esta história usa duas fontes, um verbete de uma enciclopédia em inglês e um texto do site Hurstwic sobre o povoamento da Islândia, e separa o que elas afirmam do que deixam em aberto.
 
 ## O que dizem as fontes escritas
 

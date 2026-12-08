@@ -13,7 +13,7 @@ fontes:
 tags: [hœnsa-þóris saga, feno, vizinhos, lei, islândia]
 ---
 
-Hœnsa-Þóris saga é uma das sagas dos islandeses. O nome do protagonista, Hœnsa-Þórir, quer dizer "Þórir Galinha", de *hœnsn*, "galinha", e já indica o desprezo que os vizinhos têm por ele. A fonte consultada resume o enredo, os temas e uma teoria sobre a época em que a saga teria sido escrita. A matéria separa o que a fonte afirma do que ela apresenta como hipótese.
+Hœnsa-Þóris saga é uma das sagas dos islandeses. O nome do protagonista, Hœnsa-Þórir, quer dizer "Þórir Galinha", de *hœnsn*, "galinha", e já indica o desprezo que os vizinhos têm por ele. A fonte consultada resume o enredo, os temas e uma teoria sobre a época em que a saga teria sido escrita. Esta história separa o que a fonte afirma do que ela apresenta como hipótese.
 
 ## O enredo
 

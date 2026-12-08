@@ -13,7 +13,7 @@ fontes:
 tags: [holger danske, ogier o dinamarquês, kronborg, chanson de roland, carlos magno, dinamarca]
 ---
 
-Holger Danske, na forma francesa Ogier, o Dinamarquês, é um personagem que atravessa séculos e países: nasce como cavaleiro de Carlos Magno nas canções francesas e vira, na Dinamarca, o herói que dorme e desperta quando o país está em perigo. A fonte consultada para esta matéria reúne as obras em que ele aparece, a lenda de Kronborg e as discussões sobre um possível modelo histórico. A matéria separa o que as obras registram do que é tradição.
+Holger Danske, na forma francesa Ogier, o Dinamarquês, é um personagem que atravessa séculos e países: nasce como cavaleiro de Carlos Magno nas canções francesas e vira, na Dinamarca, o herói que dorme e desperta quando o país está em perigo. A fonte consultada para esta história reúne as obras em que ele aparece, a lenda de Kronborg e as discussões sobre um possível modelo histórico. Esta história separa o que as obras registram do que é tradição.
 
 ## Das canções francesas
 

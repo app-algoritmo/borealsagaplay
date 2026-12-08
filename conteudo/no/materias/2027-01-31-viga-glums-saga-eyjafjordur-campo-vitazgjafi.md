@@ -13,7 +13,7 @@ fontes:
 tags: [víga-glúms saga, glúmr eyjólfsson, eyjafjörður, þverá, frøy, vitazgjafi]
 ---
 
-*Víga-Glúms saga*, «sagaen om Glúmr, drapsmannen», er en islendingesaga om Glúmr Eyjólfsson. Kilden som er brukt til denne saken, beskriver handlingen, håndskriftet sagaen er bevart i, den sannsynlige skrivetiden og striden blant forskere om hva den viser om hedendommen. Saken skiller mellom det kilden sier, og det den behandler som omdiskutert.
+*Víga-Glúms saga*, «sagaen om Glúmr, drapsmannen», er en islendingesaga om Glúmr Eyjólfsson. Kilden som er brukt til denne saken, beskriver handlingen, håndskriftet sagaen er bevart i, den sannsynlige skrivetiden og striden blant forskere om hva den viser om hedendommen. Historien skiller mellom det kilden sier, og det den behandler som omdiskutert.
 
 ## Miljøet og handlingen
 

@@ -14,7 +14,7 @@ fontes:
 tags: [trow, trows, orkney, shetland, fiddle, haltadans, hogboon, draugr]
 ---
 
-Trows are spirits of the folklore of Orkney and Shetland. This piece uses two sources, an entry of an encyclopaedia in English and a PDF text of the site medievalists.net. Ideas of origin that are one author's interpretation are marked.
+Trows are spirits of the folklore of Orkney and Shetland. This story uses two sources, an entry of an encyclopaedia in English and a PDF text of the site medievalists.net. Ideas of origin that are one author's interpretation are marked.
 
 ## Who they are
 

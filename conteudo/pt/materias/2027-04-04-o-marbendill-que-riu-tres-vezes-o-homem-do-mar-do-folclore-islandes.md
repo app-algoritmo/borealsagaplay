@@ -15,7 +15,7 @@ fontes:
 tags: [marbendill, marmennill, homem do mar, folclore islandês, jón árnason, hálfs saga, landnámabók]
 ---
 
-Na Islândia, o *marbendill* é um homem do mar: um ser pequeno que vive na água e que só aparece quando um pescador o fisga por acaso. A tradição lhe dá dois poderes. Ele sabe o futuro e conhece o que está escondido, e ri das pessoas que fazem tolices. Este texto reúne o que li sobre ele, com atenção a um conto famoso de Jón Árnason.
+Na Islândia, o *marbendill* é um homem do mar: um ser pequeno que vive na água e que só aparece quando um pescador o fisga por acaso. A tradição lhe dá dois poderes. Ele sabe o futuro e conhece o que está escondido, e ri das pessoas que fazem tolices. Este texto reúne o que as fontes dizem sobre ele, com atenção a um conto famoso de Jón Árnason.
 
 ## Um nome, várias formas
 

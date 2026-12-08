@@ -14,7 +14,7 @@ fontes:
 tags: [hiddensee, tesouro, ouro, harald dente azul, martelo de thor, cruz, stralsund]
 ---
 
-El tesoro de Hiddensee es un conjunto de joyas de oro hallado en una isla del mar Báltico, en Alemania. El artículo usa dos fuentes, una entrada de una enciclopedia en inglés y un reportaje del sitio The Local, que también habla de un hallazgo de monedas en la vecina isla de Rügen. Lo que es hipótesis se dice como hipótesis.
+El tesoro de Hiddensee es un conjunto de joyas de oro hallado en una isla del mar Báltico, en Alemania. La historia usa dos fuentes, una entrada de una enciclopedia en inglés y un reportaje del sitio The Local, que también habla de un hallazgo de monedas en la vecina isla de Rügen. Lo que es hipótesis se dice como hipótesis.
 
 ## El hallazgo
 

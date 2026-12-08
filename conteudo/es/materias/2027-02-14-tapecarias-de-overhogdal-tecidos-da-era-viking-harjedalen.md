@@ -14,7 +14,7 @@ fontes:
 tags: [överhogdal, tapeçarias, härjedalen, têxteis, era viking, ragnarök, jamtli]
 ---
 
-Los tapices de Överhogdal son tejidos textiles hallados en Suecia, en Härjedalen, y están entre los textiles más importantes de la Era Vikinga. El artículo usa dos fuentes, una entrada de una enciclopedia en inglés y un texto del sitio medieval.eu, y separa lo que afirman de lo que dejan abierto.
+Los tapices de Överhogdal son tejidos textiles hallados en Suecia, en Härjedalen, y están entre los textiles más importantes de la Era Vikinga. La historia usa dos fuentes, una entrada de una enciclopedia en inglés y un texto del sitio medieval.eu, y separa lo que afirman de lo que dejan abierto.
 
 ## El hallazgo
 

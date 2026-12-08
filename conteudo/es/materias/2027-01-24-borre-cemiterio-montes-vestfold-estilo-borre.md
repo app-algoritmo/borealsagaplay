@@ -13,7 +13,7 @@ fontes:
 tags: [borre, vestfold, montes funerários, estilo borre, navio viking]
 ---
 
-El cementerio de Borre, en noruego *Borrehaugene*, forma parte del Parque Nacional de Borre, en el municipio de Horten, en el condado de Vestfold, en Noruega. La fuente consultada describe el conjunto, la historia de las excavaciones y el estilo de ornamentos que lleva el nombre del lugar. La materia separa lo que está establecido de lo que el artículo trata como probable.
+El cementerio de Borre, en noruego *Borrehaugene*, forma parte del Parque Nacional de Borre, en el municipio de Horten, en el condado de Vestfold, en Noruega. La fuente consultada describe el conjunto, la historia de las excavaciones y el estilo de ornamentos que lleva el nombre del lugar. La historia separa lo que está establecido de lo que el artículo trata como probable.
 
 ## El lugar
 

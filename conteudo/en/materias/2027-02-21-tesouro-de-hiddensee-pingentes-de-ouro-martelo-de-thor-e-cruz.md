@@ -14,7 +14,7 @@ fontes:
 tags: [hiddensee, treasure, gold, harald bluetooth, thor’s hammer, cross, stralsund]
 ---
 
-The Hiddensee treasure is a set of gold jewels found on an island of the Baltic Sea, in Germany. This piece uses two sources, an entry of an encyclopaedia in English and a report of the site The Local, which also speaks of a find of coins on the neighbouring island of Rügen. What is a hypothesis is said to be a hypothesis.
+The Hiddensee treasure is a set of gold jewels found on an island of the Baltic Sea, in Germany. This story uses two sources, an entry of an encyclopaedia in English and a report of the site The Local, which also speaks of a find of coins on the neighbouring island of Rügen. What is a hypothesis is said to be a hypothesis.
 
 ## The find
 

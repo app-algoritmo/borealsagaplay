@@ -14,7 +14,7 @@ fontes:
 tags: [selkie, sel, orknøyene, shetland, selch, kópakonan, sule skerry]
 ---
 
-Selkier er skikkelser i folkloren på de nordlige øyene i Skottland, beskrevet som seler som skifter skikkelse. Artikkelen bruker to kilder, et oppslag i et leksikon på engelsk og en tekst fra nettstedet My Voyage Scotland. Teoriene om opprinnelse er merket som spekulasjon.
+Selkier er skikkelser i folkloren på de nordlige øyene i Skottland, beskrevet som seler som skifter skikkelse. Historien bruker to kilder, et oppslag i et leksikon på engelsk og en tekst fra nettstedet My Voyage Scotland. Teoriene om opprinnelse er merket som spekulasjon.
 
 ## Navnet og stedet
 

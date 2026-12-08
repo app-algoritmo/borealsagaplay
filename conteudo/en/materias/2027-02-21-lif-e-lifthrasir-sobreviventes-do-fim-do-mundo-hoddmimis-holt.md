@@ -14,7 +14,7 @@ fontes:
 tags: [líf, lífþrasir, hoddmímis holt, fimbulvetr, vafþrúðnismál, gylfaginning, yggdrasil]
 ---
 
-Líf and Lífþrasir are a couple of Norse mythology who, according to the texts, survive the end of the world hidden in a wood. This piece uses two entries of an encyclopaedia in English, one on the couple and one on the wood, and what they summarise of the medieval sources. When something is only one scholar's interpretation, that is said.
+Líf and Lífþrasir are a couple of Norse mythology who, according to the texts, survive the end of the world hidden in a wood. This story uses two entries of an encyclopaedia in English, one on the couple and one on the wood, and what they summarise of the medieval sources. When something is only one scholar's interpretation, that is said.
 
 ## What the texts say
 

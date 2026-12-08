@@ -14,7 +14,7 @@ fontes:
 tags: [brávellir, sigurd ring, harald hildetann, saxo, ragnar lodbrok, legendarisk slag]
 ---
 
-Slaget ved Brávellir er et legendarisk slag i Skandinavia, som sagaene plasserer omkring 770. På den ene siden sto Sigurd Ring, konge av Sverige, og på den andre onkelen hans, Harald Hildetann, konge av Danmark. Artikkelen bruker to kilder, to oppslag i et leksikon på engelsk, og skiller mellom det de sier, og det de lar stå åpent.
+Slaget ved Brávellir er et legendarisk slag i Skandinavia, som sagaene plasserer omkring 770. På den ene siden sto Sigurd Ring, konge av Sverige, og på den andre onkelen hans, Harald Hildetann, konge av Danmark. Historien bruker to kilder, to oppslag i et leksikon på engelsk, og skiller mellom det de sier, og det de lar stå åpent.
 
 ## Saxos beretning
 

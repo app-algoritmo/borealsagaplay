@@ -13,7 +13,7 @@ fontes:
 tags: [assipattle, stoor worm, orkney, conto, dennison, folclore escocês]
 ---
 
-*Assipattle and the Stoor Worm* es un cuento de Orkney, en el norte de Escocia, sobre un joven que derrota a un monstruo marino. La fuente consultada para esta materia describe el argumento, quién lo recogió y el debate entre los estudiosos sobre sus orígenes. La materia separa lo que el cuento narra de lo que es interpretación.
+*Assipattle and the Stoor Worm* es un cuento de Orkney, en el norte de Escocia, sobre un joven que derrota a un monstruo marino. La fuente consultada para esta historia describe el argumento, quién lo recogió y el debate entre los estudiosos sobre sus orígenes. La historia separa lo que el cuento narra de lo que es interpretación.
 
 ## Quién recogió el cuento
 
@@ -29,7 +29,7 @@ Al morir, el monstruo da origen a lugares del mapa. Los dientes se convierten en
 
 ## Cómo el cuento une el monstruo con el mapa
 
-El cuento funciona como un mapa en forma de historia: cada parte del monstruo corresponde a un lugar del Atlántico Norte o del Báltico. Los dientes son islas del norte, la lengua es un mar y el cuerpo entero es una isla grande. La materia no afirma que eso sea un conocimiento geográfico antiguo: es solo la lógica del cuento.
+El cuento funciona como un mapa en forma de historia: cada parte del monstruo corresponde a un lugar del Atlántico Norte o del Báltico. Los dientes son islas del norte, la lengua es un mar y el cuerpo entero es una isla grande. La historia no afirma que eso sea un conocimiento geográfico antiguo: es solo la lógica del cuento.
 
 ## El héroe
 
@@ -45,6 +45,6 @@ La fuente registra dos opiniones. Dasent publicó una versión con un héroe lla
 
 ## Lo que queda incierto
 
-La fuente no menciona al héroe griego Perseo ni a la serpiente Jörmungandr: las conexiones de ese tipo son libres, y esta materia no las afirma. Si el cuento es de origen nórdico o de tipo europeo común se discute. La forma en que lo conocemos se registró en el siglo XIX, y no se sabe con precisión cuánto de ella es mucho más antiguo.
+La fuente no menciona al héroe griego Perseo ni a la serpiente Jörmungandr: las conexiones de ese tipo son libres, y esta historia no las afirma. Si el cuento es de origen nórdico o de tipo europeo común se discute. La forma en que lo conocemos se registró en el siglo XIX, y no se sabe con precisión cuánto de ella es mucho más antiguo.
 
 Para cortar brasas en el aire sin tocar las burbujas, juega a [Las brasas de Assipattle](/es/juego-las-brasas-de-assipattle/).

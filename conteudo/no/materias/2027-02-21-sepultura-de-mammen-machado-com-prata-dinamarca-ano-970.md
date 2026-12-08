@@ -14,7 +14,7 @@ fontes:
 tags: [mammen, bjerringhøj, viborg, dendrokronologi, øks, mammenstil, harald blåtann]
 ---
 
-Mammen-graven er et av de mest kjente funnene fra vikingtidens Danmark. Artikkelen bruker to kilder, en side fra Nationalmuseet i Danmark og en tekst fra Vikingeskibsmuseet i Roskilde. Det som er hypotese, blir sagt å være hypotese.
+Mammen-graven er et av de mest kjente funnene fra vikingtidens Danmark. Historien bruker to kilder, en side fra Nationalmuseet i Danmark og en tekst fra Vikingeskibsmuseet i Roskilde. Det som er hypotese, blir sagt å være hypotese.
 
 ## Haugen
 

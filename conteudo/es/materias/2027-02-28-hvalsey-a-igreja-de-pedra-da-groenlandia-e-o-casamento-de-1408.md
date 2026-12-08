@@ -14,7 +14,7 @@ fontes:
 tags: [hvalsey, groenlândia, igreja, casamento de 1408, nórdicos, qaqortoq]
 ---
 
-La iglesia de Hvalsey está cerca de Qaqortoq, en el sur de Groenlandia. El artículo usa dos fuentes, una entrada de una enciclopedia en inglés y un artículo del periódico Nunatsiaq News. Las fechas de las dos no coinciden, y eso va marcado.
+La iglesia de Hvalsey está cerca de Qaqortoq, en el sur de Groenlandia. La historia usa dos fuentes, una entrada de una enciclopedia en inglés y un artículo del periódico Nunatsiaq News. Las fechas de las dos no coinciden, y eso va marcado.
 
 ## La iglesia
 

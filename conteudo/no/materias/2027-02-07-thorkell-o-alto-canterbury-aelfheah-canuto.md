@@ -14,7 +14,7 @@ fontes:
 tags: [thorkell den høye, canterbury, ælfheah, knut, æthelred, øst-anglia]
 ---
 
-Thorkell den høye var en dansk krigsherre som var aktiv på slutten av 900-tallet og begynnelsen av 1000-tallet, og han er en historisk skikkelse. Han dukker opp ved beleiringen av Canterbury, ved erkebiskop Ælfheahs død og senere i tjeneste hos to engelske konger med svært ulik bakgrunn. Artikkelen bruker to kilder, et leksikon på engelsk og Encyclopaedia Britannica, og skiller mellom det de sier, og det de lar stå åpent.
+Thorkell den høye var en dansk krigsherre som var aktiv på slutten av 900-tallet og begynnelsen av 1000-tallet, og han er en historisk skikkelse. Han dukker opp ved beleiringen av Canterbury, ved erkebiskop Ælfheahs død og senere i tjeneste hos to engelske konger med svært ulik bakgrunn. Historien bruker to kilder, et leksikon på engelsk og Encyclopaedia Britannica, og skiller mellom det de sier, og det de lar stå åpent.
 
 ## Opphav og jomsvikingene
 

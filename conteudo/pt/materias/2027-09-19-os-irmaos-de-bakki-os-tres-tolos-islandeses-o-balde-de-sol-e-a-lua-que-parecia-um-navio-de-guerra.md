@@ -14,7 +14,7 @@ fontes:
 tags: [irmãos de Bakki, Bakkabræður, folclore islandês, contos populares, Islândia, humor, lua]
 ---
 
-Em quase toda tradição de contos populares existe um grupo de tolos, e a Islândia tem os seus: Gísli, Eiríkur e Helgi, os irmãos de Bakki. Eles moram numa fazenda chamada Bakki, no norte da ilha, e são tão confusos que não conseguem saber quem é quem. Por isso cada um chama os outros dois, de uma vez só, de "Gísli-Eiríkur-Helgi". Todo mundo os conhece como os maiores tolos do país, e eles vão a toda parte juntos. A fonte consultada tem a forma de dois recontos modernos em inglês, e as duas versões não contam exatamente as mesmas cenas. Esta matéria junta o que cada uma diz e avisa quando elas se separam.
+Em quase toda tradição de contos populares existe um grupo de tolos, e a Islândia tem os seus: Gísli, Eiríkur e Helgi, os irmãos de Bakki. Eles moram numa fazenda chamada Bakki, no norte da ilha, e são tão confusos que não conseguem saber quem é quem. Por isso cada um chama os outros dois, de uma vez só, de "Gísli-Eiríkur-Helgi". Todo mundo os conhece como os maiores tolos do país, e eles vão a toda parte juntos. A fonte consultada tem a forma de dois recontos modernos em inglês, e as duas versões não contam exatamente as mesmas cenas. Esta história junta o que cada uma diz e avisa quando elas se separam.
 
 ## A pesca e o cavalo que sabe o caminho
 

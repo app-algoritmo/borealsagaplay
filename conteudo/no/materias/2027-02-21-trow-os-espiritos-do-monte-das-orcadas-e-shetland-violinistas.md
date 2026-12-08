@@ -14,7 +14,7 @@ fontes:
 tags: [trow, trows, orknøyene, shetland, felespill, haltadans, hogboon, draugr]
 ---
 
-Trow er ånder i folkloren på Orknøyene og Shetland. Artikkelen bruker to kilder, et oppslag i et leksikon på engelsk og en PDF-tekst fra nettstedet medievalists.net. Tanker om opprinnelse som er én forfatters tolkning, er merket.
+Trow er ånder i folkloren på Orknøyene og Shetland. Historien bruker to kilder, et oppslag i et leksikon på engelsk og en PDF-tekst fra nettstedet medievalists.net. Tanker om opprinnelse som er én forfatters tolkning, er merket.
 
 ## Hvem de er
 

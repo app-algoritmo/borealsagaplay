@@ -14,7 +14,7 @@ fontes:
 tags: [hoenskatten, hoen, buskerud, vikingtid, kufiske mynter, smykker, 1834]
 ---
 
-Hoenskatten er en samling smykker, mynter og perler fra vikingtiden, funnet i 1834 i Norge. Artikkelen bruker to kilder, et oppslag i et leksikon på engelsk og oppslaget i Store norske leksikon, og skiller mellom det de sier, og det de lar stå åpent.
+Hoenskatten er en samling smykker, mynter og perler fra vikingtiden, funnet i 1834 i Norge. Historien bruker to kilder, et oppslag i et leksikon på engelsk og oppslaget i Store norske leksikon, og skiller mellom det de sier, og det de lar stå åpent.
 
 ## Funnet
 

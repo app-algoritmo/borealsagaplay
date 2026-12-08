@@ -1,7 +1,7 @@
 ---
 titulo: Nyheter
 resumo: 'Hva som er nytt på Boreal Saga Play: spill, historier, språk og funksjoner. Oppdateres for hver nyhet.'
-olho: Nytt fra Boreal Saga Play
+olho: Nyheter fra Boreal Saga Play
 template: novidades
 atualizado: 08-12-2026
 itens:

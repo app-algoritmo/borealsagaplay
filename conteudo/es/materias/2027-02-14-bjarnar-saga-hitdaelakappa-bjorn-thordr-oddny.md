@@ -14,7 +14,7 @@ fontes:
 tags: [bjarnar saga, björn, þórðr kolbeinsson, oddný, skald, snæfellsnes]
 ---
 
-La *Bjarnar saga Hítdœlakappa*, la «Saga de Björn, el campeón de Hítardalur», es una saga de islandeses sobre la rivalidad entre dos poetas por el amor de la misma mujer. El artículo usa dos fuentes, una enciclopedia en inglés y un artículo académico de Daniel Sävborg, y separa lo que afirman de lo que dejan abierto.
+La *Bjarnar saga Hítdœlakappa*, la «Saga de Björn, el campeón de Hítardalur», es una saga de islandeses sobre la rivalidad entre dos poetas por el amor de la misma mujer. La historia usa dos fuentes, una enciclopedia en inglés y un artículo académico de Daniel Sävborg, y separa lo que afirman de lo que dejan abierto.
 
 ## Los personajes
 

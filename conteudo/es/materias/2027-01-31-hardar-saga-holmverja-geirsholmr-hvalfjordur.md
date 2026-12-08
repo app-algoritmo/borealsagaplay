@@ -13,11 +13,11 @@ fontes:
 tags: [harðar saga, hólmverja, geirshólmr, hvalfjörður, saga dos islandeses, fora da lei]
 ---
 
-La *Harðar saga ok Hólmverja*, la «saga de Hǫrðr y los hombres del islote», es una de las sagas de los islandeses. La fuente consultada para esta materia describe el argumento, el escenario y los manuscritos que la conservan. La materia sigue lo que la fuente registra y deja de lado lo que no afirma.
+La *Harðar saga ok Hólmverja*, la «saga de Hǫrðr y los hombres del islote», es una de las sagas de los islandeses. La fuente consultada para esta historia describe el argumento, el escenario y los manuscritos que la conservan. La historia sigue lo que la fuente registra y deja de lado lo que no afirma.
 
 ## El escenario y los manuscritos
 
-La historia transcurre en el suroeste de Islandia, en la segunda mitad de los años 900, es decir, mucho antes de la época en que se copiaron los manuscritos. La saga sobrevive en manuscritos medievales y posteriores. El principal es el AM 556a 4to, de hacia 1475. Hay también un fragmento, el AM 564a 4to, de hacia 1400. Además, existen unos 37 manuscritos en papel. La materia no afirma una fecha en que se compuso la saga: solo los manuscritos conservados están fechados.
+La historia transcurre en el suroeste de Islandia, en la segunda mitad de los años 900, es decir, mucho antes de la época en que se copiaron los manuscritos. La saga sobrevive en manuscritos medievales y posteriores. El principal es el AM 556a 4to, de hacia 1475. Hay también un fragmento, el AM 564a 4to, de hacia 1400. Además, existen unos 37 manuscritos en papel. La historia no afirma una fecha en que se compuso la saga: solo los manuscritos conservados están fechados.
 
 ## El argumento
 
@@ -35,6 +35,6 @@ El islote es el centro del argumento: en él los hombres se refugian, contra el 
 
 ## Lo que queda incierto
 
-La fuente no da la fecha de composición de la saga en esta materia, y la relación entre los manuscritos y un texto más antiguo no se detalla. La propia página de la fuente trae una cita que parece apuntar a la *Hávarðar saga*, lo que puede ser un error de cita, y por eso la materia no se apoya en ella. Lo que la saga cuenta sobre los hombres del islote es narración literaria: aquí no hay prueba de que cada hecho ocurriera como está escrito.
+La fuente no da la fecha de composición de la saga en esta historia, y la relación entre los manuscritos y un texto más antiguo no se detalla. La propia página de la fuente trae una cita que parece apuntar a la *Hávarðar saga*, lo que puede ser un error de cita, y por eso la historia no se apoya en ella. Lo que la saga cuenta sobre los hombres del islote es narración literaria: aquí no hay prueba de que cada hecho ocurriera como está escrito.
 
 Para colocar vigías en cada islote, sin que dos se toquen, juega a [Los vigías de los islotes](/es/juego-los-vigias-de-los-islotes/).

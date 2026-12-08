@@ -15,7 +15,7 @@ fontes:
 tags: [saga de flói, þorgils, groenlândia, eiríkr o vermelho, saga dos islandeses, islândia]
 ---
 
-A Flóamanna saga, também chamada Þorgils saga Ørrabeinsstjúps, é uma das sagas dos islandeses. Esta matéria segue o verbete sobre a saga, que descreve os manuscritos, a data, o enredo e as discussões dos especialistas.
+A Flóamanna saga, também chamada Þorgils saga Ørrabeinsstjúps, é uma das sagas dos islandeses. Esta história segue o verbete sobre a saga, que descreve os manuscritos, a data, o enredo e as discussões dos especialistas.
 
 ## Os manuscritos e a data
 

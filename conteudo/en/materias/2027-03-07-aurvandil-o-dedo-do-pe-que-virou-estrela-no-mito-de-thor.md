@@ -15,7 +15,7 @@ fontes:
 tags: [aurvandil, thor, groa, star, prose edda, norse mythology]
 ---
 
-Aurvandil appears only once in Norse mythology, and it is a short scene. Thor crosses a river of ice with him on his back, Aurvandil's foot sticks out of the basket and freezes, and Thor breaks off the toe and throws it into the sky. This piece follows the summary in the article "Aurvandill" and the article on Gróa, which cite the text of Snorri Sturluson, from the 13th century.
+Aurvandil appears only once in Norse mythology, and it is a short scene. Thor crosses a river of ice with him on his back, Aurvandil's foot sticks out of the basket and freezes, and Thor breaks off the toe and throws it into the sky. This story follows the summary in the article "Aurvandill" and the article on Gróa, which cite the text of Snorri Sturluson, from the 13th century.
 
 ## The scene in the Prose Edda
 

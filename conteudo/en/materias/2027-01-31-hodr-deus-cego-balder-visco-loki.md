@@ -13,7 +13,7 @@ fontes:
 tags: [höðr, baldr, loki, váli, mistletoe, edda]
 ---
 
-Höðr, in Old Norse *Höðr*, is a blind god of Norse mythology, a son of Odin. He is known for a single act, which ties him to the end of Baldr, the best loved of the gods. The source consulted for this piece gathers what the Prose Edda, the Poetic Edda and the work of Saxo Grammaticus say about him. This piece separates what each text states from what scholars only suppose.
+Höðr, in Old Norse *Höðr*, is a blind god of Norse mythology, a son of Odin. He is known for a single act, which ties him to the end of Baldr, the best loved of the gods. The source consulted for this story gathers what the Prose Edda, the Poetic Edda and the work of Saxo Grammaticus say about him. This story separates what each text states from what scholars only suppose.
 
 ## The mistletoe dart
 

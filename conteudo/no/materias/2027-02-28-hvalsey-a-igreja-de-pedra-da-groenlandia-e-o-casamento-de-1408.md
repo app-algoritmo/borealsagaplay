@@ -14,7 +14,7 @@ fontes:
 tags: [hvalsey, grønland, kirke, bryllupet i 1408, nordbo, qaqortoq]
 ---
 
-Kirken på Hvalsey ligger nær Qaqortoq, på Sør-Grønland. Denne saken bruker to kilder, et oppslag i et leksikon på engelsk og en artikkel i avisen Nunatsiaq News. Årstallene i de to stemmer ikke helt overens, og det er markert.
+Kirken på Hvalsey ligger nær Qaqortoq, på Sør-Grønland. Denne historien bruker to kilder, et oppslag i et leksikon på engelsk og en artikkel i avisen Nunatsiaq News. Årstallene i de to stemmer ikke helt overens, og det er markert.
 
 ## Kirken
 

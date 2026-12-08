@@ -13,7 +13,7 @@ fontes:
 tags: [forseti, glitnir, gylfaginning, justiça, frísia]
 ---
 
-Forseti é um deus da mitologia nórdica ligado a disputas e acordos. O artigo da New World Encyclopedia que serve de base a esta matéria é curto, e o que ele traz cabe em poucos pontos. Vale separar o que está nele do que se costuma repetir por aí.
+Forseti é um deus da mitologia nórdica ligado a disputas e acordos. O artigo da New World Encyclopedia que serve de base a esta história é curto, e o que ele traz cabe em poucos pontos. Vale separar o que está nele do que se costuma repetir por aí.
 
 ## A fonte nórdica
 

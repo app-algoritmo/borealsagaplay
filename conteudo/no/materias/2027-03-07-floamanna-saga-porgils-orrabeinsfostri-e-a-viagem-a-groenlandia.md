@@ -15,7 +15,7 @@ fontes:
 tags: [flóamanna saga, torgils, grønland, eirik raude, islendingesagaene, island]
 ---
 
-Flóamanna saga, også kalt Þorgils saga Ørrabeinsstjúps, er en av islendingesagaene. Denne saken følger artikkelen om sagaen, som beskriver håndskriftene, dateringen, handlingen og diskusjonene blant fagfolk.
+Flóamanna saga, også kalt Þorgils saga Ørrabeinsstjúps, er en av islendingesagaene. Denne historien følger artikkelen om sagaen, som beskriver håndskriftene, dateringen, handlingen og diskusjonene blant fagfolk.
 
 ## Håndskriftene og dateringen
 

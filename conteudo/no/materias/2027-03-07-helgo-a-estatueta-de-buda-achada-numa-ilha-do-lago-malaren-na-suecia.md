@@ -15,7 +15,7 @@ fontes:
 tags: [helgö, buddha, mälaren, sverige, handel, arkeologi]
 ---
 
-Helgö er en øy i innsjøen Mälaren, i Ekerö kommune, Stockholms län, Sverige. Den er omtrent 5 km lang, opptil 1,5 km bred og dekker 48 hektar. Denne saken bruker to artikler: den om stedet og den om Buddha-statuetten som ble funnet der.
+Helgö er en øy i innsjøen Mälaren, i Ekerö kommune, Stockholms län, Sverige. Den er omtrent 5 km lang, opptil 1,5 km bred og dekker 48 hektar. Denne historien bruker to artikler: den om stedet og den om Buddha-statuetten som ble funnet der.
 
 ## Stedet
 

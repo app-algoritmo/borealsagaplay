@@ -14,7 +14,7 @@ fontes:
 tags: [1002, æthelred, dia de são bricio, oxford, dinamarqueses, arqueologia]
 ---
 
-El 13 de noviembre de 1002, día de la fiesta de San Brizio, el rey Æthelred, el Sin Consejo, ordenó la muerte de daneses en Inglaterra. El artículo usa dos fuentes, una entrada de una enciclopedia en inglés y un artículo de la revista History Today. El asunto es la muerte violenta de personas, y los textos señalan cuánto sigue siendo desconocido.
+El 13 de noviembre de 1002, día de la fiesta de San Brizio, el rey Æthelred, el Sin Consejo, ordenó la muerte de daneses en Inglaterra. La historia usa dos fuentes, una entrada de una enciclopedia en inglés y un artículo de la revista History Today. El asunto es la muerte violenta de personas, y los textos señalan cuánto sigue siendo desconocido.
 
 ## El contexto
 

@@ -15,7 +15,7 @@ fontes:
 tags: [little freddy, fiddle, norwegian folk tale, asbjørnsen and moe, three wishes, folklore]
 ---
 
-Little Freddy with his Fiddle is a Norwegian tale, collected by Asbjørnsen and Moe and translated into English by George Webbe Dasent in Tales from the Fjeld. This piece summarizes the plot from the English translation I consulted, and so the names follow the English.
+Little Freddy with his Fiddle is a Norwegian tale, collected by Asbjørnsen and Moe and translated into English by George Webbe Dasent in Tales from the Fjeld. This story summarizes the plot from the English translation I consulted, and so the names follow the English.
 
 ## A poor boy
 

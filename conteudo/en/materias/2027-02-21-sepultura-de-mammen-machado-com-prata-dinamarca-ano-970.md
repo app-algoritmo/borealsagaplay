@@ -14,7 +14,7 @@ fontes:
 tags: [mammen, bjerringhøj, viborg, dendrochronology, axe, mammen style, harald bluetooth]
 ---
 
-The Mammen grave is one of the best-known finds of Viking Age Denmark. This piece uses two sources, a page of the National Museum of Denmark and a text of the Viking Ship Museum, in Roskilde. What is a hypothesis is said to be a hypothesis.
+The Mammen grave is one of the best-known finds of Viking Age Denmark. This story uses two sources, a page of the National Museum of Denmark and a text of the Viking Ship Museum, in Roskilde. What is a hypothesis is said to be a hypothesis.
 
 ## The mound
 

@@ -14,7 +14,7 @@ fontes:
 tags: [sinfjötli, völsunga saga, sigmund, signý, wolfskins, werewolf, siggeir]
 ---
 
-Sinfjötli is a character of the *Völsunga saga*, the saga of the Völsungs, the family of Sigmund. He is the son of Sigmund and of his own sister, Signý, and appears putting on wolfskins, avenging his father and dying poisoned. This piece uses two sources, two entries of an encyclopaedia in English, and separates what they state from what they leave open.
+Sinfjötli is a character of the *Völsunga saga*, the saga of the Völsungs, the family of Sigmund. He is the son of Sigmund and of his own sister, Signý, and appears putting on wolfskins, avenging his father and dying poisoned. This story uses two sources, two entries of an encyclopaedia in English, and separates what they state from what they leave open.
 
 ## The birth
 

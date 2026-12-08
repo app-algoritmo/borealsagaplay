@@ -14,7 +14,7 @@ fontes:
 tags: [nesjar, olaf haraldsson, sveinn hákonarson, 1016, sigvatr þórðarson, heimskringla, norway]
 ---
 
-The Battle of Nesjar was a naval engagement fought on 25 March 1016, Palm Sunday, in Norway, between Olaf Haraldsson, the future saint, and Sveinn Hákonarson. This piece uses two sources, two entries of an encyclopaedia in English, and separates what they state from what they leave open.
+The Battle of Nesjar was a naval engagement fought on 25 March 1016, Palm Sunday, in Norway, between Olaf Haraldsson, the future saint, and Sveinn Hákonarson. This story uses two sources, two entries of an encyclopaedia in English, and separates what they state from what they leave open.
 
 ## The two sides
 

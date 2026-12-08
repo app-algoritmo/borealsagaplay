@@ -13,7 +13,7 @@ fontes:
 tags: [holger danske, ogier danskeren, kronborg, rolandskvadet, karl den store, danmark]
 ---
 
-Holger Danske, på fransk Ogier danskeren, er en figur som går gjennom århundrer og land: han begynner som ridder hos Karl den store i de franske kvadene og blir i Danmark helten som sover og våkner når landet er i fare. Kilden som er brukt til denne saken, samler verkene han opptrer i, sagnet om Kronborg og diskusjonene om et mulig historisk forbilde. Saken skiller mellom det verkene oppgir, og det som er tradisjon.
+Holger Danske, på fransk Ogier danskeren, er en figur som går gjennom århundrer og land: han begynner som ridder hos Karl den store i de franske kvadene og blir i Danmark helten som sover og våkner når landet er i fare. Kilden som er brukt til denne saken, samler verkene han opptrer i, sagnet om Kronborg og diskusjonene om et mulig historisk forbilde. Historien skiller mellom det verkene oppgir, og det som er tradisjon.
 
 ## Fra de franske kvadene
 

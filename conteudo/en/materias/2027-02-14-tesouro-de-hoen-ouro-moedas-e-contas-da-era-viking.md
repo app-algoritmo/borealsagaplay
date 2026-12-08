@@ -14,7 +14,7 @@ fontes:
 tags: [hoen treasure, hoen, buskerud, viking age, kufic coins, jewellery, 1834]
 ---
 
-The Hoen treasure is a set of jewellery, coins and beads of the Viking Age, found in 1834 in Norway. This piece uses two sources, an entry of an encyclopaedia in English and the one of the Store norske leksikon, and separates what they state from what they leave open.
+The Hoen treasure is a set of jewellery, coins and beads of the Viking Age, found in 1834 in Norway. This story uses two sources, an entry of an encyclopaedia in English and the one of the Store norske leksikon, and separates what they state from what they leave open.
 
 ## The find
 

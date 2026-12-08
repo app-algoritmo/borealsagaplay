@@ -13,7 +13,7 @@ fontes:
 tags: [eiríksmál, eric bloodaxe, valhalla, odin, skaldic poetry, gunnhild]
 ---
 
-Eiríksmál is a skaldic poem, that is, a poem that deals with a historical person. This piece uses one source, an entry of an encyclopaedia in English, and points out where that source is itself incomplete.
+Eiríksmál is a skaldic poem, that is, a poem that deals with a historical person. This story uses one source, an entry of an encyclopaedia in English, and points out where that source is itself incomplete.
 
 ## The poem and the queen’s request
 

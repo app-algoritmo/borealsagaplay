@@ -14,7 +14,7 @@ fontes:
 tags: [vinlandskartet, yale, beinecke, forfalskning, blekk, vinland, 1965]
 ---
 
-Vinlandskartet er et kart som oppbevares i Beinecke-biblioteket ved Yale University, presentert som et middelalderkart som skulle vise nordboernes Vinland. Artikkelen bruker to kilder, en nyhetssak fra nettstedet medievalists.net og en annen fra Yales bibliotek, fra 2021, og skiller mellom det de sier, og det de lar stå åpent.
+Vinlandskartet er et kart som oppbevares i Beinecke-biblioteket ved Yale University, presentert som et middelalderkart som skulle vise nordboernes Vinland. Historien bruker to kilder, en nyhetssak fra nettstedet medievalists.net og en annen fra Yales bibliotek, fra 2021, og skiller mellom det de sier, og det de lar stå åpent.
 
 ## Kartets vei
 

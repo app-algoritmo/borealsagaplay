@@ -14,7 +14,7 @@ fontes:
 tags: [bósa saga, bósi, herrauðr, sjóðr, busla, buslubæn, bjarmaland]
 ---
 
-Bósa saga ok Herrauðs er en sen islandsk saga, skrevet lenge etter tiden den er lagt til. Artikkelen bruker to kilder, et oppslag i et leksikon på engelsk og siden i databasen Arlima om sagaen, med opplysninger om håndskriftene. Det som er forskeres lesning eller en klassifisering, er merket.
+Bósa saga ok Herrauðs er en sen islandsk saga, skrevet lenge etter tiden den er lagt til. Historien bruker to kilder, et oppslag i et leksikon på engelsk og siden i databasen Arlima om sagaen, med opplysninger om håndskriftene. Det som er forskeres lesning eller en klassifisering, er merket.
 
 ## Personene
 

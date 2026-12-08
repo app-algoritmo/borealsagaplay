@@ -14,7 +14,7 @@ fontes:
 tags: [nótt, dagr, natt og dag, skinfaxi, hrímfaxi, edda, odin]
 ---
 
-Nótt er gudinnen som personifiserer natten, og Dagr er dagen personifisert. Begge forekommer i Eddaene, den poetiske og den prosaiske Edda, som skikkelser som krysser himmelen i vogner. Artikkelen bruker to kilder, oppslagene i et leksikon på engelsk om Nótt og om Dagr, og skiller mellom det de sier, og det de lar stå åpent. Siden dette er myter, blir alt her framstilt som det tekstene forteller.
+Nótt er gudinnen som personifiserer natten, og Dagr er dagen personifisert. Begge forekommer i Eddaene, den poetiske og den prosaiske Edda, som skikkelser som krysser himmelen i vogner. Historien bruker to kilder, oppslagene i et leksikon på engelsk om Nótt og om Dagr, og skiller mellom det de sier, og det de lar stå åpent. Siden dette er myter, blir alt her framstilt som det tekstene forteller.
 
 ## Vognen og hesten
 

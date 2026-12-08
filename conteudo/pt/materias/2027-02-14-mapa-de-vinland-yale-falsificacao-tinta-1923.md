@@ -14,7 +14,7 @@ fontes:
 tags: [mapa de vinland, yale, beinecke, falsificação, tinta, vinland, 1965]
 ---
 
-O Mapa de Vinland é um mapa guardado na Biblioteca Beinecke, da Universidade Yale, apresentado como um mapa medieval que mostraria a Vinland dos nórdicos. A matéria usa duas fontes, uma notícia do site medievalists.net e outra da Biblioteca de Yale, de 2021, e separa o que elas afirmam do que deixam em aberto.
+O Mapa de Vinland é um mapa guardado na Biblioteca Beinecke, da Universidade Yale, apresentado como um mapa medieval que mostraria a Vinland dos nórdicos. Esta história usa duas fontes, uma notícia do site medievalists.net e outra da Biblioteca de Yale, de 2021, e separa o que elas afirmam do que deixam em aberto.
 
 ## O caminho do mapa
 

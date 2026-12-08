@@ -13,7 +13,7 @@ fontes:
 tags: [gnezdovo, smolensk, varjager, rus, gravhauger, dnepr-ruta]
 ---
 
-Gnezdovo er et arkeologisk sted nær landsbyen Gnezdovo, i Smolensk-distriktet i Russland. Denne saken bruker én kilde, et oppslag i et leksikon på engelsk, og noterer hvor oppslaget selv advarer om at det mangler kildehenvisninger eller at det er debatt blant forskere.
+Gnezdovo er et arkeologisk sted nær landsbyen Gnezdovo, i Smolensk-distriktet i Russland. Denne historien bruker én kilde, et oppslag i et leksikon på engelsk, og noterer hvor oppslaget selv advarer om at det mangler kildehenvisninger eller at det er debatt blant forskere.
 
 ## Hvor det ligger og hva det var
 

@@ -14,7 +14,7 @@ fontes:
 tags: [gull-tores saga, torskfirdingenes saga, drager, island, landnåm, gull]
 ---
 
-*Gull-Þóris saga*, også kalt *Þorskfirðinga saga*, er en islendingesaga om en ambisiøs nybygger som blir rik på gullet til drager og betaler dyrt for det. Artikkelen bruker to kilder, et leksikon på engelsk og oppslaget i Danmarks Nationalleksikon, og skiller mellom det de sier, og det de lar stå åpent.
+*Gull-Þóris saga*, også kalt *Þorskfirðinga saga*, er en islendingesaga om en ambisiøs nybygger som blir rik på gullet til drager og betaler dyrt for det. Historien bruker to kilder, et leksikon på engelsk og oppslaget i Danmarks Nationalleksikon, og skiller mellom det de sier, og det de lar stå åpent.
 
 ## Miljøet
 

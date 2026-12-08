@@ -13,7 +13,7 @@ fontes:
 tags: [magni, móði, thor, hrungnir, járnsaxa, ragnarök]
 ---
 
-Magni e Móði são filhos do deus Thor na mitologia nórdica. Os nomes querem dizer "Força" e "Ira", e os dois aparecem entre os sobreviventes do Ragnarök, a batalha final. A fonte consultada para esta matéria reúne o que as Eddas, os poemas e os estudos modernos dizem sobre eles. A matéria separa o que os textos afirmam do que é interpretação.
+Magni e Móði são filhos do deus Thor na mitologia nórdica. Os nomes querem dizer "Força" e "Ira", e os dois aparecem entre os sobreviventes do Ragnarök, a batalha final. A fonte consultada para esta história reúne o que as Eddas, os poemas e os estudos modernos dizem sobre eles. Esta história separa o que os textos afirmam do que é interpretação.
 
 ## A mãe e os nomes
 
@@ -37,6 +37,6 @@ Os dois nomes são palavras comuns do nórdico antigo, e por isso podem ser lido
 
 ## O que fica incerto
 
-A mãe de Móði não é conhecida com certeza. A fonte não diz que Magni e Móði herdam o martelo Mjölnir, e por isso a matéria não afirma isso: o que os textos registram é só que eles sobrevivem. O papel de cada um depois do Ragnarök também não é dito. Todas as leituras sobre o que os nomes "simbolizam" são de estudiosos modernos, não dos poetas medievais.
+A mãe de Móði não é conhecida com certeza. A fonte não diz que Magni e Móði herdam o martelo Mjölnir, e por isso esta história não afirma isso: o que os textos registram é só que eles sobrevivem. O papel de cada um depois do Ragnarök também não é dito. Todas as leituras sobre o que os nomes "simbolizam" são de estudiosos modernos, não dos poetas medievais.
 
 Para girar peças em quadrantes até que tudo volte à ordem, jogue [O giro de Magni](/pt/jogo-o-giro-de-magni/).

@@ -13,7 +13,7 @@ fontes:
 tags: [holger danske, ogier o dinamarquês, kronborg, chanson de roland, carlos magno, dinamarca]
 ---
 
-Holger Danske, en la forma francesa Ogier el Danés, es un personaje que atraviesa siglos y países: nace como caballero de Carlomagno en las canciones francesas y se convierte, en Dinamarca, en el héroe que duerme y despierta cuando el país está en peligro. La fuente consultada para esta materia reúne las obras en que aparece, la leyenda de Kronborg y las discusiones sobre un posible modelo histórico. La materia separa lo que las obras registran de lo que es tradición.
+Holger Danske, en la forma francesa Ogier el Danés, es un personaje que atraviesa siglos y países: nace como caballero de Carlomagno en las canciones francesas y se convierte, en Dinamarca, en el héroe que duerme y despierta cuando el país está en peligro. La fuente consultada para esta historia reúne las obras en que aparece, la leyenda de Kronborg y las discusiones sobre un posible modelo histórico. La historia separa lo que las obras registran de lo que es tradición.
 
 ## De las canciones francesas
 

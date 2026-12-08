@@ -76,6 +76,7 @@
   }
   function acoesImagem(box, mk, nome) {
     var cv = box.querySelector('.of-canvas'); if (cv) cv.remove(); var ac = box.querySelector('.of-ac'); if (ac) ac.remove();
+    try { document.dispatchEvent(new CustomEvent('bt:oficina', { detail: { ferramenta: nome } })); } catch (e) {}
     mk(function (c) {
       c.className = 'of-canvas'; c.style.width = '100%'; c.style.maxWidth = '420px';
       var a = el('<div class="of-ac"><button type="button" class="of-btn of-bd">' + esc(TX.baixar) + '</button><button type="button" class="of-btn of-b2 of-bs">' + esc(TX.compartilhar) + '</button></div>');

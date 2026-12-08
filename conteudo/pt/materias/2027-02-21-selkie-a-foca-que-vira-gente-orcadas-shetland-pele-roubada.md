@@ -14,7 +14,7 @@ fontes:
 tags: [selkie, foca, órcades, shetland, selch, kópakonan, sule skerry]
 ---
 
-Os selkies são seres do folclore das ilhas do norte da Escócia, descritos como focas que mudam de forma. A matéria usa duas fontes, um verbete de uma enciclopédia em inglês e um texto do site My Voyage Scotland. As teorias de origem vêm marcadas como especulação.
+Os selkies são seres do folclore das ilhas do norte da Escócia, descritos como focas que mudam de forma. Esta história usa duas fontes, um verbete de uma enciclopédia em inglês e um texto do site My Voyage Scotland. As teorias de origem vêm marcadas como especulação.
 
 ## O nome e o lugar
 

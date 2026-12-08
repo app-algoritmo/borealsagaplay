@@ -13,7 +13,7 @@ fontes:
 tags: [harðar saga, hólmverja, geirshólmr, hvalfjörður, islendingesaga, fredløs]
 ---
 
-*Harðar saga ok Hólmverja*, «sagaen om Hǫrðr og holmens menn», er en av islendingesagaene. Kilden som er brukt til denne saken, beskriver handlingen, miljøet og håndskriftene som bevarer den. Saken følger det kilden oppgir, og lar det den ikke sier, ligge.
+*Harðar saga ok Hólmverja*, «sagaen om Hǫrðr og holmens menn», er en av islendingesagaene. Kilden som er brukt til denne saken, beskriver handlingen, miljøet og håndskriftene som bevarer den. Historien følger det kilden oppgir, og lar det den ikke sier, ligge.
 
 ## Miljøet og håndskriftene
 

@@ -15,7 +15,7 @@ fontes:
 tags: [finfolk, orkney, finfolkaheem, hildaland, finman, folklore, silver coins]
 ---
 
-The Finfolk are beings of the folklore of Orkney, in Scotland, described as sea sorcerers who change shape. This piece uses three sources, an entry of an encyclopaedia in English, a text from the blog Archaeology Orkney and a student essay, from January 2021, which was not peer reviewed and has inconsistencies in its citations. For that reason, what comes only from the essay is marked as such.
+The Finfolk are beings of the folklore of Orkney, in Scotland, described as sea sorcerers who change shape. This story uses three sources, an entry of an encyclopaedia in English, a text from the blog Archaeology Orkney and a student essay, from January 2021, which was not peer reviewed and has inconsistencies in its citations. For that reason, what comes only from the essay is marked as such.
 
 ## Who they are
 

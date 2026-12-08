@@ -13,7 +13,7 @@ fontes:
 tags: [harald klak, denmark, baptism, louis the pious, rüstringen, ansgar]
 ---
 
-Harald Klak, or Heriold in the Frankish sources, was a king in Jutland, possibly in other parts of Denmark, in the early 9th century. This piece uses one source, an entry of an encyclopaedia in English, which gathers what the Frankish annals and other texts say. The dates and the kinships vary between sources, and this is marked.
+Harald Klak, or Heriold in the Frankish sources, was a king in Jutland, possibly in other parts of Denmark, in the early 9th century. This story uses one source, an entry of an encyclopaedia in English, which gathers what the Frankish annals and other texts say. The dates and the kinships vary between sources, and this is marked.
 
 ## Who he was
 

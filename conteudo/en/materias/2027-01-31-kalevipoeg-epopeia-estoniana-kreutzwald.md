@@ -13,7 +13,7 @@ fontes:
 tags: [kalevipoeg, kreutzwald, estonian epic, estonia, faehlmann, folklore]
 ---
 
-The *Kalevipoeg* is the national epic of Estonia, compiled by Friedrich Reinhold Kreutzwald after 1850. It tells the deeds of a giant hero, son of Kalev. The source consulted for this piece describes how the work came to be, its versions and its use in the country's history. This piece separates what the source states from what it leaves as opinion or doubt.
+The *Kalevipoeg* is the national epic of Estonia, compiled by Friedrich Reinhold Kreutzwald after 1850. It tells the deeds of a giant hero, son of Kalev. The source consulted for this piece describes how the work came to be, its versions and its use in the country's history. This story separates what the source states from what it leaves as opinion or doubt.
 
 ## How it came to be
 

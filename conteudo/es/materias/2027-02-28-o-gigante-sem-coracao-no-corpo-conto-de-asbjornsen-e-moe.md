@@ -13,7 +13,7 @@ fontes:
 tags: [conto popular, asbjørnsen e moe, gigante, coração no ovo, tipo 302, noruega]
 ---
 
-*El gigante sin corazón en el cuerpo* (en noruego, *Jetten uten hjerte*) es un cuento popular noruego, recogido por Asbjørnsen y Moe. El artículo usa una fuente, una entrada de una enciclopedia en inglés, que resume el argumento y compara versiones. Es un cuento, y no historia: todo lo que ocurre en él es ficción de tradición.
+*El gigante sin corazón en el cuerpo* (en noruego, *Jetten uten hjerte*) es un cuento popular noruego, recogido por Asbjørnsen y Moe. La historia usa una fuente, una entrada de una enciclopedia en inglés, que resume el argumento y compara versiones. Es un cuento, y no historia: todo lo que ocurre en él es ficción de tradición.
 
 ## El comienzo: siete hijos y una novia olvidada
 

@@ -13,7 +13,7 @@ fontes:
 tags: [knýtlinga saga, denmark, harald bluetooth, valdemar, óláfr þórðarson, wends]
 ---
 
-*Knýtlinga saga* is a saga of the kings of Denmark, written in Iceland in the 1250s. The source consulted for this piece describes what it covers, who may have written it, how it relates to *Heimskringla* and what it holds on the Wends, Slavic peoples of the Baltic coast. This piece separates what the source states from what it considers probable.
+*Knýtlinga saga* is a saga of the kings of Denmark, written in Iceland in the 1250s. The source consulted for this piece describes what it covers, who may have written it, how it relates to *Heimskringla* and what it holds on the Wends, Slavic peoples of the Baltic coast. This story separates what the source states from what it considers probable.
 
 ## What the saga covers
 

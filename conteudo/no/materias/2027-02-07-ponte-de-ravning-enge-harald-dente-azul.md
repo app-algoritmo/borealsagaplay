@@ -14,7 +14,7 @@ fontes:
 tags: [ravningbroen, ravning enge, harald blåtann, dendrokronologi, jelling, danmark]
 ---
 
-Broen ved Ravning Enge, på dansk *Ravningbroen*, var en trebro i Vejle-dalen på Jylland i Danmark. Den lå omtrent ti kilometer sør for Jelling, nær landsbyen Ravning, og krysset engene ved Ravning Enge. Ifølge den første kilden var den Danmarks lengste bro fram til Lillebæltsbroen ble bygd i 1935. I dag finnes det et rekonstruert spenn. Artikkelen bruker to kilder, et leksikon på engelsk og teksten fra Vikingskipsmuseet, og skiller mellom det de sier, og det de lar stå åpent.
+Broen ved Ravning Enge, på dansk *Ravningbroen*, var en trebro i Vejle-dalen på Jylland i Danmark. Den lå omtrent ti kilometer sør for Jelling, nær landsbyen Ravning, og krysset engene ved Ravning Enge. Ifølge den første kilden var den Danmarks lengste bro fram til Lillebæltsbroen ble bygd i 1935. I dag finnes det et rekonstruert spenn. Historien bruker to kilder, et leksikon på engelsk og teksten fra Vikingskipsmuseet, og skiller mellom det de sier, og det de lar stå åpent.
 
 ## Målene
 

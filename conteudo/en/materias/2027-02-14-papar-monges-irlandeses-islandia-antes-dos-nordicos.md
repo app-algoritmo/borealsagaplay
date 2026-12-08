@@ -14,7 +14,7 @@ fontes:
 tags: [papar, irish monks, iceland, landnámabók, íslendingabók, settlement, ingólfur]
 ---
 
-The papar are "Christian men" mentioned in the medieval sources of Iceland as inhabitants of the island before the arrival of the Norse. This piece uses two sources, an entry of an encyclopaedia in English and a text from the site Hurstwic on the settlement of Iceland, and separates what they state from what they leave open.
+The papar are "Christian men" mentioned in the medieval sources of Iceland as inhabitants of the island before the arrival of the Norse. This story uses two sources, an entry of an encyclopaedia in English and a text from the site Hurstwic on the settlement of Iceland, and separates what they state from what they leave open.
 
 ## What the written sources say
 

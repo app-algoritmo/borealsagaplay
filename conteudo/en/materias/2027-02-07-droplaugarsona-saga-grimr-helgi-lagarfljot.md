@@ -14,7 +14,7 @@ fontes:
 tags: [droplaugarsona saga, grímr, helgi, droplaug, lagarfljót, iceland]
 ---
 
-Droplaugarsona saga is one of the sagas of Icelanders. It is set near Lagarfljót in eastern Iceland, around the year 1000, and tells of two brothers, Grímr and Helgi, sons of the widow Droplaug. This piece uses two sources, an encyclopaedia in English and a Norwegian entry, and separates what they state from what they leave open.
+Droplaugarsona saga is one of the sagas of Icelanders. It is set near Lagarfljót in eastern Iceland, around the year 1000, and tells of two brothers, Grímr and Helgi, sons of the widow Droplaug. This story uses two sources, an encyclopaedia in English and a Norwegian entry, and separates what they state from what they leave open.
 
 ## Two brothers, their mother's name
 

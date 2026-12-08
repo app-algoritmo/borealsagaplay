@@ -13,7 +13,7 @@ fontes:
 tags: [fjölsvinnsmál, svipdagr, menglöð, gróagaldr, edda]
 ---
 
-Fjölsvinnsmál é um poema em nórdico antigo sobre um jovem que chega a um castelo no alto de uma montanha e é interrogado pelo vigia do portão. É o segundo de dois poemas que costumam ser publicados juntos sob o título *Svipdagsmál*, "A canção de Svipdagr". O primeiro é o Gróagaldr. A fonte consultada para esta matéria resume os dois poemas, a sua história nos manuscritos e a ligação deles com uma balada escandinava medieval. Aqui separamos o que ela afirma do que fica em aberto.
+Fjölsvinnsmál é um poema em nórdico antigo sobre um jovem que chega a um castelo no alto de uma montanha e é interrogado pelo vigia do portão. É o segundo de dois poemas que costumam ser publicados juntos sob o título *Svipdagsmál*, "A canção de Svipdagr". O primeiro é o Gróagaldr. A fonte consultada para esta história resume os dois poemas, a sua história nos manuscritos e a ligação deles com uma balada escandinava medieval. Aqui separamos o que ela afirma do que fica em aberto.
 
 ## Dois poemas, um título
 

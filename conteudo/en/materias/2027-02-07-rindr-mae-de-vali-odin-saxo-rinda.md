@@ -13,7 +13,7 @@ fontes:
 tags: [rindr, váli, odin, saxo, rinda, baldr]
 ---
 
-Rindr, sometimes written Rind in English, is a female figure of Norse mythology, the mother of Váli, the son of Odin born to avenge the death of Baldr. The source consulted for this piece gathers what the Prose Edda, skaldic poems and the work of Saxo Grammaticus say about her. The Norse texts say little, and the longest version, Saxo's, is of another kind: it turns the goddess into a human character. This piece keeps that difference in view.
+Rindr, sometimes written Rind in English, is a female figure of Norse mythology, the mother of Váli, the son of Odin born to avenge the death of Baldr. The source consulted for this story gathers what the Prose Edda, skaldic poems and the work of Saxo Grammaticus say about her. The Norse texts say little, and the longest version, Saxo's, is of another kind: it turns the goddess into a human character. This story keeps that difference in view.
 
 ## What the Norse sources say
 

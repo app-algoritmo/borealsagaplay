@@ -13,7 +13,7 @@ fontes:
 tags: [harðar saga, hólmverja, geirshólmr, hvalfjörður, saga of icelanders, outlaw]
 ---
 
-*Harðar saga ok Hólmverja*, the "saga of Hǫrðr and the men of the islet", is one of the sagas of Icelanders. The source consulted for this piece describes the plot, the setting and the manuscripts that preserve it. This piece follows what the source records and leaves aside what it does not state.
+*Harðar saga ok Hólmverja*, the "saga of Hǫrðr and the men of the islet", is one of the sagas of Icelanders. The source consulted for this piece describes the plot, the setting and the manuscripts that preserve it. This story follows what the source records and leaves aside what it does not state.
 
 ## The setting and the manuscripts
 

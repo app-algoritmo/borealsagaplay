@@ -15,7 +15,7 @@ fontes:
 tags: [fyrkat, hobro, forte circular, harald dente azul, dinamarca, arqueologia]
 ---
 
-Fyrkat é um antigo forte circular viking perto de Hobro, no norte da Jutlândia, na Dinamarca. Fica numa faixa estreita de terra, com um riacho de um lado e um pântano do outro, a pouca distância da ponta do fiorde de Mariager. Esta matéria segue o verbete sobre Fyrkat, com apoio no verbete sobre os fortes circulares.
+Fyrkat é um antigo forte circular viking perto de Hobro, no norte da Jutlândia, na Dinamarca. Fica numa faixa estreita de terra, com um riacho de um lado e um pântano do outro, a pouca distância da ponta do fiorde de Mariager. Esta história segue o verbete sobre Fyrkat, com apoio no verbete sobre os fortes circulares.
 
 ## A data e o propósito
 

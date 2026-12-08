@@ -13,7 +13,7 @@ fontes:
 tags: [heiðarvíga saga, egill skallagrímsson, copenhague 1728, jón grunnvíkingur, feud]
 ---
 
-La *Heiðarvíga saga*, «la historia de los combates del páramo», es una de las sagas de los islandeses. La fuente consultada la describe como mal conservada, y es lo primero que el lector necesita saber: parte del texto se perdió y solo se conoce por un resumen. La materia se limita a lo que trae el artículo, que es poco, y lo dice donde haga falta.
+La *Heiðarvíga saga*, «la historia de los combates del páramo», es una de las sagas de los islandeses. La fuente consultada la describe como mal conservada, y es lo primero que el lector necesita saber: parte del texto se perdió y solo se conoce por un resumen. La historia se limita a lo que trae el artículo, que es poco, y lo dice donde haga falta.
 
 ## Una saga mal conservada
 
@@ -21,7 +21,7 @@ Según el artículo, la saga está «mal preservada». Doce hojas de su único m
 
 ## El resumen de memoria
 
-La parte perdida solo se conoce por un resumen escrito de memoria por el estudioso islandés Jón Grunnvíkingur (1705–1779). Ese resumen es la única forma superviviente de ese contenido. El artículo no dice más sobre cómo se hizo, y la materia no deduce qué habría dejado fuera el resumen.
+La parte perdida solo se conoce por un resumen escrito de memoria por el estudioso islandés Jón Grunnvíkingur (1705–1779). Ese resumen es la única forma superviviente de ese contenido. El artículo no dice más sobre cómo se hizo, y la historia no deduce qué habría dejado fuera el resumen.
 
 ## Qué cuenta
 

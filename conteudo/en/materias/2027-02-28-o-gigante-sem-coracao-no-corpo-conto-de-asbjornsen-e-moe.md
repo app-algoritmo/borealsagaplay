@@ -13,7 +13,7 @@ fontes:
 tags: [folk tale, asbjørnsen and moe, giant, heart in an egg, type 302, norway]
 ---
 
-*The Giant Who Had No Heart in His Body* (in Norwegian, *Jetten uten hjerte*) is a Norwegian folk tale, collected by Asbjørnsen and Moe. This piece uses one source, an entry of an encyclopaedia in English, which summarizes the plot and compares versions. It is a tale, not history: everything that happens in it is fiction of tradition.
+*The Giant Who Had No Heart in His Body* (in Norwegian, *Jetten uten hjerte*) is a Norwegian folk tale, collected by Asbjørnsen and Moe. This story uses one source, an entry of an encyclopaedia in English, which summarizes the plot and compares versions. It is a tale, not history: everything that happens in it is fiction of tradition.
 
 ## The beginning: seven sons and a forgotten bride
 

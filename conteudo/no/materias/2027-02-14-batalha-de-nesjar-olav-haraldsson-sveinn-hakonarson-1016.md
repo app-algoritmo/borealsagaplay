@@ -14,7 +14,7 @@ fontes:
 tags: [nesjar, olav haraldsson, sveinn hákonarson, 1016, sigvatr þórðarson, heimskringla, norge]
 ---
 
-Slaget ved Nesjar var et sjøslag utkjempet 25. mars 1016, palmesøndag, i Norge, mellom Olav Haraldsson, den framtidige helgenen, og Sveinn Hákonarson. Artikkelen bruker to kilder, to oppslag i et leksikon på engelsk, og skiller mellom det de sier, og det de lar stå åpent.
+Slaget ved Nesjar var et sjøslag utkjempet 25. mars 1016, palmesøndag, i Norge, mellom Olav Haraldsson, den framtidige helgenen, og Sveinn Hákonarson. Historien bruker to kilder, to oppslag i et leksikon på engelsk, og skiller mellom det de sier, og det de lar stå åpent.
 
 ## De to sidene
 

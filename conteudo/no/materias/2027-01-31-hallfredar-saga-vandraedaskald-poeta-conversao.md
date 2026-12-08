@@ -13,7 +13,7 @@ fontes:
 tags: [hallfreðar saga, hallfreðr, skald, óláfr tryggvason, omvendelse, hákon sigurðarson]
 ---
 
-*Hallfreðar saga vandræðaskálds* er en islandsk saga om skalden Hallfreðr, som levde fra omkring 965 til omkring 1007. Kilden som er brukt til denne saken, oppsummerer livet sagaen gir ham, håndskriftene som bevarer den, og spørsmålene forskerne har tatt opp. Saken skiller mellom det sagaen forteller, og det kilden behandler som etablert.
+*Hallfreðar saga vandræðaskálds* er en islandsk saga om skalden Hallfreðr, som levde fra omkring 965 til omkring 1007. Kilden som er brukt til denne saken, oppsummerer livet sagaen gir ham, håndskriftene som bevarer den, og spørsmålene forskerne har tatt opp. Historien skiller mellom det sagaen forteller, og det kilden behandler som etablert.
 
 ## Skalden og de tre høvdingene
 

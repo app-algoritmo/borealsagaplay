@@ -13,7 +13,7 @@ fontes:
 tags: [ramsund, sigurd, fáfnir, pedras de sigurd, södermanland, runas]
 ---
 
-Numa rocha plana perto de Ramsund, no município de Eskilstuna, em Södermanland, na Suécia, há um entalhe com cenas da lenda de Sigurd. A matéria usa uma fonte, um verbete de uma enciclopédia em inglês sobre as pedras de Sigurd. O entalhe é arqueologia, e a lenda que ele mostra é ficção de tradição.
+Numa rocha plana perto de Ramsund, no município de Eskilstuna, em Södermanland, na Suécia, há um entalhe com cenas da lenda de Sigurd. Esta história usa uma fonte, um verbete de uma enciclopédia em inglês sobre as pedras de Sigurd. O entalhe é arqueologia, e a lenda que ele mostra é ficção de tradição.
 
 ## As pedras de Sigurd
 

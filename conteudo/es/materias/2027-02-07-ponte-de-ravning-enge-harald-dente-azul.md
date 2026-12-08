@@ -14,7 +14,7 @@ fontes:
 tags: [ponte de ravning, ravning enge, harald dente azul, dendrocronologia, jelling, dinamarca]
 ---
 
-El puente de Ravning Enge, en danés *Ravningbroen*, fue un puente de madera en el valle del río Vejle, en Jutlandia, Dinamarca. Estaba a unos diez kilómetros al sur de Jelling, cerca de la aldea de Ravning, y cruzaba las vegas de Ravning Enge. Según la primera fuente, fue el puente más largo de Dinamarca hasta la construcción del puente del Pequeño Belt, en 1935. Hoy existe un tramo reconstruido. El artículo usa dos fuentes, una enciclopedia en inglés y el texto del Museo de los Barcos Vikingos, y separa lo que afirman de lo que dejan abierto.
+El puente de Ravning Enge, en danés *Ravningbroen*, fue un puente de madera en el valle del río Vejle, en Jutlandia, Dinamarca. Estaba a unos diez kilómetros al sur de Jelling, cerca de la aldea de Ravning, y cruzaba las vegas de Ravning Enge. Según la primera fuente, fue el puente más largo de Dinamarca hasta la construcción del puente del Pequeño Belt, en 1935. Hoy existe un tramo reconstruido. La historia usa dos fuentes, una enciclopedia en inglés y el texto del Museo de los Barcos Vikingos, y separa lo que afirman de lo que dejan abierto.
 
 ## Las medidas
 

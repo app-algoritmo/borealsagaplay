@@ -14,7 +14,7 @@ fontes:
 tags: [mammen, bjerringhøj, viborg, dendrocronologia, machado, estilo mammen, harald dente azul]
 ---
 
-A sepultura de Mammen é um dos achados mais conhecidos da Dinamarca da Era Viking. A matéria usa duas fontes, uma página do Museu Nacional da Dinamarca e um texto do Museu dos Navios Vikings, de Roskilde. O que é hipótese vem dito como hipótese.
+A sepultura de Mammen é um dos achados mais conhecidos da Dinamarca da Era Viking. Esta história usa duas fontes, uma página do Museu Nacional da Dinamarca e um texto do Museu dos Navios Vikings, de Roskilde. O que é hipótese vem dito como hipótese.
 
 ## O monte
 

@@ -15,7 +15,7 @@ fontes:
 tags: [kjerringa mot strømmen, norsk eventyr, asbjørnsen og moe, sta, folketro, humor]
 ---
 
-Kjerringa mot strømmen er et kort og tørt eventyr, samlet inn av Asbjørnsen og Moe. Artikkelen som er grunnlaget siterer Norske Folkeeventyr, Ny Samling, fra 1852. Samlingen var inspirert av brødrene Grimm og gjenspeilte en egen norsk kultur etter at Norge fikk delvis selvstendighet i 1814. Denne saken gjengir handlingen, som inneholder et dødsfall, og derfor er tonen en rapports.
+Kjerringa mot strømmen er et kort og tørt eventyr, samlet inn av Asbjørnsen og Moe. Artikkelen som er grunnlaget siterer Norske Folkeeventyr, Ny Samling, fra 1852. Samlingen var inspirert av brødrene Grimm og gjenspeilte en egen norsk kultur etter at Norge fikk delvis selvstendighet i 1814. Denne historien gjengir handlingen, som inneholder et dødsfall, og derfor er tonen en rapports.
 
 ## Handlingen
 

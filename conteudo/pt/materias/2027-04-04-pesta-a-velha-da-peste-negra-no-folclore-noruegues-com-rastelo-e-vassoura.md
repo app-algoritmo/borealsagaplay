@@ -15,7 +15,7 @@ fontes:
 tags: [pesta, peste negra, folclore norueguês, jostedalsrypa, theodor kittelsen, vassoura e rastelo, lendas]
 ---
 
-Na Noruega, a epidemia de Peste Negra foi chamada de "a grande mortandade" (*den store mannedauden*). Nas lendas que a lembram, a doença ganha rosto: o de uma velha que anda de fazenda em fazenda e que tem nome, Pesta. Este texto reúne o que li sobre ela, em duas páginas e num artigo de folclorista.
+Na Noruega, a epidemia de Peste Negra foi chamada de "a grande mortandade" (*den store mannedauden*). Nas lendas que a lembram, a doença ganha rosto: o de uma velha que anda de fazenda em fazenda e que tem nome, Pesta. Este texto reúne o que as fontes dizem sobre ela, em duas páginas e num artigo de folclorista.
 
 ## Uma velha cinzenta de vassoura e rastelo
 

@@ -13,7 +13,7 @@ fontes:
 tags: [ramsund, sigurd, fafnir, sigurd stones, södermanland, runes]
 ---
 
-On a flat rock near Ramsund, in Eskilstuna municipality, in Södermanland, in Sweden, there is a carving with scenes of the legend of Sigurd. This piece uses one source, an entry of an encyclopaedia in English on the Sigurd stones. The carving is archaeology, and the legend it shows is fiction of tradition.
+On a flat rock near Ramsund, in Eskilstuna municipality, in Södermanland, in Sweden, there is a carving with scenes of the legend of Sigurd. This story uses one source, an entry of an encyclopaedia in English on the Sigurd stones. The carving is archaeology, and the legend it shows is fiction of tradition.
 
 ## The Sigurd stones
 

@@ -13,7 +13,7 @@ fontes:
 tags: [naglfar, ragnarök, hrymr, navio, unhas, muspell]
 ---
 
-Naglfar é um navio da mitologia nórdica, feito das unhas dos mortos, que deve zarpar no Ragnarök, a batalha final. A fonte consultada para esta matéria reúne o que a Völuspá, a Edda em prosa e os estudos modernos dizem sobre ele. A matéria mostra o que os textos afirmam e o que os estudiosos discutem.
+Naglfar é um navio da mitologia nórdica, feito das unhas dos mortos, que deve zarpar no Ragnarök, a batalha final. A fonte consultada para esta história reúne o que a Völuspá, a Edda em prosa e os estudos modernos dizem sobre ele. Esta história mostra o que os textos afirmam e o que os estudiosos discutem.
 
 ## O navio nos poemas e na Edda
 

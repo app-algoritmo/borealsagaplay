@@ -13,7 +13,7 @@ fontes:
 tags: [assipattle, stoor worm, orkney, folktale, dennison, scottish folklore]
 ---
 
-*Assipattle and the Stoor Worm* is a tale from Orkney, in northern Scotland, about a young man who defeats a sea monster. The source consulted for this piece describes the plot, who recorded it and the debate among scholars about its origins. This piece separates what the tale narrates from what is interpretation.
+*Assipattle and the Stoor Worm* is a tale from Orkney, in northern Scotland, about a young man who defeats a sea monster. The source consulted for this piece describes the plot, who recorded it and the debate among scholars about its origins. This story separates what the tale narrates from what is interpretation.
 
 ## Who recorded the tale
 

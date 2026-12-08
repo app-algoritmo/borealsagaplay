@@ -14,7 +14,7 @@ fontes:
 tags: [urnes, stave church, urnes style, luster, sognefjord, unesco]
 ---
 
-The stave church of Urnes, in Norway, is known for the design of interlaced animals on the north portal. This piece uses two sources, an entry of an encyclopaedia in English and the text of the UNESCO World Heritage Centre. The mythical readings of the portal are marked as interpretation.
+The stave church of Urnes, in Norway, is known for the design of interlaced animals on the north portal. This story uses two sources, an entry of an encyclopaedia in English and the text of the UNESCO World Heritage Centre. The mythical readings of the portal are marked as interpretation.
 
 ## Where it is
 

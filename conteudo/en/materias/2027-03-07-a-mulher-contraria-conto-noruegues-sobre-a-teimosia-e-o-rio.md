@@ -15,7 +15,7 @@ fontes:
 tags: [contrary-minded woman, goody gainst-the-stream, norwegian folk tale, asbjørnsen and moe, stubbornness, folklore]
 ---
 
-The Contrary-Minded Woman, in Norwegian Kjerringa mot strømmen, is a short, dry tale collected by Asbjørnsen and Moe. The article that serves as the base cites Norske Folkeeventyr, Ny Samling, of 1852. The collection was inspired by the Brothers Grimm and reflected a distinct Norwegian culture after Norway gained partial independence in 1814. This piece summarizes the plot, which includes a death, and so the tone is that of a report.
+The Contrary-Minded Woman, in Norwegian Kjerringa mot strømmen, is a short, dry tale collected by Asbjørnsen and Moe. The article that serves as the base cites Norske Folkeeventyr, Ny Samling, of 1852. The collection was inspired by the Brothers Grimm and reflected a distinct Norwegian culture after Norway gained partial independence in 1814. This story summarizes the plot, which includes a death, and so the tone is that of a report.
 
 ## The plot
 

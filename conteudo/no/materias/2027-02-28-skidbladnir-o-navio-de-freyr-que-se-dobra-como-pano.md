@@ -13,7 +13,7 @@ fontes:
 tags: [skíðblaðnir, frøy, skip, ivaldi, edda, dverger]
 ---
 
-Skíðblaðnir er et skip i norrøn mytologi. Denne saken bruker én kilde, et oppslag i et leksikon på engelsk, som samler det Den eldre Edda, Snorres Edda og Heimskringla sier om det. Når kildene er uenige, peker saken på uenigheten.
+Skíðblaðnir er et skip i norrøn mytologi. Denne historien bruker én kilde, et oppslag i et leksikon på engelsk, som samler det Den eldre Edda, Snorres Edda og Heimskringla sier om det. Når kildene er uenige, peker saken på uenigheten.
 
 ## Navnet og kildene
 

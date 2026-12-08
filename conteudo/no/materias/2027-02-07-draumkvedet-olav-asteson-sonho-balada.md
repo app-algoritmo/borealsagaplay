@@ -14,7 +14,7 @@ fontes:
 tags: [draumkvedet, olav åsteson, norsk ballade, telemark, visjon, middelalder]
 ---
 
-*Draumkvedet* er en norsk ballade i muntlig tradisjon fra senmiddelalderen, bevart i mange versjoner fra Telemark. Hovedpersonen er Olav Åsteson, som sover lenge og, når han våkner, forteller hva han har sett i den andre verdenen. Artikkelen bruker to kilder, et leksikon på engelsk og Store norske leksikon, og skiller mellom det de sier, og det de lar stå åpent.
+*Draumkvedet* er en norsk ballade i muntlig tradisjon fra senmiddelalderen, bevart i mange versjoner fra Telemark. Hovedpersonen er Olav Åsteson, som sover lenge og, når han våkner, forteller hva han har sett i den andre verdenen. Historien bruker to kilder, et leksikon på engelsk og Store norske leksikon, og skiller mellom det de sier, og det de lar stå åpent.
 
 ## Hva balladen er
 

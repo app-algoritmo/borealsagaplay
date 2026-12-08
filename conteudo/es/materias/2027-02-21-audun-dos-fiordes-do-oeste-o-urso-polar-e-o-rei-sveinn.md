@@ -14,7 +14,7 @@ fontes:
 tags: [auðun, auðunar þáttr, urso-polar, sveinn, haraldr, morkinskinna, flateyjarbók]
 ---
 
-La historia de Auðun de los Fiordos del Oeste es un cuento corto, o *þáttr*, de la literatura islandesa medieval. El artículo usa dos fuentes, una entrada de una enciclopedia en inglés y un texto del sitio WE Vikings con un resumen del argumento. Lo que viene de estudiosos queda indicado.
+La historia de Auðun de los Fiordos del Oeste es un cuento corto, o *þáttr*, de la literatura islandesa medieval. La historia usa dos fuentes, una entrada de una enciclopedia en inglés y un texto del sitio WE Vikings con un resumen del argumento. Lo que viene de estudiosos queda indicado.
 
 ## El argumento
 

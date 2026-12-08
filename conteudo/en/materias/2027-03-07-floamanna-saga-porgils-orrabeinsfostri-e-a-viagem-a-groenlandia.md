@@ -15,7 +15,7 @@ fontes:
 tags: [floamanna saga, þorgils, greenland, eiríkr the red, sagas of icelanders, iceland]
 ---
 
-The Flóamanna saga, also called Þorgils saga Ørrabeinsstjúps, is one of the sagas of Icelanders. This piece follows the article on the saga, which describes the manuscripts, the date, the plot and the discussions of specialists.
+The Flóamanna saga, also called Þorgils saga Ørrabeinsstjúps, is one of the sagas of Icelanders. This story follows the article on the saga, which describes the manuscripts, the date, the plot and the discussions of specialists.
 
 ## The manuscripts and the date
 

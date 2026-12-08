@@ -13,7 +13,7 @@ fontes:
 tags: [harald klak, danmark, dåp, ludvig den fromme, rüstringen, ansgar]
 ---
 
-Harald Klak, eller Heriold i de frankiske kildene, var konge på Jylland, muligens også i andre deler av Danmark, tidlig på 800-tallet. Denne saken bruker én kilde, et oppslag i et leksikon på engelsk, som samler det de frankiske annalene og andre tekster sier. Årstall og slektskap varierer mellom kildene, og det er markert.
+Harald Klak, eller Heriold i de frankiske kildene, var konge på Jylland, muligens også i andre deler av Danmark, tidlig på 800-tallet. Denne historien bruker én kilde, et oppslag i et leksikon på engelsk, som samler det de frankiske annalene og andre tekster sier. Årstall og slektskap varierer mellom kildene, og det er markert.
 
 ## Hvem han var
 

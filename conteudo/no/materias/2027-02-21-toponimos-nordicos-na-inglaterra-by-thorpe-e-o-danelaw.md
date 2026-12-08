@@ -14,7 +14,7 @@ fontes:
 tags: [danelaw, stedsnavn, -by, -thorpe, -thwaite, lincolnshire, grimsby]
 ---
 
-I deler av det østlige og nordlige England ender mange stedsnavn på -by eller på -thorpe. Artikkelen bruker to kilder, en tekst fra nettstedet viking.no og en side fra nettstedet family-tree.co.uk. De beskriver de vanligste endelsene og forklarer hvorfor det trengs forsiktighet når man trekker slutninger ut fra et navn.
+I deler av det østlige og nordlige England ender mange stedsnavn på -by eller på -thorpe. Historien bruker to kilder, en tekst fra nettstedet viking.no og en side fra nettstedet family-tree.co.uk. De beskriver de vanligste endelsene og forklarer hvorfor det trengs forsiktighet når man trekker slutninger ut fra et navn.
 
 ## Danelaw
 

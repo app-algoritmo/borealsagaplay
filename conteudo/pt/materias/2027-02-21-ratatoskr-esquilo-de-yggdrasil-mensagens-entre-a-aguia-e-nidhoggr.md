@@ -14,7 +14,7 @@ fontes:
 tags: [ratatoskr, esquilo, yggdrasil, níðhöggr, veðrfölnir, grímnismál, gylfaginning]
 ---
 
-Ratatoskr é um esquilo da mitologia nórdica que vive na árvore Yggdrasil. A matéria usa duas fontes, um verbete de uma enciclopédia em inglês e um texto do site Skjalden sobre a árvore. O que é teoria de estudiosos vem dito como teoria.
+Ratatoskr é um esquilo da mitologia nórdica que vive na árvore Yggdrasil. Esta história usa duas fontes, um verbete de uma enciclopédia em inglês e um texto do site Skjalden sobre a árvore. O que é teoria de estudiosos vem dito como teoria.
 
 ## O que dizem os textos
 

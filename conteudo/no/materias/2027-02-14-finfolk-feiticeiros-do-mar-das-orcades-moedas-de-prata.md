@@ -15,7 +15,7 @@ fontes:
 tags: [finfolk, orknøyene, finfolkaheem, hildaland, finman, folklore, sølvmynter]
 ---
 
-Finfolk er skikkelser i folkloren på Orknøyene i Skottland, beskrevet som havtrollmenn som skifter skikkelse. Artikkelen bruker tre kilder, et oppslag i et leksikon på engelsk, en tekst fra bloggen Archaeology Orkney og et studentessay, fra januar 2021, som ikke er fagfellevurdert og har inkonsekvenser i henvisningene. Derfor er det som bare kommer fra essayet, merket som det.
+Finfolk er skikkelser i folkloren på Orknøyene i Skottland, beskrevet som havtrollmenn som skifter skikkelse. Historien bruker tre kilder, et oppslag i et leksikon på engelsk, en tekst fra bloggen Archaeology Orkney og et studentessay, fra januar 2021, som ikke er fagfellevurdert og har inkonsekvenser i henvisningene. Derfor er det som bare kommer fra essayet, merket som det.
 
 ## Hvem de er
 

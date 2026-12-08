@@ -13,7 +13,7 @@ fontes:
 tags: [holger danske, ogier the dane, kronborg, chanson de roland, charlemagne, denmark]
 ---
 
-Holger Danske, in the French form Ogier the Dane, is a character who crosses centuries and countries: he begins as a knight of Charlemagne in the French songs and becomes, in Denmark, the hero who sleeps and wakes when the country is in danger. The source consulted for this piece gathers the works in which he appears, the legend of Kronborg and the discussions about a possible historical model. This piece separates what the works record from what is tradition.
+Holger Danske, in the French form Ogier the Dane, is a character who crosses centuries and countries: he begins as a knight of Charlemagne in the French songs and becomes, in Denmark, the hero who sleeps and wakes when the country is in danger. The source consulted for this story gathers the works in which he appears, the legend of Kronborg and the discussions about a possible historical model. This story separates what the works record from what is tradition.
 
 ## From the French songs
 

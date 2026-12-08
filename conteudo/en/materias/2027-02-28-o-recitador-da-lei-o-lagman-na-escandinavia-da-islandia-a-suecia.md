@@ -13,7 +13,7 @@ fontes:
 tags: [lawspeaker, lawman, iceland, sweden, norway, thing]
 ---
 
-The lawspeaker, or *lagman*, was an office that the entry calls unique to Scandinavia. This piece uses one source, an entry of an encyclopaedia in English, and notes where the entry itself warns that it needs more citations.
+The lawspeaker, or *lagman*, was an office that the entry calls unique to Scandinavia. This story uses one source, an entry of an encyclopaedia in English, and notes where the entry itself warns that it needs more citations.
 
 ## What the office was
 

@@ -13,7 +13,7 @@ fontes:
 tags: [eiríksmál, érico, valhalla, odin, poesia escáldica, gunnhild]
 ---
 
-Eiríksmál é um poema escáldico, isto é, um poema que trata de uma pessoa histórica. A matéria usa uma fonte, um verbete de uma enciclopédia em inglês, e aponta onde ela mesma é incompleta.
+Eiríksmál é um poema escáldico, isto é, um poema que trata de uma pessoa histórica. Esta história usa uma fonte, um verbete de uma enciclopédia em inglês, e aponta onde ela mesma é incompleta.
 
 ## O poema e o pedido da rainha
 

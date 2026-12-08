@@ -14,7 +14,7 @@ fontes:
 tags: [vinland map, yale, beinecke, forgery, ink, vinland, 1965]
 ---
 
-The Vinland Map is a map held in the Beinecke Library of Yale University, presented as a medieval map that would show the Norse Vinland. This piece uses two sources, a news item from the site medievalists.net and another from the Yale Library, from 2021, and separates what they state from what they leave open.
+The Vinland Map is a map held in the Beinecke Library of Yale University, presented as a medieval map that would show the Norse Vinland. This story uses two sources, a news item from the site medievalists.net and another from the Yale Library, from 2021, and separates what they state from what they leave open.
 
 ## The map's path
 

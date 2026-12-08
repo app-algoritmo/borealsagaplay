@@ -15,7 +15,7 @@ fontes:
 tags: [aurvandil, tor, gro, stjerne, snorres edda, norrøn mytologi]
 ---
 
-Aurvandil dukker bare opp én gang i norrøn mytologi, og det er en kort scene. Tor krysser en elv av is med ham på ryggen, foten til Aurvandil stikker ut av kurven og fryser, og Tor brekker av tåen og kaster den opp på himmelen. Denne saken følger sammendraget i artikkelen «Aurvandill» og artikkelen om Gróa, som siterer teksten til Snorre Sturlason fra 1200-tallet.
+Aurvandil dukker bare opp én gang i norrøn mytologi, og det er en kort scene. Tor krysser en elv av is med ham på ryggen, foten til Aurvandil stikker ut av kurven og fryser, og Tor brekker av tåen og kaster den opp på himmelen. Denne historien følger sammendraget i artikkelen «Aurvandill» og artikkelen om Gróa, som siterer teksten til Snorre Sturlason fra 1200-tallet.
 
 ## Scenen i Den yngre Edda
 

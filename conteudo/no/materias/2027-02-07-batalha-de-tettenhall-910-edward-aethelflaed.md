@@ -15,7 +15,7 @@ fontes:
 tags: [tettenhall, 910, edvard den eldre, æthelflæd, mercia, danelaw]
 ---
 
-Slaget ved Tettenhall sto 5. august 910, nær Tettenhall i Staffordshire i England. Det er også kjent som slaget ved Wednesfield eller Wōdnesfeld. På den ene siden sto en alliert hær fra Wessex, under kong Edvard, og fra Mercia, under søsteren hans, Æthelflæd. På den andre vikinger fra nord, fra Northumbria. Artikkelen bruker tre kilder, to oppslagsverk og en populær framstilling, og skiller mellom det de sier, og det de lar stå åpent.
+Slaget ved Tettenhall sto 5. august 910, nær Tettenhall i Staffordshire i England. Det er også kjent som slaget ved Wednesfield eller Wōdnesfeld. På den ene siden sto en alliert hær fra Wessex, under kong Edvard, og fra Mercia, under søsteren hans, Æthelflæd. På den andre vikinger fra nord, fra Northumbria. Historien bruker tre kilder, to oppslagsverk og en populær framstilling, og skiller mellom det de sier, og det de lar stå åpent.
 
 ## Bakgrunnen
 

@@ -15,7 +15,7 @@ fontes:
 tags: [knut den hellige, danmark, odense, 1086, england, sankt knud]
 ---
 
-Knut IV ble født rundt 1042 og døde 10. juli 1086. Han var konge av Danmark fra 1080 til han døde. Denne saken følger artikkelen «Canute IV of Denmark», som bygger på kilder som Ælnoth av Canterbury, forfatteren av biografien hans.
+Knut IV ble født rundt 1042 og døde 10. juli 1086. Han var konge av Danmark fra 1080 til han døde. Denne historien følger artikkelen «Canute IV of Denmark», som bygger på kilder som Ælnoth av Canterbury, forfatteren av biografien hans.
 
 ## En konge med stor ærgjerrighet
 

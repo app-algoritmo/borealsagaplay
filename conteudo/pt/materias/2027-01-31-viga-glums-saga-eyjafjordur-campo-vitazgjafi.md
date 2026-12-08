@@ -13,11 +13,11 @@ fontes:
 tags: [víga-glúms saga, glúmr eyjólfsson, eyjafjörður, þverá, freyr, vitazgjafi]
 ---
 
-A *Víga-Glúms saga*, a "saga de Glúmr, o matador", é uma saga dos islandeses sobre Glúmr Eyjólfsson. A fonte consultada para esta matéria descreve o enredo, o manuscrito em que a saga se conserva, a data provável de composição e a discussão entre estudiosos sobre o que ela mostra do paganismo. A matéria separa o que a fonte afirma do que ela considera debatido.
+A *Víga-Glúms saga*, a "saga de Glúmr, o matador", é uma saga dos islandeses sobre Glúmr Eyjólfsson. A fonte consultada para esta história descreve o enredo, o manuscrito em que a saga se conserva, a data provável de composição e a discussão entre estudiosos sobre o que ela mostra do paganismo. Esta história separa o que a fonte afirma do que ela considera debatido.
 
 ## O cenário e o enredo
 
-A saga se passa no Eyjafjörður, no norte da Islândia, e o protagonista, Glúmr Eyjólfsson, vive em Þverá. Vigfúss lhe dá um manto, uma lança e uma espada. Entre os lugares citados está o campo chamado Vitazgjafi. Glúmr mata Sigmundr. A fonte lista esses elementos como parte do enredo, sem entrar em todos os episódios, e esta matéria segue essa mesma medida.
+A saga se passa no Eyjafjörður, no norte da Islândia, e o protagonista, Glúmr Eyjólfsson, vive em Þverá. Vigfúss lhe dá um manto, uma lança e uma espada. Entre os lugares citados está o campo chamado Vitazgjafi. Glúmr mata Sigmundr. A fonte lista esses elementos como parte do enredo, sem entrar em todos os episódios, e esta história segue essa mesma medida.
 
 ## O culto de Freyr
 

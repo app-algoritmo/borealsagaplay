@@ -14,7 +14,7 @@ fontes:
 tags: [nesjar, olav haraldsson, sveinn hákonarson, 1016, sigvatr þórðarson, heimskringla, noruega]
 ---
 
-La batalla de Nesjar fue un combate naval librado el 25 de marzo de 1016, Domingo de Ramos, en Noruega, entre Olav Haraldsson, el futuro santo, y Sveinn Hákonarson. El artículo usa dos fuentes, dos entradas de una enciclopedia en inglés, y separa lo que afirman de lo que dejan abierto.
+La batalla de Nesjar fue un combate naval librado el 25 de marzo de 1016, Domingo de Ramos, en Noruega, entre Olav Haraldsson, el futuro santo, y Sveinn Hákonarson. La historia usa dos fuentes, dos entradas de una enciclopedia en inglés, y separa lo que afirman de lo que dejan abierto.
 
 ## Los dos bandos
 

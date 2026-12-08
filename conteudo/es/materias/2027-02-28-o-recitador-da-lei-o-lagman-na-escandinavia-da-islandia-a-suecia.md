@@ -13,7 +13,7 @@ fontes:
 tags: [lagman, recitador da lei, islândia, suécia, noruega, thing]
 ---
 
-El recitador de la ley, o *lagman*, fue un cargo que la entrada llama único de Escandinavia. El artículo usa una fuente, una entrada de una enciclopedia en inglés, y anota dónde la propia entrada avisa de que necesita más citas.
+El recitador de la ley, o *lagman*, fue un cargo que la entrada llama único de Escandinavia. La historia usa una fuente, una entrada de una enciclopedia en inglés, y anota dónde la propia entrada avisa de que necesita más citas.
 
 ## Qué era el cargo
 

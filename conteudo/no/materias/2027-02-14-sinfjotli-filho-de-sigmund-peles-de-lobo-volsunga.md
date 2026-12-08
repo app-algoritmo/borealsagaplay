@@ -14,7 +14,7 @@ fontes:
 tags: [sinfjötli, völsunga saga, sigmund, signý, ulveskinn, varulv, siggeir]
 ---
 
-Sinfjötli er en skikkelse i *Völsunga saga*, sagaen om völsungene, Sigmunds slekt. Han er sønn av Sigmund og hans egen søster, Signý, og opptrer iført ulveskinn, som hevner faren og som dør forgiftet. Artikkelen bruker to kilder, to oppslag i et leksikon på engelsk, og skiller mellom det de sier, og det de lar stå åpent.
+Sinfjötli er en skikkelse i *Völsunga saga*, sagaen om völsungene, Sigmunds slekt. Han er sønn av Sigmund og hans egen søster, Signý, og opptrer iført ulveskinn, som hevner faren og som dør forgiftet. Historien bruker to kilder, to oppslag i et leksikon på engelsk, og skiller mellom det de sier, og det de lar stå åpent.
 
 ## Fødselen
 

@@ -14,7 +14,7 @@ fontes:
 tags: [hogboon, hogboy, maeshowe, orknøyene, haug-búi, folklore, sanday]
 ---
 
-Hogboon, også skrevet hogboy, er en skikkelse i folkloren på Orknøyene i Skottland, ånden som bor i en gravhaug. Navnet kommer fra norrønt *haug-búi*, «haugbuen». Artikkelen bruker to kilder, en tekst fra Digit Scotland og en annen fra nettstedet Ness of Brodgar, og skiller mellom det de sier, og det de lar stå åpent.
+Hogboon, også skrevet hogboy, er en skikkelse i folkloren på Orknøyene i Skottland, ånden som bor i en gravhaug. Navnet kommer fra norrønt *haug-búi*, «haugbuen». Historien bruker to kilder, en tekst fra Digit Scotland og en annen fra nettstedet Ness of Brodgar, og skiller mellom det de sier, og det de lar stå åpent.
 
 ## Hva hogboon gjør
 

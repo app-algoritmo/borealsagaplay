@@ -14,7 +14,7 @@ fontes:
 tags: [danelaw, place-names, -by, -thorpe, -thwaite, lincolnshire, grimsby]
 ---
 
-In parts of the east and north of England, many place-names end in -by or in -thorpe. This piece uses two sources, a text of the site viking.no and a page of the site family-tree.co.uk. They describe the most common endings and explain why caution is needed when drawing conclusions from a name.
+In parts of the east and north of England, many place-names end in -by or in -thorpe. This story uses two sources, a text of the site viking.no and a page of the site family-tree.co.uk. They describe the most common endings and explain why caution is needed when drawing conclusions from a name.
 
 ## The Danelaw
 

@@ -14,7 +14,7 @@ fontes:
 tags: [auðun, auðunar þáttr, polar bear, sveinn, haraldr, morkinskinna, flateyjarbók]
 ---
 
-The tale of Auðun of the West Fjords is a short tale, or *þáttr*, of medieval Icelandic literature. This piece uses two sources, an entry of an encyclopaedia in English and a text from the site WE Vikings with a summary of the plot. What comes from scholars is marked.
+The tale of Auðun of the West Fjords is a short tale, or *þáttr*, of medieval Icelandic literature. This story uses two sources, an entry of an encyclopaedia in English and a text from the site WE Vikings with a summary of the plot. What comes from scholars is marked.
 
 ## The plot
 

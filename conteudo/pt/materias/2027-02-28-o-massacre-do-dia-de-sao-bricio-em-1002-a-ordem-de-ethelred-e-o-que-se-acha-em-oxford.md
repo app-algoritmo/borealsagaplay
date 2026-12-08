@@ -14,7 +14,7 @@ fontes:
 tags: [1002, æthelred, dia de são bricio, oxford, dinamarqueses, arqueologia]
 ---
 
-Em 13 de novembro de 1002, dia da festa de São Brício, o rei Æthelred, o Despreparado, ordenou a morte de dinamarqueses na Inglaterra. A matéria usa duas fontes, um verbete de uma enciclopédia em inglês e um artigo da revista History Today. O assunto é a morte violenta de pessoas, e os textos apontam quanto ainda é desconhecido.
+Em 13 de novembro de 1002, dia da festa de São Brício, o rei Æthelred, o Despreparado, ordenou a morte de dinamarqueses na Inglaterra. Esta história usa duas fontes, um verbete de uma enciclopédia em inglês e um artigo da revista History Today. O assunto é a morte violenta de pessoas, e os textos apontam quanto ainda é desconhecido.
 
 ## O contexto
 

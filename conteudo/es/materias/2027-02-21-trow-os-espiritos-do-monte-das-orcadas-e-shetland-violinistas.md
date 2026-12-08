@@ -14,7 +14,7 @@ fontes:
 tags: [trow, trows, órcades, shetland, violino, haltadans, hogboon, draugr]
 ---
 
-Los trows son espíritus del folclore de las Orcadas y las Shetland. El artículo usa dos fuentes, una entrada de una enciclopedia en inglés y un texto en PDF del sitio medievalists.net. Las ideas de origen que son interpretación de un autor van marcadas.
+Los trows son espíritus del folclore de las Orcadas y las Shetland. La historia usa dos fuentes, una entrada de una enciclopedia en inglés y un texto en PDF del sitio medievalists.net. Las ideas de origen que son interpretación de un autor van marcadas.
 
 ## Quiénes son
 

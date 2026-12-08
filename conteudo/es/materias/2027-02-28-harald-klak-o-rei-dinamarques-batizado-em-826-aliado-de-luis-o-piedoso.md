@@ -13,7 +13,7 @@ fontes:
 tags: [harald klak, dinamarca, batismo, luís o piedoso, rüstringen, ansgar]
 ---
 
-Harald Klak, o Heriold en las fuentes francas, fue rey en Jutlandia, posiblemente en otras partes de Dinamarca, a comienzos del siglo IX. El artículo usa una fuente, una entrada de una enciclopedia en inglés, que reúne lo que dicen los anales francos y otros textos. Las fechas y los parentescos varían entre las fuentes, y eso va marcado.
+Harald Klak, o Heriold en las fuentes francas, fue rey en Jutlandia, posiblemente en otras partes de Dinamarca, a comienzos del siglo IX. La historia usa una fuente, una entrada de una enciclopedia en inglés, que reúne lo que dicen los anales francos y otros textos. Las fechas y los parentescos varían entre las fuentes, y eso va marcado.
 
 ## Quién fue
 

@@ -15,7 +15,7 @@ fontes:
 tags: [canute iv, denmark, odense, 1086, england, saint canute]
 ---
 
-Canute IV was born around 1042 and died on 10 July 1086. He was king of Denmark from 1080 until his death. This piece follows the article "Canute IV of Denmark", which relies on sources such as Ælnoth of Canterbury, author of his biography.
+Canute IV was born around 1042 and died on 10 July 1086. He was king of Denmark from 1080 until his death. This story follows the article "Canute IV of Denmark", which relies on sources such as Ælnoth of Canterbury, author of his biography.
 
 ## A king of great ambition
 

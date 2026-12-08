@@ -14,7 +14,7 @@ fontes:
 tags: [auðun, auðunar þáttr, isbjørn, sveinn, haraldr, morkinskinna, flateyjarbók]
 ---
 
-Fortellingen om Auðun fra Vestfjordene er en kort fortelling, en *þáttr*, i den islandske middelalderlitteraturen. Artikkelen bruker to kilder, et oppslag i et leksikon på engelsk og en tekst fra nettstedet WE Vikings med et sammendrag av handlingen. Det som kommer fra forskere, er merket.
+Fortellingen om Auðun fra Vestfjordene er en kort fortelling, en *þáttr*, i den islandske middelalderlitteraturen. Historien bruker to kilder, et oppslag i et leksikon på engelsk og en tekst fra nettstedet WE Vikings med et sammendrag av handlingen. Det som kommer fra forskere, er merket.
 
 ## Handlingen
 

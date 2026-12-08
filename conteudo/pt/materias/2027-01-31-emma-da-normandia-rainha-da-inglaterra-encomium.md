@@ -13,7 +13,7 @@ fontes:
 tags: [emma da normandia, ælfgifu, æthelred, cnut, encomium emmae reginae, inglaterra]
 ---
 
-Emma da Normandia foi rainha da Inglaterra, casada com dois reis, e mãe de outros dois. Nascida por volta de 984, filha de Ricardo I, da Normandia, e de Gunnor, ela viveu num tempo de invasões, exílios e trocas de dinastia. A fonte consultada para esta matéria resume a sua vida e a obra que a louva. A matéria separa o que a fonte afirma do que ela apresenta como debatido ou como lenda tardia.
+Emma da Normandia foi rainha da Inglaterra, casada com dois reis, e mãe de outros dois. Nascida por volta de 984, filha de Ricardo I, da Normandia, e de Gunnor, ela viveu num tempo de invasões, exílios e trocas de dinastia. A fonte consultada para esta história resume a sua vida e a obra que a louva. Esta história separa o que a fonte afirma do que ela apresenta como debatido ou como lenda tardia.
 
 ## Duas coroas, dois reis
 
@@ -29,7 +29,7 @@ Emma é lembrada pelo *Encomium Emmae Reginae*, texto em louvor da rainha. A fon
 
 ## Como ler Emma
 
-Emma aparece em fontes de tipos diferentes: um texto de louvor, o *Encomium*, uma lenda tardia, a prova do fogo, e a pesquisa moderna. Cada tipo de fonte responde a uma pergunta diferente. O primeiro mostra a imagem que se quis dar da rainha, a lenda mostra como ela foi lembrada séculos depois, e os estudos modernos tentam separar uma coisa da outra. Por isso a matéria não trata nenhuma delas como o retrato completo.
+Emma aparece em fontes de tipos diferentes: um texto de louvor, o *Encomium*, uma lenda tardia, a prova do fogo, e a pesquisa moderna. Cada tipo de fonte responde a uma pergunta diferente. O primeiro mostra a imagem que se quis dar da rainha, a lenda mostra como ela foi lembrada séculos depois, e os estudos modernos tentam separar uma coisa da outra. Por isso esta história não trata nenhuma delas como o retrato completo.
 
 ## A morte e a lenda
 
@@ -41,6 +41,6 @@ Emma morreu em 6 de março de 1052, em Winchester. Mais tarde se contou que ela 
 
 ## O que fica incerto
 
-A autoria do *Encomium* não é dada pela fonte, e esta matéria não a supõe. Se Haroldo ou Godwin foi o responsável pela cegueira de Alfred é debatido. A lenda da prova do fogo é muito posterior à vida de Emma, e por isso não deve ser tomada como fato. O *Encomium* é um texto de louvor, escrito para valorizar a rainha, e por isso a sua visão dos fatos não é neutra.
+A autoria do *Encomium* não é dada pela fonte, e esta história não a supõe. Se Haroldo ou Godwin foi o responsável pela cegueira de Alfred é debatido. A lenda da prova do fogo é muito posterior à vida de Emma, e por isso não deve ser tomada como fato. O *Encomium* é um texto de louvor, escrito para valorizar a rainha, e por isso a sua visão dos fatos não é neutra.
 
 Para ligar cidades por estradas gastando o mínimo, jogue [As estradas da rainha](/pt/jogo-as-estradas-da-rainha/).

@@ -13,11 +13,11 @@ fontes:
 tags: [víga-glúms saga, glúmr eyjólfsson, eyjafjörður, þverá, freyr, vitazgjafi]
 ---
 
-*Víga-Glúms saga*, the "saga of Glúmr the slayer", is a saga of Icelanders about Glúmr Eyjólfsson. The source consulted for this piece describes the plot, the manuscript in which the saga survives, the probable date of composition and the debate among scholars about what it shows of paganism. This piece separates what the source states from what it treats as debated.
+*Víga-Glúms saga*, the "saga of Glúmr the slayer", is a saga of Icelanders about Glúmr Eyjólfsson. The source consulted for this piece describes the plot, the manuscript in which the saga survives, the probable date of composition and the debate among scholars about what it shows of paganism. This story separates what the source states from what it treats as debated.
 
 ## The setting and the plot
 
-The saga is set in Eyjafjörður, in northern Iceland, and the protagonist, Glúmr Eyjólfsson, lives at Þverá. Vigfúss gives him a cloak, a spear and a sword. Among the places named is the field called Vitazgjafi. Glúmr kills Sigmundr. The source lists these elements as part of the plot, without going into every episode, and this piece keeps to that same measure.
+The saga is set in Eyjafjörður, in northern Iceland, and the protagonist, Glúmr Eyjólfsson, lives at Þverá. Vigfúss gives him a cloak, a spear and a sword. Among the places named is the field called Vitazgjafi. Glúmr kills Sigmundr. The source lists these elements as part of the plot, without going into every episode, and this story keeps to that same measure.
 
 ## The cult of Freyr
 

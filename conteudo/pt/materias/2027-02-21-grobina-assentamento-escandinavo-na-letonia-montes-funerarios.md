@@ -14,7 +14,7 @@ fontes:
 tags: [grobiņa, letônia, liepāja, gotland, priediens, seeburg, rimbert]
 ---
 
-Grobiņa é um sítio na Letônia, perto de Liepāja, onde houve um assentamento escandinavo. A matéria usa duas fontes, um verbete de uma enciclopédia em inglês e a ficha da lista indicativa da UNESCO. Interpretações e alegações vêm marcadas.
+Grobiņa é um sítio na Letônia, perto de Liepāja, onde houve um assentamento escandinavo. Esta história usa duas fontes, um verbete de uma enciclopédia em inglês e a ficha da lista indicativa da UNESCO. Interpretações e alegações vêm marcadas.
 
 ## O sítio e as escavações
 

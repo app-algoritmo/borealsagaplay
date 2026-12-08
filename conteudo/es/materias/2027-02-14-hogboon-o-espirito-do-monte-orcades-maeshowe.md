@@ -14,7 +14,7 @@ fontes:
 tags: [hogboon, hogboy, maeshowe, órcades, haug-búi, folclore, sanday]
 ---
 
-El hogboon, escrito también hogboy, es un personaje del folclore de las Orcadas, en Escocia, el espíritu que habita un túmulo funerario. El nombre viene del nórdico antiguo *haug-búi*, «el morador del montículo». El artículo usa dos fuentes, un texto de Digit Scotland y otro del sitio Ness of Brodgar, y separa lo que afirman de lo que dejan abierto.
+El hogboon, escrito también hogboy, es un personaje del folclore de las Orcadas, en Escocia, el espíritu que habita un túmulo funerario. El nombre viene del nórdico antiguo *haug-búi*, «el morador del montículo». La historia usa dos fuentes, un texto de Digit Scotland y otro del sitio Ness of Brodgar, y separa lo que afirman de lo que dejan abierto.
 
 ## Lo que hace el hogboon
 

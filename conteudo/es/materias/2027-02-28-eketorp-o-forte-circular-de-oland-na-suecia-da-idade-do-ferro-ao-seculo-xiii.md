@@ -14,7 +14,7 @@ fontes:
 tags: [eketorp, öland, forte circular, suécia, idade do ferro, arqueologia]
 ---
 
-Eketorp es un fuerte circular de la Edad del Hierro en el sureste de Öland, en Suecia. El artículo usa dos fuentes, una entrada de una enciclopedia en inglés y un artículo de la revista Expedition, del museo de la Universidad de Pensilvania, escrito por dos arqueólogos. Las fechas de las dos fuentes no coinciden en todo, y eso va marcado.
+Eketorp es un fuerte circular de la Edad del Hierro en el sureste de Öland, en Suecia. La historia usa dos fuentes, una entrada de una enciclopedia en inglés y un artículo de la revista Expedition, del museo de la Universidad de Pensilvania, escrito por dos arqueólogos. Las fechas de las dos fuentes no coinciden en todo, y eso va marcado.
 
 ## Dónde está y cómo se excavó
 

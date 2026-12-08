@@ -13,7 +13,7 @@ fontes:
 tags: [assipattle, stoor worm, orknøyene, eventyr, dennison, skotsk folklore]
 ---
 
-*Assipattle and the Stoor Worm* er et eventyr fra Orknøyene i Nord-Skottland om en ung mann som beseirer et havuhyre. Kilden som er brukt til denne saken, beskriver handlingen, hvem som skrev det ned, og debatten blant forskere om opphavet. Saken skiller mellom det eventyret forteller, og det som er tolkning.
+*Assipattle and the Stoor Worm* er et eventyr fra Orknøyene i Nord-Skottland om en ung mann som beseirer et havuhyre. Kilden som er brukt til denne saken, beskriver handlingen, hvem som skrev det ned, og debatten blant forskere om opphavet. Historien skiller mellom det eventyret forteller, og det som er tolkning.
 
 ## Hvem som skrev det ned
 

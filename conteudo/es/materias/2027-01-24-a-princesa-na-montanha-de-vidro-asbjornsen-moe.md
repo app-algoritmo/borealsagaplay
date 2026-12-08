@@ -13,7 +13,7 @@ fontes:
 tags: [jomfruen på glassberget, montanha de vidro, asbjørnsen e moe, atu 530, conto norueguês]
 ---
 
-«La princesa en la montaña de cristal», en noruego *Jomfruen på glassberget*, conocida también como «La doncella en la montaña de cristal», es un cuento noruego que Peter Christen Asbjørnsen y Jørgen Moe reunieron en *Norske Folkeeventyr*. La fuente consultada resume el argumento, clasifica el cuento y enumera variantes e hipótesis sobre el origen. Se leyó la primera mitad del artículo, y la materia se limita a ella.
+«La princesa en la montaña de cristal», en noruego *Jomfruen på glassberget*, conocida también como «La doncella en la montaña de cristal», es un cuento noruego que Peter Christen Asbjørnsen y Jørgen Moe reunieron en *Norske Folkeeventyr*. La fuente consultada resume el argumento, clasifica el cuento y enumera variantes e hipótesis sobre el origen. Se leyó la primera mitad del artículo, y la historia se limita a ella.
 
 ## El argumento
 

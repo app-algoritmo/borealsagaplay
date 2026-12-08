@@ -15,7 +15,7 @@ fontes:
 tags: [uunartoq, skive, solkompass, grønland, vikingenes navigasjon, arkeologi]
 ---
 
-Uunartoq-skiven er et fragment av en treskive, med trekantede hakk i kanten og et hull i midten. Denne saken følger artikkelen «Uunartoq Disc», som bruker forsiktig språk, med uttrykk som «allment akseptert» og «ser ut til», og det vises også her.
+Uunartoq-skiven er et fragment av en treskive, med trekantede hakk i kanten og et hull i midten. Denne historien følger artikkelen «Uunartoq Disc», som bruker forsiktig språk, med uttrykk som «allment akseptert» og «ser ut til», og det vises også her.
 
 ## Funnet
 

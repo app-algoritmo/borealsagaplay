@@ -15,7 +15,7 @@ fontes:
 tags: [scar, sanday, orcades, barco funerário, viking, arqueologia]
 ---
 
-O sepultamento de Scar fica perto da aldeia de Scar, na ilha de Sanday, nas Órcades, na Escócia, na praia de Crook, a cerca de 1 km a nordeste da aldeia. Esta matéria segue o verbete "Scar boat burial", que dá poucos números, mas bem precisos.
+O sepultamento de Scar fica perto da aldeia de Scar, na ilha de Sanday, nas Órcades, na Escócia, na praia de Crook, a cerca de 1 km a nordeste da aldeia. Esta história segue o verbete "Scar boat burial", que dá poucos números, mas bem precisos.
 
 ## Como foi achado
 

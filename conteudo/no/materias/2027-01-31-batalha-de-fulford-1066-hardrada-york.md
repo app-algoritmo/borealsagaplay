@@ -13,7 +13,7 @@ fontes:
 tags: [slaget ved fulford, 1066, harald hardråde, tostig, york, edwin og morcar]
 ---
 
-Slaget ved Fulford sto 20. september 1066, sør for York i England. På den ene siden sto den norske hæren til Harald Hardråde, alliert med Tostig. På den andre siden sto styrkene til jarlene Edwin og Morcar. Kilden som er brukt til denne saken, beskriver terrenget, styrkene og følgene. Saken skiller mellom det kilden sier, og det den markerer som usikkert.
+Slaget ved Fulford sto 20. september 1066, sør for York i England. På den ene siden sto den norske hæren til Harald Hardråde, alliert med Tostig. På den andre siden sto styrkene til jarlene Edwin og Morcar. Kilden som er brukt til denne saken, beskriver terrenget, styrkene og følgene. Historien skiller mellom det kilden sier, og det den markerer som usikkert.
 
 ## Terrenget
 

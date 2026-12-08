@@ -15,7 +15,7 @@ fontes:
 tags: [canuto iv, dinamarca, odense, 1086, inglaterra, são canuto]
 ---
 
-Canuto IV nasceu por volta de 1042 e morreu em 10 de julho de 1086. Foi rei da Dinamarca de 1080 até a morte. Esta matéria segue o verbete "Canute IV of Denmark", que se apoia em fontes como Ælnoth de Canterbury, autor da sua biografia.
+Canuto IV nasceu por volta de 1042 e morreu em 10 de julho de 1086. Foi rei da Dinamarca de 1080 até a morte. Esta história segue o verbete "Canute IV of Denmark", que se apoia em fontes como Ælnoth de Canterbury, autor da sua biografia.
 
 ## Um rei de ambição grande
 

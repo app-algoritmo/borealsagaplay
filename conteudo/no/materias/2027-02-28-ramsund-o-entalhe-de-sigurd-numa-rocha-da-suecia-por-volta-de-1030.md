@@ -13,7 +13,7 @@ fontes:
 tags: [ramsund, sigurd, fåvne, sigurdsristningene, södermanland, runer]
 ---
 
-På en flat berghåll ved Ramsund, i Eskilstuna kommune i Södermanland i Sverige, er det en ristning med scener fra sagnet om Sigurd. Denne saken bruker én kilde, et oppslag i et leksikon på engelsk om Sigurd-steinene. Ristningen er arkeologi, og sagnet den viser, er fortellertradisjonens fiksjon.
+På en flat berghåll ved Ramsund, i Eskilstuna kommune i Södermanland i Sverige, er det en ristning med scener fra sagnet om Sigurd. Denne historien bruker én kilde, et oppslag i et leksikon på engelsk om Sigurd-steinene. Ristningen er arkeologi, og sagnet den viser, er fortellertradisjonens fiksjon.
 
 ## Sigurd-steinene
 

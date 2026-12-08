@@ -13,7 +13,7 @@ fontes:
 tags: [rindr, váli, odin, saxo, rinda, baldr]
 ---
 
-Rindr, às vezes escrito Rind em português e em inglês, é uma figura feminina da mitologia nórdica, mãe de Váli, o filho de Odin que nasce para vingar a morte de Baldr. A fonte consultada para esta matéria reúne o que a Edda em prosa, poemas escáldicos e a obra de Saxo Gramático dizem sobre ela. Os textos nórdicos falam pouco, e a versão mais longa, a de Saxo, é de outro tipo: transforma a deusa em personagem humana. A matéria mantém essa diferença à vista.
+Rindr, às vezes escrito Rind em português e em inglês, é uma figura feminina da mitologia nórdica, mãe de Váli, o filho de Odin que nasce para vingar a morte de Baldr. A fonte consultada para esta história reúne o que a Edda em prosa, poemas escáldicos e a obra de Saxo Gramático dizem sobre ela. Os textos nórdicos falam pouco, e a versão mais longa, a de Saxo, é de outro tipo: transforma a deusa em personagem humana. Esta história mantém essa diferença à vista.
 
 ## O que dizem as fontes nórdicas
 

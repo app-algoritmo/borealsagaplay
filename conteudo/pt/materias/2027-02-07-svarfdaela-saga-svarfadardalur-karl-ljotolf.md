@@ -14,7 +14,7 @@ fontes:
 tags: [svarfdœla saga, svarfaðardalur, karl, ljótólf, islândia, saga]
 ---
 
-A Svarfdœla saga é uma das sagas dos islandeses. O nome vem de Svarfaðardalur, um vale no norte da Islândia, na margem oeste do fiorde Eyjafjörður, onde se passam as disputas que ela narra. Para esta matéria usamos duas fontes, uma enciclopédia em inglês e um verbete norueguês, e as duas nem sempre falam dos mesmos personagens, o que vamos indicar. Separamos o que elas afirmam do que fica em aberto.
+A Svarfdœla saga é uma das sagas dos islandeses. O nome vem de Svarfaðardalur, um vale no norte da Islândia, na margem oeste do fiorde Eyjafjörður, onde se passam as disputas que ela narra. Para esta história usamos duas fontes, uma enciclopédia em inglês e um verbete norueguês, e as duas nem sempre falam dos mesmos personagens, o que vamos indicar. Separamos o que elas afirmam do que fica em aberto.
 
 ## Do que trata a saga
 

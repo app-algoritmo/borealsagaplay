@@ -50,6 +50,6 @@ Em 4 de junho de 1134, Erik Emune derrotou na baía de Fotevik o rei Niels e o f
 
 ## O que fica incerto
 
-As fontes divergem sobre quem mandou matar Canuto Lavard. O número de bispos mortos é de seis, ou talvez cinco. O tamanho dos exércitos e o total de perdas não são dados. Os detalhes da batalha dependem de um único resumo, e quem quiser ir além precisa ler as crônicas medievais, o que esta matéria não fez.
+As fontes divergem sobre quem mandou matar Canuto Lavard. O número de bispos mortos é de seis, ou talvez cinco. O tamanho dos exércitos e o total de perdas não são dados. Os detalhes da batalha dependem de um único resumo, e quem quiser ir além precisa ler as crônicas medievais, o que esta história não fez.
 
 Para defender a praia dos golpes que chegam pelos dois lados do escudo, jogue [O escudo na praia](/pt/jogo-o-escudo-na-praia/).

@@ -15,7 +15,7 @@ fontes:
 tags: [uunartoq, disc, sun compass, greenland, viking navigation, archaeology]
 ---
 
-The Uunartoq disc is a fragment of a wooden disc, with triangular notches on the rim and a hole in the centre. This piece follows the article "Uunartoq Disc", which uses careful language, with phrases such as "generally accepted" and "appears to", and that shows here too.
+The Uunartoq disc is a fragment of a wooden disc, with triangular notches on the rim and a hole in the centre. This story follows the article "Uunartoq Disc", which uses careful language, with phrases such as "generally accepted" and "appears to", and that shows here too.
 
 ## The find
 

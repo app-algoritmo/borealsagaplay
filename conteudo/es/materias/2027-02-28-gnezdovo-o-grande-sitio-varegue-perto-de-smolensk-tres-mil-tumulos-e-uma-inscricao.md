@@ -13,7 +13,7 @@ fontes:
 tags: [gnezdovo, smolensk, varegues, rus, túmulos, rota do dniepre]
 ---
 
-Gnezdovo es un sitio arqueológico cerca de la aldea de Gnezdovo, en el distrito de Smolensk, en Rusia. El artículo usa una fuente, una entrada de una enciclopedia en inglés, y anota dónde la propia entrada avisa de que faltan citas o de que hay debate entre estudiosos.
+Gnezdovo es un sitio arqueológico cerca de la aldea de Gnezdovo, en el distrito de Smolensk, en Rusia. La historia usa una fuente, una entrada de una enciclopedia en inglés, y anota dónde la propia entrada avisa de que faltan citas o de que hay debate entre estudiosos.
 
 ## Dónde está y qué era
 

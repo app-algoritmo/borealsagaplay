@@ -14,7 +14,7 @@ fontes:
 tags: [finnboga saga ramma, finnbogi, urðaköttr, konstantinopel, johannes tzimiskes, möðruvallabók, rímur]
 ---
 
-Finnboga saga ramma er en islandsk saga om en helt som heter Finnbogi. Artikkelen bruker to kilder, et oppslag i et leksikon på engelsk og et oppslag i Store norske leksikon, et norsk leksikon. Det som er diskusjon blant forskere, er merket.
+Finnboga saga ramma er en islandsk saga om en helt som heter Finnbogi. Historien bruker to kilder, et oppslag i et leksikon på engelsk og et oppslag i Store norske leksikon, et norsk leksikon. Det som er diskusjon blant forskere, er merket.
 
 ## Handlingen
 

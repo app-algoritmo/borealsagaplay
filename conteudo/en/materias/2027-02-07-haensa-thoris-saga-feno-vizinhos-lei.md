@@ -13,7 +13,7 @@ fontes:
 tags: [hœnsa-þóris saga, hay, neighbours, law, iceland]
 ---
 
-Hœnsa-Þóris saga is one of the sagas of Icelanders. The name of the protagonist, Hœnsa-Þórir, means "Hen-Þórir", from *hœnsn*, "hen", and already shows the contempt his neighbours have for him. The source consulted summarises the plot, the themes and a theory about when the saga may have been written. This piece separates what the source states from what it presents as hypothesis.
+Hœnsa-Þóris saga is one of the sagas of Icelanders. The name of the protagonist, Hœnsa-Þórir, means "Hen-Þórir", from *hœnsn*, "hen", and already shows the contempt his neighbours have for him. The source consulted summarises the plot, the themes and a theory about when the saga may have been written. This story separates what the source states from what it presents as hypothesis.
 
 ## The plot
 

@@ -14,7 +14,7 @@ fontes:
 tags: [ratatoskr, ekorn, yggdrasil, níðhöggr, veðrfölnir, grímnismál, gylfaginning]
 ---
 
-Ratatoskr er et ekorn i norrøn mytologi som bor i treet Yggdrasil. Artikkelen bruker to kilder, et oppslag i et leksikon på engelsk og en tekst fra nettstedet Skjalden om treet. Det som er forskernes teori, blir sagt å være teori.
+Ratatoskr er et ekorn i norrøn mytologi som bor i treet Yggdrasil. Historien bruker to kilder, et oppslag i et leksikon på engelsk og en tekst fra nettstedet Skjalden om treet. Det som er forskernes teori, blir sagt å være teori.
 
 ## Hva tekstene sier
 

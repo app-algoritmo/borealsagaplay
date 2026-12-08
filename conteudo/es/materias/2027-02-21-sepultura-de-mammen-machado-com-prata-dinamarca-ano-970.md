@@ -14,7 +14,7 @@ fontes:
 tags: [mammen, bjerringhøj, viborg, dendrocronologia, machado, estilo mammen, harald dente azul]
 ---
 
-La tumba de Mammen es uno de los hallazgos más conocidos de la Dinamarca de la Era Vikinga. El artículo usa dos fuentes, una página del Museo Nacional de Dinamarca y un texto del Museo de los Barcos Vikingos, de Roskilde. Lo que es hipótesis se dice como hipótesis.
+La tumba de Mammen es uno de los hallazgos más conocidos de la Dinamarca de la Era Vikinga. La historia usa dos fuentes, una página del Museo Nacional de Dinamarca y un texto del Museo de los Barcos Vikingos, de Roskilde. Lo que es hipótesis se dice como hipótesis.
 
 ## El montículo
 

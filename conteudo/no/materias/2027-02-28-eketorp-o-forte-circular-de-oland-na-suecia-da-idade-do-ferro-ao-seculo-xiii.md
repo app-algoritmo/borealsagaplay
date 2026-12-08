@@ -14,7 +14,7 @@ fontes:
 tags: [eketorp, öland, ringborg, sverige, jernalder, arkeologi]
 ---
 
-Eketorp er en ringborg fra jernalderen i sørøstlige Öland i Sverige. Denne saken bruker to kilder, et oppslag i et leksikon på engelsk og en artikkel i tidsskriftet Expedition, fra museet ved Universitetet i Pennsylvania, skrevet av to arkeologer. Årstallene i de to kildene stemmer ikke overens i alt, og det er markert.
+Eketorp er en ringborg fra jernalderen i sørøstlige Öland i Sverige. Denne historien bruker to kilder, et oppslag i et leksikon på engelsk og en artikkel i tidsskriftet Expedition, fra museet ved Universitetet i Pennsylvania, skrevet av to arkeologer. Årstallene i de to kildene stemmer ikke overens i alt, og det er markert.
 
 ## Hvor den ligger og hvordan den ble gravd ut
 

@@ -13,11 +13,11 @@ fontes:
 tags: [harðar saga, hólmverja, geirshólmr, hvalfjörður, saga dos islandeses, fora da lei]
 ---
 
-A *Harðar saga ok Hólmverja*, a "saga de Hǫrðr e dos homens da ilhota", é uma das sagas dos islandeses. A fonte consultada para esta matéria descreve o enredo, o cenário e os manuscritos que a conservam. A matéria segue o que a fonte registra e deixa de lado o que ela não afirma.
+A *Harðar saga ok Hólmverja*, a "saga de Hǫrðr e dos homens da ilhota", é uma das sagas dos islandeses. A fonte consultada para esta história descreve o enredo, o cenário e os manuscritos que a conservam. Esta história segue o que a fonte registra e deixa de lado o que ela não afirma.
 
 ## O cenário e os manuscritos
 
-A história se passa no sudoeste da Islândia, na segunda metade dos anos 900, isto é, bem antes da época em que os manuscritos foram copiados. A saga sobrevive em manuscritos medievais e posteriores. O principal é o AM 556a 4to, de cerca de 1475. Há também um fragmento, o AM 564a 4to, de cerca de 1400. Além disso, existem cerca de 37 manuscritos em papel. A matéria não afirma uma data em que a saga foi composta: só os manuscritos conservados são datados.
+A história se passa no sudoeste da Islândia, na segunda metade dos anos 900, isto é, bem antes da época em que os manuscritos foram copiados. A saga sobrevive em manuscritos medievais e posteriores. O principal é o AM 556a 4to, de cerca de 1475. Há também um fragmento, o AM 564a 4to, de cerca de 1400. Além disso, existem cerca de 37 manuscritos em papel. Esta história não afirma uma data em que a saga foi composta: só os manuscritos conservados são datados.
 
 ## O enredo
 
@@ -35,6 +35,6 @@ A ilhota é o centro do enredo: nela os homens se refugiam, contra o grupo que a
 
 ## O que fica incerto
 
-A fonte não dá a data de composição da saga nesta matéria, e a relação entre os manuscritos e um texto mais antigo não é detalhada. A própria página da fonte traz uma citação que parece apontar para a *Hávarðar saga*, o que pode ser um erro de citação, e por isso a matéria não se apoia nela. O que a saga conta sobre os homens da ilhota é narrativa literária: não há aqui prova de que cada fato tenha ocorrido como está escrito.
+A fonte não dá a data de composição da saga nesta história, e a relação entre os manuscritos e um texto mais antigo não é detalhada. A própria página da fonte traz uma citação que parece apontar para a *Hávarðar saga*, o que pode ser um erro de citação, e por isso esta história não se apoia nela. O que a saga conta sobre os homens da ilhota é narrativa literária: não há aqui prova de que cada fato tenha ocorrido como está escrito.
 
 Para posicionar vigias em cada ilhota, sem que dois se toquem, jogue [Os vigias das ilhotas](/pt/jogo-os-vigias-das-ilhotas/).

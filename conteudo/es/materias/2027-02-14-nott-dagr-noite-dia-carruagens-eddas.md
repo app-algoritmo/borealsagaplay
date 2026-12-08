@@ -14,7 +14,7 @@ fontes:
 tags: [nótt, dagr, noite e dia, skinfaxi, hrímfaxi, edda, odin]
 ---
 
-Nótt es la diosa que personifica la noche, y Dagr es el día personificado. Los dos aparecen en las Eddas, la Edda poética y la Edda en prosa, como figuras que cruzan el cielo en carros. El artículo usa dos fuentes, las entradas de una enciclopedia en inglés sobre Nótt y sobre Dagr, y separa lo que afirman de lo que dejan abierto. Por ser mitos, todo aquí se presenta como lo que cuentan los textos.
+Nótt es la diosa que personifica la noche, y Dagr es el día personificado. Los dos aparecen en las Eddas, la Edda poética y la Edda en prosa, como figuras que cruzan el cielo en carros. La historia usa dos fuentes, las entradas de una enciclopedia en inglés sobre Nótt y sobre Dagr, y separa lo que afirman de lo que dejan abierto. Por ser mitos, todo aquí se presenta como lo que cuentan los textos.
 
 ## El carro y el caballo
 

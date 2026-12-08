@@ -13,7 +13,7 @@ fontes:
 tags: [battle of fulford, 1066, harald hardrada, tostig, york, edwin and morcar]
 ---
 
-The Battle of Fulford was fought on 20 September 1066, south of York, in England. On one side was the Norwegian army of Harald Hardrada, allied with Tostig. On the other, the forces of the earls Edwin and Morcar. The source consulted for this piece describes the terrain, the forces and the consequences. This piece separates what the source states from what it marks as uncertain.
+The Battle of Fulford was fought on 20 September 1066, south of York, in England. On one side was the Norwegian army of Harald Hardrada, allied with Tostig. On the other, the forces of the earls Edwin and Morcar. The source consulted for this piece describes the terrain, the forces and the consequences. This story separates what the source states from what it marks as uncertain.
 
 ## The terrain
 

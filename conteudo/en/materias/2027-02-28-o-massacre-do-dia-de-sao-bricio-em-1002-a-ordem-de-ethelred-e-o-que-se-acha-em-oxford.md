@@ -14,7 +14,7 @@ fontes:
 tags: [1002, æthelred, st brice’s day, oxford, danes, archaeology]
 ---
 
-On 13 November 1002, the feast day of St Brice, King Æthelred the Unready ordered the killing of Danes in England. This piece uses two sources, an entry of an encyclopaedia in English and an article of the magazine History Today. The subject is the violent death of people, and the texts point out how much is still unknown.
+On 13 November 1002, the feast day of St Brice, King Æthelred the Unready ordered the killing of Danes in England. This story uses two sources, an entry of an encyclopaedia in English and an article of the magazine History Today. The subject is the violent death of people, and the texts point out how much is still unknown.
 
 ## The context
 

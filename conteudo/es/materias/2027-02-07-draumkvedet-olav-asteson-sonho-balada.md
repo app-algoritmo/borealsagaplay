@@ -14,7 +14,7 @@ fontes:
 tags: [draumkvedet, olav åsteson, balada norueguesa, telemark, visão, idade média]
 ---
 
-*Draumkvedet*, el «Poema del Sueño», es una balada noruega de tradición oral, de fines de la Edad Media, conservada en muchas versiones de Telemark. El protagonista es Olav Åsteson, que duerme mucho tiempo y, al despertar, cuenta lo que vio en el otro mundo. El artículo usa dos fuentes, una enciclopedia en inglés y la Store norske leksikon, y separa lo que afirman de lo que dejan abierto.
+*Draumkvedet*, el «Poema del Sueño», es una balada noruega de tradición oral, de fines de la Edad Media, conservada en muchas versiones de Telemark. El protagonista es Olav Åsteson, que duerme mucho tiempo y, al despertar, cuenta lo que vio en el otro mundo. La historia usa dos fuentes, una enciclopedia en inglés y la Store norske leksikon, y separa lo que afirman de lo que dejan abierto.
 
 ## Qué es la balada
 

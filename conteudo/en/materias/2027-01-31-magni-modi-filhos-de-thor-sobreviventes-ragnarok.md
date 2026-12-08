@@ -13,7 +13,7 @@ fontes:
 tags: [magni, móði, thor, hrungnir, járnsaxa, ragnarök]
 ---
 
-Magni and Móði are sons of the god Thor in Norse mythology. The names mean "Strength" and "Wrath", and both appear among the survivors of Ragnarök, the final battle. The source consulted for this piece gathers what the Eddas, the poems and modern studies say about them. This piece separates what the texts state from what is interpretation.
+Magni and Móði are sons of the god Thor in Norse mythology. The names mean "Strength" and "Wrath", and both appear among the survivors of Ragnarök, the final battle. The source consulted for this story gathers what the Eddas, the poems and modern studies say about them. This story separates what the texts state from what is interpretation.
 
 ## The mother and the names
 

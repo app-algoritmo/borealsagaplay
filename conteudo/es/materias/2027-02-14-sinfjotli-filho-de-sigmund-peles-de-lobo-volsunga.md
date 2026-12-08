@@ -14,7 +14,7 @@ fontes:
 tags: [sinfjötli, völsunga saga, sigmund, signý, peles de lobo, lobisomem, siggeir]
 ---
 
-Sinfjötli es un personaje de la *Völsunga saga*, la saga de los Völsungar, la familia de Sigmund. Es hijo de Sigmund y de su propia hermana, Signý, y aparece vistiendo pieles de lobo, vengando a su padre y muriendo envenenado. El artículo usa dos fuentes, dos entradas de una enciclopedia en inglés, y separa lo que afirman de lo que dejan abierto.
+Sinfjötli es un personaje de la *Völsunga saga*, la saga de los Völsungar, la familia de Sigmund. Es hijo de Sigmund y de su propia hermana, Signý, y aparece vistiendo pieles de lobo, vengando a su padre y muriendo envenenado. La historia usa dos fuentes, dos entradas de una enciclopedia en inglés, y separa lo que afirman de lo que dejan abierto.
 
 ## El nacimiento
 

@@ -14,7 +14,7 @@ fontes:
 tags: [hogboon, hogboy, maeshowe, órcades, haug-búi, folclore, sanday]
 ---
 
-O hogboon, também escrito hogboy, é um personagem do folclore das Órcades, na Escócia, o espírito que habita um monte funerário. O nome vem do nórdico antigo *haug-búi*, "o morador do monte". A matéria usa duas fontes, um texto do Digit Scotland e outro do sítio Ness of Brodgar, e separa o que elas afirmam do que deixam em aberto.
+O hogboon, também escrito hogboy, é um personagem do folclore das Órcades, na Escócia, o espírito que habita um monte funerário. O nome vem do nórdico antigo *haug-búi*, "o morador do monte". Esta história usa duas fontes, um texto do Digit Scotland e outro do sítio Ness of Brodgar, e separa o que elas afirmam do que deixam em aberto.
 
 ## O que o hogboon faz
 
@@ -46,6 +46,6 @@ O hogboon é o espírito de um monte funerário, e o nome vem de *haug-búi*. Qu
 
 ## O que fica incerto
 
-As fontes não falam de oferendas, e por isso a matéria não afirma nenhuma. Não há como confirmar a notícia de 1861 sobre as múmias e o esqueleto, que é um relato de jornal citado pela fonte. A ligação entre o monte de Maeshowe e o hogboon, e a loucura dos guerreiros da saga, é inferência do autor, e a primeira fonte ainda observa que essas histórias já estavam esquecidas em 1931.
+As fontes não falam de oferendas, e por isso esta história não afirma nenhuma. Não há como confirmar a notícia de 1861 sobre as múmias e o esqueleto, que é um relato de jornal citado pela fonte. A ligação entre o monte de Maeshowe e o hogboon, e a loucura dos guerreiros da saga, é inferência do autor, e a primeira fonte ainda observa que essas histórias já estavam esquecidas em 1931.
 
 Para achar a porta escondida de um monte por pistas de quente e frio, jogue [A porta do monte](/pt/jogo-a-porta-do-monte/).

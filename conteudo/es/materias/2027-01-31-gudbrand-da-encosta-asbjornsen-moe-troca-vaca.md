@@ -13,7 +13,7 @@ fontes:
 tags: [gudbrand da encosta, asbjørnsen e moe, conto norueguês, troca, aposta, andersen]
 ---
 
-*Gudbrand på Lia*, en inglés *Gudbrand on the Hill-side*, es un cuento popular noruego recogido por Asbjørnsen y Moe. La fuente consultada para esta materia describe el argumento, las traducciones y las relecturas de otros autores. La materia separa lo que el cuento narra de lo que es interpretación.
+*Gudbrand på Lia*, en inglés *Gudbrand on the Hill-side*, es un cuento popular noruego recogido por Asbjørnsen y Moe. La fuente consultada para esta historia describe el argumento, las traducciones y las relecturas de otros autores. La historia separa lo que el cuento narra de lo que es interpretación.
 
 ## El argumento
 
@@ -37,6 +37,6 @@ En 1861, Hans Christian Andersen escribió un cuento con un argumento cercano, *
 
 ## Lo que queda incierto
 
-La fuente tiene referencias débiles en algunos puntos: las citas de Bodansky y de Cole, de 1982 y 1983, se citan sin mucho apoyo. La página de la fuente no da otros números de clasificación, como ATU 1693, ni el nombre inglés «Lucky Hans», y por eso esta materia tampoco los afirma. El sentido moral del cuento, si es una sátira o un elogio de la confianza entre la pareja, es lectura de quien lo interpreta. Una lectura posible es que lo que Gudbrand pierde en objetos lo gana en confianza, pero es solo una lectura.
+La fuente tiene referencias débiles en algunos puntos: las citas de Bodansky y de Cole, de 1982 y 1983, se citan sin mucho apoyo. La página de la fuente no da otros números de clasificación, como ATU 1693, ni el nombre inglés «Lucky Hans», y por eso esta historia tampoco los afirma. El sentido moral del cuento, si es una sátira o un elogio de la confianza entre la pareja, es lectura de quien lo interpreta. Una lectura posible es que lo que Gudbrand pierde en objetos lo gana en confianza, pero es solo una lectura.
 
 Para ganar una apuesta de tres en raya contra un adversario, juega a [La apuesta de Gudbrand](/es/juego-la-apuesta-de-gudbrand/).

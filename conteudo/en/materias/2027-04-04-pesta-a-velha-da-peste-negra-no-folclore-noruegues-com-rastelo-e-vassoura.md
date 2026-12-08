@@ -15,7 +15,7 @@ fontes:
 tags: [pesta, black death, norwegian folklore, jostedalsrypa, theodor kittelsen, broom and rake, legends]
 ---
 
-In Norway, the Black Death epidemic was called "the great dying" (*den store mannedauden*). In the legends that remember it, the disease gets a face: that of an old woman who goes from farm to farm, and she has a name, Pesta. This text gathers what I read about her, in two pages and a folklorist's article.
+In Norway, the Black Death epidemic was called "the great dying" (*den store mannedauden*). In the legends that remember it, the disease gets a face: that of an old woman who goes from farm to farm, and she has a name, Pesta. This text gathers what the sources say about her, in two pages and a folklorist's article.
 
 ## A grey old woman with broom and rake
 

@@ -15,7 +15,7 @@ fontes:
 tags: [aurvandil, thor, groa, estrela, edda em prosa, mitologia nórdica]
 ---
 
-Aurvandil aparece uma só vez na mitologia nórdica, e é uma cena curta. Thor atravessa um rio de gelo com ele nas costas, o pé de Aurvandil fica para fora do cesto, congela, e Thor quebra o dedo e o atira ao céu. Esta matéria segue o resumo do verbete "Aurvandill" e do verbete sobre Gróa, que citam o texto de Snorri Sturluson, do século XIII.
+Aurvandil aparece uma só vez na mitologia nórdica, e é uma cena curta. Thor atravessa um rio de gelo com ele nas costas, o pé de Aurvandil fica para fora do cesto, congela, e Thor quebra o dedo e o atira ao céu. Esta história segue o resumo do verbete "Aurvandill" e do verbete sobre Gróa, que citam o texto de Snorri Sturluson, do século XIII.
 
 ## A cena na Edda em Prosa
 

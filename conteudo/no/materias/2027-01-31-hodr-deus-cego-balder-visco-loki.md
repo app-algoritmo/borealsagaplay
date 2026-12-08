@@ -13,7 +13,7 @@ fontes:
 tags: [höðr, baldr, loke, váli, misteltein, edda]
 ---
 
-Höðr, på norrønt *Höðr*, er en blind gud i norrøn mytologi, en sønn av Odin. Han er kjent for én eneste handling, som knytter ham til slutten på Baldr, den mest elskede av gudene. Kilden som er brukt til denne saken, samler det Snorres Edda, Den eldre Edda og Saxo Grammaticus sier om ham. Saken skiller mellom det hver tekst sier, og det forskere bare antar.
+Höðr, på norrønt *Höðr*, er en blind gud i norrøn mytologi, en sønn av Odin. Han er kjent for én eneste handling, som knytter ham til slutten på Baldr, den mest elskede av gudene. Kilden som er brukt til denne saken, samler det Snorres Edda, Den eldre Edda og Saxo Grammaticus sier om ham. Historien skiller mellom det hver tekst sier, og det forskere bare antar.
 
 ## Mistelteinpilen
 

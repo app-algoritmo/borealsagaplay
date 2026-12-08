@@ -14,7 +14,7 @@ fontes:
 tags: [bósa saga, bósi, herrauðr, sjóðr, busla, buslubæn, bjarmaland]
 ---
 
-The Bósa saga ok Herrauðs is a late Icelandic saga, written well after the time in which it is set. This piece uses two sources, an entry of an encyclopaedia in English and the page of the database Arlima on the saga, with data on the manuscripts. What is the reading of scholars or a classification is marked.
+The Bósa saga ok Herrauðs is a late Icelandic saga, written well after the time in which it is set. This story uses two sources, an entry of an encyclopaedia in English and the page of the database Arlima on the saga, with data on the manuscripts. What is the reading of scholars or a classification is marked.
 
 ## The characters
 

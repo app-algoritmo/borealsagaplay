@@ -15,7 +15,7 @@ fontes:
 tags: [helgö, buda, mälaren, suécia, comércio, arqueologia]
 ---
 
-Helgö é uma ilha no lago Mälaren, no município de Ekerö, no condado de Estocolmo, na Suécia. Tem cerca de 5 km de comprimento, até 1,5 km de largura e 48 hectares. Esta matéria usa dois verbetes: o do sítio e o da estatueta de Buda achada ali.
+Helgö é uma ilha no lago Mälaren, no município de Ekerö, no condado de Estocolmo, na Suécia. Tem cerca de 5 km de comprimento, até 1,5 km de largura e 48 hectares. Esta história usa dois verbetes: o do sítio e o da estatueta de Buda achada ali.
 
 ## O sítio
 

@@ -14,7 +14,7 @@ fontes:
 tags: [ravning bridge, ravning enge, harald bluetooth, dendrochronology, jelling, denmark]
 ---
 
-The Ravning Enge bridge, in Danish *Ravningbroen*, was a timber bridge in the Vejle river valley in Jutland, Denmark. It lay about ten kilometres south of Jelling, near the village of Ravning, and crossed the meadows of Ravning Enge. According to the first source, it was the longest bridge in Denmark until the Little Belt Bridge was built in 1935. Today a reconstructed span exists. This piece uses two sources, an encyclopaedia in English and the text of the Viking Ship Museum, and separates what they state from what they leave open.
+The Ravning Enge bridge, in Danish *Ravningbroen*, was a timber bridge in the Vejle river valley in Jutland, Denmark. It lay about ten kilometres south of Jelling, near the village of Ravning, and crossed the meadows of Ravning Enge. According to the first source, it was the longest bridge in Denmark until the Little Belt Bridge was built in 1935. Today a reconstructed span exists. This story uses two sources, an encyclopaedia in English and the text of the Viking Ship Museum, and separates what they state from what they leave open.
 
 ## The measurements
 

@@ -14,7 +14,7 @@ fontes:
 tags: [brávellir, sigurd hring, harald dente de guerra, saxo, ragnar lodbrok, batalha lendária]
 ---
 
-La batalla de Brávellir es una batalla legendaria de Escandinavia, que las sagas sitúan hacia 770. De un lado estaba Sigurd Hring, rey de Suecia, y del otro su tío, Harald Diente de Guerra, rey de Dinamarca. El artículo usa dos fuentes, dos entradas de una enciclopedia en inglés, y separa lo que afirman de lo que dejan abierto.
+La batalla de Brávellir es una batalla legendaria de Escandinavia, que las sagas sitúan hacia 770. De un lado estaba Sigurd Hring, rey de Suecia, y del otro su tío, Harald Diente de Guerra, rey de Dinamarca. La historia usa dos fuentes, dos entradas de una enciclopedia en inglés, y separa lo que afirman de lo que dejan abierto.
 
 ## El relato de Saxo
 

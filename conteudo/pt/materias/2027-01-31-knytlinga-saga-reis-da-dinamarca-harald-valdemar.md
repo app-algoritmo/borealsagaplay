@@ -13,11 +13,11 @@ fontes:
 tags: [knýtlinga saga, dinamarca, harald dente azul, valdemar, óláfr þórðarson, vendos]
 ---
 
-A *Knýtlinga saga* é uma saga dos reis da Dinamarca, escrita na Islândia na década de 1250. A fonte consultada para esta matéria descreve o que ela cobre, quem pode tê-la escrito, como se relaciona com a *Heimskringla* e o que traz sobre os vendos, povos eslavos do litoral do Báltico. A matéria separa o que a fonte afirma do que ela considera provável.
+A *Knýtlinga saga* é uma saga dos reis da Dinamarca, escrita na Islândia na década de 1250. A fonte consultada para esta história descreve o que ela cobre, quem pode tê-la escrito, como se relaciona com a *Heimskringla* e o que traz sobre os vendos, povos eslavos do litoral do Báltico. Esta história separa o que a fonte afirma do que ela considera provável.
 
 ## O que a saga cobre
 
-A saga trata dos reis da Dinamarca desde Harald Gormsson, o "Dente Azul", no início do século X, até o fim do século XII. Seus temas são os bons e os maus reis. A fonte diz que ela tem a *Heimskringla* como modelo, a coleção de sagas de reis noruegueses. A fonte também menciona a corte de Valdemar II, rei da Dinamarca, nos anos 1240 e 1241, mas esta matéria não detalha essa ligação. A maneira como a saga distingue reis bons e reis maus é, portanto, uma escolha do autor, e não um julgamento neutro da história.
+A saga trata dos reis da Dinamarca desde Harald Gormsson, o "Dente Azul", no início do século X, até o fim do século XII. Seus temas são os bons e os maus reis. A fonte diz que ela tem a *Heimskringla* como modelo, a coleção de sagas de reis noruegueses. A fonte também menciona a corte de Valdemar II, rei da Dinamarca, nos anos 1240 e 1241, mas esta história não detalha essa ligação. A maneira como a saga distingue reis bons e reis maus é, portanto, uma escolha do autor, e não um julgamento neutro da história.
 
 ## Quem a escreveu
 
@@ -37,6 +37,6 @@ Uma tradução para o inglês, de Hermann Pálsson e Paul Edwards, foi publicada
 
 ## O que fica incerto
 
-A autoria é condicional, e a fonte não a trata como certa. A figura chamada Cnut na saga provavelmente corresponde a Hardacnut, não ao rei mais conhecido com esse nome. As equivalências entre os ídolos da saga e os deuses eslavos são presumidas. Os números de batizados são os que a saga apresenta, e a matéria não os confirma por outras fontes. Como todas as sagas, a *Knýtlinga saga* foi escrita muito depois dos fatos que narra, e é literatura, não um registro oficial.
+A autoria é condicional, e a fonte não a trata como certa. A figura chamada Cnut na saga provavelmente corresponde a Hardacnut, não ao rei mais conhecido com esse nome. As equivalências entre os ídolos da saga e os deuses eslavos são presumidas. Os números de batizados são os que a saga apresenta, e esta história não os confirma por outras fontes. Como todas as sagas, a *Knýtlinga saga* foi escrita muito depois dos fatos que narra, e é literatura, não um registro oficial.
 
 Para pintar o mapa de uma região dividida em reinos, sem que vizinhos tenham a mesma cor, jogue [O mapa dos reinos](/pt/jogo-o-mapa-dos-reinos/).

@@ -1,7 +1,7 @@
 ---
 titulo: News
 resumo: 'What is new at Boreal Saga Play: games, stories, languages and features. Updated with each piece of news.'
-olho: Boreal Saga Play bulletin
+olho: Boreal Saga Play news
 template: novidades
 atualizado: 08-12-2026
 itens:

@@ -13,7 +13,7 @@ fontes:
 tags: [emma da normandia, ælfgifu, æthelred, cnut, encomium emmae reginae, inglaterra]
 ---
 
-Emma de Normandía fue reina de Inglaterra, casada con dos reyes, y madre de otros dos. Nacida hacia 984, hija de Ricardo I de Normandía y de Gunnor, vivió en una época de invasiones, exilios y cambios de dinastía. La fuente consultada para esta materia resume su vida y la obra que la elogia. La materia separa lo que la fuente afirma de lo que presenta como debatido o como leyenda tardía.
+Emma de Normandía fue reina de Inglaterra, casada con dos reyes, y madre de otros dos. Nacida hacia 984, hija de Ricardo I de Normandía y de Gunnor, vivió en una época de invasiones, exilios y cambios de dinastía. La fuente consultada para esta historia resume su vida y la obra que la elogia. La historia separa lo que la fuente afirma de lo que presenta como debatido o como leyenda tardía.
 
 ## Dos coronas, dos reyes
 
@@ -29,7 +29,7 @@ A Emma se la recuerda por el *Encomium Emmae Reginae*, texto en elogio de la rei
 
 ## Cómo leer a Emma
 
-Emma aparece en fuentes de tipos distintos: un texto de elogio, el *Encomium*, una leyenda tardía, la prueba del fuego, y la investigación moderna. Cada tipo de fuente responde a una pregunta diferente. El primero muestra la imagen que se quiso dar de la reina, la leyenda muestra cómo se la recordó siglos después, y los estudios modernos intentan separar una cosa de la otra. Por eso la materia no trata ninguna de ellas como el retrato completo.
+Emma aparece en fuentes de tipos distintos: un texto de elogio, el *Encomium*, una leyenda tardía, la prueba del fuego, y la investigación moderna. Cada tipo de fuente responde a una pregunta diferente. El primero muestra la imagen que se quiso dar de la reina, la leyenda muestra cómo se la recordó siglos después, y los estudios modernos intentan separar una cosa de la otra. Por eso la historia no trata ninguna de ellas como el retrato completo.
 
 ## La muerte y la leyenda
 
@@ -41,6 +41,6 @@ Emma murió el 6 de marzo de 1052, en Winchester. Más tarde se contó que habr�
 
 ## Lo que queda incierto
 
-La autoría del *Encomium* no la da la fuente, y esta materia no la supone. Si Haroldo o Godwin fue el responsable de la ceguera de Alfred se debate. La leyenda de la prueba del fuego es muy posterior a la vida de Emma, y por eso no debe tomarse como un hecho. El *Encomium* es un texto de elogio, escrito para valorar a la reina, y por eso su visión de los hechos no es neutral.
+La autoría del *Encomium* no la da la fuente, y esta historia no la supone. Si Haroldo o Godwin fue el responsable de la ceguera de Alfred se debate. La leyenda de la prueba del fuego es muy posterior a la vida de Emma, y por eso no debe tomarse como un hecho. El *Encomium* es un texto de elogio, escrito para valorar a la reina, y por eso su visión de los hechos no es neutral.
 
 Para unir ciudades con carreteras gastando lo mínimo, juega a [Los caminos de la reina](/es/juego-los-caminos-de-la-reina/).

@@ -15,7 +15,7 @@ fontes:
 tags: [pesta, svartedauen, norsk folketro, jostedalsrypa, theodor kittelsen, sopelime og rive, sagn]
 ---
 
-I Norge ble svartedauen kalt «den store mannedauden». I sagnene som husker den, får sykdommen et ansikt: ei gammel kjerring som går fra gård til gård, og hun har et navn, Pesta. Denne teksten samler det jeg leste om henne, på to sider og i en folkloristisk artikkel.
+I Norge ble svartedauen kalt «den store mannedauden». I sagnene som husker den, får sykdommen et ansikt: ei gammel kjerring som går fra gård til gård, og hun har et navn, Pesta. Denne teksten samler det kildene sier om henne, på to sider og i en folkloristisk artikkel.
 
 ## En grå kjerring med sopelime og rive
 

@@ -15,7 +15,7 @@ fontes:
 tags: [fyrkat, hobro, ringborg, harald blåtand, danmark, arkeologi]
 ---
 
-Fyrkat er en tidligere ringborg fra vikingtiden ved Hobro i Nord-Jylland i Danmark. Den ligger på en smal landstripe, med en bekk på den ene siden og en myr på den andre, kort avstand fra enden av Mariager Fjord. Denne saken følger artikkelen om Fyrkat, med støtte i artikkelen om ringborgene.
+Fyrkat er en tidligere ringborg fra vikingtiden ved Hobro i Nord-Jylland i Danmark. Den ligger på en smal landstripe, med en bekk på den ene siden og en myr på den andre, kort avstand fra enden av Mariager Fjord. Denne historien følger artikkelen om Fyrkat, med støtte i artikkelen om ringborgene.
 
 ## Dateringen og formålet
 

@@ -13,7 +13,7 @@ fontes:
 tags: [magni, móði, tor, hrungnir, járnsaxa, ragnarok]
 ---
 
-Magni og Móði er sønner av guden Tor i norrøn mytologi. Navnene betyr «Styrke» og «Vrede», og begge står blant dem som overlever Ragnarok, den siste kampen. Kilden som er brukt til denne saken, samler det Eddaene, diktene og moderne studier sier om dem. Saken skiller mellom det tekstene sier, og det som er tolkning.
+Magni og Móði er sønner av guden Tor i norrøn mytologi. Navnene betyr «Styrke» og «Vrede», og begge står blant dem som overlever Ragnarok, den siste kampen. Kilden som er brukt til denne saken, samler det Eddaene, diktene og moderne studier sier om dem. Historien skiller mellom det tekstene sier, og det som er tolkning.
 
 ## Moren og navnene
 

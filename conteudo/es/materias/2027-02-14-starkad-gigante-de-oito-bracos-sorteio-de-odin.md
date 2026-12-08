@@ -14,7 +14,7 @@ fontes:
 tags: [starkad, starkaðr, odin, thor, vikar, gautreks saga, saxo]
 ---
 
-Starkad, en nórdico antiguo *Starkaðr*, es un héroe de las sagas y de la historia de los daneses de Saxo, un guerrero de larga vida protegido por Odín y perseguido por Thor. El artículo usa dos fuentes, una entrada de una enciclopedia en inglés y la de la Danmarks Nationalleksikon sobre la *Gautreks saga*, y separa lo que afirman de lo que dejan abierto.
+Starkad, en nórdico antiguo *Starkaðr*, es un héroe de las sagas y de la historia de los daneses de Saxo, un guerrero de larga vida protegido por Odín y perseguido por Thor. La historia usa dos fuentes, una entrada de una enciclopedia en inglés y la de la Danmarks Nationalleksikon sobre la *Gautreks saga*, y separa lo que afirman de lo que dejan abierto.
 
 ## Dos Starkad
 

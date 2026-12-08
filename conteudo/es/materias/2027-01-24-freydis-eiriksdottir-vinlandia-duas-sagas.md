@@ -13,7 +13,7 @@ fontes:
 tags: [freydís eiríksdóttir, vinlândia, saga dos groenlandeses, saga de érico, o vermelho, skrælingar]
 ---
 
-Freydís Eiríksdóttir es, según la fuente consultada, «dicha» hija de Erico el Rojo, nacida hacia 965. Todo lo que se sabe de ella procede de dos sagas medievales, que dan relatos distintos. Esta materia cuenta cada uno por separado, señala dónde se contradicen y se limita a lo que trae el artículo.
+Freydís Eiríksdóttir es, según la fuente consultada, «dicha» hija de Erico el Rojo, nacida hacia 965. Todo lo que se sabe de ella procede de dos sagas medievales, que dan relatos distintos. Esta historia cuenta cada uno por separado, señala dónde se contradicen y se limita a lo que trae el artículo.
 
 ## En la Saga de los groenlandeses
 

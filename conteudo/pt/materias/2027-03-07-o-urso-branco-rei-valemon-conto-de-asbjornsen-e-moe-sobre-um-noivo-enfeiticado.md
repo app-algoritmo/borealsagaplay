@@ -15,7 +15,7 @@ fontes:
 tags: [valemon, urso branco, asbjørnsen e moe, conto norueguês, setesdal, conto de fadas]
 ---
 
-O Urso Branco, Rei Valemon, em norueguês Kvitebjørn kong Valemon, é um conto de fadas norueguês publicado como n.º 90 em Norske Folke-Eventyr, Ny Samling, de Asbjørnsen e Moe, em 1871. George Webbe Dasent o traduziu em Tales from the Fjeld. A versão mais conhecida foi recolhida pelo artista August Schneider em 1870, em Setesdal. Moe também anotou uma variante de Bygland, resumida na segunda edição, de 1852. Esta matéria segue o verbete sobre o conto.
+O Urso Branco, Rei Valemon, em norueguês Kvitebjørn kong Valemon, é um conto de fadas norueguês publicado como n.º 90 em Norske Folke-Eventyr, Ny Samling, de Asbjørnsen e Moe, em 1871. George Webbe Dasent o traduziu em Tales from the Fjeld. A versão mais conhecida foi recolhida pelo artista August Schneider em 1870, em Setesdal. Moe também anotou uma variante de Bygland, resumida na segunda edição, de 1852. Esta história segue o verbete sobre o conto.
 
 ## O enredo
 

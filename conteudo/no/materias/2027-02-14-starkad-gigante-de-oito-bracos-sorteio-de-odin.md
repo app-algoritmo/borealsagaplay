@@ -14,7 +14,7 @@ fontes:
 tags: [starkad, starkaðr, odin, tor, vikar, gautreks saga, saxo]
 ---
 
-Starkad, på norrønt *Starkaðr*, er en helt i sagaene og i danenes historie hos Saxo, en langlivet kriger som beskyttes av Odin og forfølges av Tor. Artikkelen bruker to kilder, et oppslag i et leksikon på engelsk og oppslaget i Danmarks Nationalleksikon om *Gautreks saga*, og skiller mellom det de sier, og det de lar stå åpent.
+Starkad, på norrønt *Starkaðr*, er en helt i sagaene og i danenes historie hos Saxo, en langlivet kriger som beskyttes av Odin og forfølges av Tor. Historien bruker to kilder, et oppslag i et leksikon på engelsk og oppslaget i Danmarks Nationalleksikon om *Gautreks saga*, og skiller mellom det de sier, og det de lar stå åpent.
 
 ## To Starkader
 

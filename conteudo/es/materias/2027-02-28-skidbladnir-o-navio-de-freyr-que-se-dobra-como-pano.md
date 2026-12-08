@@ -13,7 +13,7 @@ fontes:
 tags: [skíðblaðnir, freyr, navio, ivaldi, edda, anões]
 ---
 
-Skíðblaðnir es un barco de la mitología nórdica. El artículo usa una fuente, una entrada de una enciclopedia en inglés, que reúne lo que dicen sobre él la Edda poética, la Edda prosaica y la Heimskringla. Cuando las fuentes divergen, el artículo señala la divergencia.
+Skíðblaðnir es un barco de la mitología nórdica. La historia usa una fuente, una entrada de una enciclopedia en inglés, que reúne lo que dicen sobre él la Edda poética, la Edda prosaica y la Heimskringla. Cuando las fuentes divergen, el artículo señala la divergencia.
 
 ## El nombre y las fuentes
 

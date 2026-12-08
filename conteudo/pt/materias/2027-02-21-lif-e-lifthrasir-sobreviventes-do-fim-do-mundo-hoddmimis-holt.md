@@ -14,7 +14,7 @@ fontes:
 tags: [líf, lífþrasir, hoddmímis holt, fimbulvetr, vafþrúðnismál, gylfaginning, yggdrasil]
 ---
 
-Líf e Lífþrasir são um casal da mitologia nórdica que, segundo os textos, sobrevive ao fim do mundo escondido num bosque. A matéria usa dois verbetes de uma enciclopédia em inglês, um sobre o casal e outro sobre o bosque, e o que eles resumem das fontes medievais. Quando algo é só a interpretação de um estudioso, isso vem dito.
+Líf e Lífþrasir são um casal da mitologia nórdica que, segundo os textos, sobrevive ao fim do mundo escondido num bosque. Esta história usa dois verbetes de uma enciclopédia em inglês, um sobre o casal e outro sobre o bosque, e o que eles resumem das fontes medievais. Quando algo é só a interpretação de um estudioso, isso vem dito.
 
 ## O que dizem os textos
 

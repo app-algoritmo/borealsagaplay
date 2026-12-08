@@ -41,7 +41,7 @@ O artigo põe a *Fagrskinna* no meio de uma pequena família de textos. O *Ágri
 
 ## Por que os versos importam
 
-Como a obra cita muitos versos de escaldos, e alguns só existem nela, perder a *Fagrskinna* seria perder esses versos. O artigo não detalha quantos são, nem quais, e esta matéria não inventa números.
+Como a obra cita muitos versos de escaldos, e alguns só existem nela, perder a *Fagrskinna* seria perder esses versos. O artigo não detalha quantos são, nem quais, e esta história não inventa números.
 
 ## O que fica incerto
 

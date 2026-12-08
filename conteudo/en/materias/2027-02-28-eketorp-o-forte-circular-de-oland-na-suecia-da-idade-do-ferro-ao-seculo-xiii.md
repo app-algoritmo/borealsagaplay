@@ -14,7 +14,7 @@ fontes:
 tags: [eketorp, öland, ring fort, sweden, iron age, archaeology]
 ---
 
-Eketorp is an Iron Age ring fort in southeastern Öland, in Sweden. This piece uses two sources, an entry of an encyclopaedia in English and an article of the magazine Expedition, of the museum of the University of Pennsylvania, written by two archaeologists. The dates of the two sources do not coincide in everything, and this is marked.
+Eketorp is an Iron Age ring fort in southeastern Öland, in Sweden. This story uses two sources, an entry of an encyclopaedia in English and an article of the magazine Expedition, of the museum of the University of Pennsylvania, written by two archaeologists. The dates of the two sources do not coincide in everything, and this is marked.
 
 ## Where it is and how it was excavated
 

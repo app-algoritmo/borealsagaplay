@@ -14,7 +14,7 @@ fontes:
 tags: [bjarnar saga, björn, þórðr kolbeinsson, oddný, skald, snæfellsnes]
 ---
 
-*Bjarnar saga Hítdœlakappa*, «Sagaen om Björn, kjempen fra Hítardalur», er en islendingesaga om rivaliseringen mellom to skalder om kjærligheten til den samme kvinnen. Artikkelen bruker to kilder, et leksikon på engelsk og en akademisk artikkel av Daniel Sävborg, og skiller mellom det de sier, og det de lar stå åpent.
+*Bjarnar saga Hítdœlakappa*, «Sagaen om Björn, kjempen fra Hítardalur», er en islendingesaga om rivaliseringen mellom to skalder om kjærligheten til den samme kvinnen. Historien bruker to kilder, et leksikon på engelsk og en akademisk artikkel av Daniel Sävborg, og skiller mellom det de sier, og det de lar stå åpent.
 
 ## Personene
 

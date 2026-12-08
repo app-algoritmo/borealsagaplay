@@ -14,7 +14,7 @@ fontes:
 tags: [brávellir, sigurd ring, harald wartooth, saxo, ragnar lodbrok, legendary battle]
 ---
 
-The Battle of Brávellir is a legendary battle of Scandinavia, which the sagas place around 770. On one side stood Sigurd Ring, king of Sweden, and on the other his uncle, Harald Wartooth, king of Denmark. This piece uses two sources, two entries of an encyclopaedia in English, and separates what they state from what they leave open.
+The Battle of Brávellir is a legendary battle of Scandinavia, which the sagas place around 770. On one side stood Sigurd Ring, king of Sweden, and on the other his uncle, Harald Wartooth, king of Denmark. This story uses two sources, two entries of an encyclopaedia in English, and separates what they state from what they leave open.
 
 ## Saxo's account
 
@@ -30,7 +30,7 @@ The reference sources list as legendary the 200,000 men per army, the 3,000 ship
 
 ## How to read the sources
 
-The main accounts, that of Saxo, around 1200, and the *Sögubrot* and the *Hervarar saga*, are much later than the date of about 770 that the sagas give for the battle, a distance of some four centuries. They agree on the outline: an old Danish king dies in an enormous battle, and Sigurd Ring wins. They differ in details such as the number of dead, the site and the part of Odin. For that reason this piece treats the numbers and the episodes as part of the legend, and not as a count of a verified event.
+The main accounts, that of Saxo, around 1200, and the *Sögubrot* and the *Hervarar saga*, are much later than the date of about 770 that the sagas give for the battle, a distance of some four centuries. They agree on the outline: an old Danish king dies in an enormous battle, and Sigurd Ring wins. They differ in details such as the number of dead, the site and the part of Odin. For that reason this story treats the numbers and the episodes as part of the legend, and not as a count of a verified event.
 
 ## Terms
 

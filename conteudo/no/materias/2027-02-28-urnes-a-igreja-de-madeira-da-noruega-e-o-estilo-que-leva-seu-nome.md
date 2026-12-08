@@ -14,7 +14,7 @@ fontes:
 tags: [urnes, stavkirke, urnesstil, luster, sognefjorden, unesco]
 ---
 
-Stavkirken på Urnes i Norge er kjent for mønsteret av sammenflettede dyr på nordportalen. Denne saken bruker to kilder, et oppslag i et leksikon på engelsk og teksten fra UNESCOs verdensarvsenter. De mytiske tolkningene av portalen er markert som tolkning.
+Stavkirken på Urnes i Norge er kjent for mønsteret av sammenflettede dyr på nordportalen. Denne historien bruker to kilder, et oppslag i et leksikon på engelsk og teksten fra UNESCOs verdensarvsenter. De mytiske tolkningene av portalen er markert som tolkning.
 
 ## Hvor den ligger
 

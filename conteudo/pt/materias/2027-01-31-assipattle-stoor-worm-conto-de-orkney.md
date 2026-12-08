@@ -13,7 +13,7 @@ fontes:
 tags: [assipattle, stoor worm, orkney, conto, dennison, folclore escocês]
 ---
 
-*Assipattle and the Stoor Worm* é um conto de Orkney, no norte da Escócia, sobre um jovem que derrota um monstro marinho. A fonte consultada para esta matéria descreve o enredo, quem o registrou e o debate entre estudiosos sobre as suas origens. A matéria separa o que o conto narra do que é interpretação.
+*Assipattle and the Stoor Worm* é um conto de Orkney, no norte da Escócia, sobre um jovem que derrota um monstro marinho. A fonte consultada para esta história descreve o enredo, quem o registrou e o debate entre estudiosos sobre as suas origens. Esta história separa o que o conto narra do que é interpretação.
 
 ## Quem registrou o conto
 
@@ -29,7 +29,7 @@ Ao morrer, o monstro dá origem a lugares do mapa. Os dentes viram as ilhas Orkn
 
 ## Como o conto liga o monstro ao mapa
 
-O conto funciona como um mapa em forma de história: cada parte do monstro corresponde a um lugar do Atlântico Norte ou do Báltico. Os dentes são ilhas do norte, a língua é um mar e o corpo inteiro é uma ilha grande. A matéria não afirma que isso seja um conhecimento geográfico antigo: é só a lógica do conto.
+O conto funciona como um mapa em forma de história: cada parte do monstro corresponde a um lugar do Atlântico Norte ou do Báltico. Os dentes são ilhas do norte, a língua é um mar e o corpo inteiro é uma ilha grande. Esta história não afirma que isso seja um conhecimento geográfico antigo: é só a lógica do conto.
 
 ## O herói
 
@@ -45,6 +45,6 @@ A fonte registra duas opiniões. Dasent publicou uma versão com um herói chama
 
 ## O que fica incerto
 
-A fonte não menciona o herói grego Perseu nem a serpente Jörmungandr: ligações desse tipo são livres, e esta matéria não as afirma. Se o conto é de origem nórdica ou de tipo europeu comum é discutido. A forma em que o conhecemos foi registrada no século XIX, e não se sabe com precisão quanto dela é muito mais antigo.
+A fonte não menciona o herói grego Perseu nem a serpente Jörmungandr: ligações desse tipo são livres, e esta história não as afirma. Se o conto é de origem nórdica ou de tipo europeu comum é discutido. A forma em que o conhecemos foi registrada no século XIX, e não se sabe com precisão quanto dela é muito mais antigo.
 
 Para cortar brasas no ar sem tocar nas bolhas, jogue [As brasas de Assipattle](/pt/jogo-as-brasas-de-assipattle/).

@@ -14,7 +14,7 @@ fontes:
 tags: [seiðr, völva, norrøn magi, freyja, odin, eiríks saga rauða, þorbjörg]
 ---
 
-Seiðr var en magisk praksis i den norrøne verden, og den som utøvde den, gikk ifølge kildene i trance med en rituell gjenstand i hånden. Artikkelen bruker to kilder, et oppslag fra nettstedet norse-mythology.org og et oppslag fra HandWiki om völur, seerne. De gamle kildene om emnet er få, og tvilen er merket.
+Seiðr var en magisk praksis i den norrøne verden, og den som utøvde den, gikk ifølge kildene i trance med en rituell gjenstand i hånden. Historien bruker to kilder, et oppslag fra nettstedet norse-mythology.org og et oppslag fra HandWiki om völur, seerne. De gamle kildene om emnet er få, og tvilen er merket.
 
 ## Ordet og praksisen
 

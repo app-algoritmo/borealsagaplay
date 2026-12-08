@@ -13,7 +13,7 @@ fontes:
 tags: [batalha de fulford, 1066, harald hardrada, tostig, york, edwin e morcar]
 ---
 
-A Batalha de Fulford foi travada em 20 de setembro de 1066, ao sul de York, na Inglaterra. De um lado estava o exército norueguês de Harald Hardrada, aliado a Tostig. Do outro, as forças dos condes Edwin e Morcar. A fonte consultada para esta matéria descreve o terreno, as forças e as consequências. A matéria separa o que a fonte afirma do que ela marca como incerto.
+A Batalha de Fulford foi travada em 20 de setembro de 1066, ao sul de York, na Inglaterra. De um lado estava o exército norueguês de Harald Hardrada, aliado a Tostig. Do outro, as forças dos condes Edwin e Morcar. A fonte consultada para esta história descreve o terreno, as forças e as consequências. Esta história separa o que a fonte afirma do que ela marca como incerto.
 
 ## O terreno
 
@@ -21,7 +21,7 @@ A batalha foi junto ao rio Ouse, num lugar com um pântano chamado Fordland. A f
 
 ## As forças
 
-A fonte estima os noruegueses em cerca de 10.000 homens, dos quais cerca de 6.000 teriam sido posicionados para a luta. Do lado inglês, as estimativas são de 3.000 mais 1.800 homens, ou de 5.000. Esses números são estimativas, e não contagens. Somando as partes, as estimativas põem os dois lados numa ordem de grandeza parecida no campo: cerca de 6.000 noruegueses em formação contra 4.800 ou 5.000 ingleses. Por isso a fonte fala em números incertos, e esta matéria não decide quem tinha a vantagem numérica.
+A fonte estima os noruegueses em cerca de 10.000 homens, dos quais cerca de 6.000 teriam sido posicionados para a luta. Do lado inglês, as estimativas são de 3.000 mais 1.800 homens, ou de 5.000. Esses números são estimativas, e não contagens. Somando as partes, as estimativas põem os dois lados numa ordem de grandeza parecida no campo: cerca de 6.000 noruegueses em formação contra 4.800 ou 5.000 ingleses. Por isso a fonte fala em números incertos, e esta história não decide quem tinha a vantagem numérica.
 
 ## O resultado
 

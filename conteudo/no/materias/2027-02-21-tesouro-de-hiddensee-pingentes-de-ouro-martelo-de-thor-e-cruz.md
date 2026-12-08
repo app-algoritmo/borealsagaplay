@@ -14,7 +14,7 @@ fontes:
 tags: [hiddensee, skatt, gull, harald blåtann, tors hammer, kors, stralsund]
 ---
 
-Hiddensee-skatten er et sett gullsmykker funnet på en øy i Østersjøen, i Tyskland. Artikkelen bruker to kilder, et oppslag i et leksikon på engelsk og en reportasje fra nettstedet The Local, som også forteller om et myntfunn på nabøya Rügen. Det som er en hypotese, blir sagt å være en hypotese.
+Hiddensee-skatten er et sett gullsmykker funnet på en øy i Østersjøen, i Tyskland. Historien bruker to kilder, et oppslag i et leksikon på engelsk og en reportasje fra nettstedet The Local, som også forteller om et myntfunn på nabøya Rügen. Det som er en hypotese, blir sagt å være en hypotese.
 
 ## Funnet
 

@@ -13,7 +13,7 @@ fontes:
 tags: [hlöðskviða, hervarar saga, angantýr, hlöðr, godos, hunos]
 ---
 
-Hlöðskviða es un poema heroico en nórdico antiguo, conocido en inglés como «The Battle of the Goths and Huns», la batalla de los godos y de los hunos, y en alemán, a veces, como *Hunnenschlachtlied*. Está conservado dentro de la *Hervarar saga ok Heiðreks*. La fuente consultada para este artículo resume el argumento, la transmisión del texto y los varios intentos de vincular el poema con hechos históricos. El artículo separa lo que la fuente afirma de lo que queda abierto.
+Hlöðskviða es un poema heroico en nórdico antiguo, conocido en inglés como «The Battle of the Goths and Huns», la batalla de los godos y de los hunos, y en alemán, a veces, como *Hunnenschlachtlied*. Está conservado dentro de la *Hervarar saga ok Heiðreks*. La fuente consultada para este artículo resume el argumento, la transmisión del texto y los varios intentos de vincular el poema con hechos históricos. La historia separa lo que la fuente afirma de lo que queda abierto.
 
 ## El argumento
 

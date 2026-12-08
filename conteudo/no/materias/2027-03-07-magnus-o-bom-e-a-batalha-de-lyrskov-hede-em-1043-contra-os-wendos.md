@@ -15,7 +15,7 @@ fontes:
 tags: [magnus den gode, lyrskov hede, 1043, venderne, olav den hellige, hedeby]
 ---
 
-28. september 1043 møtte en dansk-norsk hær, ledet av Magnus den gode, en hær av vendere på Lyrskov hede, omtrent 5 eller 6 km nordvest for Hedeby, der Slesvig ligger i dag. Denne saken bruker artikkelen om slaget og artikkelen om Magnus, som siterer Heimskringla av Snorre Sturlason, skrevet rundt 1230.
+28. september 1043 møtte en dansk-norsk hær, ledet av Magnus den gode, en hær av vendere på Lyrskov hede, omtrent 5 eller 6 km nordvest for Hedeby, der Slesvig ligger i dag. Denne historien bruker artikkelen om slaget og artikkelen om Magnus, som siterer Heimskringla av Snorre Sturlason, skrevet rundt 1230.
 
 ## Hvem Magnus var
 

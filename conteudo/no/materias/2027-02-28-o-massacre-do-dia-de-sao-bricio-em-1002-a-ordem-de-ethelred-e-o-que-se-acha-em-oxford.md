@@ -14,7 +14,7 @@ fontes:
 tags: [1002, æthelred, sankt brices dag, oxford, dansker, arkeologi]
 ---
 
-13. november 1002, dagen for Sankt Brices fest, ga kong Æthelred den rådville ordre om å drepe dansker i England. Denne saken bruker to kilder, et oppslag i et leksikon på engelsk og en artikkel i tidsskriftet History Today. Temaet er at mennesker ble drept med vold, og tekstene peker på hvor mye som fortsatt er ukjent.
+13. november 1002, dagen for Sankt Brices fest, ga kong Æthelred den rådville ordre om å drepe dansker i England. Denne historien bruker to kilder, et oppslag i et leksikon på engelsk og en artikkel i tidsskriftet History Today. Temaet er at mennesker ble drept med vold, og tekstene peker på hvor mye som fortsatt er ukjent.
 
 ## Bakgrunnen
 

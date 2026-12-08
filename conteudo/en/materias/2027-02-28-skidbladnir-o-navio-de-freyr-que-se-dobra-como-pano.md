@@ -13,7 +13,7 @@ fontes:
 tags: [skíðblaðnir, freyr, ship, ivaldi, edda, dwarfs]
 ---
 
-Skíðblaðnir is a ship of Norse mythology. This piece uses one source, an entry of an encyclopaedia in English, which gathers what the Poetic Edda, the Prose Edda and Heimskringla say about it. When the sources differ, the piece points out the difference.
+Skíðblaðnir is a ship of Norse mythology. This story uses one source, an entry of an encyclopaedia in English, which gathers what the Poetic Edda, the Prose Edda and Heimskringla say about it. When the sources differ, the piece points out the difference.
 
 ## The name and the sources
 

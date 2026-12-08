@@ -15,7 +15,7 @@ fontes:
 tags: [magnus o bom, lyrskov hede, 1043, wendos, santo olavo, hedeby]
 ---
 
-Em 28 de setembro de 1043, um exército dano-norueguês, comandado por Magnus, o Bom, enfrentou um exército de wendos em Lyrskov Hede, a cerca de 5 ou 6 km a noroeste de Hedeby, onde hoje fica Schleswig. Esta matéria usa o verbete sobre a batalha e o verbete sobre Magnus, que citam a Heimskringla, de Snorri Sturluson, escrita por volta de 1230.
+Em 28 de setembro de 1043, um exército dano-norueguês, comandado por Magnus, o Bom, enfrentou um exército de wendos em Lyrskov Hede, a cerca de 5 ou 6 km a noroeste de Hedeby, onde hoje fica Schleswig. Esta história usa o verbete sobre a batalha e o verbete sobre Magnus, que citam a Heimskringla, de Snorri Sturluson, escrita por volta de 1230.
 
 ## Quem era Magnus
 

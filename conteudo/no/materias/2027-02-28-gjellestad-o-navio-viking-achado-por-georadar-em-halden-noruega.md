@@ -15,7 +15,7 @@ fontes:
 tags: [gjellestad, vikingskip, georadar, halden, østfold, arkeologi]
 ---
 
-På Gjellestad, nær Halden i Østfold, i Øst-Norge, fant arkeologer et vikingskip gravd ned uten å røre jorda: det var georadaren som viste det. Denne saken bruker tre kilder, tekster fra det norske instituttet for kulturminneforskning NIKU, fra Kulturhistorisk museum ved Universitetet i Oslo og fra nettstedet The Past. Tallene er forskjellige fra kilde til kilde, og det er markert.
+På Gjellestad, nær Halden i Østfold, i Øst-Norge, fant arkeologer et vikingskip gravd ned uten å røre jorda: det var georadaren som viste det. Denne historien bruker tre kilder, tekster fra det norske instituttet for kulturminneforskning NIKU, fra Kulturhistorisk museum ved Universitetet i Oslo og fra nettstedet The Past. Tallene er forskjellige fra kilde til kilde, og det er markert.
 
 ## Hvor det ligger og hvordan det ble funnet
 

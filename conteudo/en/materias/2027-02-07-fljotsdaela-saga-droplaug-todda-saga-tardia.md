@@ -13,7 +13,7 @@ fontes:
 tags: [fljótsdœla saga, droplaug, þórdís, iceland, late saga]
 ---
 
-Fljótsdœla saga is one of the sagas of Icelanders and, according to the source consulted, probably the last one to have been written. It concentrates on the people of Fljótsdalur, in eastern Iceland, and the source describes it as a sequel to Hrafnkels saga. A large part of the text deals with families of northeastern Iceland who marry into local families. This piece separates what the source states from what it presents only as a possibility.
+Fljótsdœla saga is one of the sagas of Icelanders and, according to the source consulted, probably the last one to have been written. It concentrates on the people of Fljótsdalur, in eastern Iceland, and the source describes it as a sequel to Hrafnkels saga. A large part of the text deals with families of northeastern Iceland who marry into local families. This story separates what the source states from what it presents only as a possibility.
 
 ## Date and manuscripts
 

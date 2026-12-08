@@ -13,7 +13,7 @@ fontes:
 tags: [heiðrún, valhalla, grímnismál, læraðr, eikþyrnir]
 ---
 
-Heiðrún é uma cabra da mitologia nórdica que fica sobre o Valhalla. A fonte consultada reúne as poucas linhas que as fontes lhe dedicam: o que ela come, o que dela escorre, uma ofensa em que o nome dela aparece e uma hipótese sobre a origem desse nome. O próprio artigo avisa que a etimologia continua debatida e que precisa de mais citações, e a matéria segue essa cautela.
+Heiðrún é uma cabra da mitologia nórdica que fica sobre o Valhalla. A fonte consultada reúne as poucas linhas que as fontes lhe dedicam: o que ela come, o que dela escorre, uma ofensa em que o nome dela aparece e uma hipótese sobre a origem desse nome. O próprio artigo avisa que a etimologia continua debatida e que precisa de mais citações, e esta história segue essa cautela.
 
 ## O que dizem as duas Eddas
 
@@ -25,7 +25,7 @@ Heiðrún é uma cabra fêmea que está sobre o Valhalla. Ela come as folhas da 
 
 ## A cabra num insulto
 
-No poema *Hyndluljóð*, a giganta Hyndla usa o termo "Heiðrún" como insulto contra a deusa Freyja. Thorpe e alguns outros tradutores o vertem como "cabra". O artigo registra o uso, mas não explica por que essa palavra ofenderia, e a matéria também não vai além do que ele afirma.
+No poema *Hyndluljóð*, a giganta Hyndla usa o termo "Heiðrún" como insulto contra a deusa Freyja. Thorpe e alguns outros tradutores o vertem como "cabra". O artigo registra o uso, mas não explica por que essa palavra ofenderia, e esta história também não vai além do que ele afirma.
 
 ## O cervo e o nome
 
@@ -37,6 +37,6 @@ O cervo celeste Eikþyrnir está ligado ao nome de Heiðrún. Anatoly Liberman p
 
 ## O que fica incerto
 
-O artigo diz que a etimologia de Heiðrún "continua debatida", e o mesmo vale para o nome alemão moderno Heidrun. A hipótese de Liberman é uma proposta de um estudioso, e não um fato. O artigo também está marcado como precisando de citações adicionais, de modo que o que ele afirma sobre a *Grímnismál* e a *Gylfaginning* merece ser conferido nos próprios textos. Não há aqui descrição de manuscritos, e a matéria não pode dizer mais sobre o hidromel do que as fontes citadas dizem.
+O artigo diz que a etimologia de Heiðrún "continua debatida", e o mesmo vale para o nome alemão moderno Heidrun. A hipótese de Liberman é uma proposta de um estudioso, e não um fato. O artigo também está marcado como precisando de citações adicionais, de modo que o que ele afirma sobre a *Grímnismál* e a *Gylfaginning* merece ser conferido nos próprios textos. Não há aqui descrição de manuscritos, e esta história não pode dizer mais sobre o hidromel do que as fontes citadas dizem.
 
 Para servir o hidromel em medidas exatas, com vasilhas sem marcas, jogue [O hidromel de Heiðrún](/pt/jogo-o-hidromel-de-heidrun/).

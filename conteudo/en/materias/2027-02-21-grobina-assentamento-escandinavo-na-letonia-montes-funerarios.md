@@ -14,7 +14,7 @@ fontes:
 tags: [grobiņa, latvia, liepāja, gotland, priediens, seeburg, rimbert]
 ---
 
-Grobiņa is a site in Latvia, near Liepāja, where there was a Scandinavian settlement. This piece uses two sources, an entry of an encyclopaedia in English and the file of the UNESCO tentative list. Interpretations and claims are marked.
+Grobiņa is a site in Latvia, near Liepāja, where there was a Scandinavian settlement. This story uses two sources, an entry of an encyclopaedia in English and the file of the UNESCO tentative list. Interpretations and claims are marked.
 
 ## The site and the excavations
 
@@ -30,7 +30,7 @@ In the *Vita Ansgarii*, written around 854, Rimbert speaks of a place called "Se
 
 ## The nomination
 
-The UNESCO file states that the site would be the earliest Scandinavian settlement across the Baltic. That is the claim of the nomination, and this piece treats it as such.
+The UNESCO file states that the site would be the earliest Scandinavian settlement across the Baltic. That is the claim of the nomination, and this story treats it as such.
 
 ## The place on the UNESCO list
 

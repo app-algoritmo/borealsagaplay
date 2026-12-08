@@ -14,7 +14,7 @@ fontes:
 tags: [danelaw, topônimos, -by, -thorpe, -thwaite, lincolnshire, grimsby]
 ---
 
-Em partes do leste e do norte da Inglaterra, muitos nomes de lugares terminam em -by ou em -thorpe. A matéria usa duas fontes, um texto do site viking.no e uma página do site family-tree.co.uk. Elas descrevem os finais mais comuns e explicam por que é preciso cautela ao tirar conclusões de um nome.
+Em partes do leste e do norte da Inglaterra, muitos nomes de lugares terminam em -by ou em -thorpe. Esta história usa duas fontes, um texto do site viking.no e uma página do site family-tree.co.uk. Elas descrevem os finais mais comuns e explicam por que é preciso cautela ao tirar conclusões de um nome.
 
 ## O Danelaw
 

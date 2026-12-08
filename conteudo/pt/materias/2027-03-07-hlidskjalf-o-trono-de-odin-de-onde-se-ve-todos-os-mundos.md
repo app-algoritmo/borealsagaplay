@@ -15,7 +15,7 @@ fontes:
 tags: [hliðskjálf, odin, freyr, gerd, valaskjálf, mitologia nórdica]
 ---
 
-Hliðskjálf é um assento alto da mitologia nórdica. Segundo o verbete que serve de base a esta matéria, quem se senta nele enxerga todos os mundos e escuta o que se passa neles. O nome é traduzido como "o assento alto de ampla vista". Os textos principais são dois poemas da Edda Poética, Grímnismál e Skírnismál, e a Edda em Prosa de Snorri Sturluson.
+Hliðskjálf é um assento alto da mitologia nórdica. Segundo o verbete que serve de base a esta história, quem se senta nele enxerga todos os mundos e escuta o que se passa neles. O nome é traduzido como "o assento alto de ampla vista". Os textos principais são dois poemas da Edda Poética, Grímnismál e Skírnismál, e a Edda em Prosa de Snorri Sturluson.
 
 ## Odin e Frigg olham o mundo
 

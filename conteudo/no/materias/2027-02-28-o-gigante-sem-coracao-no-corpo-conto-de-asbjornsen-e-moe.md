@@ -13,7 +13,7 @@ fontes:
 tags: [folkeeventyr, asbjørnsen og moe, jotun, hjertet i egget, type 302, norge]
 ---
 
-*Jetten uten hjerte* (på engelsk *The Giant Who Had No Heart in His Body*) er et norsk folkeeventyr, samlet inn av Asbjørnsen og Moe. Denne saken bruker én kilde, et oppslag i et leksikon på engelsk, som oppsummerer handlingen og sammenligner versjoner. Det er et eventyr, ikke historie: alt som skjer i det, er fortellertradisjonens fiksjon.
+*Jetten uten hjerte* (på engelsk *The Giant Who Had No Heart in His Body*) er et norsk folkeeventyr, samlet inn av Asbjørnsen og Moe. Denne historien bruker én kilde, et oppslag i et leksikon på engelsk, som oppsummerer handlingen og sammenligner versjoner. Det er et eventyr, ikke historie: alt som skjer i det, er fortellertradisjonens fiksjon.
 
 ## Begynnelsen: sju sønner og en glemt brud
 

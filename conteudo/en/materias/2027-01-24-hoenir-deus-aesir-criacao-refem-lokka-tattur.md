@@ -13,7 +13,7 @@ fontes:
 tags: [hœnir, æsir, völuspá, ynglinga saga, lokka táttur]
 ---
 
-Hœnir is one of the Æsir, the principal gods of Norse mythology, and a figure with few appearances. The source consulted for this piece gathers what the sources say about him: a passage on creation, a stay as hostage, a protective role in a ballad from the Faroe Islands and a hypothesis that ties him to birds. It helps to read each point separately, because the texts do not agree with one another.
+Hœnir is one of the Æsir, the principal gods of Norse mythology, and a figure with few appearances. The source consulted for this story gathers what the sources say about him: a passage on creation, a stay as hostage, a protective role in a ballad from the Faroe Islands and a hypothesis that ties him to birds. It helps to read each point separately, because the texts do not agree with one another.
 
 ## One of three who made humans
 
@@ -41,6 +41,6 @@ The *Æsir* are the main group of gods, and the *Vanir* are the other group, wit
 
 ## What remains uncertain
 
-The idea that Hœnir and Vili are the same god is a possibility raised from Snorri's knowledge of the *Völuspá*, and nothing more. The link between the name and the stork is a scholars' hypothesis, argued by Rydberg in 1886, and the article presents it as a hypothesis. There are also no manuscripts or annotated editions of the poems here: this piece rests on a single encyclopedic article, and anyone who wants to go further has to open the *Völuspá*, the *Ynglinga saga* and the Faroese ballad.
+The idea that Hœnir and Vili are the same god is a possibility raised from Snorri's knowledge of the *Völuspá*, and nothing more. The link between the name and the stork is a scholars' hypothesis, argued by Rydberg in 1886, and the article presents it as a hypothesis. There are also no manuscripts or annotated editions of the poems here: this story rests on a single encyclopedic article, and anyone who wants to go further has to open the *Völuspá*, the *Ynglinga saga* and the Faroese ballad.
 
 To live, in miniature, the situation of someone who negotiates without being able to decide alone, play [The hostage and the exchanges](/game-the-hostage-and-the-exchanges/).

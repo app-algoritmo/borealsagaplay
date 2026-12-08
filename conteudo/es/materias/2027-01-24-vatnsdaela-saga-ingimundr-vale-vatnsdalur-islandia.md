@@ -13,7 +13,7 @@ fontes:
 tags: [vatnsdæla saga, ingimundr, vatnsdalur, saga dos islandeses, manuscritos]
 ---
 
-La *Vatnsdæla saga* es una de las sagas de los islandeses, y la fuente consultada la describe, en esencia, como una crónica familiar sobre los habitantes de Vatnsdalur. El valle corre hacia el sur desde Húnaflói, una gran bahía del norte de Islandia. El artículo es corto, y la materia se limita a lo que trae, sin añadir episodios que no menciona.
+La *Vatnsdæla saga* es una de las sagas de los islandeses, y la fuente consultada la describe, en esencia, como una crónica familiar sobre los habitantes de Vatnsdalur. El valle corre hacia el sur desde Húnaflói, una gran bahía del norte de Islandia. El artículo es corto, y la historia se limita a lo que trae, sin añadir episodios que no menciona.
 
 ## Una crónica familiar
 
@@ -25,7 +25,7 @@ El protagonista principal es Ingimundr Þorsteinsson. Luchó por Haroldo Cabelle
 
 ## La hechicera y la mudanza
 
-Por instigación de una hechicera, Ingimundr se mudó a Islandia y se estableció en Vatnsdalur, en Húnaþing. El artículo no da detalles de la conversación ni de lo que dijo la hechicera, y la materia no los inventa.
+Por instigación de una hechicera, Ingimundr se mudó a Islandia y se estableció en Vatnsdalur, en Húnaþing. El artículo no da detalles de la conversación ni de lo que dijo la hechicera, y la historia no los inventa.
 
 ## Los manuscritos
 
@@ -45,6 +45,6 @@ El artículo enumera la traducción de Jane Smiley de 2001, en Penguin Classics,
 
 ## Lo que queda incierto
 
-No se sabe cuál de las fechas, finales del siglo XIII o siglo XIV, es la correcta para la composición original, y el artículo no resuelve la cuestión. Las versiones completas son de papel y tardías, y el fragmento antiguo es pequeño. El artículo no discute otros personajes, episodios y lugares de la saga, y la materia no puede decir lo que él no dice.
+No se sabe cuál de las fechas, finales del siglo XIII o siglo XIV, es la correcta para la composición original, y el artículo no resuelve la cuestión. Las versiones completas son de papel y tardías, y el fragmento antiguo es pequeño. El artículo no discute otros personajes, episodios y lugares de la saga, y la historia no puede decir lo que él no dice.
 
 Para rellenar un tablero de piedras claras y oscuras, como quien puebla un valle, juega a [Las piedras del valle](/es/juego-las-piedras-del-valle/).

@@ -14,7 +14,7 @@ fontes:
 tags: [tesouro de hoen, hoen, buskerud, era viking, moedas cúficas, joias, 1834]
 ---
 
-O tesouro de Hoen é um conjunto de joias, moedas e contas da Era Viking, achado em 1834 na Noruega. A matéria usa duas fontes, um verbete de uma enciclopédia em inglês e o do Store norske leksikon, e separa o que elas afirmam do que deixam em aberto.
+O tesouro de Hoen é um conjunto de joias, moedas e contas da Era Viking, achado em 1834 na Noruega. Esta história usa duas fontes, um verbete de uma enciclopédia em inglês e o do Store norske leksikon, e separa o que elas afirmam do que deixam em aberto.
 
 ## O achado
 

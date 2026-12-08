@@ -13,7 +13,7 @@ fontes:
 tags: [hallfreðar saga, hallfreðr, escaldo, óláfr tryggvason, conversão, hákon sigurðarson]
 ---
 
-La *Hallfreðar saga vandræðaskálds* es una saga islandesa sobre el poeta Hallfreðr, que vivió de hacia 965 a hacia 1007. La fuente consultada para esta materia resume la vida que la saga le atribuye, los manuscritos que la conservan y las cuestiones planteadas por los estudiosos. La materia separa lo que la saga cuenta de lo que la fuente considera establecido.
+La *Hallfreðar saga vandræðaskálds* es una saga islandesa sobre el poeta Hallfreðr, que vivió de hacia 965 a hacia 1007. La fuente consultada para esta historia resume la vida que la saga le atribuye, los manuscritos que la conservan y las cuestiones planteadas por los estudiosos. La historia separa lo que la saga cuenta de lo que la fuente considera establecido.
 
 ## El poeta y los tres jefes
 
@@ -21,7 +21,7 @@ Según la saga, Hallfreðr fue, sucesivamente, poeta de corte de tres gobernante
 
 ## La difícil conversión
 
-El punto central de la narración es la relación entre el poeta y la nueva fe. Hallfreðr sirve a Óláfr Tryggvason, rey vinculado a la cristianización de Noruega, pero la saga muestra una conversión marcada por el conflicto. El propio epíteto del poeta apunta a eso. La fuente no da aquí más detalles sobre los episodios de la conversión, y por eso esta materia ni los inventa ni los reconstruye.
+El punto central de la narración es la relación entre el poeta y la nueva fe. Hallfreðr sirve a Óláfr Tryggvason, rey vinculado a la cristianización de Noruega, pero la saga muestra una conversión marcada por el conflicto. El propio epíteto del poeta apunta a eso. La fuente no da aquí más detalles sobre los episodios de la conversión, y por eso esta historia ni los inventa ni los reconstruye.
 
 ## Los versos y los manuscritos
 
@@ -37,6 +37,6 @@ La fuente registra que la atribución a Hallfreðr de la *Óláfsdrápa Tryggvas
 
 ## Lo que queda incierto
 
-Las fechas de vida de Hallfreðr son aproximadas. Como las versiones de los manuscritos divergen, no hay un texto único de la saga. La fuente no afirma que todos los versos de la saga sean del poeta, y la propia saga es una narración literaria, escrita mucho después de los hechos: no prueba que cada escena ocurriera así. Esta materia tampoco trae el argumento detallado de cada fase de la vida de Hallfreðr, porque la fuente consultada no lo hace; quien quiera los episodios debe leer la propia saga en traducción.
+Las fechas de vida de Hallfreðr son aproximadas. Como las versiones de los manuscritos divergen, no hay un texto único de la saga. La fuente no afirma que todos los versos de la saga sean del poeta, y la propia saga es una narración literaria, escrita mucho después de los hechos: no prueba que cada escena ocurriera así. Esta historia tampoco trae el argumento detallado de cada fase de la vida de Hallfreðr, porque la fuente consultada no lo hace; quien quiera los episodios debe leer la propia saga en traducción.
 
 Para unir islas con puentes hasta formar un solo conjunto, juega a [Los puentes de Hallfreðr](/es/juego-los-puentes-de-hallfredr/).

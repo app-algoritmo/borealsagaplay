@@ -15,7 +15,7 @@ fontes:
 tags: [scar, sanday, orkney, boat burial, viking, archaeology]
 ---
 
-The Scar boat burial lies near the village of Scar, on the island of Sanday, in Orkney, Scotland, on The Crook beach, about 1 km northeast of the village. This piece follows the article "Scar boat burial", which gives few numbers, but quite precise ones.
+The Scar boat burial lies near the village of Scar, on the island of Sanday, in Orkney, Scotland, on The Crook beach, about 1 km northeast of the village. This story follows the article "Scar boat burial", which gives few numbers, but quite precise ones.
 
 ## How it was found
 

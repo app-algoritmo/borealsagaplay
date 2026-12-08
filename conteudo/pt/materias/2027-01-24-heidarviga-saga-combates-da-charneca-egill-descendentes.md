@@ -13,7 +13,7 @@ fontes:
 tags: [heiðarvíga saga, egill skallagrímsson, copenhague 1728, jón grunnvíkingur, feud]
 ---
 
-A *Heiðarvíga saga*, "a história dos combates da charneca", é uma das sagas dos islandeses. A fonte consultada a descreve como mal conservada, e é essa a primeira coisa que o leitor precisa saber: parte do texto se perdeu e só se conhece por um resumo. A matéria se limita ao que o artigo traz, que é pouco, e diz isso onde for preciso.
+A *Heiðarvíga saga*, "a história dos combates da charneca", é uma das sagas dos islandeses. A fonte consultada a descreve como mal conservada, e é essa a primeira coisa que o leitor precisa saber: parte do texto se perdeu e só se conhece por um resumo. Esta história se limita ao que o artigo traz, que é pouco, e diz isso onde for preciso.
 
 ## Uma saga mal conservada
 
@@ -21,7 +21,7 @@ Segundo o artigo, a saga é "mal preservada". Doze folhas do seu único manuscri
 
 ## O resumo de memória
 
-A parte perdida só é conhecida por um resumo escrito de memória pelo estudioso islandês Jón Grunnvíkingur (1705–1779). Esse resumo é a única forma sobrevivente desse conteúdo. O artigo não diz mais sobre como ele foi feito, e a matéria não deduz o que o resumo teria deixado de fora.
+A parte perdida só é conhecida por um resumo escrito de memória pelo estudioso islandês Jón Grunnvíkingur (1705–1779). Esse resumo é a única forma sobrevivente desse conteúdo. O artigo não diz mais sobre como ele foi feito, e esta história não deduz o que o resumo teria deixado de fora.
 
 ## O que ela conta
 

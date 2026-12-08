@@ -13,7 +13,7 @@ fontes:
 tags: [gudbrand on the hill-side, asbjørnsen and moe, norwegian folktale, trade, wager, andersen]
 ---
 
-*Gudbrand i Lia*, in English *Gudbrand on the Hill-side*, is a Norwegian folktale collected by Asbjørnsen and Moe. The source consulted for this piece describes the plot, the translations and the retellings by other authors. This piece separates what the tale narrates from what is interpretation.
+*Gudbrand i Lia*, in English *Gudbrand on the Hill-side*, is a Norwegian folktale collected by Asbjørnsen and Moe. The source consulted for this piece describes the plot, the translations and the retellings by other authors. This story separates what the tale narrates from what is interpretation.
 
 ## The plot
 

@@ -15,7 +15,7 @@ fontes:
 tags: [vittra, vättar, folclore sueco, norte da suécia, gado, seres subterrâneos]
 ---
 
-La vittra es un ser del folclore sueco, asociado sobre todo al norte de Suecia. El artículo usa tres fuentes: una enciclopedia en inglés, un texto de turismo sobre el folclore del país y una enciclopedia de acceso abierto. La primera se apoya en autores académicos; las otras dos no citan fuentes. Por eso, todo aquí se presenta como lo que se cuenta, y no como hecho histórico.
+La vittra es un ser del folclore sueco, asociado sobre todo al norte de Suecia. La historia usa tres fuentes: una enciclopedia en inglés, un texto de turismo sobre el folclore del país y una enciclopedia de acceso abierto. La primera se apoya en autores académicos; las otras dos no citan fuentes. Por eso, todo aquí se presenta como lo que se cuenta, y no como hecho histórico.
 
 ## Quién es la vittra
 

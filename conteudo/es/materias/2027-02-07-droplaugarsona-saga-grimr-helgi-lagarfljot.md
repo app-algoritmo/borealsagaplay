@@ -14,7 +14,7 @@ fontes:
 tags: [droplaugarsona saga, grímr, helgi, droplaug, lagarfljót, islândia]
 ---
 
-La Droplaugarsona saga es una de las sagas de los islandeses. Transcurre cerca del Lagarfljót, en el este de Islandia, hacia el año 1000, y narra la historia de dos hermanos, Grímr y Helgi, hijos de la viuda Droplaug. El artículo usa dos fuentes, una enciclopedia en inglés y una entrada noruega, y separa lo que afirman de lo que dejan abierto.
+La Droplaugarsona saga es una de las sagas de los islandeses. Transcurre cerca del Lagarfljót, en el este de Islandia, hacia el año 1000, y narra la historia de dos hermanos, Grímr y Helgi, hijos de la viuda Droplaug. La historia usa dos fuentes, una enciclopedia en inglés y una entrada noruega, y separa lo que afirman de lo que dejan abierto.
 
 ## Dos hermanos, el nombre de la madre
 

@@ -14,7 +14,7 @@ fontes:
 tags: [joik, sámi, luohti, vuelie, noaidi, música]
 ---
 
-O joik, também escrito yoik, é uma forma tradicional de canto dos sámi, povo do norte da Europa, a Sápmi. A matéria usa duas fontes, um verbete de uma enciclopédia em inglês e um texto do site Nordics.info. As duas apontam falhas ou lacunas, e elas vêm marcadas.
+O joik, também escrito yoik, é uma forma tradicional de canto dos sámi, povo do norte da Europa, a Sápmi. Esta história usa duas fontes, um verbete de uma enciclopédia em inglês e um texto do site Nordics.info. As duas apontam falhas ou lacunas, e elas vêm marcadas.
 
 ## O que é
 

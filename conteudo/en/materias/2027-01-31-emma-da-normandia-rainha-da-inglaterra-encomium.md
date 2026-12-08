@@ -13,7 +13,7 @@ fontes:
 tags: [emma of normandy, ælfgifu, æthelred, cnut, encomium emmae reginae, england]
 ---
 
-Emma of Normandy was queen of England, married to two kings, and mother of two others. Born around 984, daughter of Richard I of Normandy and of Gunnor, she lived in a time of invasions, exiles and changes of dynasty. The source consulted for this piece summarises her life and the work that praises her. This piece separates what the source states from what it presents as debated or as late legend.
+Emma of Normandy was queen of England, married to two kings, and mother of two others. Born around 984, daughter of Richard I of Normandy and of Gunnor, she lived in a time of invasions, exiles and changes of dynasty. The source consulted for this story summarises her life and the work that praises her. This story separates what the source states from what it presents as debated or as late legend.
 
 ## Two crowns, two kings
 
@@ -29,7 +29,7 @@ Emma is remembered through the *Encomium Emmae Reginae*, a text in praise of the
 
 ## How to read Emma
 
-Emma appears in sources of different kinds: a text of praise, the *Encomium*, a late legend, the ordeal by fire, and modern scholarship. Each kind of source answers a different question. The first shows the image that was meant to be given of the queen, the legend shows how she was remembered centuries later, and modern studies try to separate one from the other. So this piece treats none of them as the complete portrait.
+Emma appears in sources of different kinds: a text of praise, the *Encomium*, a late legend, the ordeal by fire, and modern scholarship. Each kind of source answers a different question. The first shows the image that was meant to be given of the queen, the legend shows how she was remembered centuries later, and modern studies try to separate one from the other. So this story treats none of them as the complete portrait.
 
 ## Death and legend
 

@@ -14,7 +14,7 @@ fontes:
 tags: [finnboga saga ramma, finnbogi, urðaköttr, constantinopla, joão tzimisces, möðruvallabók, rímur]
 ---
 
-La Finnboga saga ramma es una saga islandesa sobre un héroe llamado Finnbogi. El artículo usa dos fuentes, una entrada de una enciclopedia en inglés y una entrada del Store norske leksikon, una enciclopedia noruega. Lo que es discusión entre estudiosos viene indicado.
+La Finnboga saga ramma es una saga islandesa sobre un héroe llamado Finnbogi. La historia usa dos fuentes, una entrada de una enciclopedia en inglés y una entrada del Store norske leksikon, una enciclopedia noruega. Lo que es discusión entre estudiosos viene indicado.
 
 ## El argumento
 

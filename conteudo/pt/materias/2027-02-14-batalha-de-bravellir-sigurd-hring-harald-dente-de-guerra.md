@@ -14,7 +14,7 @@ fontes:
 tags: [brávellir, sigurd hring, harald dente de guerra, saxo, ragnar lodbrok, batalha lendária]
 ---
 
-A batalha de Brávellir é uma batalha lendária da Escandinávia, que as sagas situam por volta de 770. De um lado estava Sigurd Hring, rei da Suécia, e do outro o tio dele, Harald Dente de Guerra, rei da Dinamarca. A matéria usa duas fontes, dois verbetes de uma enciclopédia em inglês, e separa o que elas afirmam do que deixam em aberto.
+A batalha de Brávellir é uma batalha lendária da Escandinávia, que as sagas situam por volta de 770. De um lado estava Sigurd Hring, rei da Suécia, e do outro o tio dele, Harald Dente de Guerra, rei da Dinamarca. Esta história usa duas fontes, dois verbetes de uma enciclopédia em inglês, e separa o que elas afirmam do que deixam em aberto.
 
 ## O relato de Saxo
 
@@ -30,7 +30,7 @@ As fontes de referência listam como lendários os 200.000 homens por exército,
 
 ## Como ler as fontes
 
-Os relatos principais, o de Saxo, por volta de 1200, e a *Sögubrot* e a *Hervarar saga*, são bem posteriores à data de cerca de 770 que as sagas dão para a batalha, uma distância de uns quatro séculos. Eles concordam no esboço: um velho rei dinamarquês morre numa batalha enorme, e Sigurd Hring vence. Divergem em detalhes como o número de mortos, o local e a parte de Odin. Por isso a matéria trata os números e os episódios como parte da lenda, e não como contagem de um evento verificado.
+Os relatos principais, o de Saxo, por volta de 1200, e a *Sögubrot* e a *Hervarar saga*, são bem posteriores à data de cerca de 770 que as sagas dão para a batalha, uma distância de uns quatro séculos. Eles concordam no esboço: um velho rei dinamarquês morre numa batalha enorme, e Sigurd Hring vence. Divergem em detalhes como o número de mortos, o local e a parte de Odin. Por isso esta história trata os números e os episódios como parte da lenda, e não como contagem de um evento verificado.
 
 ## Termos
 

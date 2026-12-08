@@ -14,7 +14,7 @@ fontes:
 tags: [överhogdal, tapeçarias, härjedalen, têxteis, era viking, ragnarök, jamtli]
 ---
 
-As tapeçarias de Överhogdal são tecidos têxteis achados na Suécia, em Härjedalen, e estão entre os mais importantes têxteis da Era Viking. A matéria usa duas fontes, um verbete de uma enciclopédia em inglês e um texto do site medieval.eu, e separa o que elas afirmam do que deixam em aberto.
+As tapeçarias de Överhogdal são tecidos têxteis achados na Suécia, em Härjedalen, e estão entre os mais importantes têxteis da Era Viking. Esta história usa duas fontes, um verbete de uma enciclopédia em inglês e um texto do site medieval.eu, e separa o que elas afirmam do que deixam em aberto.
 
 ## O achado
 

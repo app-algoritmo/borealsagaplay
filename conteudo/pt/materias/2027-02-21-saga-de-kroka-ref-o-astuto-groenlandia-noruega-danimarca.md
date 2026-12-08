@@ -14,7 +14,7 @@ fontes:
 tags: [króka-refs saga, króka-ref, groenlândia, haraldr harðráði, sveinn, rímur, hallgrímur pétursson]
 ---
 
-A Króka-Refs saga é uma saga islandesa sobre um homem chamado Ref. A matéria usa duas fontes, um verbete de uma enciclopédia em inglês e um ensaio do site Dark Company, cujo autor dá leituras próprias que não são fatos, e elas vêm marcadas como tal. A autoria da saga não é conhecida.
+A Króka-Refs saga é uma saga islandesa sobre um homem chamado Ref. Esta história usa duas fontes, um verbete de uma enciclopédia em inglês e um ensaio do site Dark Company, cujo autor dá leituras próprias que não são fatos, e elas vêm marcadas como tal. A autoria da saga não é conhecida.
 
 ## Época e lugares
 

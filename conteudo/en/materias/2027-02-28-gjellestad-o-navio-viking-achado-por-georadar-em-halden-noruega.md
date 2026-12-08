@@ -15,7 +15,7 @@ fontes:
 tags: [gjellestad, viking ship, georadar, halden, østfold, archaeology]
 ---
 
-At Gjellestad, near Halden, in Østfold county, in eastern Norway, archaeologists found a Viking ship buried without touching the soil: it was the georadar that showed it. This piece uses three sources, texts of the Norwegian institute for cultural heritage research NIKU, of the museum of cultural history of the University of Oslo and of the site The Past. The numbers change from one source to another, and this is marked.
+At Gjellestad, near Halden, in Østfold county, in eastern Norway, archaeologists found a Viking ship buried without touching the soil: it was the georadar that showed it. This story uses three sources, texts of the Norwegian institute for cultural heritage research NIKU, of the museum of cultural history of the University of Oslo and of the site The Past. The numbers change from one source to another, and this is marked.
 
 ## Where it is and how it was found
 

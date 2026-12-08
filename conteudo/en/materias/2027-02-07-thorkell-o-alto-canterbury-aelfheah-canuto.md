@@ -14,7 +14,7 @@ fontes:
 tags: [thorkell the tall, canterbury, ælfheah, cnut, æthelred, east anglia]
 ---
 
-Thorkell the Tall was a Danish warlord active in the late 10th and early 11th centuries, and he is a historical figure. He appears at the siege of Canterbury, at the death of Archbishop Ælfheah and, later, in the service of two English kings of very different backgrounds. This piece uses two sources, an encyclopaedia in English and the Encyclopaedia Britannica, and separates what they state from what they leave open.
+Thorkell the Tall was a Danish warlord active in the late 10th and early 11th centuries, and he is a historical figure. He appears at the siege of Canterbury, at the death of Archbishop Ælfheah and, later, in the service of two English kings of very different backgrounds. This story uses two sources, an encyclopaedia in English and the Encyclopaedia Britannica, and separates what they state from what they leave open.
 
 ## Origin and the Jomsvikings
 

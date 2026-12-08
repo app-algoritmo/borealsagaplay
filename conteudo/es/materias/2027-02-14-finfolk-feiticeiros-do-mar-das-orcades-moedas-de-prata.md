@@ -15,7 +15,7 @@ fontes:
 tags: [finfolk, orcadas, finfolkaheem, hildaland, finman, folclore, moedas de prata]
 ---
 
-Los Finfolk son seres del folclore de las Orcadas, en Escocia, descritos como hechiceros del mar que cambian de forma. El artículo usa tres fuentes, una entrada de una enciclopedia en inglés, un texto del blog Archaeology Orkney y un ensayo de estudiante, de enero de 2021, que no fue revisado por pares y tiene inconsistencias en las citas. Por eso, lo que solo viene del ensayo se indica como tal.
+Los Finfolk son seres del folclore de las Orcadas, en Escocia, descritos como hechiceros del mar que cambian de forma. La historia usa tres fuentes, una entrada de una enciclopedia en inglés, un texto del blog Archaeology Orkney y un ensayo de estudiante, de enero de 2021, que no fue revisado por pares y tiene inconsistencias en las citas. Por eso, lo que solo viene del ensayo se indica como tal.
 
 ## Quiénes son
 

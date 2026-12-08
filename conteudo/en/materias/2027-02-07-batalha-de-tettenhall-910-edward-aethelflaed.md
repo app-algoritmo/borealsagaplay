@@ -15,7 +15,7 @@ fontes:
 tags: [tettenhall, 910, edward the elder, æthelflæd, mercia, danelaw]
 ---
 
-The Battle of Tettenhall was fought on 5 August 910, near Tettenhall, in Staffordshire, England. It is also known as the Battle of Wednesfield or Wōdnesfeld. On one side was an allied army of Wessex, under King Edward, and Mercia, under his sister, Æthelflæd. On the other, Vikings from the north, from Northumbria. This piece uses three sources, two reference works and one popular account, and separates what they state from what they leave open.
+The Battle of Tettenhall was fought on 5 August 910, near Tettenhall, in Staffordshire, England. It is also known as the Battle of Wednesfield or Wōdnesfeld. On one side was an allied army of Wessex, under King Edward, and Mercia, under his sister, Æthelflæd. On the other, Vikings from the north, from Northumbria. This story uses three sources, two reference works and one popular account, and separates what they state from what they leave open.
 
 ## The context
 

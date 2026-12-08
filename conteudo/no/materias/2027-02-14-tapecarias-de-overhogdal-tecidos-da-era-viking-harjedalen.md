@@ -14,7 +14,7 @@ fontes:
 tags: [överhogdal, tepper, härjedalen, tekstiler, vikingtid, ragnarok, jamtli]
 ---
 
-Överhogdal-teppene er vevde tekstiler funnet i Sverige, i Härjedalen, og regnes blant de viktigste tekstilene fra vikingtiden. Artikkelen bruker to kilder, et oppslag i et leksikon på engelsk og en tekst fra nettstedet medieval.eu, og skiller mellom det de sier, og det de lar stå åpent.
+Överhogdal-teppene er vevde tekstiler funnet i Sverige, i Härjedalen, og regnes blant de viktigste tekstilene fra vikingtiden. Historien bruker to kilder, et oppslag i et leksikon på engelsk og en tekst fra nettstedet medieval.eu, og skiller mellom det de sier, og det de lar stå åpent.
 
 ## Funnet
 

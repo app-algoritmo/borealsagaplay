@@ -15,7 +15,7 @@ fontes:
 tags: [magnus the good, lyrskov heath, 1043, wends, saint olaf, hedeby]
 ---
 
-On 28 September 1043, a Dano-Norwegian army, led by Magnus the Good, faced an army of Wends at Lyrskov Heath, about 5 or 6 km northwest of Hedeby, where Schleswig stands today. This piece uses the article on the battle and the article on Magnus, which cite the Heimskringla of Snorri Sturluson, written around 1230.
+On 28 September 1043, a Dano-Norwegian army, led by Magnus the Good, faced an army of Wends at Lyrskov Heath, about 5 or 6 km northwest of Hedeby, where Schleswig stands today. This story uses the article on the battle and the article on Magnus, which cite the Heimskringla of Snorri Sturluson, written around 1230.
 
 ## Who Magnus was
 

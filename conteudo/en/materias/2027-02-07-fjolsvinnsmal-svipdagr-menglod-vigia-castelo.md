@@ -13,7 +13,7 @@ fontes:
 tags: [fjölsvinnsmál, svipdagr, menglöð, gróagaldr, edda]
 ---
 
-Fjölsvinnsmál is an Old Norse poem about a young man who reaches a castle on a mountain top and is questioned by the watchman at the gate. It is the second of two poems usually published together under the title *Svipdagsmál*, "The Lay of Svipdagr". The first is Gróagaldr. The source consulted for this piece summarises the two poems, their history in the manuscripts and their link to a medieval Scandinavian ballad. Here we separate what it states from what stays open.
+Fjölsvinnsmál is an Old Norse poem about a young man who reaches a castle on a mountain top and is questioned by the watchman at the gate. It is the second of two poems usually published together under the title *Svipdagsmál*, "The Lay of Svipdagr". The first is Gróagaldr. The source consulted for this story summarises the two poems, their history in the manuscripts and their link to a medieval Scandinavian ballad. Here we separate what it states from what stays open.
 
 ## Two poems, one title
 

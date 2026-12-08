@@ -14,7 +14,7 @@ fontes:
 tags: [pedra de kensington, minnesota, olof ohman, runas, 1362, falsificação]
 ---
 
-A Pedra de Kensington é uma laje com uma inscrição em runas que traz a data de 1362. Foi relatada em 1898 por Olof Ohman, um fazendeiro de Solem Township, no condado de Douglas, em Minnesota, nos Estados Unidos. As fontes consultadas para esta matéria descrevem a pedra, o texto gravado e a longa discussão sobre a sua autenticidade. A matéria diz com clareza o que está estabelecido e o que ainda é disputado.
+A Pedra de Kensington é uma laje com uma inscrição em runas que traz a data de 1362. Foi relatada em 1898 por Olof Ohman, um fazendeiro de Solem Township, no condado de Douglas, em Minnesota, nos Estados Unidos. As fontes consultadas para esta história descrevem a pedra, o texto gravado e a longa discussão sobre a sua autenticidade. Esta história diz com clareza o que está estabelecido e o que ainda é disputado.
 
 ## A pedra
 
@@ -38,6 +38,6 @@ Quem fez a pedra é incerto. A fonte considera Ohman o mais provável, e cita Fo
 
 ## O que fica incerto
 
-A autoria da falsificação não está provada: Ohman é o nome mais citado, mas não há confissão. As conclusões de Wolter, de 2003, contestam o consenso, mas não o alteraram. A pedra não prova que nórdicos tenham chegado a Minnesota em 1362, e esta matéria também não afirma que tenham chegado.
+A autoria da falsificação não está provada: Ohman é o nome mais citado, mas não há confissão. As conclusões de Wolter, de 2003, contestam o consenso, mas não o alteraram. A pedra não prova que nórdicos tenham chegado a Minnesota em 1362, e esta história também não afirma que tenham chegado.
 
 Para apagar números repetidos até a pedra ficar decifrada, jogue [As runas apagadas](/pt/jogo-as-runas-apagadas/).

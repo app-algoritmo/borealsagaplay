@@ -13,7 +13,7 @@ fontes:
 tags: [naglfar, ragnarök, hrymr, ship, nails, muspell]
 ---
 
-Naglfar is a ship of Norse mythology, made from the nails of the dead, which is to sail at Ragnarök, the final battle. The source consulted for this piece gathers what the Völuspá, the Prose Edda and modern studies say about it. This piece shows what the texts state and what scholars debate.
+Naglfar is a ship of Norse mythology, made from the nails of the dead, which is to sail at Ragnarök, the final battle. The source consulted for this story gathers what the Völuspá, the Prose Edda and modern studies say about it. This piece shows what the texts state and what scholars debate.
 
 ## The ship in the poems and the Edda
 

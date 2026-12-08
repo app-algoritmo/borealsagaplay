@@ -14,7 +14,7 @@ fontes:
 tags: [ratatoskr, squirrel, yggdrasil, níðhöggr, veðrfölnir, grímnismál, gylfaginning]
 ---
 
-Ratatoskr is a squirrel of Norse mythology who lives in the tree Yggdrasil. This piece uses two sources, an entry of an encyclopaedia in English and a text of the site Skjalden on the tree. What is a scholars' theory is said to be a theory.
+Ratatoskr is a squirrel of Norse mythology who lives in the tree Yggdrasil. This story uses two sources, an entry of an encyclopaedia in English and a text of the site Skjalden on the tree. What is a scholars' theory is said to be a theory.
 
 ## What the texts say
 

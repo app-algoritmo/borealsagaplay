@@ -13,7 +13,7 @@ fontes:
 tags: [kalevipoeg, kreutzwald, estisk epos, estland, faehlmann, folklore]
 ---
 
-*Kalevipoeg* er Estlands nasjonale epos, satt sammen av Friedrich Reinhold Kreutzwald etter 1850. Det forteller om bragdene til en kjempehelt, sønn av Kalev. Kilden som er brukt til denne saken, beskriver hvordan verket ble til, versjonene og bruken i landets historie. Saken skiller mellom det kilden sier, og det den lar stå som mening eller tvil.
+*Kalevipoeg* er Estlands nasjonale epos, satt sammen av Friedrich Reinhold Kreutzwald etter 1850. Det forteller om bragdene til en kjempehelt, sønn av Kalev. Kilden som er brukt til denne saken, beskriver hvordan verket ble til, versjonene og bruken i landets historie. Historien skiller mellom det kilden sier, og det den lar stå som mening eller tvil.
 
 ## Hvordan det ble til
 

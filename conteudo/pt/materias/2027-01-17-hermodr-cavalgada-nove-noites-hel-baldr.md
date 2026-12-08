@@ -35,7 +35,7 @@ O artigo lista outras menções. No *Hyndluljóð*, estrofe 2, o nome parece des
 
 ## Termos
 
-*Sleipnir* é o cavalo de Odin que Hermóðr monta; *Gjöll* é a ponte coberta de ouro; *Móðguðr* é a donzela que a guarda; *Draupnir* é o anel que Baldr devolve. O artigo não trata de outras fontes, como a *Skáldskaparmál* ou a *Gesta Danorum*, e por isso esta matéria também não as trata. O que ela apresenta é a cena da *Gylfaginning* e as menções de nomes parecidos em três outros textos.
+*Sleipnir* é o cavalo de Odin que Hermóðr monta; *Gjöll* é a ponte coberta de ouro; *Móðguðr* é a donzela que a guarda; *Draupnir* é o anel que Baldr devolve. O artigo não trata de outras fontes, como a *Skáldskaparmál* ou a *Gesta Danorum*, e por isso esta história também não as trata. O que ela apresenta é a cena da *Gylfaginning* e as menções de nomes parecidos em três outros textos.
 
 ## O que fica incerto
 

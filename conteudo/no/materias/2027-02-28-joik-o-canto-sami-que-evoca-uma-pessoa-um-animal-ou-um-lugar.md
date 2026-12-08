@@ -14,7 +14,7 @@ fontes:
 tags: [joik, samisk, luohti, vuelie, noaide, musikk]
 ---
 
-Joik, også skrevet yoik, er en tradisjonell sangform hos samene, et folk i Nord-Europa, i Sápmi. Denne saken bruker to kilder, et oppslag i et leksikon på engelsk og en tekst fra nettstedet Nordics.info. Begge peker på feil eller hull, og de er markert.
+Joik, også skrevet yoik, er en tradisjonell sangform hos samene, et folk i Nord-Europa, i Sápmi. Denne historien bruker to kilder, et oppslag i et leksikon på engelsk og en tekst fra nettstedet Nordics.info. Begge peker på feil eller hull, og de er markert.
 
 ## Hva det er
 

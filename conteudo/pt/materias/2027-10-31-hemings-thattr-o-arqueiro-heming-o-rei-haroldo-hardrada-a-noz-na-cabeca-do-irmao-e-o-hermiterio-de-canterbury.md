@@ -14,7 +14,7 @@ fontes:
 tags: [Hemings þáttr, Heming Áslaksson, Haroldo Hardrada, Stamford Bridge, Flateyjarbók, tiro com arco, conto islandês]
 ---
 
-Entre os pequenos contos que os islandeses chamavam de *þættir*, o de Heming é um dos que mais se parecem com um filme de aventura: tem um herói escondido, um rei que quer provar a força dele, provas de tiro, um salto num precipício e uma guerra de verdade ao fundo. O *Hemings þáttr Áslákssonar* é uma prosa islandesa do século XIII, segundo a ficha da base Arlima. Esta matéria segue a tradução inglesa de Vigfússon e Powell e diz com cuidado o que é conto e o que é história.
+Entre os pequenos contos que os islandeses chamavam de *þættir*, o de Heming é um dos que mais se parecem com um filme de aventura: tem um herói escondido, um rei que quer provar a força dele, provas de tiro, um salto num precipício e uma guerra de verdade ao fundo. O *Hemings þáttr Áslákssonar* é uma prosa islandesa do século XIII, segundo a ficha da base Arlima. Esta história segue a tradução inglesa de Vigfússon e Powell e diz com cuidado o que é conto e o que é história.
 
 ## O filho escondido
 

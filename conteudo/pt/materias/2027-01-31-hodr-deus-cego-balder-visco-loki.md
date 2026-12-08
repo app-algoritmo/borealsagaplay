@@ -13,7 +13,7 @@ fontes:
 tags: [höðr, baldr, loki, váli, visco, edda]
 ---
 
-Höðr, em nórdico antigo *Höðr*, é um deus cego da mitologia nórdica, filho de Odin. É conhecido por um único ato, que o liga ao fim de Baldr, o mais amado dos deuses. A fonte consultada para esta matéria reúne o que a Edda em prosa, a Edda poética e a obra de Saxo Gramático dizem sobre ele. A matéria separa o que cada texto afirma do que os estudiosos apenas supõem.
+Höðr, em nórdico antigo *Höðr*, é um deus cego da mitologia nórdica, filho de Odin. É conhecido por um único ato, que o liga ao fim de Baldr, o mais amado dos deuses. A fonte consultada para esta história reúne o que a Edda em prosa, a Edda poética e a obra de Saxo Gramático dizem sobre ele. Esta história separa o que cada texto afirma do que os estudiosos apenas supõem.
 
 ## O dardo de visco
 
@@ -33,7 +33,7 @@ No livro 3 da *Gesta Danorum*, Saxo conta algo muito diferente. Hotherus é ali 
 
 ## Outras menções
 
-O texto *Hversu Noregr byggðist* faz de Höðr governante de Haðaland, na Noruega. O nome é ligado à palavra *höð*, que quer dizer "batalha". A fonte também cita uma hipótese de Rydberg sobre o poema Húsdrápa, de Ulfr Uggason, composto por volta de 990, mas a matéria não entra em seus detalhes.
+O texto *Hversu Noregr byggðist* faz de Höðr governante de Haðaland, na Noruega. O nome é ligado à palavra *höð*, que quer dizer "batalha". A fonte também cita uma hipótese de Rydberg sobre o poema Húsdrápa, de Ulfr Uggason, composto por volta de 990, mas esta história não entra em seus detalhes.
 
 ## Termos
 

@@ -13,7 +13,7 @@ fontes:
 tags: [hallfreðar saga, hallfreðr, skald, óláfr tryggvason, conversion, hákon sigurðarson]
 ---
 
-*Hallfreðar saga vandræðaskálds* is an Icelandic saga about the poet Hallfreðr, who lived from about 965 to about 1007. The source consulted for this piece summarises the life the saga gives him, the manuscripts that preserve it and the questions raised by scholars. This piece separates what the saga tells from what the source treats as established.
+*Hallfreðar saga vandræðaskálds* is an Icelandic saga about the poet Hallfreðr, who lived from about 965 to about 1007. The source consulted for this story summarises the life the saga gives him, the manuscripts that preserve it and the questions raised by scholars. This story separates what the saga tells from what the source treats as established.
 
 ## The poet and the three chiefs
 

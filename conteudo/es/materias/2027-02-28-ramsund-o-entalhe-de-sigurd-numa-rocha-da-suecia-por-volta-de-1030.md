@@ -13,7 +13,7 @@ fontes:
 tags: [ramsund, sigurd, fáfnir, pedras de sigurd, södermanland, runas]
 ---
 
-En una roca plana cerca de Ramsund, en el municipio de Eskilstuna, en Södermanland, Suecia, hay un grabado con escenas de la leyenda de Sigurd. El artículo usa una fuente, una entrada de una enciclopedia en inglés sobre las piedras de Sigurd. El grabado es arqueología, y la leyenda que muestra es ficción de tradición.
+En una roca plana cerca de Ramsund, en el municipio de Eskilstuna, en Södermanland, Suecia, hay un grabado con escenas de la leyenda de Sigurd. La historia usa una fuente, una entrada de una enciclopedia en inglés sobre las piedras de Sigurd. El grabado es arqueología, y la leyenda que muestra es ficción de tradición.
 
 ## Las piedras de Sigurd
 

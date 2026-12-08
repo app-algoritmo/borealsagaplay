@@ -15,7 +15,7 @@ fontes:
 tags: [marbendill, marmennill, merman, icelandic folklore, jón árnason, hálfs saga, landnámabók]
 ---
 
-In Iceland, the *marbendill* is a merman: a small being who lives in the water and appears only when a fisherman hooks him by chance. Tradition gives him two powers. He knows the future and what is hidden, and he laughs at people who do foolish things. This text gathers what I read about him, with attention to a famous tale by Jón Árnason.
+In Iceland, the *marbendill* is a merman: a small being who lives in the water and appears only when a fisherman hooks him by chance. Tradition gives him two powers. He knows the future and what is hidden, and he laughs at people who do foolish things. This text gathers what the sources say about him, with attention to a famous tale by Jón Árnason.
 
 ## One name, several forms
 

@@ -15,7 +15,7 @@ fontes:
 tags: [scar, sanday, orknøyene, båtgrav, viking, arkeologi]
 ---
 
-Båtgraven på Scar ligger nær landsbyen Scar, på øya Sanday i Orknøyene i Skottland, på stranden The Crook, omtrent 1 km nordøst for landsbyen. Denne saken følger artikkelen «Scar boat burial», som gir få tall, men ganske presise.
+Båtgraven på Scar ligger nær landsbyen Scar, på øya Sanday i Orknøyene i Skottland, på stranden The Crook, omtrent 1 km nordøst for landsbyen. Denne historien følger artikkelen «Scar boat burial», som gir få tall, men ganske presise.
 
 ## Hvordan den ble funnet
 

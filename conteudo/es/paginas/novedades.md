@@ -1,7 +1,7 @@
 ---
 titulo: Novedades
 resumo: 'Qué hay de nuevo en Boreal Saga Play: juegos, historias, idiomas y funciones. Se actualiza con cada novedad.'
-olho: Boletín de Boreal Saga Play
+olho: Novedades de Boreal Saga Play
 template: novidades
 atualizado: 08-12-2026
 itens:

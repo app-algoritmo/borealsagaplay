@@ -13,7 +13,7 @@ fontes:
 tags: [bárðar saga, snæfellsjökull, gestr, raknarr, olavo tryggvason, islândia]
 ---
 
-La Bárðar saga Snæfellsáss, llamada también Bárðar saga Snæfellsáss ok Gests, es una saga tardía de los islandeses, con elementos legendarios. La fuente consultada para este artículo la divide en dos partes, probablemente de autores distintos: los capítulos 1 a 10, la Bárðar saga, giran en torno a Bárðr, y los capítulos 11 a 20, la Gests saga Bárðarsonar, en torno a su hijo, Gestr. La primera parte transcurre en Snæfellsnes, en Islandia. El artículo separa lo que la fuente afirma de lo que deja abierto.
+La Bárðar saga Snæfellsáss, llamada también Bárðar saga Snæfellsáss ok Gests, es una saga tardía de los islandeses, con elementos legendarios. La fuente consultada para este artículo la divide en dos partes, probablemente de autores distintos: los capítulos 1 a 10, la Bárðar saga, giran en torno a Bárðr, y los capítulos 11 a 20, la Gests saga Bárðarsonar, en torno a su hijo, Gestr. La primera parte transcurre en Snæfellsnes, en Islandia. La historia separa lo que la fuente afirma de lo que deja abierto.
 
 ## Quién es Bárðr
 

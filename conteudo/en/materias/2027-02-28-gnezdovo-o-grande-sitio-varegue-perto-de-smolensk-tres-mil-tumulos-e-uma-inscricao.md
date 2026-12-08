@@ -13,7 +13,7 @@ fontes:
 tags: [gnezdovo, smolensk, varangians, rus, burial mounds, dnieper route]
 ---
 
-Gnezdovo is an archaeological site near the village of Gnezdovo, in Smolensk district, in Russia. This piece uses one source, an entry of an encyclopaedia in English, and notes where the entry itself warns that citations are missing or that there is debate among scholars.
+Gnezdovo is an archaeological site near the village of Gnezdovo, in Smolensk district, in Russia. This story uses one source, an entry of an encyclopaedia in English, and notes where the entry itself warns that citations are missing or that there is debate among scholars.
 
 ## Where it is and what it was
 

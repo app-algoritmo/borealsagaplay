@@ -15,7 +15,7 @@ fontes:
 tags: [marbendill, marmennill, havmann, islandsk folketro, jón árnason, hálfs saga, landnámabók]
 ---
 
-På Island er *marbendillen* en havmann: et lite vesen som bor i vannet og bare dukker opp når en fisker får det på kroken ved en tilfeldighet. Tradisjonen gir ham to krefter. Han kjenner framtiden og det som er skjult, og han ler av folk som gjør dumme ting. Denne teksten samler det jeg leste om ham, med vekt på en kjent fortelling av Jón Árnason.
+På Island er *marbendillen* en havmann: et lite vesen som bor i vannet og bare dukker opp når en fisker får det på kroken ved en tilfeldighet. Tradisjonen gir ham to krefter. Han kjenner framtiden og det som er skjult, og han ler av folk som gjør dumme ting. Denne teksten samler det kildene sier om ham, med vekt på en kjent fortelling av Jón Árnason.
 
 ## Ett navn, flere former
 

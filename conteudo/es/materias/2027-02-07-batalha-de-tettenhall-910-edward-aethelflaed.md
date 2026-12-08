@@ -15,7 +15,7 @@ fontes:
 tags: [tettenhall, 910, edward o velho, æthelflæd, mércia, danelaw]
 ---
 
-La batalla de Tettenhall se libró el 5 de agosto de 910, cerca de Tettenhall, en Staffordshire, Inglaterra. Se conoce también como batalla de Wednesfield o Wōdnesfeld. De un lado estaba un ejército aliado de Wessex, bajo el rey Edward, y de Mercia, bajo su hermana, Æthelflæd. Del otro, vikingos del norte, de Northumbria. El artículo usa tres fuentes, dos de referencia y una de divulgación, y separa lo que afirman de lo que dejan abierto.
+La batalla de Tettenhall se libró el 5 de agosto de 910, cerca de Tettenhall, en Staffordshire, Inglaterra. Se conoce también como batalla de Wednesfield o Wōdnesfeld. De un lado estaba un ejército aliado de Wessex, bajo el rey Edward, y de Mercia, bajo su hermana, Æthelflæd. Del otro, vikingos del norte, de Northumbria. La historia usa tres fuentes, dos de referencia y una de divulgación, y separa lo que afirman de lo que dejan abierto.
 
 ## El contexto
 

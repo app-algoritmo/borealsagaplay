@@ -15,7 +15,7 @@ fontes:
 tags: [valemon, white bear, asbjørnsen and moe, norwegian folk tale, setesdal, fairy tale]
 ---
 
-White-Bear-King-Valemon, in Norwegian Kvitebjørn kong Valemon, is a Norwegian fairy tale published as no. 90 in Norske Folke-Eventyr, Ny Samling, by Asbjørnsen and Moe, in 1871. George Webbe Dasent translated it in Tales from the Fjeld. The best-known version was collected by the artist August Schneider in 1870, in Setesdal. Moe also noted a variant from Bygland, summarized in the second edition, of 1852. This piece follows the article on the tale.
+White-Bear-King-Valemon, in Norwegian Kvitebjørn kong Valemon, is a Norwegian fairy tale published as no. 90 in Norske Folke-Eventyr, Ny Samling, by Asbjørnsen and Moe, in 1871. George Webbe Dasent translated it in Tales from the Fjeld. The best-known version was collected by the artist August Schneider in 1870, in Setesdal. Moe also noted a variant from Bygland, summarized in the second edition, of 1852. This story follows the article on the tale.
 
 ## The plot
 

@@ -14,7 +14,7 @@ fontes:
 tags: [ponte de ravning, ravning enge, harald dente azul, dendrocronologia, jelling, dinamarca]
 ---
 
-A ponte de Ravning Enge, em dinamarquês *Ravningbroen*, foi uma ponte de madeira no vale do rio Vejle, na Jutlândia, Dinamarca. Ficava a cerca de dez quilômetros ao sul de Jelling, perto da aldeia de Ravning, e cruzava as várzeas de Ravning Enge. Segundo a primeira fonte, foi a ponte mais longa da Dinamarca até a construção da ponte do Pequeno Belt, em 1935. Hoje existe um trecho reconstruído. A matéria usa duas fontes, uma enciclopédia em inglês e o texto do Museu dos Navios Vikings, e separa o que elas afirmam do que deixam em aberto.
+A ponte de Ravning Enge, em dinamarquês *Ravningbroen*, foi uma ponte de madeira no vale do rio Vejle, na Jutlândia, Dinamarca. Ficava a cerca de dez quilômetros ao sul de Jelling, perto da aldeia de Ravning, e cruzava as várzeas de Ravning Enge. Segundo a primeira fonte, foi a ponte mais longa da Dinamarca até a construção da ponte do Pequeno Belt, em 1935. Hoje existe um trecho reconstruído. Esta história usa duas fontes, uma enciclopédia em inglês e o texto do Museu dos Navios Vikings, e separa o que elas afirmam do que deixam em aberto.
 
 ## As medidas
 

@@ -14,7 +14,7 @@ fontes:
 tags: [papar, irske munker, island, landnámabók, íslendingabók, landnåm, ingólfur]
 ---
 
-Papar er «kristne menn» nevnt i Islands middelalderkilder som innbyggere på øya før nordboerne kom. Artikkelen bruker to kilder, et oppslag i et leksikon på engelsk og en tekst fra nettstedet Hurstwic om landnåmet på Island, og skiller mellom det de sier, og det de lar stå åpent.
+Papar er «kristne menn» nevnt i Islands middelalderkilder som innbyggere på øya før nordboerne kom. Historien bruker to kilder, et oppslag i et leksikon på engelsk og en tekst fra nettstedet Hurstwic om landnåmet på Island, og skiller mellom det de sier, og det de lar stå åpent.
 
 ## Hva de skriftlige kildene sier
 

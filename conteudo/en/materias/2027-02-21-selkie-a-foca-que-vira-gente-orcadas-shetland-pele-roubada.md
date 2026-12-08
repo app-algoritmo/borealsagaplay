@@ -14,7 +14,7 @@ fontes:
 tags: [selkie, seal, orkney, shetland, selch, kópakonan, sule skerry]
 ---
 
-Selkies are beings of the folklore of the northern isles of Scotland, described as seals that change shape. This piece uses two sources, an entry of an encyclopaedia in English and a text of the site My Voyage Scotland. The theories of origin are marked as speculation.
+Selkies are beings of the folklore of the northern isles of Scotland, described as seals that change shape. This story uses two sources, an entry of an encyclopaedia in English and a text of the site My Voyage Scotland. The theories of origin are marked as speculation.
 
 ## The name and the place
 

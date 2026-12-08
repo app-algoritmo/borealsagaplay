@@ -15,7 +15,7 @@ fontes:
 tags: [valemon, kvitebjørn, asbjørnsen og moe, folkeeventyr, setesdal, eventyr]
 ---
 
-Kvitebjørn kong Valemon er et norsk eventyr utgitt som nr. 90 i Norske Folke-Eventyr, Ny Samling, av Asbjørnsen og Moe, i 1871. George Webbe Dasent oversatte det i Tales from the Fjeld. Den mest kjente versjonen ble samlet inn av kunstneren August Schneider i 1870, i Setesdal. Moe noterte også en variant fra Bygland, oppsummert i andre utgave, fra 1852. Denne saken følger artikkelen om eventyret.
+Kvitebjørn kong Valemon er et norsk eventyr utgitt som nr. 90 i Norske Folke-Eventyr, Ny Samling, av Asbjørnsen og Moe, i 1871. George Webbe Dasent oversatte det i Tales from the Fjeld. Den mest kjente versjonen ble samlet inn av kunstneren August Schneider i 1870, i Setesdal. Moe noterte også en variant fra Bygland, oppsummert i andre utgave, fra 1852. Denne historien følger artikkelen om eventyret.
 
 ## Handlingen
 
