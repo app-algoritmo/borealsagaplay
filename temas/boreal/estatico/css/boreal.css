@@ -882,3 +882,7 @@ body.noite .nav,body.pergaminho .nav{border-bottom-color:#fff}
     radial-gradient(1px 1px at 3% 76%,rgba(255,255,255,.6),transparent 60%),
     radial-gradient(1.2px 1.2px at 52% 80%,rgba(255,255,255,.6),transparent 60%);}
 @media(max-width:640px){.masthead{padding-bottom:58px}}
+
+/* Barra de ícones mais perto da tela do jogo */
+.cabeca-materia:has(.barra-jogo)+.texto-editorial{padding-top:0}
+.cabeca-materia:has(.barra-jogo)+.texto-editorial .jogo{margin-top:14px}
