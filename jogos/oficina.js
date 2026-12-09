@@ -319,10 +319,10 @@
 
   /* ---------- retrato viking (a foto fica no aparelho: nada é enviado) ---------- */
   var TR = {
-    pt: { tirar: '📷 Tirar selfie', escolher: '🖼️ Escolher foto', priv: 'A foto fica no seu aparelho: nada é enviado a nenhum servidor.', dica: 'Arraste o capacete até a sua cabeça. Com dois dedos (ou o controle de tamanho) ajuste o encaixe.', capacete: 'Capacete', capOp: ['Ferro', 'Pele', 'Faixa', 'Nenhum'], barba: 'Barba', barOp: ['Nenhuma', 'Curta', 'Longa', 'Tranças'], cor: 'Cor do cabelo e da barba', corOp: ['Loiro', 'Ruivo', 'Castanho', 'Preto', 'Grisalho'], guerra: 'Pintura de guerra', cic: 'Cicatriz', tat: 'Tatuagem', tatOp: ['Nenhuma', 'Runas', 'Valknut', 'Tribal'], filtro: 'Estilo', filOp: ['Ilustração', 'Cor', 'Gravura', 'Gelo'], tam: 'Tamanho', giro: 'Girar', hor: 'Esquerda / direita', ver: 'Cima / baixo', nome: 'Seu nome (opcional, vai na faixa de baixo)', gen: 'Nome viking para', trocar: 'Trocar foto', erro: 'Não consegui abrir essa imagem.' },
-    en: { tirar: '📷 Take a selfie', escolher: '🖼️ Choose a photo', priv: 'Your photo stays on your device: nothing is uploaded to any server.', dica: 'Drag the helmet onto your head. Use two fingers (or the size slider) to fit it.', capacete: 'Helmet', capOp: ['Iron', 'Fur', 'Headband', 'None'], barba: 'Beard', barOp: ['None', 'Short', 'Long', 'Braided'], cor: 'Hair and beard color', corOp: ['Blond', 'Red', 'Brown', 'Black', 'Grey'], guerra: 'War paint', cic: 'Scar', tat: 'Tattoo', tatOp: ['None', 'Runes', 'Valknut', 'Tribal'], filtro: 'Style', filOp: ['Illustration', 'Color', 'Engraving', 'Frost'], tam: 'Size', giro: 'Rotate', hor: 'Left / right', ver: 'Up / down', nome: 'Your name (optional, goes on the bottom banner)', gen: 'Viking name for', trocar: 'Change photo', erro: 'I could not open that image.' },
-    no: { tirar: '📷 Ta en selfie', escolher: '🖼️ Velg et bilde', priv: 'Bildet blir på enheten din: ingenting lastes opp til noen server.', dica: 'Dra hjelmen på plass over hodet. Bruk to fingre (eller størrelsesglideren) for å justere.', capacete: 'Hjelm', capOp: ['Jern', 'Pels', 'Pannebånd', 'Ingen'], barba: 'Skjegg', barOp: ['Ingen', 'Kort', 'Langt', 'Flettet'], cor: 'Hår- og skjeggfarge', corOp: ['Blond', 'Rød', 'Brun', 'Svart', 'Grå'], guerra: 'Krigsmaling', cic: 'Arr', tat: 'Tatovering', tatOp: ['Ingen', 'Runer', 'Valknut', 'Tribal'], filtro: 'Stil', filOp: ['Illustrasjon', 'Farge', 'Gravyr', 'Frost'], tam: 'Størrelse', giro: 'Roter', hor: 'Venstre / høyre', ver: 'Opp / ned', nome: 'Navnet ditt (valgfritt, kommer på banneret nederst)', gen: 'Vikingnavn for', trocar: 'Bytt bilde', erro: 'Jeg kunne ikke åpne det bildet.' },
-    es: { tirar: '📷 Hacerme un selfie', escolher: '🖼️ Elegir una foto', priv: 'La foto se queda en tu dispositivo: no se sube a ningún servidor.', dica: 'Arrastra el casco hasta tu cabeza. Con dos dedos (o el control de tamaño) ajústalo.', capacete: 'Casco', capOp: ['Hierro', 'Piel', 'Cinta', 'Ninguno'], barba: 'Barba', barOp: ['Ninguna', 'Corta', 'Larga', 'Trenzas'], cor: 'Color del pelo y la barba', corOp: ['Rubio', 'Pelirrojo', 'Castaño', 'Negro', 'Canoso'], guerra: 'Pintura de guerra', cic: 'Cicatriz', tat: 'Tatuaje', tatOp: ['Ninguno', 'Runas', 'Valknut', 'Tribal'], filtro: 'Estilo', filOp: ['Ilustración', 'Color', 'Grabado', 'Hielo'], tam: 'Tamaño', giro: 'Girar', hor: 'Izquierda / derecha', ver: 'Arriba / abajo', nome: 'Tu nombre (opcional, va en la franja inferior)', gen: 'Nombre vikingo para', trocar: 'Cambiar foto', erro: 'No pude abrir esa imagen.' }
+    pt: { tirar: '📷 Tirar selfie', escolher: '🖼️ Escolher foto', priv: 'A foto fica no seu aparelho: nada é enviado a nenhum servidor.', dica: 'Arraste o capacete até a sua cabeça. Com dois dedos (ou o controle de tamanho) ajuste o encaixe.', capacete: 'Capacete', capOp: ['Nenhum', 'Ferro', 'Pele', 'Faixa'], barba: 'Barba', barOp: ['Nenhuma', 'Curta', 'Longa', 'Tranças'], cor: 'Cor do cabelo e da barba', corOp: ['Loiro', 'Ruivo', 'Castanho', 'Preto', 'Grisalho'], guerra: 'Pintura de guerra', cic: 'Cicatriz', tat: 'Tatuagem', tatOp: ['Nenhuma', 'Runas', 'Valknut', 'Tribal'], filtro: 'Estilo', filOp: ['Cor', 'Gravura', 'Gelo', 'Ilustração'], fundo: 'Cenário', fundoOp: ['Fiorde', 'Aurora', 'Salão', 'Foto original'], prep: 'Preparando o cenário…', tam: 'Tamanho', giro: 'Girar', hor: 'Esquerda / direita', ver: 'Cima / baixo', nome: 'Seu nome (opcional, vai na faixa de baixo)', gen: 'Nome viking para', trocar: 'Trocar foto', erro: 'Não consegui abrir essa imagem.' },
+    en: { tirar: '📷 Take a selfie', escolher: '🖼️ Choose a photo', priv: 'Your photo stays on your device: nothing is uploaded to any server.', dica: 'Drag the helmet onto your head. Use two fingers (or the size slider) to fit it.', capacete: 'Helmet', capOp: ['None', 'Iron', 'Fur', 'Headband'], barba: 'Beard', barOp: ['None', 'Short', 'Long', 'Braided'], cor: 'Hair and beard color', corOp: ['Blond', 'Red', 'Brown', 'Black', 'Grey'], guerra: 'War paint', cic: 'Scar', tat: 'Tattoo', tatOp: ['None', 'Runes', 'Valknut', 'Tribal'], filtro: 'Style', filOp: ['Color', 'Engraving', 'Frost', 'Illustration'], fundo: 'Scene', fundoOp: ['Fjord', 'Aurora', 'Hall', 'Original photo'], prep: 'Preparing the scene…', tam: 'Size', giro: 'Rotate', hor: 'Left / right', ver: 'Up / down', nome: 'Your name (optional, goes on the bottom banner)', gen: 'Viking name for', trocar: 'Change photo', erro: 'I could not open that image.' },
+    no: { tirar: '📷 Ta en selfie', escolher: '🖼️ Velg et bilde', priv: 'Bildet blir på enheten din: ingenting lastes opp til noen server.', dica: 'Dra hjelmen på plass over hodet. Bruk to fingre (eller størrelsesglideren) for å justere.', capacete: 'Hjelm', capOp: ['Ingen', 'Jern', 'Pels', 'Pannebånd'], barba: 'Skjegg', barOp: ['Ingen', 'Kort', 'Langt', 'Flettet'], cor: 'Hår- og skjeggfarge', corOp: ['Blond', 'Rød', 'Brun', 'Svart', 'Grå'], guerra: 'Krigsmaling', cic: 'Arr', tat: 'Tatovering', tatOp: ['Ingen', 'Runer', 'Valknut', 'Tribal'], filtro: 'Stil', filOp: ['Farge', 'Gravyr', 'Frost', 'Illustrasjon'], fundo: 'Bakgrunn', fundoOp: ['Fjord', 'Nordlys', 'Hall', 'Originalbilde'], prep: 'Forbereder bakgrunnen…', tam: 'Størrelse', giro: 'Roter', hor: 'Venstre / høyre', ver: 'Opp / ned', nome: 'Navnet ditt (valgfritt, kommer på banneret nederst)', gen: 'Vikingnavn for', trocar: 'Bytt bilde', erro: 'Jeg kunne ikke åpne det bildet.' },
+    es: { tirar: '📷 Hacerme un selfie', escolher: '🖼️ Elegir una foto', priv: 'La foto se queda en tu dispositivo: no se sube a ningún servidor.', dica: 'Arrastra el casco hasta tu cabeza. Con dos dedos (o el control de tamaño) ajústalo.', capacete: 'Casco', capOp: ['Ninguno', 'Hierro', 'Piel', 'Cinta'], barba: 'Barba', barOp: ['Ninguna', 'Corta', 'Larga', 'Trenzas'], cor: 'Color del pelo y la barba', corOp: ['Rubio', 'Pelirrojo', 'Castaño', 'Negro', 'Canoso'], guerra: 'Pintura de guerra', cic: 'Cicatriz', tat: 'Tatuaje', tatOp: ['Ninguno', 'Runas', 'Valknut', 'Tribal'], filtro: 'Estilo', filOp: ['Color', 'Grabado', 'Hielo', 'Ilustración'], fundo: 'Escenario', fundoOp: ['Fiordo', 'Aurora', 'Salón', 'Foto original'], prep: 'Preparando el escenario…', tam: 'Tamaño', giro: 'Girar', hor: 'Izquierda / derecha', ver: 'Arriba / abajo', nome: 'Tu nombre (opcional, va en la franja inferior)', gen: 'Nombre vikingo para', trocar: 'Cambiar foto', erro: 'No pude abrir esa imagen.' }
   }[L];
   var RW = 1080, RH = 1350, HAIR = ['#e3bf72', '#b5461f', '#6b4423', '#1f1b1b', '#b9b9b9'];
   function tom(hex, f) { var n = parseInt(hex.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255; function c(v) { return Math.max(0, Math.min(255, Math.round(v * f))); } return 'rgb(' + c(r) + ',' + c(g) + ',' + c(b) + ')'; }
@@ -426,7 +426,7 @@
     x.restore();
   }
   function rtFiltro(c, f) {
-    var ilus = f === 0; if (ilus) rtIlustra(c); else f--;
+    var ilus = f === 3; if (ilus) rtIlustra(c);
     var x = c.getContext('2d'), d = x.getImageData(0, 0, c.width, c.height), p = d.data, i, r, g, b, l;
     for (i = 0; !ilus && i < p.length; i += 4) {
       r = p[i]; g = p[i + 1]; b = p[i + 2]; l = .3 * r + .59 * g + .11 * b;
@@ -438,9 +438,95 @@
     x.putImageData(d, 0, 0);
     var v = x.createRadialGradient(RW / 2, RH * .42, RW * .35, RW / 2, RH * .5, RW * .95); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(10,6,30,.55)'); x.fillStyle = v; x.fillRect(0, 0, RW, RH);
   }
-  function rtBase(im, f) {
-    var c = document.createElement('canvas'); c.width = RW; c.height = RH; var x = c.getContext('2d'), s = Math.max(RW / im.naturalWidth, RH / im.naturalHeight), w = im.naturalWidth * s, h = im.naturalHeight * s;
-    x.imageSmoothingQuality = 'high'; x.drawImage(im, (RW - w) / 2, (RH - h) / 2, w, h); rtFiltro(c, f); return c;
+  function rtCobrir(x, src, w, h) { var k = Math.max(RW / w, RH / h); x.drawImage(src, (RW - w * k) / 2, (RH - h * k) / 2, w * k, h * k); }
+  function rtBase(im, f, cena, mask) {
+    var c = document.createElement('canvas'); c.width = RW; c.height = RH; var x = c.getContext('2d'); x.imageSmoothingQuality = 'high';
+    if (cena < 3 && mask) {
+      rtCena(x, cena); var pc = document.createElement('canvas'); pc.width = RW; pc.height = RH; var px = pc.getContext('2d'); px.imageSmoothingQuality = 'high';
+      rtCobrir(px, im, im.naturalWidth, im.naturalHeight); px.globalCompositeOperation = 'destination-in'; px.drawImage(mask, 0, 0); x.drawImage(pc, 0, 0);
+    } else rtCobrir(x, im, im.naturalWidth, im.naturalHeight);
+    rtFiltro(c, f); return c;
+  }
+  /* separa a pessoa do fundo no próprio aparelho (modelo MediaPipe hospedado em /g/seg/); se falhar, usa um recorte oval */
+  var rtSegObj = null;
+  function rtMascara(im, cb) {
+    var feito = false;
+    function fim(m) { if (feito) return; feito = true; cb(m); }
+    function oval() {
+      var c = document.createElement('canvas'); c.width = RW; c.height = RH; var x = c.getContext('2d'); x.filter = 'none'; x.fillStyle = '#000';
+      x.beginPath(); x.ellipse(RW / 2, RH * .36, RW * .3, RH * .26, 0, 0, 7); x.fill(); x.beginPath(); x.moveTo(RW * .02, RH); x.bezierCurveTo(RW * .02, RH * .66, RW * .2, RH * .6, RW / 2, RH * .6); x.bezierCurveTo(RW * .8, RH * .6, RW * .98, RH * .66, RW * .98, RH); x.closePath(); x.fill(); return c;
+    }
+    function ir() {
+      try {
+        if (!rtSegObj) { rtSegObj = new window.SelfieSegmentation({ locateFile: function (f) { return '/g/seg/' + f; } }); rtSegObj.setOptions({ modelSelection: 0 }); }
+        rtSegObj.onResults(function (r) {
+          try {
+            var c = document.createElement('canvas'); c.width = RW; c.height = RH; var x = c.getContext('2d'); rtCobrir(x, r.segmentationMask, im.naturalWidth, im.naturalHeight);
+            var d = x.getImageData(0, 0, RW, RH), p = d.data, i, a, n = 0;
+            for (i = 0; i < p.length; i += 4) { a = (p[i + 3] - 70) / 110; a = a < 0 ? 0 : a > 1 ? 1 : a; a = a * a * (3 - 2 * a); n += a; p[i] = p[i + 1] = p[i + 2] = 0; p[i + 3] = a * 255; }
+            x.putImageData(d, 0, 0); fim(n > RW * RH * .03 ? c : oval());
+          } catch (e) { fim(oval()); }
+        });
+        var pr = rtSegObj.send({ image: im }); if (pr && pr.catch) pr.catch(function () { fim(oval()); });
+      } catch (e) { fim(oval()); }
+    }
+    setTimeout(function () { fim(oval()); }, 25000);
+    if (window.SelfieSegmentation) ir(); else { var s = document.createElement('script'); s.src = '/g/seg/selfie_segmentation.js'; s.onload = ir; s.onerror = function () { fim(oval()); }; document.head.appendChild(s); }
+  }
+  function rtDrakkar(x, cx, by, k) {
+    x.save(); x.translate(cx, by); x.scale(k, k); x.fillStyle = '#120a22'; x.strokeStyle = '#120a22';
+    x.beginPath(); x.moveTo(-200, -58); x.quadraticCurveTo(0, 10, 205, -78); x.bezierCurveTo(190, 0, 120, 28, 0, 30); x.bezierCurveTo(-120, 28, -190, 0, -200, -58); x.closePath(); x.fill();
+    x.beginPath(); x.moveTo(205, -78); x.bezierCurveTo(205, -104, 228, -126, 250, -110); x.bezierCurveTo(244, -102, 236, -100, 229, -104); x.bezierCurveTo(224, -92, 218, -84, 212, -72); x.closePath(); x.fill();
+    x.beginPath(); x.moveTo(-200, -58); x.bezierCurveTo(-214, -80, -208, -96, -192, -100); x.bezierCurveTo(-196, -88, -192, -76, -186, -66); x.closePath(); x.fill();
+    x.fillRect(-4, -230, 8, 210); x.fillRect(-96, -224, 192, 6);
+    x.fillStyle = '#7a1b1b'; x.beginPath(); x.moveTo(-90, -218); x.lineTo(90, -218); x.lineTo(84, -108); x.quadraticCurveTo(0, -96, -84, -108); x.closePath(); x.fill();
+    x.fillStyle = '#e8d8b8'; for (var i = -70; i < 80; i += 40) { x.beginPath(); x.moveTo(i, -218); x.lineTo(i + 18, -218); x.lineTo(i + 16, -104); x.lineTo(i - 2, -104); x.closePath(); x.fill(); }
+    x.lineWidth = 2; x.beginPath(); x.moveTo(0, -230); x.lineTo(-198, -62); x.moveTo(0, -230); x.lineTo(206, -80); x.stroke();
+    for (var t = .1; t < .95; t += .08) { var u = 1 - t, px = u * u * -200 + t * t * 205, py = u * u * -58 + 2 * u * t * 10 + t * t * -78; x.fillStyle = ((t * 12) | 0) % 2 ? '#c9a227' : '#8a1c1c'; x.beginPath(); x.arc(px, py + 12, 9, 0, 7); x.fill(); x.strokeStyle = '#120a22'; x.lineWidth = 1.5; x.stroke(); }
+    x.restore();
+  }
+  function rtEscudo(x, cx, cy, r, cor) {
+    x.save(); x.fillStyle = cor; x.strokeStyle = '#1e1208'; x.lineWidth = 4; x.beginPath(); x.arc(cx, cy, r, 0, 7); x.fill(); x.stroke();
+    x.strokeStyle = 'rgba(232,216,184,.8)'; x.lineWidth = 6; x.beginPath(); x.moveTo(cx - r, cy); x.lineTo(cx + r, cy); x.moveTo(cx, cy - r); x.lineTo(cx, cy + r); x.stroke();
+    var g = x.createRadialGradient(cx - 4, cy - 4, 2, cx, cy, r * .28); g.addColorStop(0, '#e9edf2'); g.addColorStop(1, '#69717c'); x.fillStyle = g; x.beginPath(); x.arc(cx, cy, r * .24, 0, 7); x.fill(); x.stroke(); x.restore();
+  }
+  function rtCena(x, n) {
+    var W = RW, H = RH, i, g, k;
+    if (n === 0) {
+      var hz = H * .62; g = x.createLinearGradient(0, 0, 0, hz); g.addColorStop(0, '#2a1a55'); g.addColorStop(.35, '#9c3a7a'); g.addColorStop(.72, '#f58a3a'); g.addColorStop(1, '#ffd77a'); x.fillStyle = g; x.fillRect(0, 0, W, H);
+      g = x.createRadialGradient(W * .68, hz - 20, 10, W * .68, hz - 20, 460); g.addColorStop(0, 'rgba(255,240,190,.95)'); g.addColorStop(.25, 'rgba(255,200,110,.5)'); g.addColorStop(1, 'rgba(255,160,80,0)'); x.fillStyle = g; x.fillRect(0, 0, W, hz + 40);
+      x.fillStyle = '#fff3c8'; x.beginPath(); x.arc(W * .68, hz - 20, 66, 0, 7); x.fill();
+      [[hz - 110, '#6a3a7a'], [hz - 60, '#46285f'], [hz - 10, '#2a1840']].forEach(function (m, q) { x.fillStyle = m[1]; x.beginPath(); x.moveTo(0, hz + 2); for (i = 0; i <= W + 40; i += 36) x.lineTo(i, m[0] - Math.abs(Math.sin(i * .006 * (q + 1.4) + q * 2.2)) * (120 - q * 22) - Math.sin(i * .02 + q) * 12); x.lineTo(W, hz + 2); x.closePath(); x.fill(); });
+      g = x.createLinearGradient(0, hz, 0, H); g.addColorStop(0, '#d0724a'); g.addColorStop(.25, '#6a3f6e'); g.addColorStop(1, '#170f34'); x.fillStyle = g; x.fillRect(0, hz, W, H - hz);
+      for (i = 0; i < 24; i++) { x.fillStyle = 'rgba(255,225,160,' + (.5 - i * .02) + ')'; var rw = 230 - i * 7; x.fillRect(W * .68 - rw / 2 + Math.sin(i * 1.7) * 16, hz + 8 + i * 15, rw, 4); }
+      rtDrakkar(x, 190, hz + 34, .72);
+      x.fillStyle = '#0b0618'; for (k = 0; k < 2; k++) { var bx = k ? W + 10 : -10, dir = k ? -1 : 1; for (i = 0; i < 7; i++) { var tx = bx + dir * (i % 3) * 36, ty = hz + 30 - i * 70 + 380, tw = 90 - i * 6; x.beginPath(); x.moveTo(tx - tw / 2, ty); x.lineTo(tx, ty - 190); x.lineTo(tx + tw / 2, ty); x.closePath(); x.fill(); } }
+    } else if (n === 1) {
+      g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#040818'); g.addColorStop(.55, '#0b2a3c'); g.addColorStop(1, '#14485a'); x.fillStyle = g; x.fillRect(0, 0, W, H);
+      for (i = 0; i < 170; i++) { x.fillStyle = 'rgba(255,255,255,' + (.25 + alea(i + 900) * .7) + ')'; x.beginPath(); x.arc(alea(i) * W, alea(i + 50) * H * .65, .6 + alea(i + 80) * 1.7, 0, 7); x.fill(); }
+      [['61,255,176', 260, 0], ['124,92,255', 180, 1.4], ['0,212,255', 330, 2.6]].forEach(function (b) {
+        for (var px = 0; px <= W; px += 5) { var yc = b[1] + 150 + Math.sin(px * .006 + b[2]) * 90 + Math.sin(px * .015 + b[2] * 2) * 26, gr = x.createLinearGradient(0, yc - 300, 0, yc + 40); gr.addColorStop(0, 'rgba(' + b[0] + ',0)'); gr.addColorStop(.8, 'rgba(' + b[0] + ',.38)'); gr.addColorStop(1, 'rgba(' + b[0] + ',0)'); x.fillStyle = gr; x.fillRect(px, yc - 300, 5, 340); }
+      });
+      x.fillStyle = '#0a1a2e'; x.beginPath(); x.moveTo(0, H * .64); for (i = 0; i <= W + 30; i += 30) x.lineTo(i, H * .6 - Math.abs(Math.sin(i * .006 + 1)) * 190 - Math.sin(i * .03) * 16); x.lineTo(W, H * .64); x.closePath(); x.fill();
+      x.fillStyle = 'rgba(210,235,255,.55)'; for (i = 60; i < W; i += 30) { var ph = H * .6 - Math.abs(Math.sin(i * .006 + 1)) * 190 - Math.sin(i * .03) * 16; if (ph < H * .5) { x.beginPath(); x.moveTo(i - 24, ph + 40); x.lineTo(i, ph); x.lineTo(i + 24, ph + 40); x.closePath(); x.fill(); } }
+      g = x.createLinearGradient(0, H * .62, 0, H); g.addColorStop(0, '#3a6f88'); g.addColorStop(1, '#d9ecf7'); x.fillStyle = g; x.fillRect(0, H * .64, W, H);
+      x.fillStyle = '#04101a'; for (i = 0; i < 26; i++) { var fx = alea(i + 300) * W, fy = H * .66 + alea(i + 340) * 90, fh = 120 + alea(i + 370) * 120; for (k = 0; k < 3; k++) { x.beginPath(); x.moveTo(fx - (60 - k * 14), fy - k * fh * .28); x.lineTo(fx, fy - fh * (.5 + k * .25)); x.lineTo(fx + (60 - k * 14), fy - k * fh * .28); x.closePath(); x.fill(); } }
+      x.fillStyle = '#7d8590'; x.strokeStyle = '#2d343c'; x.lineWidth = 4; x.beginPath(); x.moveTo(840, 960); x.quadraticCurveTo(830, 700, 900, 650); x.quadraticCurveTo(980, 700, 960, 960); x.closePath(); x.fill(); x.stroke();
+      x.fillStyle = '#e8d8b8'; x.font = '700 40px ' + RUNEFONT; x.textAlign = 'center'; 'ᚠᚢᚦᚨᚱᚲ'.split('').forEach(function (ch, q) { x.fillText(ch, 900, 730 + q * 38); });
+    } else {
+      x.fillStyle = '#3a2314'; x.fillRect(0, 0, W, H);
+      for (i = 0; i < W; i += 54) { x.fillStyle = (i / 54) % 2 ? '#40281a' : '#33200f'; x.fillRect(i, 0, 52, H); x.fillStyle = 'rgba(0,0,0,.35)'; x.fillRect(i + 52, 0, 2, H); }
+      x.fillStyle = '#1a0f07'; x.fillRect(0, 0, W, 150); x.fillStyle = '#2a190c'; for (i = 0; i < 5; i++) x.fillRect(0, 20 + i * 26, W, 10);
+      x.strokeStyle = '#c9a227'; x.lineWidth = 3; x.beginPath(); for (i = 0; i <= W; i += 24) x.lineTo(i, 160 + (i / 24 % 2 ? 0 : 14)); x.stroke();
+      [['#8a1c1c', 130], ['#1f3f78', 340], ['#c9a227', 540], ['#2d6a3a', 740], ['#5b2a7a', 950]].forEach(function (e, q) { rtEscudo(x, e[1], 330 + (q % 2 ? 30 : 0), 84, e[0]); });
+      x.fillStyle = '#c9a227'; x.font = '700 46px ' + RUNEFONT; x.textAlign = 'center'; x.fillText('ᛒᛟᚱᛖᚨᛚ ᛋᚨᚷᚨ', W / 2, 520);
+      [90, W - 90].forEach(function (tx) {
+        var gl = x.createRadialGradient(tx, 720, 10, tx, 720, 520); gl.addColorStop(0, 'rgba(255,170,60,.55)'); gl.addColorStop(1, 'rgba(255,120,20,0)'); x.fillStyle = gl; x.fillRect(0, 150, W, H);
+        x.fillStyle = '#1e1208'; x.fillRect(tx - 7, 770, 14, 300);
+        var fg = x.createRadialGradient(tx, 735, 4, tx, 730, 56); fg.addColorStop(0, '#fff3b0'); fg.addColorStop(.5, '#ffa21f'); fg.addColorStop(1, 'rgba(220,60,0,0)'); x.fillStyle = fg; x.beginPath(); x.moveTo(tx, 640); x.quadraticCurveTo(tx + 50, 720, tx + 24, 770); x.lineTo(tx - 24, 770); x.quadraticCurveTo(tx - 50, 720, tx, 640); x.fill();
+      });
+      g = x.createLinearGradient(0, H * .8, 0, H); g.addColorStop(0, '#2a180a'); g.addColorStop(1, '#120a04'); x.fillStyle = g; x.fillRect(0, H * .8, W, H);
+    }
   }
   function rtFit(x, t, max, px, fam, peso) { var s = px; x.font = peso + ' ' + s + 'px ' + fam; while (x.measureText(t).width > max && s > 20) { s -= 2; x.font = peso + ' ' + s + 'px ' + fam; } }
   function rtDesenhar(c, S, base) {
@@ -450,9 +536,9 @@
     if (S.guerra) rtGuerra(x);
     if (S.tat) rtTatuagem(x, S.tat);
     if (S.cic) rtCicatriz(x);
-    rtCabelo(x, cor, S.cap >= 2);
+    if (S.cap) rtCabelo(x, cor, S.cap === 3);
     if (S.bar) rtBarba(x, S.bar, cor);
-    if (S.cap === 0) rtFerro(x); else if (S.cap === 1) rtPele(x); else if (S.cap === 2) rtFaixa(x);
+    if (S.cap === 1) rtFerro(x); else if (S.cap === 2) rtPele(x); else if (S.cap === 3) rtFaixa(x);
     x.restore();
     x.strokeStyle = '#f5a800'; x.lineWidth = 10; x.strokeRect(30, 30, RW - 60, RH - 60);
     var g = x.createLinearGradient(0, RH - 260, 0, RH - 30); g.addColorStop(0, 'rgba(42,26,85,.0)'); g.addColorStop(.25, 'rgba(42,26,85,.88)'); g.addColorStop(1, 'rgba(42,26,85,.96)'); x.fillStyle = g; x.fillRect(35, RH - 260, RW - 70, 225);
@@ -462,7 +548,7 @@
     x.fillStyle = 'rgba(255,255,255,.9)'; x.font = '800 30px system-ui,sans-serif'; x.fillText('borealsagaplay.com', RW / 2, RH - 54);
   }
   function ferramentaRetrato(box) {
-    var S = { x: RW / 2, y: RH * .4, w: RW * .42, rot: 0, cap: 0, bar: 1, cor: 1, guerra: false, fil: 0, cic: false, tat: 0, gen: 'm', nome: '' }, img = null, base = null, cv, pend = false, pts = {}, d0 = 0, w0 = 0;
+    var tok = 0, mask = null, S = { x: RW / 2, y: RH * .4, w: RW * .42, rot: 0, cap: 0, bar: 1, cor: 1, guerra: false, fil: 0, cena: 0, cic: false, tat: 0, gen: 'm', nome: '' }, img = null, base = null, cv, pend = false, pts = {}, d0 = 0, w0 = 0;
     function grupo(id, rot, ops, atual, extra) {
       return '<div class="rt-g" role="radiogroup" aria-label="' + esc(rot) + '"><span class="rt-l">' + esc(rot) + '</span>' + ops.map(function (o, i) {
         return '<button type="button" role="radio" class="rt-c' + (extra === 'cor' ? ' rt-sw' : '') + (i === atual ? ' on' : '') + '" aria-checked="' + (i === atual) + '" data-g="' + id + '" data-v="' + i + '"' + (extra === 'cor' ? ' style="background:' + HAIR[i] + '" aria-label="' + esc(o) + '" title="' + esc(o) + '"' : '') + '>' + (extra === 'cor' ? '' : esc(o)) + '</button>';
@@ -472,7 +558,7 @@
     box.innerHTML = '<div class="rt"><div class="rt-ini"><button type="button" class="of-btn rt-cam">' + esc(TR.tirar) + '</button><button type="button" class="of-btn of-b2 rt-gal">' + esc(TR.escolher) + '</button>' +
       '<input type="file" accept="image/*" capture="user" hidden class="rt-fc"><input type="file" accept="image/*" hidden class="rt-fg"></div><p class="of-ajuda rt-priv">' + esc(TR.priv) + '</p><p class="of-ajuda rt-erro" role="alert" hidden>' + esc(TR.erro) + '</p>' +
       '<div class="rt-ed" hidden><div class="rt-cv"><canvas width="' + RW + '" height="' + RH + '"></canvas></div><p class="of-ajuda">' + esc(TR.dica) + '</p><div class="rt-ctl">' +
-      grupo('cap', TR.capacete, TR.capOp, S.cap) + grupo('bar', TR.barba, TR.barOp, S.bar) + grupo('cor', TR.cor, TR.corOp, S.cor, 'cor') + grupo('tat', TR.tat, TR.tatOp, S.tat) +
+      grupo('cena', TR.fundo, TR.fundoOp, S.cena) + '<p class="of-ajuda rt-prep" hidden>' + esc(TR.prep) + '</p>' + grupo('cap', TR.capacete, TR.capOp, S.cap) + grupo('bar', TR.barba, TR.barOp, S.bar) + grupo('cor', TR.cor, TR.corOp, S.cor, 'cor') + grupo('tat', TR.tat, TR.tatOp, S.tat) +
       '<div class="rt-g"><label class="rt-ck"><input type="checkbox" data-g="guerra"> ' + esc(TR.guerra) + '</label> <label class="rt-ck" style="margin-left:16px"><input type="checkbox" data-g="cic"> ' + esc(TR.cic) + '</label></div>' + grupo('fil', TR.filtro, TR.filOp, S.fil) +
       sld('w', TR.tam, 160, 1000, 2) + sld('rot', TR.giro, -35, 35, 1) + sld('x', TR.hor, 0, RW, 2) + sld('y', TR.ver, 0, RH, 2) +
       '<div class="rt-g"><label class="rt-l" for="rt-n">' + esc(TR.nome) + '</label><input type="text" id="rt-n" maxlength="40" autocomplete="off"></div>' + grupo('gen', TR.gen, [TX.masc, TX.fem], 0) +
@@ -480,12 +566,16 @@
     cv = box.querySelector('canvas');
     function sync() { box.querySelectorAll('[data-s]').forEach(function (s) { s.value = S[s.getAttribute('data-s')]; }); }
     function pedir() { if (pend || !base) return; pend = true; requestAnimationFrame(function () { pend = false; rtDesenhar(cv, S, base); }); }
-    function nova() { if (img) { base = rtBase(img, S.fil); pedir(); } }
+    function nova() { if (img) { base = rtBase(img, S.fil, S.cena, mask); pedir(); } }
+    function preparar() {
+      if (!img || S.cena > 2 || mask) return; var t = ++tok, im = img, pp = box.querySelector('.rt-prep'); pp.hidden = false;
+      rtMascara(im, function (m) { if (t !== tok || im !== img) return; mask = m; pp.hidden = true; nova(); });
+    }
     function carregar(f) {
       if (!f) return; var u = URL.createObjectURL(f), im = new Image(), er = box.querySelector('.rt-erro'); er.hidden = true;
       im.onload = function () {
-        URL.revokeObjectURL(u); img = im; S.x = RW / 2; S.y = RH * .4; S.w = RW * .42; S.rot = 0;
-        box.querySelector('.rt-ini').hidden = true; box.querySelector('.rt-ed').hidden = false; box.querySelector('.rt-priv').hidden = false; nova(); sync();
+        URL.revokeObjectURL(u); img = im; mask = null; tok++; S.x = RW / 2; S.y = RH * .4; S.w = RW * .42; S.rot = 0;
+        box.querySelector('.rt-ini').hidden = true; box.querySelector('.rt-ed').hidden = false; box.querySelector('.rt-priv').hidden = false; nova(); sync(); preparar();
         try { if ('FaceDetector' in window) new window.FaceDetector({ maxDetectedFaces: 1, fastMode: true }).detect(im).then(function (r) { var b = r && r[0] && r[0].boundingBox; if (!b) return; var s = Math.max(RW / im.naturalWidth, RH / im.naturalHeight), ox = (RW - im.naturalWidth * s) / 2, oy = (RH - im.naturalHeight * s) / 2; S.x = ox + (b.x + b.width / 2) * s; S.y = oy + (b.y + b.height * .48) * s; S.w = Math.max(160, Math.min(1000, b.width * s)); sync(); pedir(); }).catch(function () {}); } catch (e) {}
       };
       im.onerror = function () { URL.revokeObjectURL(u); er.hidden = false; };
@@ -494,11 +584,11 @@
     var fc = box.querySelector('.rt-fc'), fg = box.querySelector('.rt-fg');
     box.querySelector('.rt-cam').onclick = function () { fc.value = ''; fc.click(); }; box.querySelector('.rt-gal').onclick = function () { fg.value = ''; fg.click(); };
     fc.onchange = function () { carregar(fc.files && fc.files[0]); }; fg.onchange = function () { carregar(fg.files && fg.files[0]); };
-    box.querySelector('.rt-tr').onclick = function () { box.querySelector('.rt-ed').hidden = true; box.querySelector('.rt-ini').hidden = false; img = null; base = null; };
+    box.querySelector('.rt-tr').onclick = function () { box.querySelector('.rt-ed').hidden = true; box.querySelector('.rt-ini').hidden = false; img = null; base = null; mask = null; tok++; };
     box.querySelectorAll('.rt-c').forEach(function (b) { b.onclick = function () {
       var g = b.getAttribute('data-g'), v = +b.getAttribute('data-v'); if (g === 'gen') S.gen = v ? 'f' : 'm'; else S[g] = v;
       b.parentNode.querySelectorAll('.rt-c').forEach(function (o) { var on = o === b; o.classList.toggle('on', on); o.setAttribute('aria-checked', on); });
-      if (g === 'fil') nova(); else pedir();
+      if (g === 'fil') nova(); else if (g === 'cena') { nova(); preparar(); } else pedir();
     }; });
     box.querySelector('[data-g=guerra]').onchange = function (e) { S.guerra = e.target.checked; pedir(); };
     box.querySelector('[data-g=cic]').onchange = function (e) { S.cic = e.target.checked; pedir(); };
