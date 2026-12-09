@@ -63,6 +63,10 @@ assinatura:
 album:
   api: "https://api.dsnorge.com/boreal"
 
+clube:
+  convite: true   # teste fechado: pede código de convite
+  teste_dias: 7
+
 idiomas:
   - codigo: nb
     curto: "no"
@@ -149,6 +153,7 @@ pt:
     minha: minha-pagina
     galeria: galeria
     album: album
+    clube: clube
     of_hub: oficina-viking
     of_runas: seu-nome-em-runas
     of_nome: seu-nome-viking
@@ -1279,6 +1284,7 @@ en:
     minha: my-page
     galeria: gallery
     album: album
+    clube: club
     of_hub: viking-workshop
     of_runas: your-name-in-runes
     of_nome: your-viking-name
@@ -2409,6 +2415,7 @@ en:
     minha: min-side
     galeria: galleri
     album: album
+    clube: klubb
     of_hub: vikingverksted
     of_runas: navnet-ditt-i-runer
     of_nome: vikingnavnet-ditt
@@ -3539,6 +3546,7 @@ es:
     minha: mi-pagina
     galeria: galeria
     album: album
+    clube: club
     of_hub: taller-vikingo
     of_runas: tu-nombre-en-runas
     of_nome: tu-nombre-vikingo

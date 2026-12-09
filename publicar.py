@@ -532,7 +532,8 @@ def construir():
                            mapa, f"pagina:{chave}", cfg, curto) if chave else [])
             escrever(raiz_saida / slug / "index.html",
                      env.get_template(modelo).render(**ctx))
-            todas_urls.append(meta["url"])
+            if not meta.get("noindex"):
+                todas_urls.append(meta["url"])
             if meta.get("template") == "novidades" and meta.get("itens"):
                 gerar_feed_novidades(site, t, idioma, meta, raiz_saida / slug)
 

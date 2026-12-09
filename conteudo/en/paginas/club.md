@@ -1,0 +1,90 @@
+---
+titulo: Boreal Club
+resumo: 'The Boreal Saga Play family club: extra perks, no ads, with 7 days free.'
+olho: Closed test
+template: clube
+noindex: true
+atualizado: dezembro de 2026
+cl:
+  lead: For families who enjoy Boreal Saga Play and want to help the site grow. 7 days free, cancel any time.
+  sem_js: This page needs JavaScript to work.
+  carregando: Loading...
+  entrar_titulo: Sign in to your account
+  entrar_txt: 'It is the same account as the Sticker Album. No password: we send a link to your e-mail.'
+  email: Your e-mail
+  consent: I agree to receive the sign-in link and to the processing of my e-mail, under the
+  consent_link: privacy policy
+  entrar_botao: Send the link
+  enviado_titulo: Check your e-mail
+  enviado_txt: We sent a sign-in link. Open the message on this same device and click the link. If you cannot find it, check your spam folder.
+  conta: Account
+  sair: Sign out
+  planos_titulo: Choose your plan
+  anual_nome: Yearly
+  anual_preco: 590 kr
+  anual_per: per year
+  anual_nota: 2 months free
+  mensal_nome: Monthly
+  mensal_preco: 59 kr
+  mensal_per: per month
+  convite: Invitation code
+  convite_dica: 'The test is closed: use the code you were given.'
+  comecar: Start 7 days free
+  nota_teste: Nothing is charged during the first 7 days. Cancel any time. Card payment, through Stripe.
+  membro_titulo: You are in the Boreal Club
+  gerenciar: Manage subscription
+  ok_titulo: All set!
+  ok_txt: We are confirming your subscription. This takes a few seconds...
+  em_preparacao: In preparation
+  beneficios:
+  - icone: ᚠ
+    titulo: AI Viking Portrait
+    texto: Your photo turned into a true Viking warrior, for members only.
+    breve: true
+  - icone: ᚢ
+    titulo: Extra card packs
+    texto: More sticker packs every week to complete the Album faster.
+    breve: true
+  - icone: ᚦ
+    titulo: No ads and a certificate
+    texto: The site without ads and a printable certificate with your Viking name.
+    breve: true
+  - icone: ᚨ
+    titulo: Invite a friend, get a mug
+    texto: For every friend who takes the yearly plan through your invitation, a mug with a real coat of arms, after their refund period.
+    breve: true
+  - icone: ᚱ
+    titulo: Up to 4 profiles
+    texto: One adult account with up to 4 family profiles, each with its own progress.
+    breve: true
+  - icone: ᚲ
+    titulo: You support the site
+    texto: Your subscription pays for new stories, games and translations, without relying on ads.
+  js:
+    erro_email: That e-mail does not look valid. Please check it and try again.
+    erro_aceite: To sign in, tick the consent box.
+    erro_geral: We could not do that right now. Try again in a few minutes or write to post@borealsagaplay.com.
+    enviando: Sending...
+    aguarde: Please wait...
+    link_invalido: That link has already been used or has expired. Ask for a new one.
+    plano_anual: Yearly plan
+    plano_mensal: Monthly plan
+    teste_ate: Free trial until
+    cancela_em: 'Cancellation scheduled: access lasts until'
+    proxima: Next charge on
+    erro_convite: Invalid invitation code. Please check it and try again.
+    ok_demora: This is taking longer than usual. Reload the page in a minute; if it stays like this, write to post@borealsagaplay.com.
+    cancelado: Nothing was charged. Whenever you like, just choose a plan again.
+---
+
+## How it works
+
+**Closed test.** For now the Club opens only with an invitation code, and the perks arrive in stages, in the order of the list above.
+
+**7 days free.** We ask for your card when you start, but nothing is charged during the first 7 days. If you cancel before they end, you pay nothing.
+
+**Cancel any time**, on this page, under *Manage subscription*.
+
+**Secure payment.** You pay by card through Stripe. Boreal Saga Play never sees or stores your card details. Prices are in Norwegian kroner (NOK).
+
+**Same account as the Album.** You sign in with a link sent to your e-mail, no password, just like the Sticker Album.

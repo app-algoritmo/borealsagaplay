@@ -4,6 +4,8 @@
 define('BT', 1);
 require __DIR__ . '/comum.php';
 require __DIR__ . '/trocas.php';
+require __DIR__ . '/placar.php';
+require __DIR__ . '/clube.php';
 cors();
 if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') json(['ok' => false, 'erro' => 'metodo'], 405);
 
@@ -46,6 +48,7 @@ try {
       $ap = $c['album_paginas'] ?? ['pt' => '/pt/album/', 'en' => '/album/', 'no' => '/no/album/', 'es' => '/es/album/'];
       $pg = $ap[$idioma] ?? $ap['pt'];
       $link = $c['site'] . $pg . '#entrar=' . $tk;
+      if (($_POST['volta'] ?? '') === 'clube') $link = c_pagina($idioma) . '#entrar=' . $tk; // quem entrou pela página do Clube volta para ela
       $T = [
         'pt' => ['Seu link para o Álbum de Figurinhas', "Olá!\n\nAbra este link para entrar no seu Álbum de Figurinhas do Boreal Saga Play. Ele vale por $LINK_MIN minutos e só funciona uma vez:\n\n$link\n\nSe não foi você que pediu, ignore esta mensagem: nada será feito."],
         'en' => ['Your link to the Sticker Album', "Hello!\n\nOpen this link to sign in to your Boreal Saga Play Sticker Album. It is valid for $LINK_MIN minutes and works only once:\n\n$link\n\nIf you did not ask for it, ignore this message: nothing will happen."],
@@ -121,10 +124,14 @@ try {
   }
 
   if (strpos($acao, 'troca_') === 0) trocas_tratar($acao, $db, $id);
+  if (strpos($acao, 'placar_') === 0) placar_tratar($acao, $db, $id);
+  if (strpos($acao, 'clube_') === 0) clube_tratar($acao, $db, $id);
 
   if ($acao === 'apagar') { // direito de apagar (LGPD/GDPR): some tudo da conta
+    clube_apagar($db, $id);
     $db->prepare('DELETE FROM boreal_album_ofertas WHERE conta_id=?')->execute([$id]);
     $db->prepare('UPDATE boreal_album_ofertas SET aceita_por=NULL WHERE aceita_por=?')->execute([$id]);
+    try { $db->prepare('DELETE FROM boreal_placar WHERE conta_id=?')->execute([$id]); } catch (Throwable $e) {}
     $db->prepare('DELETE FROM boreal_album_apelidos WHERE conta_id=?')->execute([$id]);
     $db->prepare('DELETE FROM boreal_album_progresso WHERE conta_id=?')->execute([$id]);
     $db->prepare('DELETE FROM boreal_album_tokens WHERE conta_id=?')->execute([$id]);
