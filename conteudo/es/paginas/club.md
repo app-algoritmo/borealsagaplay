@@ -72,6 +72,17 @@ cl:
     erro_convite: Código de invitación no válido. Revísalo e inténtalo de nuevo.
     ok_demora: Está tardando más de lo normal. Recarga la página en un minuto; si sigue igual, escribe a post@borealsagaplay.com.
     cancelado: No se cobró nada. Cuando quieras, vuelve a elegir un plan.
+    ia_estilo: 'Estilo'
+    ia_reino: 'Reino'
+    ia_e_classico: 'Vikingo clásico'
+    ia_e_guerreiro: 'Guerrero (cicatrices y tatuajes de guerra)'
+    ia_e_jarl: 'Jefe (jarl)'
+    ia_e_volva: 'Vidente de runas'
+    ia_r_nenhum: 'Sin reino'
+    ia_r_asgard: 'Asgard (oro y cielo)'
+    ia_r_midgard: 'Midgard (bosques y fiordos)'
+    ia_r_muspelheim: 'Muspelheim (fuego y brasas)'
+    ia_r_niflheim: 'Niflheim (hielo y nieve)'
     ia_titulo: 'Retrato vikingo con IA'
     ia_txt: 'Elige una foto y la IA convierte a la persona en un guerrero o una guerrera vikinga. Puedes crear 1 retrato al día.'
     ia_aceite: 'Tengo 18 años o más, o soy responsable de la persona de la foto, y puedo usarla. La foto se envía a Google para crear el retrato y no la guardamos. El retrato terminado se guarda en tu cuenta.'

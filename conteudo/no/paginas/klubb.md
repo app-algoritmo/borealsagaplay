@@ -72,6 +72,17 @@ cl:
     erro_convite: Ugyldig invitasjonskode. Sjekk den og prøv igjen.
     ok_demora: Dette tar lenger tid enn vanlig. Last inn siden på nytt om et minutt; hvis det fortsetter, skriv til post@borealsagaplay.com.
     cancelado: Ingenting ble trukket. Når du vil, velger du bare abonnement på nytt.
+    ia_estilo: 'Stil'
+    ia_reino: 'Rike'
+    ia_e_classico: 'Klassisk viking'
+    ia_e_guerreiro: 'Kriger (arr og krigstatoveringer)'
+    ia_e_jarl: 'Høvding (jarl)'
+    ia_e_volva: 'Runeseer'
+    ia_r_nenhum: 'Uten rike'
+    ia_r_asgard: 'Asgard (gull og himmel)'
+    ia_r_midgard: 'Midgard (skog og fjorder)'
+    ia_r_muspelheim: 'Muspelheim (ild og glør)'
+    ia_r_niflheim: 'Niflheim (is og snø)'
     ia_titulo: 'Viking-portrett med KI'
     ia_txt: 'Velg et bilde, så gjør KI personen om til en vikingkriger. Du kan lage 1 portrett per dag.'
     ia_aceite: 'Jeg er 18 år eller eldre, eller har ansvar for personen på bildet, og kan bruke det. Bildet sendes til Google for å lage portrettet og lagres ikke av oss. Det ferdige portrettet lagres på kontoen din.'
