@@ -72,6 +72,22 @@ cl:
     erro_convite: Código de invitación no válido. Revísalo e inténtalo de nuevo.
     ok_demora: Está tardando más de lo normal. Recarga la página en un minuto; si sigue igual, escribe a post@borealsagaplay.com.
     cancelado: No se cobró nada. Cuando quieras, vuelve a elegir un plan.
+    ia_titulo: 'Retrato vikingo con IA'
+    ia_txt: 'Elige una foto y la IA convierte a la persona en un guerrero o una guerrera vikinga. Puedes crear 1 retrato al día.'
+    ia_aceite: 'Tengo 18 años o más, o soy responsable de la persona de la foto, y puedo usarla. La foto se envía a Google para crear el retrato y no la guardamos. El retrato terminado se guarda en tu cuenta.'
+    ia_gerar: 'Crear retrato'
+    ia_gerando: 'Creando el retrato... tarda hasta un minuto.'
+    ia_pronto: '¡Listo! Tu retrato vikingo:'
+    ia_baixar: 'Descargar'
+    ia_apagar: 'Borrar'
+    ia_apagar_conf: 'Toca otra vez para borrar'
+    ia_sem_foto: 'Elige una foto primero.'
+    ia_sem_aceite: 'Marca la casilla para continuar.'
+    ia_limite: 'Ya creaste el retrato de hoy. ¡Vuelve mañana!'
+    ia_global: 'Mucha gente está creando retratos ahora. Inténtalo mañana.'
+    ia_foto_inv: 'No pudimos usar esa foto. Prueba otra (JPG o PNG).'
+    ia_bloqueado: 'La IA no pudo crear este retrato. Prueba otra foto con el rostro bien visible.'
+    ia_indisp: 'El retrato con IA aún no está disponible.'
     cert_rotulo: 'Certificado de miembro: escribe el nombre vikingo'
     cert_botao: 'Abrir certificado'
     cert_popup: 'El navegador bloqueó la ventana. Permite las ventanas emergentes de este sitio e inténtalo de nuevo.'

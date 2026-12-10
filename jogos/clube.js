@@ -62,7 +62,7 @@
         if (r.cancela && r.ate) t += X.cancela_em + ' ' + data(r.ate) + '.';
         else if (r.status === 'trialing' && r.teste_ate) t += X.teste_ate + ' ' + data(r.teste_ate) + '.';
         else if (r.ate) t += X.proxima + ' ' + data(r.ate) + '.';
-        $('cl-membro-txt').textContent = t; certificado(); mostrar('cl-membro');
+        $('cl-membro-txt').textContent = t; certificado(); retratoIA(); mostrar('cl-membro');
       } else {
         $('cl-convite-campo').hidden = !PEDE_CONVITE; mostrar('cl-planos');
       }
@@ -106,6 +106,74 @@
         + '<div class="s">' + esc(X.cert_em) + ' ' + esc(dt) + ' · Boreal Saga Play · borealsagaplay.com</div></div></div></body></html>');
       w.document.close(); w.document.getElementById('n').textContent = nome;
     };
+  }
+
+  /* Retrato Viking por IA (só membros): a foto é reduzida aqui, vai ao servidor, e o retrato pronto fica guardado na conta */
+  function reduzir(arq) {
+    return new Promise(function (ok, no) {
+      function pronto(src, w, h) {
+        var f = Math.min(1, 1024 / Math.max(w, h)), cv = document.createElement('canvas');
+        cv.width = Math.max(1, Math.round(w * f)); cv.height = Math.max(1, Math.round(h * f));
+        var cx = cv.getContext('2d'); cx.fillStyle = '#fff'; cx.fillRect(0, 0, cv.width, cv.height); cx.drawImage(src, 0, 0, cv.width, cv.height);
+        ok(cv.toDataURL('image/jpeg', 0.88));
+      }
+      if (window.createImageBitmap) {
+        createImageBitmap(arq, { imageOrientation: 'from-image' }).then(function (b) { pronto(b, b.width, b.height); }, function () { no(); });
+      } else {
+        var u = URL.createObjectURL(arq), im = new Image();
+        im.onload = function () { pronto(im, im.naturalWidth, im.naturalHeight); URL.revokeObjectURL(u); }; im.onerror = function () { no(); }; im.src = u;
+      }
+    });
+  }
+  function retratoIA() {
+    if ($('cl-ia') || !X.ia_titulo) return;
+    var d = document.createElement('div'); d.id = 'cl-ia'; d.className = 'cl-ia';
+    d.innerHTML = '<h3 class="cl-ia-t"></h3><p class="cl-ia-p"></p><input type="file" accept="image/*" id="cl-ia-foto" class="cl-ia-arq">'
+      + '<label class="cl-ia-c"><input type="checkbox" id="cl-ia-ok"> <span></span></label>'
+      + '<button type="button" class="as-botao cl-ia-b"></button><p class="cl-ia-s" aria-live="polite"></p><div class="cl-ia-r"></div><div class="cl-ia-g"></div>';
+    d.querySelector('.cl-ia-t').textContent = X.ia_titulo; d.querySelector('.cl-ia-p').textContent = X.ia_txt;
+    d.querySelector('.cl-ia-c span').textContent = X.ia_aceite;
+    var bt = d.querySelector('.cl-ia-b'), st = d.querySelector('.cl-ia-s'), res = d.querySelector('.cl-ia-r'), gal = d.querySelector('.cl-ia-g');
+    bt.textContent = X.ia_gerar;
+    var g = $('cl-gerenciar'); g.parentNode.insertBefore(d, g);
+    function msg(t) { st.textContent = t || ''; }
+    function figura(mime, b64, id) {
+      var url = 'data:' + (mime || 'image/jpeg') + ';base64,' + b64, w = document.createElement('div'); w.className = 'cl-ia-i';
+      var im = document.createElement('img'); im.src = url; im.alt = X.ia_titulo; im.loading = 'lazy';
+      var a = document.createElement('a'); a.href = url; a.download = 'retrato-viking.jpg'; a.textContent = X.ia_baixar; a.className = 'cl-link';
+      var x = document.createElement('button'); x.type = 'button'; x.className = 'cl-link'; x.textContent = X.ia_apagar;
+      x.onclick = function () {
+        if (!x.getAttribute('data-c')) { x.setAttribute('data-c', '1'); x.textContent = X.ia_apagar_conf; setTimeout(function () { x.removeAttribute('data-c'); x.textContent = X.ia_apagar; }, 4000); return; }
+        var c = conta(); if (!c) return; post('clube_retrato_apagar', { sessao: c.s, id: id }).then(function () { carregar(); }).catch(function () {});
+      };
+      w.appendChild(im); w.appendChild(a); if (id) w.appendChild(x); return w;
+    }
+    function carregar(manter) {
+      var c = conta(); if (!c) return;
+      post('clube_retratos', { sessao: c.s }).then(function (r) {
+        if (!r.ok) return;
+        if (!r.disponivel) { bt.hidden = true; msg(X.ia_indisp); } else { bt.hidden = false; bt.disabled = r.restante < 1; if (r.restante < 1 && !manter) msg(X.ia_limite); else if (st.textContent === X.ia_limite || st.textContent === X.ia_indisp) msg(''); }
+        gal.innerHTML = '';
+        (r.retratos || []).forEach(function (it) {
+          post('clube_retrato_obter', { sessao: c.s, id: it.id }).then(function (o) { if (o.ok) gal.appendChild(figura(o.mime, o.imagem, it.id)); }).catch(function () {});
+        });
+      }).catch(function () {});
+    }
+    bt.onclick = function () {
+      var arq = $('cl-ia-foto').files[0], c = conta();
+      if (!arq) { msg(X.ia_sem_foto); return; }
+      if (!$('cl-ia-ok').checked) { msg(X.ia_sem_aceite); return; }
+      if (!c) return;
+      bt.disabled = true; res.innerHTML = ''; msg(X.ia_gerando);
+      reduzir(arq).then(function (url) {
+        return post('clube_retrato_gerar', { sessao: c.s, foto: url });
+      }).then(function (r) {
+        if (r.ok) { msg(X.ia_pronto); res.appendChild(figura(r.mime, r.imagem, 0)); carregar(true); return; }
+        var m = { limite: X.ia_limite, global: X.ia_global, foto: X.ia_foto_inv, bloqueado: X.ia_bloqueado, indisponivel: X.ia_indisp, clube: X.erro_geral }[r.erro] || X.erro_geral;
+        msg(m); bt.disabled = r.erro === 'limite';
+      }).catch(function () { msg(X.ia_foto_inv); bt.disabled = false; });
+    };
+    carregar();
   }
 
   /* 3. Ir para o pagamento */

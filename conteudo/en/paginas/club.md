@@ -72,6 +72,22 @@ cl:
     erro_convite: Invalid invitation code. Please check it and try again.
     ok_demora: This is taking longer than usual. Reload the page in a minute; if it stays like this, write to post@borealsagaplay.com.
     cancelado: Nothing was charged. Whenever you like, just choose a plan again.
+    ia_titulo: 'AI Viking Portrait'
+    ia_txt: 'Pick a photo and the AI turns the person into a Viking warrior. You can create 1 portrait per day.'
+    ia_aceite: 'I am 18 or older, or I am responsible for the person in the photo, and I may use it. The photo is sent to Google to create the portrait and is not stored by us. The finished portrait is saved in your account.'
+    ia_gerar: 'Create portrait'
+    ia_gerando: 'Creating the portrait... this takes up to a minute.'
+    ia_pronto: 'Done! Your Viking portrait:'
+    ia_baixar: 'Download'
+    ia_apagar: 'Delete'
+    ia_apagar_conf: 'Tap again to delete'
+    ia_sem_foto: 'Choose a photo first.'
+    ia_sem_aceite: 'Tick the box to continue.'
+    ia_limite: 'You already made today’s portrait. Come back tomorrow!'
+    ia_global: 'Many people are making portraits right now. Try again tomorrow.'
+    ia_foto_inv: 'We could not use that photo. Try another (JPG or PNG).'
+    ia_bloqueado: 'The AI could not create this portrait. Try another photo with a clearly visible face.'
+    ia_indisp: 'The AI portrait is not available yet.'
     cert_rotulo: 'Member certificate: write the Viking name'
     cert_botao: 'Open certificate'
     cert_popup: 'Your browser blocked the window. Allow pop-ups for this site and try again.'

@@ -72,6 +72,22 @@ cl:
     erro_convite: Ugyldig invitasjonskode. Sjekk den og prøv igjen.
     ok_demora: Dette tar lenger tid enn vanlig. Last inn siden på nytt om et minutt; hvis det fortsetter, skriv til post@borealsagaplay.com.
     cancelado: Ingenting ble trukket. Når du vil, velger du bare abonnement på nytt.
+    ia_titulo: 'Viking-portrett med KI'
+    ia_txt: 'Velg et bilde, så gjør KI personen om til en vikingkriger. Du kan lage 1 portrett per dag.'
+    ia_aceite: 'Jeg er 18 år eller eldre, eller har ansvar for personen på bildet, og kan bruke det. Bildet sendes til Google for å lage portrettet og lagres ikke av oss. Det ferdige portrettet lagres på kontoen din.'
+    ia_gerar: 'Lag portrett'
+    ia_gerando: 'Lager portrettet ... det tar opptil ett minutt.'
+    ia_pronto: 'Ferdig! Viking-portrettet ditt:'
+    ia_baixar: 'Last ned'
+    ia_apagar: 'Slett'
+    ia_apagar_conf: 'Trykk igjen for å slette'
+    ia_sem_foto: 'Velg et bilde først.'
+    ia_sem_aceite: 'Kryss av for å fortsette.'
+    ia_limite: 'Du har allerede laget dagens portrett. Kom tilbake i morgen!'
+    ia_global: 'Mange lager portretter akkurat nå. Prøv igjen i morgen.'
+    ia_foto_inv: 'Vi kunne ikke bruke det bildet. Prøv et annet (JPG eller PNG).'
+    ia_bloqueado: 'KI-en klarte ikke å lage dette portrettet. Prøv et annet bilde med tydelig ansikt.'
+    ia_indisp: 'KI-portrettet er ikke tilgjengelig ennå.'
     cert_rotulo: 'Medlemsdiplom: skriv vikingnavnet'
     cert_botao: 'Åpne diplomet'
     cert_popup: 'Nettleseren blokkerte vinduet. Tillat popup-vinduer for denne siden og prøv igjen.'
