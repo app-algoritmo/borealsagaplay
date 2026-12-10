@@ -58,8 +58,8 @@
       $('cl-conta-email').textContent = c.email; $('cl-membro-email').textContent = c.email;
       if (r.membro) {
         var t = (r.plano === 'anual' ? X.plano_anual : X.plano_mensal) + '. ';
-        if (r.status === 'trialing' && r.teste_ate) t += X.teste_ate + ' ' + data(r.teste_ate) + '.';
-        else if (r.cancela && r.ate) t += X.cancela_em + ' ' + data(r.ate) + '.';
+        if (r.cancela && r.ate) t += X.cancela_em + ' ' + data(r.ate) + '.';
+        else if (r.status === 'trialing' && r.teste_ate) t += X.teste_ate + ' ' + data(r.teste_ate) + '.';
         else if (r.ate) t += X.proxima + ' ' + data(r.ate) + '.';
         $('cl-membro-txt').textContent = t; mostrar('cl-membro');
       } else {
