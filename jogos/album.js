@@ -588,13 +588,19 @@
     var rodape = el('section', 'sg-rodape');
     root.appendChild(topo); root.appendChild(bolsaSec); root.appendChild(dica); root.appendChild(tabs); root.appendChild(pagina); root.appendChild(repSec); root.appendChild(rodape);
 
+    var CLUBE_NOTA = { pt: 'Clube Boreal: +1 pacote por dia.', en: 'Boreal Club: +1 pack per day.', no: 'Boreal-klubben: +1 pakke per dag.', es: 'Club Boreal: +1 sobre por d\u00eda.' };
+    function clubeNota() {
+      if (!window.BT_CLUBE) return '';
+      var l = String(document.documentElement.lang || 'pt').slice(0, 2).toLowerCase(); if (l === 'nb' || l === 'nn') l = 'no';
+      return ' \u00b7 ' + esc(CLUBE_NOTA[l] || CLUBE_NOTA.pt);
+    }
     function desenharTopo() {
       var n = qtdColadas(), pct = TOTAL ? Math.round(n * 100 / TOTAL) : 0, pk = pacotes();
       var nota = S.dpk >= CAP_DIA ? TX.cheio : TX.volta;
       topo.innerHTML = '<div class="sg-prog"><div class="sg-prog-n"><b>' + n + '</b><span>/ ' + TOTAL + '</span></div><div class="sg-prog-l">' + esc(TX.figs) + ' · ' + pct + '%</div>' +
         '<div class="sg-barra" role="progressbar" aria-valuemin="0" aria-valuemax="' + TOTAL + '" aria-valuenow="' + n + '"><i style="width:' + pct + '%"></i></div></div>' +
         '<div class="sg-pacote"><button type="button" class="sg-abrir" ' + (pk ? '' : 'disabled') + '><span class="sg-pacote-ico" aria-hidden="true">᛭</span><span>' + esc(pk ? TX.abrir : TX.sem_pacote) + '</span><b>' + pk + '</b></button>' +
-        '<p class="sg-pacote-n">' + esc(TX.pacotes) + ': ' + pk + ' · ' + esc(nota) + '</p></div>' +
+        '<p class="sg-pacote-n">' + esc(TX.pacotes) + ': ' + pk + ' · ' + esc(nota) + clubeNota() + '</p></div>' +
         '<details class="sg-como"><summary>' + esc(TX.como) + '</summary><ul><li>' + esc(TX.como1) + '</li><li>' + esc(TX.como2) + '</li><li>' + esc(TX.como3) + '</li></ul></details>';
       topo.querySelector('.sg-abrir').onclick = onAbrir;
     }
