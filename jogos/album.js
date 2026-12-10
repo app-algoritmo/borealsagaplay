@@ -261,7 +261,8 @@
   function lsDel(k) { try { localStorage.removeItem(k); } catch (e) { ST_OK = false; } }
 
   /* ---------- estado ---------- */
-  var KEY = 'bt_alb_v1', CAP_DIA = (window.BT_CLUBE ? 4 : 3), CUSTO_FOG = 10, BRASA = [1, 2, 4, 8], PESO = [60, 25, 11, 4];
+  var PERFIL = 1; try { var pp = parseInt(lsGet('bt_alb_perfil'), 10); if (window.BT_CLUBE && pp >= 2 && pp <= 4) PERFIL = pp; } catch (e) {}
+  var KEY = PERFIL === 1 ? 'bt_alb_v1' : 'bt_alb_v1_p' + PERFIL, CAP_DIA = (window.BT_CLUBE ? 4 : 3), CUSTO_FOG = 10, BRASA = [1, 2, 4, 8], PESO = [60, 25, 11, 4];
   function vazio() { return { v: 1, stuck: {}, bag: {}, dup: {}, dpk: 0, wpk: 0, day: '', won: {}, ember: 0, opened: 0, seals: {}, lend: '', t: 0, rev: 0, dd: {} }; }
   var PRECO = [8, 16, 32, 64], LEND_DIAS = 7, MAX_DUP = 99;
   function idOk(id) { return typeof id === 'string' && id.length > 0 && id.length <= 200 && /^[A-Za-z0-9_\-.]+$/.test(id); }
@@ -583,16 +584,88 @@
     var bolsaSec = el('section', 'sg-bolsa-sec');
     var tabs = el('div', 'sg-tabs'); tabs.setAttribute('role', 'group'); tabs.setAttribute('aria-label', TX.vol);
     var pagina = el('ol', 'sg-slots');
+    var perfSec = el('section', 'sg-perfis');
     var dica = el('p', 'sg-dica'); dica.setAttribute('aria-live', 'polite');
     var repSec = el('section', 'sg-rep');
     var rodape = el('section', 'sg-rodape');
-    root.appendChild(topo); root.appendChild(bolsaSec); root.appendChild(dica); root.appendChild(tabs); root.appendChild(pagina); root.appendChild(repSec); root.appendChild(rodape);
+    root.appendChild(perfSec); root.appendChild(topo); root.appendChild(bolsaSec); root.appendChild(dica); root.appendChild(tabs); root.appendChild(pagina); root.appendChild(repSec); root.appendChild(rodape);
 
     var CLUBE_NOTA = { pt: 'Clube Boreal: +1 pacote por dia.', en: 'Boreal Club: +1 pack per day.', no: 'Boreal-klubben: +1 pakke per dag.', es: 'Club Boreal: +1 sobre por d\u00eda.' };
     function clubeNota() {
       if (!window.BT_CLUBE) return '';
       var l = String(document.documentElement.lang || 'pt').slice(0, 2).toLowerCase(); if (l === 'nb' || l === 'nn') l = 'no';
       return ' \u00b7 ' + esc(CLUBE_NOTA[l] || CLUBE_NOTA.pt);
+    }
+    /* ---- Perfis do Clube: o perfil 1 e o album de sempre; 2 a 4 sao albuns separados (so membros) ---- */
+    var PX = {
+      pt: { t: 'Perfis do Clube', main: 'Principal', novo: '+ Novo perfil', nome: 'Nome do perfil', criar: 'Criar', aqui: 'Voc\u00ea est\u00e1 no perfil de {n}. Este \u00e1lbum \u00e9 separado e n\u00e3o faz trocas.', apagar: 'Apagar este perfil', conf: 'Toque de novo para apagar' },
+      en: { t: 'Club profiles', main: 'Main', novo: '+ New profile', nome: 'Profile name', criar: 'Create', aqui: 'You are in {n}\u2019s profile. This album is separate and does not trade.', apagar: 'Delete this profile', conf: 'Tap again to delete' },
+      no: { t: 'Klubbprofiler', main: 'Hovedprofil', novo: '+ Ny profil', nome: 'Profilnavn', criar: 'Opprett', aqui: 'Du er i profilen til {n}. Dette albumet er separat og har ingen bytter.', apagar: 'Slett denne profilen', conf: 'Trykk igjen for \u00e5 slette' },
+      es: { t: 'Perfiles del Club', main: 'Principal', novo: '+ Nuevo perfil', nome: 'Nombre del perfil', criar: 'Crear', aqui: 'Est\u00e1s en el perfil de {n}. Este \u00e1lbum es aparte y no hace intercambios.', apagar: 'Borrar este perfil', conf: 'Toca otra vez para borrar' }
+    };
+    function px() { var l = String(L || 'pt').slice(0, 2).toLowerCase(); if (l === 'nb' || l === 'nn') l = 'no'; return PX[l] || PX.pt; }
+    var PERF = {}; try { PERF = JSON.parse(lsGet('bt_alb_perfis') || '{}') || {}; } catch (e) { PERF = {}; }
+    function guardarPerfis() { lsSet('bt_alb_perfis', JSON.stringify(PERF)); }
+    var tpush, confPerf = false, criando = false;
+    function pushPerfil() {
+      var c = conta(); if (!API || !c || PERFIL === 1) return Promise.resolve();
+      return post('clube_perfil_salvar', { sessao: c.s, slot: PERFIL, dados: JSON.stringify(paraObj()) }).catch(function () {});
+    }
+    function pushAgendar() { if (!API || !conta() || PERFIL === 1) return; clearTimeout(tpush); tpush = setTimeout(pushPerfil, 2500); }
+    function irPara(n) {
+      lsSet('bt_alb_perfil', String(n));
+      var feito = false; function ir() { if (!feito) { feito = true; location.reload(); } }
+      setTimeout(ir, 1500); (PERFIL === 1 ? Promise.resolve() : pushPerfil()).then(ir, ir);
+    }
+    function desenharPerfis() {
+      if (!window.BT_CLUBE || !API) { perfSec.hidden = true; return; }
+      perfSec.hidden = false; var T = px(), n = 0, h = '<h2>' + esc(T.t) + '</h2><div class="sg-perf-l">';
+      h += '<button type="button" class="sg-btn' + (PERFIL === 1 ? ' sg-btn-p' : '') + '" data-p="1">' + esc(T.main) + '</button>';
+      [2, 3, 4].forEach(function (s) { if (PERF[s]) { n++; h += '<button type="button" class="sg-btn' + (PERFIL === s ? ' sg-btn-p' : '') + '" data-p="' + s + '">' + esc(PERF[s]) + '</button>'; } });
+      if (n < 3 && !criando) h += '<button type="button" class="sg-btn sg-perf-novo">' + esc(T.novo) + '</button>';
+      h += '</div>';
+      if (criando) h += '<p class="sg-perf-f"><input type="text" class="sg-busca sg-perf-nome" maxlength="24" placeholder="' + esc(T.nome) + '" aria-label="' + esc(T.nome) + '"> <button type="button" class="sg-btn sg-btn-p sg-perf-ok">' + esc(T.criar) + '</button></p>';
+      if (PERFIL !== 1) h += '<p class="sg-rep-t">' + esc(T.aqui.replace('{n}', PERF[PERFIL] || '')) + '</p><p><button type="button" class="sg-btn sg-perf-del' + (confPerf ? ' conf' : '') + '">' + esc(confPerf ? T.conf : T.apagar) + '</button></p>';
+      perfSec.innerHTML = h;
+      var i = perfSec.querySelector('.sg-perf-nome'); if (i) i.focus();
+    }
+    perfSec.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      if (b.hasAttribute('data-p')) { var p = parseInt(b.getAttribute('data-p'), 10); if (p !== PERFIL) irPara(p); return; }
+      if (b.classList.contains('sg-perf-novo')) { criando = true; desenharPerfis(); return; }
+      if (b.classList.contains('sg-perf-ok')) {
+        var nome = (perfSec.querySelector('.sg-perf-nome').value || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim().slice(0, 24); if (!nome) return;
+        var slot = [2, 3, 4].filter(function (s) { return !PERF[s]; })[0]; if (!slot) return;
+        var c = conta(); b.disabled = true;
+        (c ? post('clube_perfil_criar', { sessao: c.s, slot: slot, nome: nome }) : Promise.resolve({ ok: true })).then(function (r) {
+          if (!r.ok && r.erro !== 'existe') { b.disabled = false; aviso(TX.c_erro); return; }
+          PERF[slot] = r.nome || nome; guardarPerfis(); irPara(slot);
+        }).catch(function () { b.disabled = false; aviso(TX.c_erro); });
+        return;
+      }
+      if (b.classList.contains('sg-perf-del')) {
+        if (!confPerf) { confPerf = true; desenharPerfis(); setTimeout(function () { confPerf = false; desenharPerfis(); }, 4000); return; }
+        var c2 = conta(), sl = PERFIL;
+        function fim() { lsDel('bt_alb_v1_p' + sl); delete PERF[sl]; guardarPerfis(); lsSet('bt_alb_perfil', '1'); location.reload(); }
+        if (c2) post('clube_perfil_apagar', { sessao: c2.s, slot: sl }).then(fim, fim); else fim();
+      }
+    });
+    function iniciarPerfis() {
+      var c = conta(); if (!window.BT_CLUBE || !API || !c) return;
+      post('clube_perfis', { sessao: c.s }).then(function (r) {
+        if (!r.ok) return;
+        var novo = {}; (r.perfis || []).forEach(function (p) { novo[p.slot] = p.nome; });
+        if (JSON.stringify(novo) !== JSON.stringify(PERF)) { PERF = novo; guardarPerfis(); }
+        if (PERFIL !== 1 && !PERF[PERFIL]) { lsDel('bt_alb_v1_p' + PERFIL); lsSet('bt_alb_perfil', '1'); location.reload(); return; }
+        desenharPerfis();
+      }).catch(function () {});
+      if (PERFIL === 1) return;
+      aoSalvar = pushAgendar;
+      post('clube_perfil_obter', { sessao: c.s, slot: PERFIL }).then(function (r) {
+        if (!r.ok) return;
+        if (r.dados) mesclar(r.dados);
+        aoSalvar = null; salvar(); aoSalvar = pushAgendar; tudo(); pushPerfil();
+      }).catch(function () {});
     }
     function desenharTopo() {
       var n = qtdColadas(), pct = TOTAL ? Math.round(n * 100 / TOTAL) : 0, pk = pacotes();
@@ -656,7 +729,7 @@
     }
     var pSync = null;
     function sincronizar(msg) {
-      var c = conta(); if (!c) return Promise.resolve(false);
+      var c = conta(); if (!c || PERFIL !== 1) return Promise.resolve(false);
       if (pSync) return pSync;
       var tent = 0;
       function guardar() { aoSalvar = null; salvar(); aoSalvar = agendar; }
@@ -677,7 +750,7 @@
       return pSync;
     }
     function agendar() { if (!API || !conta()) return; clearTimeout(tsync); tsync = setTimeout(function () { sincronizar(); }, 2500); }
-    if (API) aoSalvar = agendar;
+    if (API && PERFIL === 1) aoSalvar = agendar;
     function desenharConta() {
       if (!API) return '';
       var c = conta();
@@ -805,7 +878,7 @@
       return dou;
     }
     function desenharTr() {
-      if (!API) { trSec.hidden = true; return; }
+      if (!API || PERFIL !== 1) { trSec.hidden = true; return; }
       trSec.hidden = false;
       trSec.innerHTML = '<h2>🤝 ' + esc(TX.tr_t) + '</h2><p class="sg-rep-t">' + esc(TX.tr_txt) + '</p>' +
         (conta() ? '<p class="sg-rep-m"><button type="button" class="sg-btn sg-btn-p sg-tr-b">' + esc(TX.tr_btn) + '</button></p>' : '<p class="sg-rep-t"><a href="#conta" class="sg-tr-l">' + esc(TX.tr_login) + '</a></p>');
@@ -951,7 +1024,7 @@
       abrirDialogo(dlg, null, inner);
       carregar();
     }
-    function tudo() { desenharTopo(); desenharBolsa(); desenharTabs(); desenharPagina(); desenharRep(); desenharTr(); desenharRodape(); }
+    function tudo() { desenharPerfis(); desenharTopo(); desenharBolsa(); desenharTabs(); desenharPagina(); desenharRep(); desenharTr(); desenharRodape(); }
 
     /* Figurinha rara ou melhor: raios, fagulhas, som e vibração (nada disso com movimento reduzido). */
     var ACX = null;
@@ -1087,6 +1160,7 @@
     tudo();
     if (ganhos) aviso(TX.ganhou(ganhos));
     entrarPorLink(); if (API && conta()) sincronizar();
+    iniciarPerfis();
     if (location.hash === '#conta') setTimeout(function () { var c = document.getElementById('conta'); if (c) c.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 500);
   }
 
