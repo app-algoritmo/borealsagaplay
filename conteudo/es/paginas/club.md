@@ -40,7 +40,6 @@ cl:
   - icone: ᚠ
     titulo: Retrato vikingo con IA
     texto: Tu foto convertida en un auténtico guerrero vikingo, solo para miembros.
-    breve: true
   - icone: ᚢ
     titulo: Sobres extra de cromos
     texto: Más sobres de cromos cada semana para completar el Álbum más rápido.
@@ -72,6 +71,17 @@ cl:
     erro_convite: Código de invitación no válido. Revísalo e inténtalo de nuevo.
     ok_demora: Está tardando más de lo normal. Recarga la página en un minuto; si sigue igual, escribe a post@borealsagaplay.com.
     cancelado: No se cobró nada. Cuando quieras, vuelve a elegir un plan.
+    ia_capacete: 'Casco'
+    ia_arma: 'Arma'
+    ia_c_nenhum: 'Sin casco'
+    ia_c_ferro: 'Casco de hierro con protector nasal'
+    ia_c_gjermundbu: 'Casco de Gjermundbu (protector de ojos)'
+    ia_c_couro: 'Gorro de cuero y piel'
+    ia_a_nenhuma: 'Sin arma'
+    ia_a_machado: 'Hacha'
+    ia_a_espada: 'Espada'
+    ia_a_escudo: 'Escudo redondo'
+    ia_a_lanca: 'Lanza'
     ia_estilo: 'Estilo'
     ia_reino: 'Reino'
     ia_e_classico: 'Vikingo clásico'

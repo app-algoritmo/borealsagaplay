@@ -40,7 +40,6 @@ cl:
   - icone: ᚠ
     titulo: Retrato Viking por IA
     texto: Sua foto transformada em um guerreiro ou uma guerreira viking de verdade, só para membros.
-    breve: true
   - icone: ᚢ
     titulo: Pacotes extras de cartas
     texto: Mais pacotes de figurinhas por semana para completar o Álbum mais depressa.
@@ -72,6 +71,17 @@ cl:
     erro_convite: Código de convite inválido. Confira e tente de novo.
     ok_demora: Está demorando mais que o normal. Recarregue a página em um minuto; se continuar assim, escreva para post@borealsagaplay.com.
     cancelado: Nada foi cobrado. Quando quiser, é só escolher o plano de novo.
+    ia_capacete: 'Capacete'
+    ia_arma: 'Arma'
+    ia_c_nenhum: 'Sem capacete'
+    ia_c_ferro: 'Capacete de ferro com protetor de nariz'
+    ia_c_gjermundbu: 'Capacete de Gjermundbu (protetor dos olhos)'
+    ia_c_couro: 'Gorro de couro e pele'
+    ia_a_nenhuma: 'Sem arma'
+    ia_a_machado: 'Machado'
+    ia_a_espada: 'Espada'
+    ia_a_escudo: 'Escudo redondo'
+    ia_a_lanca: 'Lança'
     ia_estilo: 'Estilo'
     ia_reino: 'Reino'
     ia_e_classico: 'Viking clássico'

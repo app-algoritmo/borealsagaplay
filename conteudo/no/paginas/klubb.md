@@ -40,7 +40,6 @@ cl:
   - icone: ᚠ
     titulo: Viking-portrett med KI
     texto: Bildet ditt blir til en ekte vikingkriger, bare for medlemmer.
-    breve: true
   - icone: ᚢ
     titulo: Ekstra kortpakker
     texto: Flere klistremerkepakker hver uke, så albumet blir fullt raskere.
@@ -72,6 +71,17 @@ cl:
     erro_convite: Ugyldig invitasjonskode. Sjekk den og prøv igjen.
     ok_demora: Dette tar lenger tid enn vanlig. Last inn siden på nytt om et minutt; hvis det fortsetter, skriv til post@borealsagaplay.com.
     cancelado: Ingenting ble trukket. Når du vil, velger du bare abonnement på nytt.
+    ia_capacete: 'Hjelm'
+    ia_arma: 'Våpen'
+    ia_c_nenhum: 'Uten hjelm'
+    ia_c_ferro: 'Jernhjelm med nesebeskytter'
+    ia_c_gjermundbu: 'Gjermundbu-hjelm (øyebeskyttelse)'
+    ia_c_couro: 'Skinnlue med pels'
+    ia_a_nenhuma: 'Uten våpen'
+    ia_a_machado: 'Øks'
+    ia_a_espada: 'Sverd'
+    ia_a_escudo: 'Rundt skjold'
+    ia_a_lanca: 'Spyd'
     ia_estilo: 'Stil'
     ia_reino: 'Rike'
     ia_e_classico: 'Klassisk viking'

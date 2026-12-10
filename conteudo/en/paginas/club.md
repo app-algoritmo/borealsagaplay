@@ -40,7 +40,6 @@ cl:
   - icone: ᚠ
     titulo: AI Viking Portrait
     texto: Your photo turned into a true Viking warrior, for members only.
-    breve: true
   - icone: ᚢ
     titulo: Extra card packs
     texto: More sticker packs every week to complete the Album faster.
@@ -72,6 +71,17 @@ cl:
     erro_convite: Invalid invitation code. Please check it and try again.
     ok_demora: This is taking longer than usual. Reload the page in a minute; if it stays like this, write to post@borealsagaplay.com.
     cancelado: Nothing was charged. Whenever you like, just choose a plan again.
+    ia_capacete: 'Helmet'
+    ia_arma: 'Weapon'
+    ia_c_nenhum: 'No helmet'
+    ia_c_ferro: 'Iron helmet with nose guard'
+    ia_c_gjermundbu: 'Gjermundbu helmet (eye guard)'
+    ia_c_couro: 'Fur-trimmed leather cap'
+    ia_a_nenhuma: 'No weapon'
+    ia_a_machado: 'Axe'
+    ia_a_espada: 'Sword'
+    ia_a_escudo: 'Round shield'
+    ia_a_lanca: 'Spear'
     ia_estilo: 'Style'
     ia_reino: 'Realm'
     ia_e_classico: 'Classic Viking'
