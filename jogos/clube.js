@@ -138,7 +138,7 @@
     bt.textContent = X.ia_gerar;
     var ol = d.querySelectorAll('.cl-ia-ol'); ol[0].textContent = X.ia_estilo; ol[1].textContent = X.ia_reino;
     function opcoes(id, chaves, pref) { var sel = d.querySelector('#' + id); chaves.forEach(function (k) { var o = document.createElement('option'); o.value = k; o.textContent = X[pref + k]; sel.appendChild(o); }); }
-    opcoes('cl-ia-estilo', ['classico', 'guerreiro', 'jarl', 'volva'], 'ia_e_'); opcoes('cl-ia-reino', ['nenhum', 'asgard', 'midgard', 'muspelheim', 'niflheim'], 'ia_r_');
+    opcoes('cl-ia-estilo', ['classico', 'guerreiro', 'jarl', 'volva'], 'ia_e_'); opcoes('cl-ia-reino', ['nenhum', 'asgard', 'jotunheim', 'muspelheim', 'niflheim'], 'ia_r_');
     var g = $('cl-gerenciar'); g.parentNode.insertBefore(d, g);
     function msg(t) { st.textContent = t || ''; }
     function figura(mime, b64, id) {
