@@ -52,9 +52,8 @@ cl:
     texto: For hver venn som tar det årlige abonnementet via invitasjonen din, et krus med ekte våpenskjold, etter vennens angrefrist.
     breve: true
   - icone: ᚱ
-    titulo: Opptil 4 profiler
-    texto: Én voksenkonto med opptil 4 familieprofiler, hver med sin egen fremgang.
-    breve: true
+    titulo: Opptil 4 spillere
+    texto: Én voksenkonto med opptil 4 spillere i familien, hver med sitt eget album.
   - icone: ᚲ
     titulo: Du støtter siden
     texto: Abonnementet ditt betaler for nye historier, spill og oversettelser, uten at vi må leve av reklame.

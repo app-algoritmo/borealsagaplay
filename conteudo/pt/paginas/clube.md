@@ -52,9 +52,8 @@ cl:
     texto: Para cada amigo que assinar o plano anual por sua indicação, uma caneca com brasão real, depois do período de reembolso dele.
     breve: true
   - icone: ᚱ
-    titulo: Até 4 perfis
-    texto: Uma conta de adulto com até 4 perfis para a família, cada um com o seu progresso.
-    breve: true
+    titulo: Até 4 jogadores
+    texto: Uma conta de adulto com até 4 jogadores da família, cada um com o seu álbum.
   - icone: ᚲ
     titulo: Você ajuda o site
     texto: Sua assinatura paga novas histórias, jogos e traduções, sem depender de anúncios.

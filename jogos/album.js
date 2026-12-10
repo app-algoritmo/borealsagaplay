@@ -598,10 +598,10 @@
     }
     /* ---- Perfis do Clube: o perfil 1 e o album de sempre; 2 a 4 sao albuns separados (so membros) ---- */
     var PX = {
-      pt: { t: 'Perfis do Clube', main: 'Principal', novo: '+ Novo perfil', nome: 'Nome do perfil', criar: 'Criar', aqui: 'Voc\u00ea est\u00e1 no perfil de {n}. Este \u00e1lbum \u00e9 separado e n\u00e3o faz trocas.', apagar: 'Apagar este perfil', conf: 'Toque de novo para apagar' },
-      en: { t: 'Club profiles', main: 'Main', novo: '+ New profile', nome: 'Profile name', criar: 'Create', aqui: 'You are in {n}\u2019s profile. This album is separate and does not trade.', apagar: 'Delete this profile', conf: 'Tap again to delete' },
-      no: { t: 'Klubbprofiler', main: 'Hovedprofil', novo: '+ Ny profil', nome: 'Profilnavn', criar: 'Opprett', aqui: 'Du er i profilen til {n}. Dette albumet er separat og har ingen bytter.', apagar: 'Slett denne profilen', conf: 'Trykk igjen for \u00e5 slette' },
-      es: { t: 'Perfiles del Club', main: 'Principal', novo: '+ Nuevo perfil', nome: 'Nombre del perfil', criar: 'Crear', aqui: 'Est\u00e1s en el perfil de {n}. Este \u00e1lbum es aparte y no hace intercambios.', apagar: 'Borrar este perfil', conf: 'Toca otra vez para borrar' }
+      pt: { t: 'Jogadores do Clube', main: 'Principal', novo: '+ Novo jogador', nome: 'Nome do jogador', criar: 'Criar', aqui: 'Você está no álbum de {n}. Este álbum é separado e não faz trocas.', apagar: 'Apagar este jogador', conf: 'Toque de novo para apagar' },
+      en: { t: 'Club players', main: 'Main', novo: '+ New player', nome: 'Player name', criar: 'Create', aqui: 'You are in {n}’s album. This album is separate and does not trade.', apagar: 'Delete this player', conf: 'Tap again to delete' },
+      no: { t: 'Klubbspillere', main: 'Hovedspiller', novo: '+ Ny spiller', nome: 'Spillernavn', criar: 'Opprett', aqui: 'Du er i albumet til {n}. Dette albumet er separat og har ingen bytter.', apagar: 'Slett denne spilleren', conf: 'Trykk igjen for å slette' },
+      es: { t: 'Jugadores del Club', main: 'Principal', novo: '+ Nuevo jugador', nome: 'Nombre del jugador', criar: 'Crear', aqui: 'Estás en el álbum de {n}. Este álbum es aparte y no hace intercambios.', apagar: 'Borrar este jugador', conf: 'Toca otra vez para borrar' }
     };
     function px() { var l = String(L || 'pt').slice(0, 2).toLowerCase(); if (l === 'nb' || l === 'nn') l = 'no'; return PX[l] || PX.pt; }
     var PERF = {}; try { PERF = JSON.parse(lsGet('bt_alb_perfis') || '{}') || {}; } catch (e) { PERF = {}; }

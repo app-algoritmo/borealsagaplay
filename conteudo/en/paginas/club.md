@@ -52,9 +52,8 @@ cl:
     texto: For every friend who takes the yearly plan through your invitation, a mug with a real coat of arms, after their refund period.
     breve: true
   - icone: ᚱ
-    titulo: Up to 4 profiles
-    texto: One adult account with up to 4 family profiles, each with its own progress.
-    breve: true
+    titulo: Up to 4 players
+    texto: One adult account with up to 4 family players, each with their own album.
   - icone: ᚲ
     titulo: You support the site
     texto: Your subscription pays for new stories, games and translations, without relying on ads.

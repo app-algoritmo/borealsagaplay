@@ -52,9 +52,8 @@ cl:
     texto: Por cada amigo que tome el plan anual con tu invitación, una taza con escudo de armas real, tras su periodo de reembolso.
     breve: true
   - icone: ᚱ
-    titulo: Hasta 4 perfiles
-    texto: Una cuenta de adulto con hasta 4 perfiles familiares, cada uno con su progreso.
-    breve: true
+    titulo: Hasta 4 jugadores
+    texto: Una cuenta de adulto con hasta 4 jugadores de la familia, cada uno con su álbum.
   - icone: ᚲ
     titulo: Ayudas al sitio
     texto: Tu suscripción paga nuevas historias, juegos y traducciones, sin depender de anuncios.
