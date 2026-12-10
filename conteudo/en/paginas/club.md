@@ -44,11 +44,9 @@ cl:
   - icone: ᚢ
     titulo: Extra card packs
     texto: More sticker packs every week to complete the Album faster.
-    breve: true
   - icone: ᚦ
     titulo: No ads and a certificate
     texto: The site without ads and a printable certificate with your Viking name.
-    breve: true
   - icone: ᚨ
     titulo: Invite a friend, get a mug
     texto: For every friend who takes the yearly plan through your invitation, a mug with a real coat of arms, after their refund period.
@@ -75,6 +73,14 @@ cl:
     erro_convite: Invalid invitation code. Please check it and try again.
     ok_demora: This is taking longer than usual. Reload the page in a minute; if it stays like this, write to post@borealsagaplay.com.
     cancelado: Nothing was charged. Whenever you like, just choose a plan again.
+    cert_rotulo: 'Member certificate: write the Viking name'
+    cert_botao: 'Open certificate'
+    cert_popup: 'Your browser blocked the window. Allow pop-ups for this site and try again.'
+    cert_tit: 'Certificate'
+    cert_t1: 'This certifies that'
+    cert_t2: 'is a member of the Boreal Club and helps Boreal Saga Play grow.'
+    cert_em: 'Issued on'
+    cert_imprimir: 'Print or save as PDF'
 ---
 
 ## How it works

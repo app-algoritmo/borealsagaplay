@@ -261,7 +261,7 @@
   function lsDel(k) { try { localStorage.removeItem(k); } catch (e) { ST_OK = false; } }
 
   /* ---------- estado ---------- */
-  var KEY = 'bt_alb_v1', CAP_DIA = 3, CUSTO_FOG = 10, BRASA = [1, 2, 4, 8], PESO = [60, 25, 11, 4];
+  var KEY = 'bt_alb_v1', CAP_DIA = (window.BT_CLUBE ? 4 : 3), CUSTO_FOG = 10, BRASA = [1, 2, 4, 8], PESO = [60, 25, 11, 4];
   function vazio() { return { v: 1, stuck: {}, bag: {}, dup: {}, dpk: 0, wpk: 0, day: '', won: {}, ember: 0, opened: 0, seals: {}, lend: '', t: 0, rev: 0, dd: {} }; }
   var PRECO = [8, 16, 32, 64], LEND_DIAS = 7, MAX_DUP = 99;
   function idOk(id) { return typeof id === 'string' && id.length > 0 && id.length <= 200 && /^[A-Za-z0-9_\-.]+$/.test(id); }

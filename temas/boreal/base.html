@@ -65,6 +65,24 @@
 
 <script type="application/ld+json">{{ jsonld|safe }}</script>
 
+<script>
+/* Membro do Clube Boreal: sem anuncios e pacote extra no Album. A marca vem da pagina do Clube e se renova sozinha. */
+(function () {
+  try {
+    var f = JSON.parse(localStorage.getItem('bt_clube') || 'null');
+    if (f && f.m && Date.now() - f.t < 6048e5) { window.BT_CLUBE = 1; document.documentElement.className += ' bt-clube'; }
+    var c = JSON.parse(localStorage.getItem('bt_alb_conta') || 'null'), api = '{{ (cfg.album or {}).api }}';
+    if (c && c.s && api && (!f || Date.now() - f.t > 432e5)) {
+      var p = new URLSearchParams(); p.set('acao', 'clube_estado'); p.set('sessao', c.s);
+      fetch(api.replace(/\/$/, '') + '/album.php', { method: 'POST', body: p }).then(function (r) { return r.json(); }).then(function (r) {
+        if (r && r.ok && r.membro) localStorage.setItem('bt_clube', JSON.stringify({ m: 1, t: Date.now() }));
+        else if (r && (r.ok || r.erro === 'sessao')) localStorage.removeItem('bt_clube');
+      }).catch(function () {});
+    }
+  } catch (e) {}
+})();
+</script>
+<style>.bt-clube .publicidade{display:none!important}</style>
 {% if medicao.ga4 %}
 {# Consentimento negado por padrão só no EEE, Reino Unido e Suíça, onde a mensagem
    de privacidade do AdSense (CMP com TCF) pede a escolha. Fora dessas regiões a
@@ -104,8 +122,8 @@
 {% endif %}
 
 {% if publicidade.adsense %}
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ publicidade.adsense }}"
-        crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="{{ publicidade.adsense }}">
+<script>if (!window.BT_CLUBE) { var s = document.createElement("script"); s.async = true; s.crossOrigin = "anonymous"; s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ publicidade.adsense }}"; document.head.appendChild(s); }</script>
 {% endif %}
 </head>
 <body class="{% block corpo_classe %}{% endblock %}">

@@ -20,3 +20,9 @@
 .cl .cl-tag{display:inline-block;margin-top:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#f0c15a;border:1px solid rgba(240,193,90,.5);border-radius:999px;padding:3px 10px}
 .cl .as-estado .cl-conta{justify-content:center}
 @media(max-width:520px){.cl .cl-planos{grid-template-columns:1fr}}
+
+.cl .cl-cert{margin:0 0 18px;text-align:left}
+.cl .cl-cert-r{display:block;font-size:13px;color:#bfb6e8;margin:0 0 6px}
+.cl .cl-cert-l{display:flex;gap:8px;flex-wrap:wrap}
+.cl .cl-cert-l input{flex:1 1 180px;min-width:0;padding:11px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font:inherit}
+.cl .cl-cert-b{flex:0 0 auto;padding:11px 18px}

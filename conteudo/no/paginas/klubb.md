@@ -44,11 +44,9 @@ cl:
   - icone: ᚢ
     titulo: Ekstra kortpakker
     texto: Flere klistremerkepakker hver uke, så albumet blir fullt raskere.
-    breve: true
   - icone: ᚦ
     titulo: Uten reklame og med diplom
     texto: Siden uten reklame og et diplom du kan skrive ut, med vikingnavnet ditt.
-    breve: true
   - icone: ᚨ
     titulo: Inviter en venn, få et krus
     texto: For hver venn som tar det årlige abonnementet via invitasjonen din, et krus med ekte våpenskjold, etter vennens angrefrist.
@@ -75,6 +73,14 @@ cl:
     erro_convite: Ugyldig invitasjonskode. Sjekk den og prøv igjen.
     ok_demora: Dette tar lenger tid enn vanlig. Last inn siden på nytt om et minutt; hvis det fortsetter, skriv til post@borealsagaplay.com.
     cancelado: Ingenting ble trukket. Når du vil, velger du bare abonnement på nytt.
+    cert_rotulo: 'Medlemsdiplom: skriv vikingnavnet'
+    cert_botao: 'Åpne diplomet'
+    cert_popup: 'Nettleseren blokkerte vinduet. Tillat popup-vinduer for denne siden og prøv igjen.'
+    cert_tit: 'Diplom'
+    cert_t1: 'Herved bekreftes det at'
+    cert_t2: 'er medlem av Boreal-klubben og hjelper Boreal Saga Play å vokse.'
+    cert_em: 'Utstedt'
+    cert_imprimir: 'Skriv ut eller lagre som PDF'
 ---
 
 ## Slik fungerer det

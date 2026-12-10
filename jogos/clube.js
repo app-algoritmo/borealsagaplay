@@ -23,7 +23,7 @@
   }
 
   function sair() {
-    var c = conta(); lsDel(SK);
+    var c = conta(); lsDel(SK); lsDel('bt_clube');
     if (c) post('sair', { sessao: c.s }).catch(function () {});
     aviso(''); mostrar('cl-entrar');
   }
@@ -56,17 +56,56 @@
     return post('clube_estado', { sessao: c.s }).then(function (r) {
       if (!r.ok) { if (r.erro === 'sessao') { lsDel(SK); mostrar('cl-entrar'); } else { mostrar('cl-planos'); aviso(X.erro_geral); } return null; }
       $('cl-conta-email').textContent = c.email; $('cl-membro-email').textContent = c.email;
+      if (r.membro) lsSet('bt_clube', JSON.stringify({ m: 1, t: Date.now() })); else lsDel('bt_clube');
       if (r.membro) {
         var t = (r.plano === 'anual' ? X.plano_anual : X.plano_mensal) + '. ';
         if (r.cancela && r.ate) t += X.cancela_em + ' ' + data(r.ate) + '.';
         else if (r.status === 'trialing' && r.teste_ate) t += X.teste_ate + ' ' + data(r.teste_ate) + '.';
         else if (r.ate) t += X.proxima + ' ' + data(r.ate) + '.';
-        $('cl-membro-txt').textContent = t; mostrar('cl-membro');
+        $('cl-membro-txt').textContent = t; certificado(); mostrar('cl-membro');
       } else {
         $('cl-convite-campo').hidden = !PEDE_CONVITE; mostrar('cl-planos');
       }
       return r;
     }).catch(function () { aviso(X.erro_geral); mostrar('cl-planos'); return null; });
+  }
+
+
+  /* Certificado para imprimir (só para membros): abre uma folha A4 com o nome escolhido */
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function certificado() {
+    if ($('cl-cert') || !X.cert_botao) return;
+    var d = document.createElement('div'); d.id = 'cl-cert'; d.className = 'cl-cert';
+    d.innerHTML = '<label for="cl-cert-nome" class="cl-cert-r"></label><div class="cl-cert-l"><input type="text" id="cl-cert-nome" maxlength="40" autocomplete="off"><button type="button" class="as-botao cl-cert-b"></button></div><p class="as-erro" id="cl-cert-erro" hidden></p>';
+    d.querySelector('label').textContent = X.cert_rotulo;
+    var inp = d.querySelector('input'), bt = d.querySelector('button');
+    bt.textContent = X.cert_botao; inp.value = lsGet('bt_cert_nome') || '';
+    var g = $('cl-gerenciar'); g.parentNode.insertBefore(d, g);
+    bt.onclick = function () {
+      var nome = inp.value.trim().replace(/\s+/g, ' '), er = $('cl-cert-erro'); er.hidden = true;
+      if (!nome) { inp.focus(); return; }
+      lsSet('bt_cert_nome', nome);
+      var w = window.open('', '_blank');
+      if (!w) { er.textContent = X.cert_popup; er.hidden = false; return; }
+      var dt = new Date().toLocaleDateString(L === 'no' ? 'nb' : L, { day: 'numeric', month: 'long', year: 'numeric' });
+      w.document.open();
+      w.document.write('<!doctype html><html lang="' + esc(L) + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>' + esc(X.cert_tit) + '</title><style>'
+        + '@page{size:A4 landscape;margin:0}*{box-sizing:border-box}html,body{margin:0;background:#efe9dc;-webkit-print-color-adjust:exact;print-color-adjust:exact}'
+        + 'body{font-family:Georgia,"Times New Roman",serif;color:#2a1a47}'
+        + '.p{width:297mm;height:210mm;margin:0 auto;padding:12mm;background:#fffaf0}'
+        + '.m{height:100%;border:2.4mm double #b8862f;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10mm}'
+        + '.r{color:#b8862f;font-size:11mm;letter-spacing:5mm;margin:0 0 4mm 5mm}'
+        + 'h1{font-size:15mm;margin:0 0 5mm;letter-spacing:.5mm;font-weight:700}.t{font-size:5.2mm;margin:2mm 0}'
+        + '.n{font-size:17mm;font-style:italic;border-bottom:.5mm solid #b8862f;padding:0 14mm 1mm;margin:7mm 0 7mm;max-width:230mm;word-break:break-word}'
+        + '.s{font-size:4.6mm;color:#6b5a85;margin-top:9mm}.b{position:fixed;top:10px;right:10px;font:600 15px system-ui,sans-serif}'
+        + '.b button{font:inherit;padding:10px 18px;border-radius:999px;border:0;background:#4B2A7B;color:#fff;cursor:pointer}'
+        + '@media print{.b{display:none}html,body{background:#fffaf0}.p{margin:0}}'
+        + '</style></head><body><div class="b"><button onclick="window.print()">' + esc(X.cert_imprimir) + '</button></div>'
+        + '<div class="p"><div class="m"><div class="r" aria-hidden="true">ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ</div><h1>' + esc(X.cert_tit) + '</h1>'
+        + '<div class="t">' + esc(X.cert_t1) + '</div><div class="n" id="n"></div><div class="t">' + esc(X.cert_t2) + '</div>'
+        + '<div class="s">' + esc(X.cert_em) + ' ' + esc(dt) + ' · Boreal Saga Play · borealsagaplay.com</div></div></div></body></html>');
+      w.document.close(); w.document.getElementById('n').textContent = nome;
+    };
   }
 
   /* 3. Ir para o pagamento */

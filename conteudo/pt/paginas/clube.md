@@ -44,11 +44,9 @@ cl:
   - icone: ᚢ
     titulo: Pacotes extras de cartas
     texto: Mais pacotes de figurinhas por semana para completar o Álbum mais depressa.
-    breve: true
   - icone: ᚦ
     titulo: Sem anúncios e certificado
     texto: O site sem anúncios e um certificado imprimível com o seu nome viking.
-    breve: true
   - icone: ᚨ
     titulo: Convide e ganhe uma caneca
     texto: Para cada amigo que assinar o plano anual por sua indicação, uma caneca com brasão real, depois do período de reembolso dele.
@@ -75,6 +73,14 @@ cl:
     erro_convite: Código de convite inválido. Confira e tente de novo.
     ok_demora: Está demorando mais que o normal. Recarregue a página em um minuto; se continuar assim, escreva para post@borealsagaplay.com.
     cancelado: Nada foi cobrado. Quando quiser, é só escolher o plano de novo.
+    cert_rotulo: 'Certificado de membro: escreva o nome viking'
+    cert_botao: 'Abrir certificado'
+    cert_popup: 'O navegador bloqueou a janela. Permita pop-ups para este site e tente de novo.'
+    cert_tit: 'Certificado'
+    cert_t1: 'Certificamos que'
+    cert_t2: 'é membro do Clube Boreal e ajuda o Boreal Saga Play a crescer.'
+    cert_em: 'Emitido em'
+    cert_imprimir: 'Imprimir ou salvar em PDF'
 ---
 
 ## Como funciona

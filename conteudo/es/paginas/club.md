@@ -44,11 +44,9 @@ cl:
   - icone: ᚢ
     titulo: Sobres extra de cromos
     texto: Más sobres de cromos cada semana para completar el Álbum más rápido.
-    breve: true
   - icone: ᚦ
     titulo: Sin anuncios y certificado
     texto: El sitio sin anuncios y un certificado imprimible con tu nombre vikingo.
-    breve: true
   - icone: ᚨ
     titulo: Invita y gana una taza
     texto: Por cada amigo que tome el plan anual con tu invitación, una taza con escudo de armas real, tras su periodo de reembolso.
@@ -75,6 +73,14 @@ cl:
     erro_convite: Código de invitación no válido. Revísalo e inténtalo de nuevo.
     ok_demora: Está tardando más de lo normal. Recarga la página en un minuto; si sigue igual, escribe a post@borealsagaplay.com.
     cancelado: No se cobró nada. Cuando quieras, vuelve a elegir un plan.
+    cert_rotulo: 'Certificado de miembro: escribe el nombre vikingo'
+    cert_botao: 'Abrir certificado'
+    cert_popup: 'El navegador bloqueó la ventana. Permite las ventanas emergentes de este sitio e inténtalo de nuevo.'
+    cert_tit: 'Certificado'
+    cert_t1: 'Se certifica que'
+    cert_t2: 'es miembro del Club Boreal y ayuda a que Boreal Saga Play crezca.'
+    cert_em: 'Emitido el'
+    cert_imprimir: 'Imprimir o guardar como PDF'
 ---
 
 ## Cómo funciona
