@@ -71,12 +71,10 @@ rt:
     ver_planos: Ver os planos
     ia_limite_membro: Você já criou o retrato grátis de hoje. Use um crédito ou volte amanhã!
     ia_sem_creditos: Você não tem créditos. Compre um pacote abaixo.
-    cred_titulo: Créditos de retrato
-    cred_txt: Não gostou do resultado ou quer outro estilo? Cada crédito gera um retrato novo. Os créditos não expiram.
+    cred_titulo: Comprar créditos
+    cred_txt: Adquira mais créditos para gerar novas imagens.
     cred_retratos: retratos
-    cred_aceite: Peço o acesso imediato a este conteúdo digital e aceito perder o direito de arrependimento sobre os créditos que usar.
-    cred_sem_aceite: Marque a caixa para continuar.
-    cred_nota: Preços em coroas norueguesas, com impostos conforme o seu país. No pagamento, o valor aparece em euros, dólares ou na sua moeda local. Pagamento só com cartão.
+    cred_nota: Os preços já são com impostos conforme o seu país. No pagamento, o valor aparece em euros, dólares ou na sua moeda local. Pagamento só com cartão.
     cred_ok_espera: Pagamento recebido. Atualizando seus créditos...
     cred_ok: Pronto! Seus créditos foram adicionados.
     cred_ok_demora: O pagamento foi feito, mas os créditos ainda não apareceram. Atualize a página em um minuto.
@@ -88,6 +86,16 @@ rt:
       preco: 49 kr
     - n: 40
       preco: 99 kr
+  titulo_ia: Retrato Viking por IA
+  info:
+  - t: Como funciona
+    p: 'Você entra com a conta do Álbum (por link no e-mail, sem senha), escolhe uma foto e o estilo, o capacete, a arma e o reino, e a IA cria o retrato. Capacetes e armas seguem o que a arqueologia encontrou: nada de chifres.'
+  - t: O que acontece com a sua foto
+    p: A foto é reduzida no seu aparelho e enviada ao Google (serviço Gemini) apenas para criar o retrato, que depois fica na sua conta, onde você pode baixar ou apagar. Nós não guardamos a foto original. O tratamento pelo Google segue os termos dele. Use só fotos de pessoas adultas ou de quem você é responsável.
+  - t: Créditos
+    p: 'Membros do Clube Boreal têm 1 retrato grátis por dia. Quem quiser mais, ou não é membro, compra créditos: cada crédito gera um retrato e não expira. Os preços aparecem na sua moeda no momento do pagamento.'
+  livre_titulo: Versão grátis, no seu aparelho
+  livre_txt: 'Sem conta e sem enviar nada: a foto fica só no seu aparelho. Coloque capacete, barba e pintura de guerra.'
 ---
 
 ## Como funciona

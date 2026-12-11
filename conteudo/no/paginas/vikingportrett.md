@@ -71,12 +71,10 @@ rt:
     ver_planos: Se planene
     ia_limite_membro: Du har allerede laget dagens gratisportrett. Bruk en kreditt eller kom tilbake i morgen!
     ia_sem_creditos: Du har ingen kreditter. Kjøp en pakke nedenfor.
-    cred_titulo: Portrettkreditter
-    cred_txt: Likte du ikke resultatet, eller vil du ha en annen stil? Hver kreditt lager et nytt portrett. Kredittene utløper aldri.
+    cred_titulo: Kjøp kreditter
+    cred_txt: Skaff deg flere kreditter for å lage nye bilder.
     cred_retratos: portretter
-    cred_aceite: Jeg ber om umiddelbar tilgang til dette digitale innholdet og godtar å miste angreretten for kredittene jeg bruker.
-    cred_sem_aceite: Huk av i boksen for å fortsette.
-    cred_nota: Priser i norske kroner, med skatter etter landet ditt. Ved betaling vises beløpet i euro, dollar eller din lokale valuta. Kun kortbetaling.
+    cred_nota: Prisene inkluderer allerede skatter etter landet ditt. Ved betaling vises beløpet i euro, dollar eller din lokale valuta. Kun kortbetaling.
     cred_ok_espera: Betaling mottatt. Oppdaterer kredittene dine...
     cred_ok: Ferdig! Kredittene dine er lagt til.
     cred_ok_demora: Betalingen gikk gjennom, men kredittene har ikke dukket opp ennå. Last siden på nytt om et minutt.
@@ -88,6 +86,16 @@ rt:
       preco: 49 kr
     - n: 40
       preco: 99 kr
+  titulo_ia: Viking-portrett med KI
+  info:
+  - t: Slik fungerer det
+    p: 'Du logger inn med albumkontoen din (med lenke på e-post, uten passord), velger et bilde og stil, hjelm, våpen og rike, og KI lager portrettet. Hjelmer og våpen følger det arkeologien har funnet: ingen horn.'
+  - t: Hva skjer med bildet ditt
+    p: Bildet forminskes på enheten din og sendes til Google (tjenesten Gemini) kun for å lage portrettet, som deretter ligger på kontoen din, der du kan laste det ned eller slette det. Vi lagrer ikke originalbildet. Google behandler det etter sine egne vilkår. Bruk bare bilder av voksne, eller av personer du er ansvarlig for.
+  - t: Kreditter
+    p: 'Medlemmer av Boreal-klubben får ett gratis portrett om dagen. Vil du ha flere, eller er du ikke medlem, kjøper du kreditter: hver kreditt lager ett portrett og utløper aldri. Prisene vises i din valuta ved betaling.'
+  livre_titulo: Gratisversjon, på enheten din
+  livre_txt: 'Ingen konto og ingenting lastes opp: bildet blir på enheten din. Legg på hjelm, skjegg og krigsmaling.'
 ---
 
 ## Slik fungerer det

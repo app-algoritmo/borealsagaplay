@@ -1,14 +1,11 @@
-{% extends "base.html" %}
-{% block titulo %}{{ pagina.titulo }} — {{ site.nome }}{% endblock %}
-{% block descricao %}{{ pagina.resumo|default(t.descricao) }}{% endblock %}
-{% block robots %}noindex, nofollow{% endblock %}
+{% extends "oficina.html" %}
 
 {% block conteudo %}
 {% set a = pagina.rt %}
 <link rel="stylesheet" href="/g/arcade.css?v=11">
 <link rel="stylesheet" href="/g/assine.css?v=2">
 <link rel="stylesheet" href="/g/clube.css?v=1">
-<link rel="stylesheet" href="/g/retrato.css?v=1">
+<link rel="stylesheet" href="/g/retrato-ia.css?v=1">
 <div class="ax as cl rt" id="as" data-api="{{ (cfg.album or {}).api }}" data-lang="{{ idioma.curto }}" data-planos="{{ idioma.prefixo }}/{{ t.paginas.planos }}/">
 
 <section class="ax-hero as-hero">
@@ -19,7 +16,7 @@
   <div class="as-in">
     <p class="ax-runas" aria-hidden="true">ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ</p>
     <p class="ax-chapeu">{{ pagina.olho }}</p>
-    <h1 class="ax-titulo as-titulo">{{ pagina.titulo }}</h1>
+    <h1 class="ax-titulo as-titulo">{{ a.titulo_ia }}</h1>
     <p class="ax-lead">{{ a.lead }}</p>
 
     <div class="as-cartao" id="rt-cartao" aria-live="polite">
@@ -58,12 +55,20 @@
 </section>
 
 <section class="as-corpo">
-  <div class="texto texto-editorial as-texto">{{ conteudo_html|safe }}</div>
+  <div class="texto texto-editorial as-texto">
+    {% for i in a.info %}<h2>{{ i.t }}</h2><p>{{ i.p }}</p>{% endfor %}
+  </div>
 </section>
 
 </div>
+
+<section class="rt-livre">
+  <h2>{{ a.livre_titulo }}</h2>
+  <p>{{ a.livre_txt }}</p>
+  <div class="rt-livre-in">{{ super() }}</div>
+</section>
 <script>
 window.RT_TX = {{ a.js|tojson }};
 </script>
-<script src="/g/retrato.js?v=1" defer></script>
+<script src="/g/retrato-ia.js?v=1" defer></script>
 {% endblock %}

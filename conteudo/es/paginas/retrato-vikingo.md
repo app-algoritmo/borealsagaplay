@@ -71,12 +71,10 @@ rt:
     ver_planos: Ver los planes
     ia_limite_membro: Ya creaste el retrato gratis de hoy. Usa un crédito o vuelve mañana.
     ia_sem_creditos: No tienes créditos. Compra un paquete abajo.
-    cred_titulo: Créditos de retrato
-    cred_txt: ¿No te gustó el resultado o quieres otro estilo? Cada crédito crea un retrato nuevo. Los créditos no caducan.
+    cred_titulo: Comprar créditos
+    cred_txt: Adquiere más créditos para generar nuevas imágenes.
     cred_retratos: retratos
-    cred_aceite: Solicito el acceso inmediato a este contenido digital y acepto perder el derecho de desistimiento sobre los créditos que use.
-    cred_sem_aceite: Marca la casilla para continuar.
-    cred_nota: Precios en coronas noruegas, con impuestos según tu país. Al pagar, el importe aparece en euros, dólares o en tu moneda local. Pago solo con tarjeta.
+    cred_nota: Los precios ya incluyen los impuestos según tu país. Al pagar, el importe aparece en euros, dólares o en tu moneda local. Pago solo con tarjeta.
     cred_ok_espera: Pago recibido. Actualizando tus créditos...
     cred_ok: ¡Listo! Tus créditos se han añadido.
     cred_ok_demora: El pago se hizo, pero los créditos aún no aparecen. Actualiza la página en un minuto.
@@ -88,6 +86,16 @@ rt:
       preco: 49 kr
     - n: 40
       preco: 99 kr
+  titulo_ia: Retrato vikingo con IA
+  info:
+  - t: Cómo funciona
+    p: 'Entras con la cuenta del Álbum (con un enlace por correo, sin contraseña), eliges una foto, el estilo, el casco, el arma y el reino, y la IA crea el retrato. Los cascos y las armas siguen lo que ha encontrado la arqueología: nada de cuernos.'
+  - t: Qué pasa con tu foto
+    p: La foto se reduce en tu dispositivo y se envía a Google (servicio Gemini) solo para crear el retrato, que luego queda en tu cuenta, donde puedes descargarlo o borrarlo. No guardamos la foto original. Google la trata según sus propios términos. Usa solo fotos de adultos o de personas de las que eres responsable.
+  - t: Créditos
+    p: 'Los miembros del Club Boreal tienen 1 retrato gratis al día. Si quieres más, o no eres miembro, compras créditos: cada crédito crea un retrato y no caduca. Los precios aparecen en tu moneda al pagar.'
+  livre_titulo: Versión gratis, en tu dispositivo
+  livre_txt: 'Sin cuenta y sin subir nada: la foto se queda en tu dispositivo. Añade casco, barba y pintura de guerra.'
 ---
 
 ## Cómo funciona

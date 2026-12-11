@@ -71,12 +71,10 @@ rt:
     ver_planos: See the plans
     ia_limite_membro: You have already made today's free portrait. Use a credit or come back tomorrow!
     ia_sem_creditos: You have no credits. Buy a pack below.
-    cred_titulo: Portrait credits
-    cred_txt: Did not like the result or want another style? Each credit makes a new portrait. Credits never expire.
+    cred_titulo: Buy credits
+    cred_txt: Get more credits to generate new images.
     cred_retratos: portraits
-    cred_aceite: I ask for immediate access to this digital content and accept losing my right of withdrawal for the credits I use.
-    cred_sem_aceite: Tick the box to continue.
-    cred_nota: Prices in Norwegian kroner, with taxes according to your country. At checkout the amount is shown in euros, dollars or your local currency. Card payment only.
+    cred_nota: Prices already include taxes according to your country. At checkout the amount is shown in euros, dollars or your local currency. Card payment only.
     cred_ok_espera: Payment received. Updating your credits...
     cred_ok: Done! Your credits were added.
     cred_ok_demora: The payment went through, but the credits have not shown up yet. Refresh the page in a minute.
@@ -88,6 +86,16 @@ rt:
       preco: 49 kr
     - n: 40
       preco: 99 kr
+  titulo_ia: Viking Portrait by AI
+  info:
+  - t: How it works
+    p: 'Sign in with your Album account (by e-mail link, no password), choose a photo and the style, helmet, weapon and realm, and the AI creates the portrait. Helmets and weapons follow what archaeology has found: no horns.'
+  - t: What happens to your photo
+    p: The photo is reduced on your device and sent to Google (the Gemini service) only to create the portrait, which then stays in your account, where you can download or delete it. We do not keep the original photo. Google handles it under its own terms. Use only photos of adults, or of people you are responsible for.
+  - t: Credits
+    p: 'Boreal Club members get 1 free portrait a day. If you want more, or you are not a member, buy credits: each credit makes one portrait and never expires. Prices appear in your currency at checkout.'
+  livre_titulo: Free version, on your device
+  livre_txt: 'No account and nothing uploaded: the photo stays on your device. Add a helmet, beard and war paint.'
 ---
 
 ## How it works
