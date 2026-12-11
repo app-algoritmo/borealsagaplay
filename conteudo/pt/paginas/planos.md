@@ -20,6 +20,7 @@ pl:
     - 'Oficina Viking: runas, nome viking, deuses, mapa e linha do tempo'
     - Desafio do dia, sequência e placar semanal
     - Newsletter gratuita com novas histórias
+    - Retrato Viking por IA com créditos avulsos
     - Com anúncios discretos
     botao: Começar a jogar
   mensal:
@@ -29,7 +30,7 @@ pl:
     sub: 'Tudo do plano grátis, e mais:'
     itens:
     - Sem anúncios
-    - 'Retrato Viking: sua foto vira um guerreiro, com capacete, arma e reino à sua escolha'
+    - 'Retrato Viking grátis, 1 por dia: sua foto vira um guerreiro, com capacete, arma e reino à sua escolha'
     - 4 pacotes de figurinhas por dia (+1 todos os dias)
     - Certificado imprimível com o seu nome viking
     - Até 4 jogadores da família, cada um com o seu álbum
@@ -49,7 +50,7 @@ pl:
     botao: Começar 7 dias grátis
     nota: Cancele quando quiser.
   breve_tag: Em breve
-  rodape: Preços em coroas norueguesas, com MVA incluído. Pagamento só com cartão. 7 dias grátis para testar.
+  rodape: Preços em coroas norueguesas (NOK). No pagamento você vê o valor em euros, dólares ou na sua moeda local, com os impostos do seu país. Pagamento só com cartão. 7 dias grátis para testar.
   ver_clube: Já é membro? Gerenciar a assinatura
   sub_nl: Quer só as histórias por e-mail? A newsletter é gratuita.
   sub_nl_b: Receber a newsletter

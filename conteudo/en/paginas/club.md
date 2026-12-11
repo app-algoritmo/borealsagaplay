@@ -94,7 +94,8 @@ cl:
     ia_r_muspelheim: 'Muspelheim (realm of fire)'
     ia_r_niflheim: 'Niflheim (world of mist)'
     ia_titulo: 'AI Viking Portrait'
-    ia_txt: 'Pick a photo and the AI turns the person into a Viking warrior. You can create 1 portrait per day.'
+    ia_txt: "Club members make 1 portrait a day, with the style, helmet, weapon and realm they choose. Want more? Buy extra credits."
+    ia_abrir: "Open the Viking Portrait"
     ia_aceite: 'I am 18 or older, or I am responsible for the person in the photo, and I may use it. The photo is sent to Google to create the portrait and is not stored by us. The finished portrait is saved in your account.'
     ia_gerar: 'Create portrait'
     ia_gerando: 'Creating the portrait... this takes up to a minute.'

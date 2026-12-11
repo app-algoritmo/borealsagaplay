@@ -19,6 +19,7 @@ pl:
     - 'Vikingverksted: runer, vikingnavn, guder, kart og tidslinje'
     - Dagens utfordring, rekke og ukentlig poengliste
     - Gratis nyhetsbrev med nye historier
+    - Viking-portrett med KI mot kreditter
     - Med diskret reklame
     botao: Begynn å spille
   mensal:
@@ -28,7 +29,7 @@ pl:
     sub: 'Alt i gratisplanen, pluss:'
     itens:
     - Uten reklame
-    - 'Viking-portrett: bildet ditt blir en kriger, med hjelm, våpen og rike etter eget valg'
+    - 'Gratis viking-portrett, ett om dagen: bildet ditt blir en kriger, med hjelm, våpen og rike etter eget valg'
     - 4 klistremerkepakker om dagen (+1 hver dag)
     - Diplom du kan skrive ut, med vikingnavnet ditt
     - Opptil 4 spillere i familien, hver med sitt eget album
@@ -48,7 +49,7 @@ pl:
     botao: Prøv 7 dager gratis
     nota: Avslutt når du vil.
   breve_tag: Kommer snart
-  rodape: Priser i norske kroner, mva. inkludert. Kun kortbetaling. 7 dager gratis å prøve.
+  rodape: Priser i norske kroner (NOK). Ved betaling ser du beløpet i euro, dollar eller din lokale valuta, med skatter etter landet ditt. Kun kortbetaling. 7 dager gratis å prøve.
   ver_clube: Allerede medlem? Administrer abonnementet
   sub_nl: Vil du bare ha historiene på e-post? Nyhetsbrevet er gratis.
   sub_nl_b: Få nyhetsbrevet

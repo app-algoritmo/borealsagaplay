@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block titulo %}{{ pagina.titulo }} — {{ site.nome }}{% endblock %}
+{% block descricao %}{{ pagina.resumo|default(t.descricao) }}{% endblock %}
+{% block robots %}noindex, nofollow{% endblock %}
+
+{% block conteudo %}
+{% set a = pagina.rt %}
+<link rel="stylesheet" href="/g/arcade.css?v=11">
+<link rel="stylesheet" href="/g/assine.css?v=2">
+<link rel="stylesheet" href="/g/clube.css?v=1">
+<link rel="stylesheet" href="/g/retrato.css?v=1">
+<div class="ax as cl rt" id="as" data-api="{{ (cfg.album or {}).api }}" data-lang="{{ idioma.curto }}" data-planos="{{ idioma.prefixo }}/{{ t.paginas.planos }}/">
+
+<section class="ax-hero as-hero">
+  <div class="ax-ceu" aria-hidden="true"></div>
+  <div class="ax-estrelas" aria-hidden="true"></div>
+  <div class="ax-aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="ax-lua" aria-hidden="true"></div>
+  <div class="as-in">
+    <p class="ax-runas" aria-hidden="true">ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ</p>
+    <p class="ax-chapeu">{{ pagina.olho }}</p>
+    <h1 class="ax-titulo as-titulo">{{ pagina.titulo }}</h1>
+    <p class="ax-lead">{{ a.lead }}</p>
+
+    <div class="as-cartao" id="rt-cartao" aria-live="polite">
+      <noscript><p class="as-nota">{{ a.sem_js }}</p></noscript>
+      <p class="cl-aviso" id="rt-aviso" role="status" hidden></p>
+      <div class="as-estado" id="rt-carregando"><p>{{ a.carregando }}</p></div>
+
+      <form id="rt-entrar" class="as-form" novalidate hidden>
+        <h2 class="cl-h">{{ a.entrar_titulo }}</h2>
+        <p class="cl-p">{{ a.entrar_txt }}</p>
+        <label class="as-campo">
+          <span class="as-rotulo">{{ a.email }}</span>
+          <input type="email" id="rt-email" required autocomplete="email" inputmode="email" maxlength="190" placeholder="nome@exemplo.com">
+        </label>
+        <label class="as-aceite">
+          <input type="checkbox" id="rt-aceite" required>
+          <span>{{ a.consent }} <a href="{{ idioma.prefixo }}/{{ t.paginas.privacidade }}/" target="_blank" rel="noopener">{{ a.consent_link }}</a>.</span>
+        </label>
+        <p class="as-erro" id="rt-erro-entrar" role="alert" hidden></p>
+        <button type="submit" class="ax-btn ax-btn-sorteio as-botao" id="rt-entrar-botao">{{ a.entrar_botao }}</button>
+      </form>
+
+      <div class="as-estado" id="rt-enviado" role="status" hidden>
+        <div class="as-selo" aria-hidden="true">✦</div>
+        <h2>{{ a.enviado_titulo }}</h2>
+        <p>{{ a.enviado_txt }}</p>
+      </div>
+
+      <div id="rt-app" hidden>
+        <p class="cl-conta"><span>{{ a.conta }}: <b id="rt-conta-email"></b></span> <button type="button" class="cl-link" id="rt-sair">{{ a.sair }}</button></p>
+        <div id="rt-ferramenta"></div>
+        <div id="rt-creditos"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="as-corpo">
+  <div class="texto texto-editorial as-texto">{{ conteudo_html|safe }}</div>
+</section>
+
+</div>
+<script>
+window.RT_TX = {{ a.js|tojson }};
+</script>
+<script src="/g/retrato.js?v=1" defer></script>
+{% endblock %}

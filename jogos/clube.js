@@ -127,59 +127,13 @@
     });
   }
   function retratoIA() {
-    if ($('cl-ia') || !X.ia_titulo) return;
+    var u = raiz.getAttribute('data-retrato');
+    if ($('cl-ia') || !X.ia_titulo || !u) return;
     var d = document.createElement('div'); d.id = 'cl-ia'; d.className = 'cl-ia';
-    d.innerHTML = '<h3 class="cl-ia-t"></h3><p class="cl-ia-p"></p><input type="file" accept="image/*" id="cl-ia-foto" class="cl-ia-arq">'
-      + '<div class="cl-ia-o"><label><span class="cl-ia-ol"></span><select id="cl-ia-estilo"></select></label><label><span class="cl-ia-ol"></span><select id="cl-ia-reino"></select></label><label><span class="cl-ia-ol"></span><select id="cl-ia-capacete"></select></label><label><span class="cl-ia-ol"></span><select id="cl-ia-arma"></select></label></div>'
-      + '<label class="cl-ia-c"><input type="checkbox" id="cl-ia-ok"> <span></span></label>'
-      + '<button type="button" class="as-botao cl-ia-b"></button><p class="cl-ia-s" aria-live="polite"></p><div class="cl-ia-r"></div><div class="cl-ia-g"></div>';
+    d.innerHTML = '<h3 class="cl-ia-t"></h3><p class="cl-ia-p"></p><p class="as-acoes"><a class="ax-btn ax-btn-sorteio"></a></p>';
     d.querySelector('.cl-ia-t').textContent = X.ia_titulo; d.querySelector('.cl-ia-p').textContent = X.ia_txt;
-    d.querySelector('.cl-ia-c span').textContent = X.ia_aceite;
-    var bt = d.querySelector('.cl-ia-b'), st = d.querySelector('.cl-ia-s'), res = d.querySelector('.cl-ia-r'), gal = d.querySelector('.cl-ia-g');
-    bt.textContent = X.ia_gerar;
-    var ol = d.querySelectorAll('.cl-ia-ol'); ol[0].textContent = X.ia_estilo; ol[1].textContent = X.ia_reino; ol[2].textContent = X.ia_capacete; ol[3].textContent = X.ia_arma;
-    function opcoes(id, chaves, pref) { var sel = d.querySelector('#' + id); chaves.forEach(function (k) { var o = document.createElement('option'); o.value = k; o.textContent = X[pref + k]; sel.appendChild(o); }); }
-    opcoes('cl-ia-estilo', ['classico', 'guerreiro', 'jarl', 'volva'], 'ia_e_'); opcoes('cl-ia-reino', ['nenhum', 'asgard', 'jotunheim', 'muspelheim', 'niflheim'], 'ia_r_');
-    opcoes('cl-ia-capacete', ['nenhum', 'ferro', 'gjermundbu', 'couro'], 'ia_c_'); opcoes('cl-ia-arma', ['nenhuma', 'machado', 'espada', 'escudo', 'lanca'], 'ia_a_');
+    var a = d.querySelector('a'); a.href = u; a.textContent = X.ia_abrir;
     var g = $('cl-gerenciar'); g.parentNode.insertBefore(d, g);
-    function msg(t) { st.textContent = t || ''; }
-    function figura(mime, b64, id) {
-      var url = 'data:' + (mime || 'image/jpeg') + ';base64,' + b64, w = document.createElement('div'); w.className = 'cl-ia-i';
-      var im = document.createElement('img'); im.src = url; im.alt = X.ia_titulo; im.loading = 'lazy';
-      var a = document.createElement('a'); a.href = url; a.download = 'retrato-viking.jpg'; a.textContent = X.ia_baixar; a.className = 'cl-link';
-      var x = document.createElement('button'); x.type = 'button'; x.className = 'cl-link'; x.textContent = X.ia_apagar;
-      x.onclick = function () {
-        if (!x.getAttribute('data-c')) { x.setAttribute('data-c', '1'); x.textContent = X.ia_apagar_conf; setTimeout(function () { x.removeAttribute('data-c'); x.textContent = X.ia_apagar; }, 4000); return; }
-        var c = conta(); if (!c) return; post('clube_retrato_apagar', { sessao: c.s, id: id }).then(function () { carregar(); }).catch(function () {});
-      };
-      w.appendChild(im); w.appendChild(a); if (id) w.appendChild(x); return w;
-    }
-    function carregar(manter) {
-      var c = conta(); if (!c) return;
-      post('clube_retratos', { sessao: c.s }).then(function (r) {
-        if (!r.ok) return;
-        if (!r.disponivel) { bt.hidden = true; msg(X.ia_indisp); } else { bt.hidden = false; bt.disabled = r.restante < 1; if (r.restante < 1 && !manter) msg(X.ia_limite); else if (st.textContent === X.ia_limite || st.textContent === X.ia_indisp) msg(''); }
-        gal.innerHTML = '';
-        (r.retratos || []).forEach(function (it) {
-          post('clube_retrato_obter', { sessao: c.s, id: it.id }).then(function (o) { if (o.ok) gal.appendChild(figura(o.mime, o.imagem, it.id)); }).catch(function () {});
-        });
-      }).catch(function () {});
-    }
-    bt.onclick = function () {
-      var arq = $('cl-ia-foto').files[0], c = conta();
-      if (!arq) { msg(X.ia_sem_foto); return; }
-      if (!$('cl-ia-ok').checked) { msg(X.ia_sem_aceite); return; }
-      if (!c) return;
-      bt.disabled = true; res.innerHTML = ''; msg(X.ia_gerando);
-      reduzir(arq).then(function (url) {
-        return post('clube_retrato_gerar', { sessao: c.s, foto: url, estilo: $('cl-ia-estilo').value, reino: $('cl-ia-reino').value, capacete: $('cl-ia-capacete').value, arma: $('cl-ia-arma').value });
-      }).then(function (r) {
-        if (r.ok) { msg(X.ia_pronto); res.appendChild(figura(r.mime, r.imagem, 0)); carregar(true); return; }
-        var m = { limite: X.ia_limite, global: X.ia_global, foto: X.ia_foto_inv, bloqueado: X.ia_bloqueado, indisponivel: X.ia_indisp, clube: X.erro_geral }[r.erro] || X.erro_geral;
-        msg(m); bt.disabled = r.erro === 'limite';
-      }).catch(function () { msg(X.ia_foto_inv); bt.disabled = false; });
-    };
-    carregar();
   }
 
   /* 3. Ir para o pagamento */

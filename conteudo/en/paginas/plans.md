@@ -19,6 +19,7 @@ pl:
     - 'Viking Workshop: runes, Viking name, gods, map and timeline'
     - Daily challenge, streak and weekly leaderboard
     - Free newsletter with new stories
+    - AI Viking Portrait with pay-as-you-go credits
     - With discreet ads
     botao: Start playing
   mensal:
@@ -28,7 +29,7 @@ pl:
     sub: 'Everything in Free, plus:'
     itens:
     - No ads
-    - 'Viking Portrait: your photo becomes a warrior, with the helmet, weapon and realm you choose'
+    - 'Free Viking Portrait, 1 a day: your photo becomes a warrior, with the helmet, weapon and realm you choose'
     - 4 sticker packs a day (+1 every day)
     - Printable certificate with your Viking name
     - Up to 4 family players, each with their own album
@@ -48,7 +49,7 @@ pl:
     botao: Start 7 days free
     nota: Cancel any time.
   breve_tag: Coming soon
-  rodape: Prices in Norwegian kroner, VAT included. Card payment only. 7 days free to try.
+  rodape: Prices in Norwegian kroner (NOK). At checkout you see the amount in euros, dollars or your local currency, with taxes for your country. Card payment only. 7 days free to try.
   ver_clube: Already a member? Manage your subscription
   sub_nl: Just want the stories by e-mail? The newsletter is free.
   sub_nl_b: Get the newsletter

@@ -19,6 +19,7 @@ pl:
     - 'Taller vikingo: runas, nombre vikingo, dioses, mapa y línea de tiempo'
     - Desafío del día, racha y marcador semanal
     - Boletín gratuito con nuevas historias
+    - Retrato vikingo con IA con créditos sueltos
     - Con anuncios discretos
     botao: Empezar a jugar
   mensal:
@@ -28,7 +29,7 @@ pl:
     sub: 'Todo lo del plan gratis, y además:'
     itens:
     - Sin anuncios
-    - 'Retrato vikingo: tu foto se convierte en un guerrero, con el casco, el arma y el reino que elijas'
+    - 'Retrato vikingo gratis, 1 al día: tu foto se convierte en un guerrero, con el casco, el arma y el reino que elijas'
     - 4 sobres de cromos al día (+1 cada día)
     - Certificado imprimible con tu nombre vikingo
     - Hasta 4 jugadores de la familia, cada uno con su álbum
@@ -48,7 +49,7 @@ pl:
     botao: Empezar 7 días gratis
     nota: Cancela cuando quieras.
   breve_tag: Próximamente
-  rodape: Precios en coronas noruegas, IVA incluido. Pago solo con tarjeta. 7 días gratis para probar.
+  rodape: Precios en coronas noruegas (NOK). Al pagar ves el importe en euros, dólares o en tu moneda local, con los impuestos de tu país. Pago solo con tarjeta. 7 días gratis para probar.
   ver_clube: ¿Ya eres miembro? Gestionar la suscripción
   sub_nl: ¿Solo quieres las historias por correo? El boletín es gratuito.
   sub_nl_b: Recibir el boletín

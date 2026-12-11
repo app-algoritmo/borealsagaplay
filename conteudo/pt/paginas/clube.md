@@ -94,7 +94,8 @@ cl:
     ia_r_muspelheim: 'Muspelheim (o reino do fogo)'
     ia_r_niflheim: 'Niflheim (o mundo da névoa)'
     ia_titulo: 'Retrato Viking por IA'
-    ia_txt: 'Escolha uma foto e a IA transforma a pessoa em um guerreiro ou uma guerreira viking. Você pode gerar 1 retrato por dia.'
+    ia_txt: "Membros do Clube geram 1 retrato por dia, com o estilo, o capacete, a arma e o reino que quiserem. Mais retratos? Compre créditos avulsos."
+    ia_abrir: "Abrir o Retrato Viking"
     ia_aceite: 'Tenho 18 anos ou mais, ou sou responsável pela pessoa da foto, e posso usá-la. A foto é enviada ao Google para criar o retrato e não é guardada por nós. O retrato pronto fica guardado na sua conta.'
     ia_gerar: 'Gerar retrato'
     ia_gerando: 'Criando o retrato... isso leva até um minuto.'

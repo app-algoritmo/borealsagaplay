@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="/g/arcade.css?v=11">
 <link rel="stylesheet" href="/g/assine.css?v=2">
 <link rel="stylesheet" href="/g/clube.css?v=1">
-<div class="ax as cl" id="as" data-api="{{ (cfg.album or {}).api }}" data-lang="{{ idioma.curto }}" data-convite="{{ 1 if (cfg.clube or {}).convite else 0 }}">
+<div class="ax as cl" id="as" data-api="{{ (cfg.album or {}).api }}" data-lang="{{ idioma.curto }}" data-retrato="{{ idioma.prefixo }}/{{ t.paginas.of_retrato }}/" data-convite="{{ 1 if (cfg.clube or {}).convite else 0 }}">
 
 <section class="ax-hero as-hero">
   <div class="ax-ceu" aria-hidden="true"></div>
@@ -100,5 +100,5 @@
 <script>
 window.CL_TX = {{ a.js|tojson }};
 </script>
-<script src="/g/clube.js?v=8" defer></script>
+<script src="/g/clube.js?v=9" defer></script>
 {% endblock %}
