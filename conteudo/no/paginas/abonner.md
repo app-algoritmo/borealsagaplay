@@ -45,3 +45,7 @@ E-postadressen din, språket du valgte, datoen for påmeldingen og for bekreftel
 ## Slik melder du deg av
 
 Hver e-post har en avmeldingslenke nederst. Hvis du foretrekker det, skriv til post@borealsagaplay.com.
+
+## Vil du gå lenger enn nyhetsbrevet?
+
+Gratisplanen er allerede komplett, og Boreal-klubben gir deg siden uten reklame, Viking-portrett med KI og mer. [Sammenlign planene](/no/planer/).

@@ -45,3 +45,7 @@ Your email, the language you chose, the date of sign-up and of confirmation, and
 ## How to unsubscribe
 
 Every email carries an unsubscribe link at the bottom. If you prefer, write to post@borealsagaplay.com.
+
+## Want to go beyond the newsletter?
+
+The free plan is already complete, and the Boreal Club adds an ad-free site, the AI Viking Portrait and more. [Compare the plans](/plans/).

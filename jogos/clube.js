@@ -65,6 +65,7 @@
         $('cl-membro-txt').textContent = t; certificado(); retratoIA(); mostrar('cl-membro');
       } else {
         $('cl-convite-campo').hidden = !PEDE_CONVITE; mostrar('cl-planos');
+        try { var pl = new URLSearchParams(location.search).get('plano'), rd = pl && document.querySelector('input[name=cl-plano][value=' + pl + ']'); if (rd) rd.checked = true; } catch (e) {}
       }
       return r;
     }).catch(function () { aviso(X.erro_geral); mostrar('cl-planos'); return null; });

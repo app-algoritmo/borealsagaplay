@@ -45,3 +45,7 @@ O e-mail, o idioma escolhido, a data da inscrição e da confirmação, e a vers
 ## Como cancelar
 
 Todo e-mail traz no fim um link de cancelamento. Se preferir, escreva para post@borealsagaplay.com.
+
+## Quer ir além da newsletter?
+
+O plano gratuito já é completo, e o Clube Boreal acrescenta o site sem anúncios, o Retrato Viking por IA e mais. [Compare os planos](/pt/planos/).

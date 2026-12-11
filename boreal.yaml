@@ -154,6 +154,7 @@ pt:
     galeria: galeria
     album: album
     clube: clube
+    planos: planos
     of_hub: oficina-viking
     of_runas: seu-nome-em-runas
     of_nome: seu-nome-viking
@@ -1285,6 +1286,7 @@ en:
     galeria: gallery
     album: album
     clube: club
+    planos: plans
     of_hub: viking-workshop
     of_runas: your-name-in-runes
     of_nome: your-viking-name
@@ -2416,6 +2418,7 @@ en:
     galeria: galleri
     album: album
     clube: klubb
+    planos: planer
     of_hub: vikingverksted
     of_runas: navnet-ditt-i-runer
     of_nome: vikingnavnet-ditt
@@ -3547,6 +3550,7 @@ es:
     galeria: galeria
     album: album
     clube: club
+    planos: planes
     of_hub: taller-vikingo
     of_runas: tu-nombre-en-runas
     of_nome: tu-nombre-vikingo

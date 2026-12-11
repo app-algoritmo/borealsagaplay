@@ -45,3 +45,7 @@ Tu correo, el idioma que elegiste, la fecha de alta y de confirmación, y la ver
 ## Cómo darte de baja
 
 Cada correo lleva un enlace de baja al pie. Si lo prefieres, escribe a post@borealsagaplay.com.
+
+## ¿Quieres ir más allá del boletín?
+
+El plan gratuito ya es completo, y el Club Boreal añade el sitio sin anuncios, el Retrato vikingo con IA y más. [Compara los planes](/es/planes/).
