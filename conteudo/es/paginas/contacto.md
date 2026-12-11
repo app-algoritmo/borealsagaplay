@@ -14,6 +14,6 @@ Para cualquier asunto, escribe a **post@borealsagaplay.com**.
 
 ## Boletín y privacidad
 
-Para recibir las próximas historias, usa la página de [suscripción](/es/suscripcion/). Para dejar de recibirlas, usa el enlace que aparece al pie de cualquier correo nuestro. Las solicitudes sobre datos personales también llegan a esta dirección y se explican en la [política de privacidad](/es/privacidad/).
+Para recibir las próximas historias, usa la página de [boletín](/es/boletin/). Para dejar de recibirlas, usa el enlace que aparece al pie de cualquier correo nuestro. Las solicitudes sobre datos personales también llegan a esta dirección y se explican en la [política de privacidad](/es/privacidad/).
 
 Los mensajes enviados aquí se usan solo para responder y para corregir el contenido. No se añaden a la lista del boletín.

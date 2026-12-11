@@ -14,6 +14,6 @@ Er det en legende, en saga eller en episode fra nordisk historie du ønsker å s
 
 ## Nyhetsbrev og personvern
 
-For å motta de neste historiene, bruk siden for [abonnement](/no/abonner/). For å slutte å motta dem, bruk lenken nederst i hver e-post fra oss. Forespørsler om personopplysninger kommer også til denne adressen og er forklart i [personvernerklæringen](/no/personvern/).
+For å motta de neste historiene, bruk siden for [nyhetsbrev](/no/nyhetsbrev/). For å slutte å motta dem, bruk lenken nederst i hver e-post fra oss. Forespørsler om personopplysninger kommer også til denne adressen og er forklart i [personvernerklæringen](/no/personvern/).
 
 Meldinger som sendes hit, brukes bare til å svare og til å rette innholdet. De legges ikke til i nyhetsbrevlisten.

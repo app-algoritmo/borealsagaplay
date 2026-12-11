@@ -127,7 +127,8 @@ pt:
       - { rotulo: Perguntas frequentes, url: /pt/perguntas-frequentes/ }
       - { rotulo: Apoie o site, url: /pt/apoie/ }
     links_legal:
-      - { rotulo: Assinatura, url: /pt/assinatura/ }
+      - { rotulo: Planos, url: /pt/planos/ }
+      - { rotulo: Newsletter, url: /pt/newsletter/ }
       - { rotulo: Termos de uso, url: /pt/termos/ }
       - { rotulo: Privacidade, url: /pt/privacidade/ }
       - { rotulo: Cookies, url: /pt/cookies/ }
@@ -141,7 +142,7 @@ pt:
     principios: principios
     correcoes: correcoes
     contato: contato
-    assinatura: assinatura
+    assinatura: newsletter
     termos: termos
     privacidade: privacidade
     cookies: cookies
@@ -1120,7 +1121,7 @@ pt:
     rodape_personagens: Personagens
     linha_edicao: Para Todas as Idades
     sobre: Sobre
-    assine: Assinar
+    assine: Planos
     ultimas: Continue explorando
     ler_historia: Ler a história
     jogar_sagas: Jogar as Sagas
@@ -1137,7 +1138,7 @@ pt:
     jogos_n: jogos prontos para jogar
     assine_titulo: Receba as próximas histórias
     assine_texto: Toda semana chegam novos mitos, sagas e contos, sempre com a fonte e a diferença entre o que é história e o que é lenda.
-    assine_botao: Quero assinar
+    assine_botao: Quero receber
     ver_tudo: Ver tudo
     sc_destaque: Para começar
     sc_historias: Histórias deste reino
@@ -1262,7 +1263,8 @@ en:
       - { rotulo: FAQ, url: /faq/ }
       - { rotulo: Support the site, url: /support/ }
     links_legal:
-      - { rotulo: Subscription, url: /subscribe/ }
+      - { rotulo: Plans, url: /plans/ }
+      - { rotulo: Newsletter, url: /newsletter/ }
       - { rotulo: Terms of use, url: /terms/ }
       - { rotulo: Privacy, url: /privacy/ }
       - { rotulo: Cookies, url: /cookies/ }
@@ -1273,7 +1275,7 @@ en:
     principios: editorial-principles
     correcoes: corrections
     contato: contact
-    assinatura: subscribe
+    assinatura: newsletter
     termos: terms
     privacidade: privacy
     cookies: cookies
@@ -2252,7 +2254,7 @@ en:
     rodape_personagens: Characters
     linha_edicao: For All Ages
     sobre: About
-    assine: Subscribe
+    assine: Plans
     ultimas: Keep exploring
     ler_historia: Read the story
     jogar_sagas: Play the Sagas
@@ -2269,7 +2271,7 @@ en:
     jogos_n: games ready to play
     assine_titulo: Get the next stories
     assine_texto: New myths, sagas and tales arrive every week, always with the source and the difference between history and legend.
-    assine_botao: I want to subscribe
+    assine_botao: Send me the stories
     ver_tudo: See all
     sc_destaque: Start here
     sc_historias: Stories of this realm
@@ -2394,7 +2396,8 @@ en:
       - { rotulo: Spørsmål og svar, url: /no/sporsmal-og-svar/ }
       - { rotulo: Støtt nettstedet, url: /no/stott/ }
     links_legal:
-      - { rotulo: Abonnement, url: /no/abonner/ }
+      - { rotulo: Planer, url: /no/planer/ }
+      - { rotulo: Nyhetsbrev, url: /no/nyhetsbrev/ }
       - { rotulo: Bruksvilkår, url: /no/vilkar/ }
       - { rotulo: Personvern, url: /no/personvern/ }
       - { rotulo: Informasjonskapsler, url: /no/informasjonskapsler/ }
@@ -2405,7 +2408,7 @@ en:
     principios: redaksjonelle-prinsipper
     correcoes: rettelser
     contato: kontakt
-    assinatura: abonner
+    assinatura: nyhetsbrev
     termos: vilkar
     privacidade: personvern
     cookies: informasjonskapsler
@@ -3384,7 +3387,7 @@ en:
     rodape_personagens: Skikkelser
     linha_edicao: For alle aldre
     sobre: Om
-    assine: Abonner
+    assine: Planer
     ultimas: Utforsk videre
     ler_historia: Les historien
     jogar_sagas: Spill sagaene
@@ -3401,7 +3404,7 @@ en:
     jogos_n: spill klare til å spilles
     assine_titulo: Få de neste historiene
     assine_texto: Nye myter, sagaer og fortellinger kommer hver uke, alltid med kilde og med skillet mellom historie og legende.
-    assine_botao: Jeg vil abonnere
+    assine_botao: Jeg vil motta dem
     ver_tudo: Se alle
     sc_destaque: Start her
     sc_historias: Historier fra dette riket
@@ -3526,7 +3529,8 @@ es:
       - { rotulo: Preguntas frecuentes, url: /es/preguntas-frecuentes/ }
       - { rotulo: Apoya el sitio, url: /es/apoya/ }
     links_legal:
-      - { rotulo: Suscripción, url: /es/suscripcion/ }
+      - { rotulo: Planes, url: /es/planes/ }
+      - { rotulo: Boletín, url: /es/boletin/ }
       - { rotulo: Términos de uso, url: /es/terminos/ }
       - { rotulo: Privacidad, url: /es/privacidad/ }
       - { rotulo: Cookies, url: /es/cookies/ }
@@ -3537,7 +3541,7 @@ es:
     principios: principios-editoriales
     correcoes: correcciones
     contato: contacto
-    assinatura: suscripcion
+    assinatura: boletin
     termos: terminos
     privacidade: privacidad
     cookies: cookies
@@ -4509,7 +4513,7 @@ es:
     rodape_personagens: Personajes
     linha_edicao: Para todas las edades
     sobre: Acerca de
-    assine: Suscríbete
+    assine: Planes
     ultimas: Sigue explorando
     ler_historia: Leer la historia
     jogar_sagas: Jugar las sagas
@@ -4526,7 +4530,7 @@ es:
     jogos_n: juegos listos para jugar
     assine_titulo: Recibe las próximas historias
     assine_texto: Cada semana llegan nuevos mitos, sagas y cuentos, siempre con la fuente y la diferencia entre historia y leyenda.
-    assine_botao: Quiero suscribirme
+    assine_botao: Quiero recibirlas
     ver_tudo: Ver todo
     sc_destaque: Empieza por aquí
     sc_historias: Historias de este reino

@@ -4,8 +4,12 @@
 # www e domínio antigo não podem ficar aqui (URL absoluta não é aceita): são redirecionados no painel do Cloudflare.
 
 # Atalhos e endereços antigos de matérias (com data) e de páginas em português.
-/assine  /pt/assinatura/  301
-/circulo  /pt/assinatura/  301
+/assine  /pt/newsletter/  301
+/circulo  /pt/newsletter/  301
+/pt/assinatura/  /pt/newsletter/  301
+/subscribe/  /newsletter/  301
+/no/abonner/  /no/nyhetsbrev/  301
+/es/suscripcion/  /es/boletin/  301
 /2026/11/12/capacete-viking-chifres-gjermundbu/  /pt/capacete-viking-chifres-gjermundbu/  301
 /2026/11/12/egil-skallagrimsson-resgate-da-cabeca/  /pt/egil-skallagrimsson-resgate-da-cabeca/  301
 /2026/11/12/fenrir-lobo-corrente-gleipnir/  /pt/fenrir-lobo-corrente-gleipnir/  301
