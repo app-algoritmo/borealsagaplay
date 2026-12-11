@@ -1,7 +1,7 @@
 ---
 titulo: Boreal Club
 resumo: 'The Boreal Saga Play family club: extra perks, no ads, with 7 days free.'
-olho: Closed test
+olho: Club
 template: clube
 noindex: true
 atualizado: dezembro de 2026
@@ -121,12 +121,10 @@ cl:
 
 ## How it works
 
-**Closed test.** For now the Club opens only with an invitation code, and the perks arrive in stages, in the order of the list above.
-
 **7 days free.** We ask for your card when you start, but nothing is charged during the first 7 days. If you cancel before they end, you pay nothing.
 
 **Cancel any time**, on this page, under *Manage subscription*.
 
-**Secure payment.** You pay by card through Stripe. Boreal Saga Play never sees or stores your card details. Prices are in Norwegian kroner (NOK).
+**Secure payment.** You pay by card through Stripe. Boreal Saga Play never sees or stores your card details. Prices are in Norwegian kroner (NOK). At checkout you see the amount in euros, dollars or your local currency, with the taxes of your country.
 
 **Same account as the Album.** You sign in with a link sent to your e-mail, no password, just like the Sticker Album.

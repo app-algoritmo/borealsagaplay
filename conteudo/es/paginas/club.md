@@ -1,7 +1,7 @@
 ---
 titulo: Club Boreal
 resumo: 'El club de las familias de Boreal Saga Play: ventajas extra, sin anuncios, con 7 días gratis.'
-olho: Prueba cerrada
+olho: Club
 template: clube
 noindex: true
 atualizado: dezembro de 2026
@@ -121,12 +121,10 @@ cl:
 
 ## Cómo funciona
 
-**Prueba cerrada.** Por ahora el Club solo se abre con un código de invitación, y las ventajas llegan por etapas, en el orden de la lista de arriba.
-
 **7 días gratis.** Pedimos la tarjeta al empezar, pero no se cobra nada durante los primeros 7 días. Si cancelas antes de que terminen, no pagas nada.
 
 **Cancela cuando quieras**, en esta misma página, en *Gestionar suscripción*.
 
-**Pago seguro.** Se paga con tarjeta a través de Stripe. Boreal Saga Play nunca ve ni guarda los datos de tu tarjeta. Los precios están en coronas noruegas (NOK).
+**Pago seguro.** Se paga con tarjeta a través de Stripe. Boreal Saga Play nunca ve ni guarda los datos de tu tarjeta. Los precios están en coronas noruegas (NOK). Al pagar ves el importe en euros, dólares o en tu moneda local, con los impuestos de tu país.
 
 **La misma cuenta del Álbum.** Entras con un enlace enviado a tu correo, sin contraseña, igual que en el Álbum de cromos.

@@ -1,7 +1,7 @@
 ---
 titulo: Boreal-klubben
 resumo: 'Familieklubben i Boreal Saga Play: ekstra fordeler, uten reklame, med 7 dager gratis.'
-olho: Lukket test
+olho: Klubb
 template: clube
 noindex: true
 atualizado: dezembro de 2026
@@ -121,12 +121,10 @@ cl:
 
 ## Slik fungerer det
 
-**Lukket test.** Foreløpig åpner klubben bare med en invitasjonskode, og fordelene kommer i trinn, i rekkefølgen i listen over.
-
 **7 dager gratis.** Vi ber om kortet når du starter, men ingenting trekkes de første 7 dagene. Sier du opp før de er slutt, betaler du ingenting.
 
 **Si opp når du vil**, på denne siden, under *Administrer abonnement*.
 
-**Trygg betaling.** Du betaler med kort via Stripe. Boreal Saga Play ser eller lagrer aldri kortopplysningene dine. Prisene er i norske kroner (NOK).
+**Trygg betaling.** Du betaler med kort via Stripe. Boreal Saga Play ser eller lagrer aldri kortopplysningene dine. Prisene er i norske kroner (NOK). Ved betaling ser du beløpet i euro, dollar eller din lokale valuta, med skatter etter landet ditt.
 
 **Samme konto som albumet.** Du logger inn med en lenke på e-post, uten passord, akkurat som i klistremerkealbumet.

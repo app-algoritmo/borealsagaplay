@@ -64,7 +64,7 @@ album:
   api: "https://api.dsnorge.com/boreal"
 
 clube:
-  convite: true   # teste fechado: pede código de convite
+  convite: false   # sem convite: o Clube esta aberto a todos
   teste_dias: 7
 
 idiomas:

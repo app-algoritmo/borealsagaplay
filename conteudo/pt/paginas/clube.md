@@ -1,7 +1,7 @@
 ---
 titulo: Clube Boreal
 resumo: 'O clube das famílias do Boreal Saga Play: benefícios extras, sem anúncios, com 7 dias grátis.'
-olho: Teste fechado
+olho: Clube
 template: clube
 noindex: true
 atualizado: dezembro de 2026
@@ -121,12 +121,10 @@ cl:
 
 ## Como funciona
 
-**Teste fechado.** Por enquanto o Clube só abre com um código de convite, e os benefícios chegam em etapas, na ordem da lista acima.
-
 **7 dias grátis.** O cartão é pedido ao começar, mas nada é cobrado nos 7 primeiros dias. Se cancelar antes do fim, você não paga nada.
 
 **Cancele quando quiser**, na própria página, em *Gerenciar assinatura*.
 
-**Pagamento seguro.** O pagamento é feito com cartão no Stripe. O Boreal Saga Play não vê nem guarda os dados do seu cartão. Preços em coroas norueguesas (NOK).
+**Pagamento seguro.** O pagamento é feito com cartão no Stripe. O Boreal Saga Play não vê nem guarda os dados do seu cartão. Preços em coroas norueguesas (NOK). Na hora do pagamento você vê o valor em euros, dólares ou na sua moeda local, com os impostos do seu país.
 
 **Mesma conta do Álbum.** A entrada é por link no e-mail, sem senha, a mesma do Álbum de Figurinhas.
