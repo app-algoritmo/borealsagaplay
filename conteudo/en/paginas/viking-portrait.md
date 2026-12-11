@@ -18,7 +18,7 @@ rt:
   enviado_txt: We sent a sign-in link. Open the message on this same device and click the link. If you cannot find it, check your spam folder.
   conta: Account
   sair: Sign out
-  lead: Choose a photo and a style, and the AI creates your Viking portrait. Club members get 1 a day, and anyone can buy extra credits.
+  lead: Take a selfie or upload a photo to create your Viking photo. Club members get 1 a day, and anyone can buy extra credits.
   js:
     erro_email: That e-mail does not look valid. Please check it and try again.
     erro_aceite: To sign in, tick the consent box.
@@ -86,26 +86,9 @@ rt:
       preco: 49 kr
     - n: 40
       preco: 99 kr
-  titulo_ia: Viking Portrait by AI
-  info:
-  - t: How it works
-    p: 'Sign in with your Album account (by e-mail link, no password), choose a photo and the style, helmet, weapon and realm, and the AI creates the portrait. Helmets and weapons follow what archaeology has found: no horns.'
-  - t: What happens to your photo
-    p: The photo is reduced on your device and sent to Google (the Gemini service) only to create the portrait, which then stays in your account, where you can download or delete it. We do not keep the original photo. Google handles it under its own terms. Use only photos of adults, or of people you are responsible for.
-  - t: Credits
-    p: 'Boreal Club members get 1 free portrait a day. If you want more, or you are not a member, buy credits: each credit makes one portrait and never expires. Prices appear in your currency at checkout.'
+  titulo_ia: Viking Photo
   livre_titulo: Free version, on your device
   livre_txt: 'No account and nothing uploaded: the photo stays on your device. Add a helmet, beard and war paint.'
 ---
 
-## How it works
-
-Sign in with your Album account (by e-mail link, no password), choose a photo and the style, helmet, weapon and realm, and the AI creates the portrait. Helmets and weapons follow what archaeology has found: no horns.
-
-## What happens to your photo
-
-The photo is reduced on your device and sent to Google (the Gemini service) only to create the portrait, which then stays in your account, where you can download or delete it. We do not keep the original photo. Google handles it under its own terms. Use only photos of adults, or of people you are responsible for.
-
-## Credits
-
-Boreal Club members get 1 free portrait a day. If you want more, or you are not a member, buy credits: each credit makes one portrait and never expires. Prices appear in your currency at checkout.
+<div class="of" data-of="retrato"></div>

@@ -18,7 +18,7 @@ rt:
   enviado_txt: Enviamos um link de entrada. Abra a mensagem neste mesmo aparelho e clique no link. Se não encontrar, olhe a caixa de spam.
   conta: Conta
   sair: Sair
-  lead: Escolha uma foto e o estilo, e a IA cria o seu retrato viking. Membros do Clube ganham 1 por dia, e qualquer pessoa pode comprar créditos avulsos.
+  lead: Faça uma selfie ou suba uma foto para criar sua foto viking. Membros do Clube ganham 1 por dia, e qualquer pessoa pode comprar créditos avulsos.
   js:
     erro_email: Esse e-mail não parece válido. Confira e tente de novo.
     erro_aceite: Para entrar, marque a caixa de aceite.
@@ -86,26 +86,9 @@ rt:
       preco: 49 kr
     - n: 40
       preco: 99 kr
-  titulo_ia: Retrato Viking por IA
-  info:
-  - t: Como funciona
-    p: 'Você entra com a conta do Álbum (por link no e-mail, sem senha), escolhe uma foto e o estilo, o capacete, a arma e o reino, e a IA cria o retrato. Capacetes e armas seguem o que a arqueologia encontrou: nada de chifres.'
-  - t: O que acontece com a sua foto
-    p: A foto é reduzida no seu aparelho e enviada ao Google (serviço Gemini) apenas para criar o retrato, que depois fica na sua conta, onde você pode baixar ou apagar. Nós não guardamos a foto original. O tratamento pelo Google segue os termos dele. Use só fotos de pessoas adultas ou de quem você é responsável.
-  - t: Créditos
-    p: 'Membros do Clube Boreal têm 1 retrato grátis por dia. Quem quiser mais, ou não é membro, compra créditos: cada crédito gera um retrato e não expira. Os preços aparecem na sua moeda no momento do pagamento.'
+  titulo_ia: Foto Viking
   livre_titulo: Versão grátis, no seu aparelho
   livre_txt: 'Sem conta e sem enviar nada: a foto fica só no seu aparelho. Coloque capacete, barba e pintura de guerra.'
 ---
 
-## Como funciona
-
-Você entra com a conta do Álbum (por link no e-mail, sem senha), escolhe uma foto e o estilo, o capacete, a arma e o reino, e a IA cria o retrato. Capacetes e armas seguem o que a arqueologia encontrou: nada de chifres.
-
-## O que acontece com a sua foto
-
-A foto é reduzida no seu aparelho e enviada ao Google (serviço Gemini) apenas para criar o retrato, que depois fica na sua conta, onde você pode baixar ou apagar. Nós não guardamos a foto original. O tratamento pelo Google segue os termos dele. Use só fotos de pessoas adultas ou de quem você é responsável.
-
-## Créditos
-
-Membros do Clube Boreal têm 1 retrato grátis por dia. Quem quiser mais, ou não é membro, compra créditos: cada crédito gera um retrato e não expira. Os preços aparecem na sua moeda no momento do pagamento.
+<div class="of" data-of="retrato"></div>

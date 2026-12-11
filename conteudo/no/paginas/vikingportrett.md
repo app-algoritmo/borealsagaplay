@@ -18,7 +18,7 @@ rt:
   enviado_txt: Vi har sendt en innloggingslenke. Åpne meldingen på denne enheten og trykk på lenken. Finner du den ikke, sjekk søppelpostmappen.
   conta: Konto
   sair: Logg ut
-  lead: Velg et bilde og en stil, så lager KI viking-portrettet ditt. Klubbmedlemmer får ett om dagen, og alle kan kjøpe ekstra kreditter.
+  lead: Ta en selfie eller last opp et bilde for å lage vikingbildet ditt. Klubbmedlemmer får ett om dagen, og alle kan kjøpe ekstra kreditter.
   js:
     erro_email: Denne e-postadressen ser ikke gyldig ut. Sjekk den og prøv igjen.
     erro_aceite: For å logge inn må du krysse av for samtykke.
@@ -86,26 +86,9 @@ rt:
       preco: 49 kr
     - n: 40
       preco: 99 kr
-  titulo_ia: Viking-portrett med KI
-  info:
-  - t: Slik fungerer det
-    p: 'Du logger inn med albumkontoen din (med lenke på e-post, uten passord), velger et bilde og stil, hjelm, våpen og rike, og KI lager portrettet. Hjelmer og våpen følger det arkeologien har funnet: ingen horn.'
-  - t: Hva skjer med bildet ditt
-    p: Bildet forminskes på enheten din og sendes til Google (tjenesten Gemini) kun for å lage portrettet, som deretter ligger på kontoen din, der du kan laste det ned eller slette det. Vi lagrer ikke originalbildet. Google behandler det etter sine egne vilkår. Bruk bare bilder av voksne, eller av personer du er ansvarlig for.
-  - t: Kreditter
-    p: 'Medlemmer av Boreal-klubben får ett gratis portrett om dagen. Vil du ha flere, eller er du ikke medlem, kjøper du kreditter: hver kreditt lager ett portrett og utløper aldri. Prisene vises i din valuta ved betaling.'
+  titulo_ia: Vikingbilde
   livre_titulo: Gratisversjon, på enheten din
   livre_txt: 'Ingen konto og ingenting lastes opp: bildet blir på enheten din. Legg på hjelm, skjegg og krigsmaling.'
 ---
 
-## Slik fungerer det
-
-Du logger inn med albumkontoen din (med lenke på e-post, uten passord), velger et bilde og stil, hjelm, våpen og rike, og KI lager portrettet. Hjelmer og våpen følger det arkeologien har funnet: ingen horn.
-
-## Hva skjer med bildet ditt
-
-Bildet forminskes på enheten din og sendes til Google (tjenesten Gemini) kun for å lage portrettet, som deretter ligger på kontoen din, der du kan laste det ned eller slette det. Vi lagrer ikke originalbildet. Google behandler det etter sine egne vilkår. Bruk bare bilder av voksne, eller av personer du er ansvarlig for.
-
-## Kreditter
-
-Medlemmer av Boreal-klubben får ett gratis portrett om dagen. Vil du ha flere, eller er du ikke medlem, kjøper du kreditter: hver kreditt lager ett portrett og utløper aldri. Prisene vises i din valuta ved betaling.
+<div class="of" data-of="retrato"></div>
