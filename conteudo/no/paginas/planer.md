@@ -49,7 +49,7 @@ pl:
     botao: Prøv 7 dager gratis
     nota: Avslutt når du vil.
   breve_tag: Kommer snart
-  rodape: Priser i norske kroner (NOK). Ved betaling ser du beløpet i euro, dollar eller din lokale valuta, med skatter etter landet ditt. Kun kortbetaling. 7 dager gratis å prøve.
+  rodape: Kun kortbetaling. 7 dager gratis å prøve.
   ver_clube: Allerede medlem? Administrer abonnementet
   sub_nl: Vil du bare ha historiene på e-post? Nyhetsbrevet er gratis.
   sub_nl_b: Få nyhetsbrevet

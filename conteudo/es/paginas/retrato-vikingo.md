@@ -74,7 +74,7 @@ rt:
     cred_titulo: Comprar créditos
     cred_txt: Adquiere más créditos para generar nuevas imágenes.
     cred_retratos: retratos
-    cred_nota: Los precios ya incluyen los impuestos según tu país. Al pagar, el importe aparece en euros, dólares o en tu moneda local. Pago solo con tarjeta.
+    cred_nota: ''
     cred_ok_espera: Pago recibido. Actualizando tus créditos...
     cred_ok: ¡Listo! Tus créditos se han añadido.
     cred_ok_demora: El pago se hizo, pero los créditos aún no aparecen. Actualiza la página en un minuto.

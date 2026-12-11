@@ -74,7 +74,7 @@ rt:
     cred_titulo: Kjøp kreditter
     cred_txt: Skaff deg flere kreditter for å lage nye bilder.
     cred_retratos: portretter
-    cred_nota: Prisene inkluderer allerede skatter etter landet ditt. Ved betaling vises beløpet i euro, dollar eller din lokale valuta. Kun kortbetaling.
+    cred_nota: ''
     cred_ok_espera: Betaling mottatt. Oppdaterer kredittene dine...
     cred_ok: Ferdig! Kredittene dine er lagt til.
     cred_ok_demora: Betalingen gikk gjennom, men kredittene har ikke dukket opp ennå. Last siden på nytt om et minutt.

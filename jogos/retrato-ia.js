@@ -143,7 +143,7 @@
       + '<p class="as-erro" id="rt-erro-pag" role="alert" hidden></p><p class="rt-nota"></p></div>';
     d.innerHTML = h;
     d.querySelector('h3').textContent = X.cred_titulo; d.querySelector('.rt-txt').textContent = X.cred_txt;
-    d.querySelector('.rt-nota').textContent = X.cred_nota;
+    if (X.cred_nota) d.querySelector('.rt-nota').textContent = X.cred_nota; else d.querySelector('.rt-nota').hidden = true;
     var box = d.querySelector('.rt-pacs');
     (X.pacotes || []).forEach(function (p) {
       var b = document.createElement('button'); b.type = 'button'; b.className = 'rt-pac';

@@ -50,7 +50,7 @@ pl:
     botao: Começar 7 dias grátis
     nota: Cancele quando quiser.
   breve_tag: Em breve
-  rodape: Preços em coroas norueguesas (NOK). No pagamento você vê o valor em euros, dólares ou na sua moeda local, com os impostos do seu país. Pagamento só com cartão. 7 dias grátis para testar.
+  rodape: Pagamento só com cartão. 7 dias grátis para testar.
   ver_clube: Já é membro? Gerenciar a assinatura
   sub_nl: Quer só as histórias por e-mail? A newsletter é gratuita.
   sub_nl_b: Receber a newsletter

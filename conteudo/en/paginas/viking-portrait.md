@@ -74,7 +74,7 @@ rt:
     cred_titulo: Buy credits
     cred_txt: Get more credits to generate new images.
     cred_retratos: portraits
-    cred_nota: Prices already include taxes according to your country. At checkout the amount is shown in euros, dollars or your local currency. Card payment only.
+    cred_nota: ''
     cred_ok_espera: Payment received. Updating your credits...
     cred_ok: Done! Your credits were added.
     cred_ok_demora: The payment went through, but the credits have not shown up yet. Refresh the page in a minute.

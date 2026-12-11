@@ -49,7 +49,7 @@ pl:
     botao: Start 7 days free
     nota: Cancel any time.
   breve_tag: Coming soon
-  rodape: Prices in Norwegian kroner (NOK). At checkout you see the amount in euros, dollars or your local currency, with taxes for your country. Card payment only. 7 days free to try.
+  rodape: Card payment only. 7 days free to try.
   ver_clube: Already a member? Manage your subscription
   sub_nl: Just want the stories by e-mail? The newsletter is free.
   sub_nl_b: Get the newsletter
