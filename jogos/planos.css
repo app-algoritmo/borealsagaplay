@@ -1,29 +1,29 @@
-/* Página de planos: três cartões lado a lado (empilham no celular), no mesmo fundo escuro da página de assinatura */
-.pl-corpo{background:#0a0716;color:#dcd5fb;padding:48px 16px 72px;margin-bottom:-1px}
+/* Página de planos: fundo roxo da identidade do site, cartões claros (pergaminho), destaque dourado */
+.pl-corpo{background:linear-gradient(180deg,#4a2878 0%,#3a1f66 100%);color:#2a1a47;padding:52px 16px 72px;margin-bottom:-1px}
 .pl-grade{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
-.pl-card{position:relative;display:flex;flex-direction:column;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:28px 22px 22px}
-.pl-destaque{border:2px solid #d9a441;background:linear-gradient(160deg,rgba(217,164,65,.16),rgba(255,255,255,.04));box-shadow:0 12px 40px rgba(217,164,65,.18);transform:translateY(-10px);padding-top:36px}
-.pl-selo{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:#d9a441;color:#1b1030;font:700 .78rem/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:8px 15px;border-radius:999px;white-space:nowrap}
-.pl-nome{margin:0 0 8px;font-size:1.3rem;color:#fff}
-.pl-preco{margin:0 0 4px;color:#fff}
+.pl-card{position:relative;display:flex;flex-direction:column;background:#fffaf0;border:1px solid rgba(184,134,47,.35);border-radius:20px;padding:28px 22px 22px;box-shadow:0 8px 26px rgba(20,8,48,.28)}
+.pl-destaque{border:3px solid #e0a93a;background:#fff4d9;box-shadow:0 14px 44px rgba(20,8,48,.45);transform:translateY(-10px);padding-top:36px}
+.pl-selo{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:#e0a93a;color:#2a1a47;font:700 .78rem/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:8px 16px;border-radius:999px;white-space:nowrap}
+.pl-nome{margin:0 0 8px;font-size:1.3rem;color:#3a1f66}
+.pl-preco{margin:0 0 4px;color:#2a1a47}
 .pl-preco b{font-size:2.2rem;line-height:1.1}
-.pl-preco span{opacity:.75;font-size:.95rem;color:#dcd5fb}
-.pl-sub{margin:0 0 14px;opacity:.85;font-size:.95rem}
+.pl-preco span{opacity:.7;font-size:.95rem}
+.pl-sub{margin:0 0 14px;opacity:.8;font-size:.95rem}
 .pl-lista{list-style:none;margin:0 0 22px;padding:0;flex:1}
-.pl-lista li{position:relative;padding:8px 0 8px 26px;border-top:1px solid rgba(255,255,255,.1);font-size:.96rem;line-height:1.45}
+.pl-lista li{position:relative;padding:8px 0 8px 26px;border-top:1px solid rgba(75,42,123,.14);font-size:.96rem;line-height:1.45}
 .pl-lista li:first-child{border-top:0}
-.pl-lista li::before{content:"ᚠ";position:absolute;left:0;top:8px;color:#d9a441;font-weight:700}
-.pl-tag{display:inline-block;margin-left:4px;padding:2px 9px;border-radius:999px;background:rgba(217,164,65,.2);color:#f0cd86;font:600 .72rem/1.5 system-ui,sans-serif;white-space:nowrap}
-.pl-btn{display:block;text-align:center;text-decoration:none;font-weight:700;padding:13px 18px;border-radius:999px;background:#6b43a8;color:#fff;border:2px solid #6b43a8}
-.pl-btn:hover,.pl-btn:focus-visible{background:#7d54c0;border-color:#7d54c0}
-.pl-destaque .pl-btn{background:#d9a441;border-color:#d9a441;color:#1b1030}
-.pl-destaque .pl-btn:hover,.pl-destaque .pl-btn:focus-visible{background:#e8b755;border-color:#e8b755}
-.pl-btn-sec{background:transparent;color:#dcd5fb;border-color:rgba(255,255,255,.35)}
-.pl-btn-sec:hover,.pl-btn-sec:focus-visible{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.55)}
-.pl-nota{margin:10px 0 0;text-align:center;font-size:.85rem;opacity:.75}
-.pl-rodape{max-width:760px;margin:34px auto 10px;text-align:center;font-size:.88rem;opacity:.8}
-.pl-links{margin:0;text-align:center;font-size:.95rem}
-.pl-links a{color:#f0cd86;font-weight:600}
+.pl-lista li::before{content:"ᚠ";position:absolute;left:0;top:8px;color:#b8862f;font-weight:700}
+.pl-tag{display:inline-block;margin-left:4px;padding:2px 9px;border-radius:999px;background:rgba(184,134,47,.2);color:#7a5314;font:600 .72rem/1.5 system-ui,sans-serif;white-space:nowrap}
+.pl-btn{display:block;text-align:center;text-decoration:none;font-weight:700;padding:13px 18px;border-radius:999px;background:#4B2A7B;color:#fff;border:2px solid #4B2A7B}
+.pl-btn:hover,.pl-btn:focus-visible{background:#5d3693;border-color:#5d3693}
+.pl-destaque .pl-btn{background:#e0a93a;border-color:#e0a93a;color:#2a1a47}
+.pl-destaque .pl-btn:hover,.pl-destaque .pl-btn:focus-visible{background:#eab94f;border-color:#eab94f}
+.pl-btn-sec{background:transparent;color:#4B2A7B}
+.pl-btn-sec:hover,.pl-btn-sec:focus-visible{background:rgba(75,42,123,.09)}
+.pl-nota{margin:10px 0 0;text-align:center;font-size:.85rem;opacity:.7}
+.pl-rodape{max-width:760px;margin:34px auto 10px;text-align:center;font-size:.9rem;color:#e9defa}
+.pl-links{margin:0;text-align:center;font-size:.95rem;color:#e9defa}
+.pl-links a{color:#ffd88a;font-weight:600}
 @media (max-width:900px){
   .pl-grade{grid-template-columns:1fr;max-width:480px}
   .pl-destaque{transform:none;order:-1;margin-top:8px}
@@ -31,3 +31,7 @@
 /* topo mais baixo: aqui não há formulário dentro do hero */
 .pl .as-hero{min-height:0;height:auto;padding:44px 0 36px}
 .pl .as-hero .as-in{min-height:0;padding-top:0;padding-bottom:0}
+/* garante a cor do texto dos botões (o tema define cor para links com mais força) */
+.pl a.pl-btn{color:#fff}
+.pl .pl-destaque a.pl-btn{color:#2a1a47}
+.pl a.pl-btn.pl-btn-sec{color:#4B2A7B}

@@ -6,7 +6,7 @@ template: planos
 noindex: true
 atualizado: dezembro de 2026
 pl:
-  lead: Reading, playing and collecting is free. The Boreal Club is for families who want more, with no ads, and it helps the site grow.
+  lead: Become a member of the Boreal Saga Play Club, with individual plans, for the whole family, school or library.
   mais: Most popular
   free:
     nome: Free
@@ -14,7 +14,7 @@ pl:
     per: forever
     sub: Everything the site already offers.
     itens:
-    - All stories and all games, in 4 languages
+    - All stories and all games
     - Sticker album with 3 packs a day
     - 'Viking Workshop: runes, Viking name, gods, map and timeline'
     - Daily challenge, streak and weekly leaderboard
@@ -27,12 +27,11 @@ pl:
     per: per month
     sub: 'Everything in Free, plus:'
     itens:
-    - No ads across the whole site
-    - 'AI Viking Portrait: your photo becomes a warrior, with the helmet, weapon and realm you choose'
+    - No ads
+    - 'Viking Portrait: your photo becomes a warrior, with the helmet, weapon and realm you choose'
     - 4 sticker packs a day (+1 every day)
     - Printable certificate with your Viking name
     - Up to 4 family players, each with their own album
-    - You help pay for new stories, games and translations
     botao: Start 7 days free
     nota: Cancel any time.
   anual:
@@ -49,7 +48,7 @@ pl:
     botao: Start 7 days free
     nota: Cancel any time.
   breve_tag: Coming soon
-  rodape: Prices in Norwegian kroner, VAT included. Card payment only, through Stripe. 7 days free to try. Paid plans are in a closed test, by invitation.
+  rodape: Prices in Norwegian kroner, VAT included. Card payment only. 7 days free to try.
   ver_clube: Already a member? Manage your subscription
   sub_nl: Just want the stories by e-mail? The newsletter is free.
   sub_nl_b: Get the newsletter

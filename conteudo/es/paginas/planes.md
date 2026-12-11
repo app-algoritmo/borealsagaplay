@@ -6,7 +6,7 @@ template: planos
 noindex: true
 atualizado: dezembro de 2026
 pl:
-  lead: Leer, jugar y coleccionar es gratis. El Club Boreal es para las familias que quieren más, sin anuncios, y ayuda a que el sitio crezca.
+  lead: Hazte miembro del Club Boreal Saga Play, con planes individuales, para toda la familia, escolar o biblioteca.
   mais: El más elegido
   free:
     nome: Gratis
@@ -14,7 +14,7 @@ pl:
     per: para siempre
     sub: Todo lo que el sitio ya ofrece.
     itens:
-    - Todas las historias y todos los juegos, en 4 idiomas
+    - Todas las historias y todos los juegos
     - Álbum de cromos con 3 sobres al día
     - 'Taller vikingo: runas, nombre vikingo, dioses, mapa y línea de tiempo'
     - Desafío del día, racha y marcador semanal
@@ -27,12 +27,11 @@ pl:
     per: al mes
     sub: 'Todo lo del plan gratis, y además:'
     itens:
-    - Sin anuncios en todo el sitio
-    - 'Retrato vikingo con IA: tu foto se convierte en un guerrero, con el casco, el arma y el reino que elijas'
+    - Sin anuncios
+    - 'Retrato vikingo: tu foto se convierte en un guerrero, con el casco, el arma y el reino que elijas'
     - 4 sobres de cromos al día (+1 cada día)
     - Certificado imprimible con tu nombre vikingo
     - Hasta 4 jugadores de la familia, cada uno con su álbum
-    - Ayudas a pagar nuevas historias, juegos y traducciones
     botao: Empezar 7 días gratis
     nota: Cancela cuando quieras.
   anual:
@@ -49,7 +48,7 @@ pl:
     botao: Empezar 7 días gratis
     nota: Cancela cuando quieras.
   breve_tag: Próximamente
-  rodape: Precios en coronas noruegas, IVA incluido. Pago solo con tarjeta, a través de Stripe. 7 días gratis para probar. Los planes de pago están en prueba cerrada, por invitación.
+  rodape: Precios en coronas noruegas, IVA incluido. Pago solo con tarjeta. 7 días gratis para probar.
   ver_clube: ¿Ya eres miembro? Gestionar la suscripción
   sub_nl: ¿Solo quieres las historias por correo? El boletín es gratuito.
   sub_nl_b: Recibir el boletín
