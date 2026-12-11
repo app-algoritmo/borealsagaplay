@@ -6,7 +6,7 @@ template: clube
 noindex: true
 atualizado: dezembro de 2026
 cl:
-  lead: Para las familias que disfrutan de Boreal Saga Play y quieren ayudar a que el sitio crezca. 7 días gratis, cancela cuando quieras.
+  lead: Hazte miembro del Club Boreal Saga Play, 7 días gratis, cancela cuando quieras.
   sem_js: Esta página necesita JavaScript para funcionar.
   carregando: Cargando...
   entrar_titulo: Entra en tu cuenta
@@ -126,6 +126,6 @@ cl:
 
 **Cancela cuando quieras**, en esta misma página, en *Gestionar suscripción*.
 
-**Pago seguro.** Se paga con tarjeta a través de Stripe. Boreal Saga Play nunca ve ni guarda los datos de tu tarjeta. Los precios están en coronas noruegas (NOK). Al pagar ves el importe en euros, dólares o en tu moneda local, con los impuestos de tu país.
+**Pago seguro.** Se paga con tarjeta a través de Stripe. Boreal Saga Play nunca ve ni guarda los datos de tu tarjeta.
 
 **La misma cuenta del Álbum.** Entras con un enlace enviado a tu correo, sin contraseña, igual que en el Álbum de cromos.

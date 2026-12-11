@@ -6,7 +6,7 @@ template: clube
 noindex: true
 atualizado: dezembro de 2026
 cl:
-  lead: For families who enjoy Boreal Saga Play and want to help the site grow. 7 days free, cancel any time.
+  lead: Become a member of the Boreal Saga Play Club, 7 days free, cancel any time.
   sem_js: This page needs JavaScript to work.
   carregando: Loading...
   entrar_titulo: Sign in to your account
@@ -126,6 +126,6 @@ cl:
 
 **Cancel any time**, on this page, under *Manage subscription*.
 
-**Secure payment.** You pay by card through Stripe. Boreal Saga Play never sees or stores your card details. Prices are in Norwegian kroner (NOK). At checkout you see the amount in euros, dollars or your local currency, with the taxes of your country.
+**Secure payment.** You pay by card through Stripe. Boreal Saga Play never sees or stores your card details.
 
 **Same account as the Album.** You sign in with a link sent to your e-mail, no password, just like the Sticker Album.

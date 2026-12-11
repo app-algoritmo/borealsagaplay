@@ -6,7 +6,7 @@ template: clube
 noindex: true
 atualizado: dezembro de 2026
 cl:
-  lead: For familier som liker Boreal Saga Play og vil hjelpe siden å vokse. 7 dager gratis, si opp når du vil.
+  lead: Bli medlem av Boreal Saga Play-klubben, 7 dager gratis, si opp når du vil.
   sem_js: Denne siden trenger JavaScript for å fungere.
   carregando: Laster...
   entrar_titulo: Logg inn på kontoen din
@@ -126,6 +126,6 @@ cl:
 
 **Si opp når du vil**, på denne siden, under *Administrer abonnement*.
 
-**Trygg betaling.** Du betaler med kort via Stripe. Boreal Saga Play ser eller lagrer aldri kortopplysningene dine. Prisene er i norske kroner (NOK). Ved betaling ser du beløpet i euro, dollar eller din lokale valuta, med skatter etter landet ditt.
+**Trygg betaling.** Du betaler med kort via Stripe. Boreal Saga Play ser eller lagrer aldri kortopplysningene dine.
 
 **Samme konto som albumet.** Du logger inn med en lenke på e-post, uten passord, akkurat som i klistremerkealbumet.
