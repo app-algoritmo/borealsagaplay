@@ -14,7 +14,7 @@ Hvis nettstedet har gitt deg noe som er verdt et bidrag, kan du gi en frivillig 
 
 ## Hva en gave er
 
-- Den er frivillig, og du velger beløpet selv, i norske kroner (NOK).
+- Den er frivillig, og du velger beløpet selv.
 - Den låser ikke opp noe: alt innholdet på nettstedet er åpent for alle, enten du gir eller ikke.
 - Det er ikke et kjøp og gir ikke rett til vare, tjeneste eller motytelse.
 - Den bidrar til å dekke drift, verktøy og tiden som går med til research og skriving.

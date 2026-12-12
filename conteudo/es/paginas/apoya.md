@@ -14,7 +14,7 @@ Si el sitio te ha dado algo que merezca una contribución, puedes hacer una dona
 
 ## Qué es la donación
 
-- Es voluntaria y de importe libre, en coronas noruegas (NOK).
+- Es voluntaria y de importe libre.
 - No desbloquea nada: todo el contenido del sitio sigue abierto para todos, donen o no.
 - No es una compra y no da derecho a producto, servicio ni contraprestación.
 - Ayuda a cubrir el alojamiento, las herramientas y el tiempo de investigación y escritura.

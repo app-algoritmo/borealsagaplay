@@ -14,7 +14,7 @@ If the site has given you something worth a contribution, you can make a volunta
 
 ## What a donation is
 
-- It is voluntary and the amount is up to you, in Norwegian kroner (NOK).
+- It is voluntary and the amount is up to you.
 - It unlocks nothing: all content on the site stays open to everyone, whether or not they donate.
 - It is not a purchase and gives no right to a product, service or return.
 - It helps cover hosting, tools and the time spent on research and writing.

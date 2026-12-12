@@ -14,7 +14,7 @@ Se o site lhe deu algo que valha uma contribuição, você pode fazer uma doaç�
 
 ## O que a doação é
 
-- É voluntária e de valor livre, em coroas norueguesas (NOK).
+- É voluntária e de valor livre.
 - Não libera nada: todo o conteúdo do site continua aberto para todos, doando ou não.
 - Não é uma compra e não dá direito a produto, serviço ou contrapartida.
 - Ajuda a cobrir a hospedagem, as ferramentas e o tempo de pesquisa e escrita.
