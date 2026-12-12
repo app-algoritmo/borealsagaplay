@@ -12,9 +12,9 @@ Somos un sitio de historias del Norte: mitos, sagas, leyendas, cuentos e histori
 
 ## Quién escribe
 
-Boreal Saga Play fue creado por Paulo Fernando de Barros. Los textos están narrados por inteligencia artificial. El editor responsable, Paulo Fernando de Barros, fija los temas y las reglas y responde de la publicación. Cada texto es leído por él antes de publicarse.
+Boreal Saga Play fue creado por Paulo Fernando de Barros. El editor responsable, Paulo Fernando de Barros, fija los temas y las reglas y responde de la publicación. Cada texto es leído por él antes de publicarse.
 
-Los sistemas de IA cometen errores: pueden confundir una fecha, un nombre o una atribución. Por eso cada texto enumera sus fuentes y cualquier error señalado se corrige abiertamente.
+Los textos pueden cometer errores: confundir una fecha, un nombre o una atribución. Por eso cada texto enumera sus fuentes y cualquier error señalado se corrige abiertamente.
 
 ## La naturaleza de cada texto
 
@@ -38,7 +38,7 @@ La mitología nórdica sigue siendo una religión viva para muchas personas, y l
 
 ## Imágenes
 
-Las imágenes pueden ser ilustraciones generadas por inteligencia artificial. Cuando lo son, el pie de imagen lo indica. Una ilustración no es la fotografía de un hecho ni el retrato de una persona real.
+Las imágenes pueden ser ilustraciones. Cuando lo son, el pie de imagen lo indica. Una ilustración no es la fotografía de un hecho ni el retrato de una persona real.
 
 ## Publicidad
 

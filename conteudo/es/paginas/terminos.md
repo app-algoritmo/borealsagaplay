@@ -14,7 +14,7 @@ Leer y jugar está abierto a todo el mundo, sin registro y sin coste.
 
 ## 2. Naturaleza del contenido
 
-El contenido es narrativo e informativo. Mezcla historia documentada, relatos de fuentes medievales, mitos, leyendas y cuentos originales, y cada texto indica de cuál se trata. **Los textos están narrados por inteligencia artificial y pueden contener errores.** Las imágenes son ilustraciones generadas por inteligencia artificial. Nada de esto sustituye al trabajo académico, y los textos no deben citarse como fuente histórica primaria.
+El contenido es narrativo e informativo. Mezcla historia documentada, relatos de fuentes medievales, mitos, leyendas y cuentos originales, y cada texto indica de cuál se trata. **Los textos pueden contener errores.** Las imágenes son ilustraciones. Nada de esto sustituye al trabajo académico, y los textos no deben citarse como fuente histórica primaria.
 
 Tampoco es el contenido un consejo de ningún tipo: financiero, jurídico, médico, religioso ni de otra clase.
 
@@ -34,7 +34,7 @@ Los textos, las ilustraciones, los juegos y la identidad visual están protegido
 
 ## 6. Uso del sitio
 
-No se permite extraer el contenido del sitio a gran escala por medios automatizados, ni usarlo para entrenar un sistema de inteligencia artificial sin permiso escrito.
+No se permite extraer el contenido del sitio a gran escala por medios automatizados, ni usarlo para entrenar sistemas automatizados sin permiso escrito.
 
 ## 7. Disponibilidad y responsabilidad
 

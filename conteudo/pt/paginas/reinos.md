@@ -41,4 +41,4 @@ reinos:
   h: 320
 ---
 
-Os textos seguem as fontes medievais (Edda em Prosa e Edda Poética). Os brasões são ilustrações geradas por IA, uma leitura artística dos reinos.
+Os textos seguem as fontes medievais (Edda em Prosa e Edda Poética). Os brasões são ilustrações, uma leitura artística dos reinos.

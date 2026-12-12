@@ -41,4 +41,4 @@ reinos:
   h: 320
 ---
 
-The texts follow the medieval sources (the Prose Edda and the Poetic Edda). The crests are AI-generated illustrations, an artistic reading of the realms.
+The texts follow the medieval sources (the Prose Edda and the Poetic Edda). The crests are illustrations, an artistic reading of the realms.

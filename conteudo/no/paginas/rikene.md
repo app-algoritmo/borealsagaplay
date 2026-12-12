@@ -41,4 +41,4 @@ reinos:
   h: 320
 ---
 
-Tekstene følger middelalderkildene (Snorres Edda og Den eldre Edda). Våpenskjoldene er KI-genererte illustrasjoner, en kunstnerisk tolkning av rikene.
+Tekstene følger middelalderkildene (Snorres Edda og Den eldre Edda). Våpenskjoldene er illustrasjoner, en kunstnerisk tolkning av rikene.

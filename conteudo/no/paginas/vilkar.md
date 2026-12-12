@@ -14,7 +14,7 @@ Boreal Saga Play er et nettsted med historier fra Skandinavia og Norden, skapt a
 
 ## 2. Innholdets art
 
-Innholdet er fortellende og opplysende. Det blander dokumentert historie, beretninger fra middelalderkilder, myter, legender og originale fortellinger, og hver tekst sier hvilken det er. **Tekstene er fortalt av kunstig intelligens og kan inneholde feil.** Bildene er illustrasjoner generert av kunstig intelligens. Ingenting av dette erstatter vitenskapelig arbeid, og tekstene bør ikke siteres som en primær historisk kilde.
+Innholdet er fortellende og opplysende. Det blander dokumentert historie, beretninger fra middelalderkilder, myter, legender og originale fortellinger, og hver tekst sier hvilken det er. **Tekstene kan inneholde feil.** Bildene er illustrasjoner. Ingenting av dette erstatter vitenskapelig arbeid, og tekstene bør ikke siteres som en primær historisk kilde.
 
 Innholdet er heller ikke råd av noe slag: økonomisk, juridisk, medisinsk, religiøst eller annet.
 
@@ -34,7 +34,7 @@ Tekster, illustrasjoner, spill og visuell identitet er beskyttet av gjeldende op
 
 ## 6. Bruk av nettstedet
 
-Det er ikke tillatt å hente ut nettstedets innhold i stor skala med automatiske midler, og heller ikke å bruke det til å trene et system for kunstig intelligens uten skriftlig tillatelse.
+Det er ikke tillatt å hente ut nettstedets innhold i stor skala med automatiske midler, og heller ikke å bruke det til å trene automatiserte systemer uten skriftlig tillatelse.
 
 ## 7. Tilgjengelighet og ansvar
 

@@ -41,4 +41,4 @@ reinos:
   h: 320
 ---
 
-Los textos siguen las fuentes medievales (la Edda en prosa y la Edda poética). Los escudos son ilustraciones generadas por IA, una lectura artística de los reinos.
+Los textos siguen las fuentes medievales (la Edda en prosa y la Edda poética). Los escudos son ilustraciones, una lectura artística de los reinos.

@@ -12,9 +12,9 @@ Vi er et nettsted med historier fra Norden: myter, sagaer, legender, eventyr og 
 
 ## Hvem som skriver
 
-Boreal Saga Play ble skapt av Paulo Fernando de Barros. Tekstene er fortalt av kunstig intelligens. Ansvarlig redaktør, Paulo Fernando de Barros, fastsetter temaer og regler og står til ansvar for publiseringen. Hver tekst leses av ham før den legges ut.
+Boreal Saga Play ble skapt av Paulo Fernando de Barros. Ansvarlig redaktør, Paulo Fernando de Barros, fastsetter temaer og regler og står til ansvar for publiseringen. Hver tekst leses av ham før den legges ut.
 
-KI-systemer gjør feil: de kan bytte om en dato, et navn eller en tilskrivning. Derfor oppgir hver tekst sine kilder, og enhver påpekt feil rettes åpent.
+Tekster kan gjøre feil: bytte om en dato, et navn eller en tilskrivning. Derfor oppgir hver tekst sine kilder, og enhver påpekt feil rettes åpent.
 
 ## Tekstens art
 
@@ -38,7 +38,7 @@ Norrøn mytologi er fortsatt en levende religion for mange mennesker, og vi beha
 
 ## Bilder
 
-Bilder kan være illustrasjoner generert av kunstig intelligens. Når de er det, sier bildeteksten det. En illustrasjon er ikke et fotografi av et faktum eller et portrett av en virkelig person.
+Bilder kan være illustrasjoner. Når de er det, sier bildeteksten det. En illustrasjon er ikke et fotografi av et faktum eller et portrett av en virkelig person.
 
 ## Reklame
 

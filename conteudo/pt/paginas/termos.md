@@ -14,7 +14,7 @@ A leitura e os jogos são abertos a qualquer pessoa, sem cadastro e sem custo.
 
 ## 2. Natureza do conteúdo
 
-O conteúdo é narrativo e informativo. Mistura história documentada, relatos de fontes medievais, mitos, lendas e contos originais, e cada texto declara qual é a sua natureza. **Os textos são narrados por inteligência artificial e podem conter erros.** As imagens são ilustrações geradas por inteligência artificial. Nada disso substitui obra acadêmica, e os textos não devem ser citados como fonte histórica primária.
+O conteúdo é narrativo e informativo. Mistura história documentada, relatos de fontes medievais, mitos, lendas e contos originais, e cada texto declara qual é a sua natureza. **Os textos podem conter erros.** As imagens são ilustrações. Nada disso substitui obra acadêmica, e os textos não devem ser citados como fonte histórica primária.
 
 O conteúdo também não constitui aconselhamento de nenhuma natureza: financeiro, jurídico, médico, religioso ou outro.
 
@@ -34,7 +34,7 @@ Textos, ilustrações, jogos e identidade visual são protegidos pela legislaç�
 
 ## 6. Uso do site
 
-Não é permitido extrair o conteúdo do site em escala por meio automatizado, nem usá-lo para treinar sistema de inteligência artificial sem autorização escrita.
+Não é permitido extrair o conteúdo do site em escala por meio automatizado, nem usá-lo para treinar sistemas automatizados sem autorização escrita.
 
 ## 7. Disponibilidade e responsabilidade
 
