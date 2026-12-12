@@ -2,7 +2,7 @@
 titulo: Terms of use
 resumo: Conditions for reading, playing and using the content of Boreal Saga Play.
 olho: Legal
-atualizado: November 2026
+atualizado: December 2026
 fundo: papiro
 ---
 
@@ -56,6 +56,20 @@ The Boreal Saga Play online shop is at [shop.borealsagaplay.com](https://shop.bo
 
 The site accepts voluntary donations through the [Support](/support/) page. A donation is of free amount, is not a purchase, unlocks no content and gives no right to anything in return. Payment is processed by Stripe, under Stripe's own terms.
 
-## 12. Contact
+## 12. Boreal Club, credits and the AI Viking Portrait
+
+**Boreal Club.** The Boreal Club is an optional paid subscription. It removes the ads and gives you one AI Viking Portrait a day, four sticker packs a day, the member certificate and up to 4 players on one account. Reading the stories and playing the games stay free. The plans are monthly (59 NOK) and annual (590 NOK), with taxes included. At checkout the amount may be shown in euros, dollars or your local currency. If you have not tried the Club before, you get 7 days free: nothing is charged during that time. If you do not cancel before the 7 days end, the subscription starts, your card is charged, and it renews by itself every month or year until you cancel.
+
+**Cancelling.** Cancel any time with "Manage subscription" on the Club page. The benefits last until the end of the period you already paid for, and there is no new charge after you cancel.
+
+**Payment.** Payment is by card through Stripe. Boreal Saga Play never sees or stores your card details.
+
+**Portrait credits.** If you want more portraits, you can buy single credits (5, 15 or 40) without being a member. Each credit generates one portrait and does not expire while your account exists. Credits have no cash value, cannot be transferred and are deleted with the account. If a generation fails, the credit is returned to you.
+
+**Right of withdrawal and refunds.** If you are a consumer in the European Economic Area, Norway or the United Kingdom, you may withdraw from a distance purchase within 14 days, as the law provides. Because the Club and credits are digital services that start at once, at checkout you ask for immediate start and acknowledge that you lose that right for what has already been used. In practice: unused credits can be refunded within 14 days of purchase, used credits cannot; for the subscription, if you ask for a refund within 14 days of the first charge you get the amount back, minus the part that matches the time already used. If you were charged by mistake or something went wrong, write to post@borealsagaplay.com. Consumers in any country keep the mandatory rights of their local law.
+
+**AI Viking Portrait.** The portrait is created by a Google AI service (Gemini) from the photo you choose. Use only photos of adults or of people you are responsible for, and that you have the right to use. The result is an illustration: it may not look like you and may have flaws. You may use the generated portrait for personal purposes. Do not upload illegal, intimate or offensive content. The free daily portrait, the number of portraits and the usage limits may change, and the service may be limited per day to prevent abuse.
+
+## 13. Contact
 
 post@borealsagaplay.com

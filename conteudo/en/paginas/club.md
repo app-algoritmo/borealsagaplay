@@ -3,7 +3,6 @@ titulo: Boreal Club
 resumo: 'The Boreal Saga Play family club: extra perks, no ads, with 7 days free.'
 olho: Club
 template: clube
-noindex: true
 atualizado: dezembro de 2026
 cl:
   lead: Become a member of the Boreal Saga Play Club, 7 days free, cancel any time.
@@ -30,7 +29,7 @@ cl:
   convite: Invitation code
   convite_dica: 'The test is closed: use the code you were given.'
   comecar: Start 7 days free
-  nota_teste: Nothing is charged during the first 7 days. Cancel any time. Card payment, through Stripe.
+  nota_teste: Nothing is charged during the first 7 days. After that, 59 NOK a month or 590 NOK a year, until you cancel. Cancel any time. Card payment, through Stripe.
   membro_titulo: You are in the Boreal Club
   gerenciar: Manage subscription
   ok_titulo: All set!

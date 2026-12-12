@@ -3,7 +3,6 @@ titulo: Planer på Boreal Saga Play
 resumo: Sammenlign gratisplanen, månedlig Boreal-klubb og årlig Boreal-klubb.
 olho: Planer
 template: planos
-noindex: true
 atualizado: dezembro de 2026
 pl:
   lead: Bli medlem av Boreal Saga Play-klubben, med individuelle planer, for hele familien, skole eller bibliotek.

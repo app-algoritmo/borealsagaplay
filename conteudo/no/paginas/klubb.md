@@ -3,7 +3,6 @@ titulo: Boreal-klubben
 resumo: 'Familieklubben i Boreal Saga Play: ekstra fordeler, uten reklame, med 7 dager gratis.'
 olho: Klubb
 template: clube
-noindex: true
 atualizado: dezembro de 2026
 cl:
   lead: Bli medlem av Boreal Saga Play-klubben, 7 dager gratis, si opp når du vil.
@@ -30,7 +29,7 @@ cl:
   convite: Invitasjonskode
   convite_dica: 'Testen er lukket: bruk koden du har fått.'
   comecar: Start 7 dager gratis
-  nota_teste: Ingenting trekkes de første 7 dagene. Si opp når du vil. Kortbetaling via Stripe.
+  nota_teste: Ingenting trekkes de første 7 dagene. Deretter 59 kr i måneden eller 590 kr i året, til du sier opp. Si opp når du vil. Kortbetaling via Stripe.
   membro_titulo: Du er med i Boreal-klubben
   gerenciar: Administrer abonnement
   ok_titulo: Alt klart!

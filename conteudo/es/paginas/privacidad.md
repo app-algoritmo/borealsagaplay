@@ -2,7 +2,7 @@
 titulo: Política de privacidad
 resumo: Qué datos tratamos, por qué, durante cuánto tiempo y cómo ejercer tus derechos.
 olho: Legal
-atualizado: noviembre de 2026
+atualizado: diciembre de 2026
 fundo: papiro
 ---
 
@@ -34,6 +34,10 @@ Boreal Saga Play fue creado por Paulo Fernando de Barros y está desarrollado po
 
 No tratamos datos sensibles y no vendemos datos personales.
 
+**Club Boreal y créditos.** Si te suscribes al Club o compras créditos, Stripe procesa el pago como responsable propio, según la política de privacidad de Stripe; nosotros no vemos ni guardamos la tarjeta. En nuestra base de datos, ligados a la cuenta del álbum, quedan el identificador de cliente y de suscripción de Stripe, el plan, el estado de la suscripción, las fechas del periodo, el saldo de créditos y el registro de compras.
+
+**Retrato vikingo con IA.** Para crear el retrato, la foto que eliges se reduce en tu dispositivo y se envía a Google (servicio Gemini), que la procesa para generar la imagen. No guardamos la foto original. En tu cuenta quedan los retratos más recientes, hasta 8, y puedes borrarlos cuando quieras; los registros de uso se conservan unos pocos días. La foto se envía porque tú la eliges y depende de tu consentimiento. Google trata los datos según sus propios términos.
+
 ## 3. Para qué los usamos y con qué base jurídica
 
 La base del alta en el boletín es tu **consentimiento**: marcas la casilla y confirmas tu correo mediante el enlace que enviamos (doble confirmación). Puedes retirar el consentimiento en cualquier momento, con un solo clic, mediante el enlace que aparece al pie de cada correo. La retirada no afecta a lo hecho antes de ella.
@@ -47,6 +51,8 @@ La lista de suscriptores y las cuentas del álbum se guardan en una base de dato
 Google (Analytics y AdSense) actúa como responsable independiente de los datos que recoge en tu navegador. Su tratamiento sigue las políticas propias de Google.
 
 No entregamos la lista de suscriptores a anunciantes ni a nadie más.
+
+Stripe (pagos) y Google (servicio Gemini, usado en el Retrato vikingo con IA) tratan datos fuera de Noruega, incluido Estados Unidos. Consulta la sección siguiente.
 
 ## 5. Transferencias internacionales
 

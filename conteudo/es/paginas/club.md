@@ -3,7 +3,6 @@ titulo: Club Boreal
 resumo: 'El club de las familias de Boreal Saga Play: ventajas extra, sin anuncios, con 7 días gratis.'
 olho: Club
 template: clube
-noindex: true
 atualizado: dezembro de 2026
 cl:
   lead: Hazte miembro del Club Boreal Saga Play, 7 días gratis, cancela cuando quieras.
@@ -30,7 +29,7 @@ cl:
   convite: Código de invitación
   convite_dica: 'La prueba es cerrada: usa el código que recibiste.'
   comecar: Empezar 7 días gratis
-  nota_teste: No se cobra nada durante los primeros 7 días. Cancela cuando quieras. Pago con tarjeta, a través de Stripe.
+  nota_teste: No se cobra nada durante los primeros 7 días. Después, 59 NOK al mes o 590 NOK al año, hasta que canceles. Cancela cuando quieras. Pago con tarjeta, a través de Stripe.
   membro_titulo: Eres parte del Club Boreal
   gerenciar: Gestionar suscripción
   ok_titulo: ¡Todo listo!

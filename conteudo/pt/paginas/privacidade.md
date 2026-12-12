@@ -2,7 +2,7 @@
 titulo: Política de privacidade
 resumo: Que dados tratamos, para quê, por quanto tempo e como exercer seus direitos.
 olho: Legal
-atualizado: novembro de 2026
+atualizado: dezembro de 2026
 fundo: papiro
 ---
 
@@ -34,6 +34,10 @@ O Boreal Saga Play foi criado por Paulo Fernando de Barros e é desenvolvido por
 
 Não tratamos dados sensíveis e não vendemos dados pessoais.
 
+**Clube Boreal e créditos.** Se você assina o Clube ou compra créditos, o Stripe processa o pagamento como controlador próprio, conforme a política de privacidade do Stripe; nós não vemos nem guardamos o cartão. No nosso banco de dados ficam, ligados à conta do álbum, o identificador de cliente e de assinatura do Stripe, o plano, o estado da assinatura, as datas do período, o saldo de créditos e o registro das compras.
+
+**Retrato Viking por IA.** Para criar o retrato, a foto que você escolhe é reduzida no seu aparelho e enviada ao Google (serviço Gemini), que a processa para gerar a imagem. Não guardamos a foto original. Na sua conta ficam os retratos mais recentes, até 8, e você pode apagá-los quando quiser; os registros de uso são mantidos por poucos dias. O envio da foto acontece porque você a escolhe e depende do seu consentimento. O Google trata os dados conforme os próprios termos.
+
 ## 3. Para que usamos e com que base legal
 
 A base do cadastro na newsletter é o seu **consentimento**: você marca a caixa de aceite e confirma o e-mail pelo link que enviamos (confirmação em duas etapas). Você pode retirar o consentimento quando quiser, em um clique, pelo link no fim de cada e-mail. A retirada não afeta o que foi feito antes dela.
@@ -47,6 +51,8 @@ A lista de assinantes e as contas do álbum ficam em um banco de dados na Norueg
 O Google (Analytics e AdSense) atua como controlador independente dos dados que coleta no seu navegador. O tratamento feito por ele segue as políticas do próprio Google.
 
 Não cedemos a lista de assinantes a anunciantes nem a terceiros.
+
+O Stripe (pagamentos) e o Google (serviço Gemini, usado no Retrato Viking por IA) tratam dados fora da Noruega, inclusive nos Estados Unidos. Veja a seção seguinte.
 
 ## 5. Transferência internacional
 

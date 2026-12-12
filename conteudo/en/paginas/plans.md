@@ -3,7 +3,6 @@ titulo: Boreal Saga Play plans
 resumo: Compare the free plan, the monthly Boreal Club and the yearly Boreal Club.
 olho: Plans
 template: planos
-noindex: true
 atualizado: dezembro de 2026
 pl:
   lead: Become a member of the Boreal Saga Play Club, with individual plans, for the whole family, school or library.

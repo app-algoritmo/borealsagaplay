@@ -2,7 +2,7 @@
 titulo: Personvernerklæring
 resumo: Hvilke data vi behandler, hvorfor, hvor lenge og hvordan du utøver rettighetene dine.
 olho: Juridisk
-atualizado: november 2026
+atualizado: desember 2026
 fundo: papiro
 ---
 
@@ -34,6 +34,10 @@ Boreal Saga Play ble skapt av Paulo Fernando de Barros og er utviklet av DS Norg
 
 Vi behandler ikke sensitive opplysninger, og vi selger ikke personopplysninger.
 
+**Boreal-klubben og kreditter.** Hvis du abonnerer på klubben eller kjøper kreditter, behandler Stripe betalingen som egen behandlingsansvarlig, etter Stripes personvernerklæring; vi ser eller lagrer ikke kortet ditt. I databasen vår, knyttet til albumkontoen din, ligger Stripe-kunde- og abonnements-ID, planen, abonnementsstatus, periodedatoer, kredittsaldo og oversikt over kjøp.
+
+**KI-vikingportrett.** For å lage portrettet blir bildet du velger forminsket på enheten din og sendt til Google (tjenesten Gemini), som behandler det for å lage bildet. Vi lagrer ikke originalbildet. De nyeste portrettene, opptil 8, blir liggende på kontoen din, og du kan slette dem når du vil; bruksloggen beholdes noen få dager. Bildet sendes fordi du velger det, og det forutsetter samtykket ditt. Google behandler dataene etter sine egne vilkår.
+
 ## 3. Hvorfor vi bruker dem og på hvilket rettslig grunnlag
 
 Grunnlaget for påmelding til nyhetsbrevet er ditt **samtykke**: du krysser av i samtykkeboksen og bekrefter e-posten din gjennom lenken vi sender (dobbelt samtykke). Du kan trekke samtykket tilbake når som helst, med ett klikk, gjennom lenken nederst i hver e-post. Tilbaketrekkingen påvirker ikke det som er gjort før den.
@@ -47,6 +51,8 @@ Abonnentlisten og albumkontoene ligger i en database i Norge, på en Domeneshop-
 Google (Analytics og AdSense) er selvstendig behandlingsansvarlig for dataene selskapet samler inn i nettleseren din. Behandlingen følger Googles egne retningslinjer.
 
 Vi gir ikke abonnentlisten videre til annonsører eller andre.
+
+Stripe (betalinger) og Google (tjenesten Gemini, brukt i KI-vikingportrettet) behandler data utenfor Norge, blant annet i USA. Se neste punkt.
 
 ## 5. Overføringer til utlandet
 

@@ -2,7 +2,7 @@
 titulo: Privacy policy
 resumo: What data we process, why, for how long and how to exercise your rights.
 olho: Legal
-atualizado: November 2026
+atualizado: December 2026
 fundo: papiro
 ---
 
@@ -34,6 +34,10 @@ Boreal Saga Play was created by Paulo Fernando de Barros and is developed by DS 
 
 We do not process sensitive data and we do not sell personal data.
 
+**Boreal Club and credits.** If you subscribe to the Club or buy credits, Stripe processes the payment as its own controller, under Stripe's privacy policy; we do not see or store your card. In our database, tied to your album account, we keep the Stripe customer and subscription identifiers, the plan, the subscription status, the period dates, the credit balance and the record of purchases.
+
+**AI Viking Portrait.** To create the portrait, the photo you choose is shrunk on your device and sent to Google (the Gemini service), which processes it to generate the image. We do not keep the original photo. Your most recent portraits, up to 8, stay in your account and you can delete them any time; usage records are kept for a few days. The photo is sent because you choose it, and this depends on your consent. Google processes the data under its own terms.
+
 ## 3. Why we use it and on what legal basis
 
 The basis for newsletter sign-up is your **consent**: you tick the consent box and confirm your email through the link we send (double opt-in). You can withdraw consent at any time, in one click, through the link at the bottom of every email. Withdrawal does not affect what was done before it.
@@ -47,6 +51,8 @@ The subscriber list and the album accounts are held in a database in Norway, on 
 Google (Analytics and AdSense) acts as an independent controller of the data it collects in your browser. Its processing follows Google's own policies.
 
 We do not hand the subscriber list to advertisers or to anyone else.
+
+Stripe (payments) and Google (the Gemini service used for the AI Viking Portrait) process data outside Norway, including in the United States. See the next section.
 
 ## 5. International transfers
 

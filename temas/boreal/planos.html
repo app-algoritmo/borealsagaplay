@@ -1,7 +1,6 @@
 {% extends "base.html" %}
 {% block titulo %}{{ pagina.titulo }} — {{ site.nome }}{% endblock %}
 {% block descricao %}{{ pagina.resumo|default(t.descricao) }}{% endblock %}
-{% block robots %}noindex, nofollow{% endblock %}
 
 {% block conteudo %}
 {% set p = pagina.pl %}
