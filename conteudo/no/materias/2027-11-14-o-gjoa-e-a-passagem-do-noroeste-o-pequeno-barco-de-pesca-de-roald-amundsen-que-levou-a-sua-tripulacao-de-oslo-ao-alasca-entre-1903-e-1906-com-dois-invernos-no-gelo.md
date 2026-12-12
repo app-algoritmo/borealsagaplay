@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/o-gjoa-e-a-passagem-do-noroeste-o-pequeno-barco-de-pesca-de-roald-amundsen-que-levou-a-sua-tripulacao-de-oslo-ao-alasca-entre-1903-e-1906-com-dois-invernos-no-gelo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en liten tremastet seilbåt med mørkt skrog, fastfrosset i et hav av hvit og blålig is under en kald morgenrøde, med seks menn i pels og ulluer som arbeider på dekket og på isen ved siden av, trekker en slede med instrumenter, mens et lite telt og skikkelser av mennesker i pelsklær nærmer seg i det fjerne over snøen."
 fontes:
   - "Wikipedia, oppslaget «Gjøa»"

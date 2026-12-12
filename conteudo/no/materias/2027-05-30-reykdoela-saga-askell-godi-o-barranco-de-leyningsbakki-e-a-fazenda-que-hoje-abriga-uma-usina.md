@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/reykdaela-saga-askell-e-o-barranco-de-leyningsbakki.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en gammel islandsk høvding med grått skjegg og grønn kappe, støttet til en stokk, stående på en grusbakke ved kanten av en elv med klart vann og med blikket mot den grønne dalen, med en torvgård i det fjerne og blålige fjell bak."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Reykdæla saga ok Víga-Skútu»"

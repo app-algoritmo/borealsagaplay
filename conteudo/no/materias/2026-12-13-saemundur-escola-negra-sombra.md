@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-13
 imagem: "/estatico/img/materias/saemundur-escola-negra.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en mørk steingang i en underjordisk skole, med bøker i svart bind i stabler og en innskrift over døren, der en ung prest i stor kappe flykter ved lyset fra et stearinlys, mens en lang skygge og en svart hånd strekker seg etter ham; i bakgrunnen dukker en sel opp av bølgene under en grå himmel."
 fontes:
   - "oppslagsverk (engelsk), «Sæmundr fróði Sigfússon», med kildene det viser til (Stephen Flowers, *Icelandic Magic*; Stephen Mitchell, *Witchcraft and Magic in the Nordic Middle Ages*; Jón Hnefill Aðalsteinsson, «Sæmundr Fróði: a medieval master of magic», 1994)"

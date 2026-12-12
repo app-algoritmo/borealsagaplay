@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/tinganes-o-promontorio-de-torshavn-onde-segundo-a-tradicao-as-ilhas-faroe-se-reuniam-em-assembleia-do-ting-viking-a-casa-do-parlamento.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un promontorio de roca oscura en una bahía, cubierto de casas de madera con techo de hierba y paredes pintadas de rojo y negro, entre dos puertos; en la roca, antiguos grabados que marcan lugares de asiento, y en lo alto un pequeño fuerte de piedra; barcos de madera fondeados en aguas tranquilas y un cielo de nubes bajas."
 fontes:
   - "Gobierno de las Islas Feroe (government.fo): «Tinganes – a brief historical guide»"

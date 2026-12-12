@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/brentford-em-1016-edmundo-persegue-os-dinamarqueses-de-cnut-ate-o-tamisa-a-travessia-do-rio-sob-ataque-e-uma-vitoria-inglesa-que-custou-caro.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma margem larga do rio Tâmisa ao amanhecer, guerreiros ingleses com escudos redondos e lanças atravessando um vau raso entre juncos, dinamarqueses de machados e cotas de malha recuando pela outra margem, barcos de madeira atracados ao fundo, um estandarte real no ar e a névoa baixa sobre a água."
 fontes:
   - "Crônica Anglo-Saxônica, entrada do ano de 1016"

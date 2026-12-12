@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/havardar-saga-isfirdings-o-velho-que-se-levantou-da-cama-para-vingar-o-filho-e-o-saco-de-dentes.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en gammel mann med hvitt skjegg og tung kappe som står foran en torvgård i de islandske fjordene i skumringen og støtter seg på et spyd, med en kvinne i blått hodeplagg ved siden av seg og en liten skinnpose på bakken ved føttene hans."
 fontes:
   - "Hávarðar saga Ísfirðings (islandsk saga, trolig fra tidlig 1300-tall)"

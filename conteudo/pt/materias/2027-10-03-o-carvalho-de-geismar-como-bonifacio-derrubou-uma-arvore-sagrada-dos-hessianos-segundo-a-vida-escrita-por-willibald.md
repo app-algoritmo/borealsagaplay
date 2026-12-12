@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/o-carvalho-de-geismar-como-bonifacio-derrubou-uma-arvore-sagrada-dos-hessianos-segundo-a-vida-escrita-por-willibald.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma clareira numa floresta germânica de outono, com um enorme carvalho recém-partido em quatro grandes pedaços no chão; um missionário de hábito escuro e machado na mão está ao lado, enquanto um grupo de homens de túnicas de lã e peles, antes furiosos, olha em silêncio, e ao fundo se vê o início de uma pequena capela de madeira."
 fontes:
   - "Willibald, «Vida de Bonifácio» (tradução de James Harvey Robinson, 1904, Fordham)"

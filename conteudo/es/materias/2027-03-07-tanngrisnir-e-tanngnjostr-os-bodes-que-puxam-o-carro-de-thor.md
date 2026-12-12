@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-07
 imagem: "/estatico/img/materias/tanngrisnir-bodes-de-thor.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un carro de madera tirado por dos machos cabríos robustos de grandes cuernos por una ladera de roca bajo nubes de tormenta; un dios de barba pelirroja sostiene las riendas, con un martillo a la cintura, y las ruedas sueltan chispas al golpear las piedras."
 fontes:
   - "Entrada «Tanngrisnir and Tanngnjóstr», obra de referencia"

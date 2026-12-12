@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/aethelingadene-em-1001-os-homens-de-hampshire-se-juntam-contra-os-dinamarqueses-oitenta-e-um-ingleses-caem-e-o-exercito-recua-ate-winchester.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en dal med lave åser og skog i Sør-England midt på sommeren, en tropp av engelske bønder og adelsmenn med runde skjold og spyd mot danske krigere med økser, hester og vogner i bakgrunnen, en offiser i grønn kappe som samler mennene, veien til den murte byen langt unna og en klar himmel."
 fontes:
   - "Den angelsaksiske krøniken, innføringen for året 1001, moderne engelsk oversettelse"

@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/gjallarhorn-o-chifre-de-heimdallr.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran cuerno curvo de metal oscuro con bandas de oro, apoyado sobre una enorme raíz de árbol junto a un pozo de agua oscura, bajo un cielo de amanecer, con un hombre de capa blanca a lo lejos, de espaldas, con la mano en la cadera."
 fontes:
   - "Snorri Sturluson, Edda en prosa, Gylfaginning, capítulos 15, 27 y 51 (hacia 1220)"

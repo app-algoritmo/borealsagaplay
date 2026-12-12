@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-29
 imagem: "/estatico/img/materias/ladoga-contas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un poblado de casas de madera a orillas de un río ancho en el norte de Rusia, con barcos de casco poco profundo varados en la orilla, mercaderes intercambiando pieles y plata y, en un taller abierto, un artesano haciendo cuentas de vidrio de colores sobre una llama, bajo un cielo claro de verano"
 fontes:
   - "Jonathan Shepard y Simon Franklin, *The Emergence of Rus, 750–1200* (Longman, 1996)"

@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/knud-lavard-o-duque-de-schleswig-morto-na-floresta-de-haraldsted-em-7-de-janeiro-de-1131-e-o-filho-que-nasceu-uma-semana-depois.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma floresta de faias em pleno inverno na ilha da Zelândia, com neve nos galhos e luz fraca de fim de tarde, onde um cavaleiro de capa azul e coroa de ducado desmonta ao lado do cavalo numa clareira; ao fundo, entre os troncos, aparecem as silhuetas de alguns homens a cavalo que esperam em silêncio, e adiante, uma torre de igreja romana de pedra branca."
 fontes:
   - "Obras de referência sobre \"Canute Lavard\" (nascimento, ducado de Schleswig, assassinato em 7 de janeiro de 1131, sepultamento em Ringsted, canonização, culto)"

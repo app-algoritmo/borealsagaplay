@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/o-chifre-e-a-flauta-de-ljungby-o-criado-que-cavalgou-ate-a-pedra-dos-trolls-na-noite-de-natal-o-aviso-que-ele-recebeu-e-os-objetos-que-um-marechal-mandou-devolver.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en vinternatt på landsbygda i Sør-Sverige, med snø over en åpen mark, en stor stein hevet på lysende gylne pilarer, en rytter i mørk kappe som galopperer mot vindebrua til en tømret herregård, små trollskikkelser som løper etter ham og stjerner på himmelen."
 fontes:
   - "Herman Hofberg, Swedish Fairy Tales, engelsk oversettelse ved W. H. Myers (Project Gutenberg), fortellingen om hornet og pipa fra Ljungby"

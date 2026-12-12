@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-10
 imagem: "/estatico/img/materias/draugr-morto-vivo-monte.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un túmulo funerario cubierto de hierba en una noche de invierno en Islandia, con un resplandor pálido y azulado que sale de la tierra y, delante, una figura alta e hinchada, de piel color pizarra y ropa rasgada, arrastrándose fuera de una abertura de piedras; a lo lejos, una granja de turba con una ventana iluminada y montañas nevadas bajo un cielo estrellado."
 fontes:
   - "Obras de referencia sobre «Draugr» (Grettis saga, Laxdæla saga, Eyrbyggja saga, Hrómundar saga Gripssonar, Harðar saga; características, Glámr, medios de dispersión, túmulos funerarios)"

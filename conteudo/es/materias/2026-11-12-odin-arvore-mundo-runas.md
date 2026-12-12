@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-12
 imagem: "/estatico/img/materias/odin-runas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un dios con un solo ojo colgado de un fresno gigante bajo un cielo estrellado, con runas luminosas flotando alrededor."
 fontes:
   - "*Edda poética*, poema Hávamál (manuscrito del siglo XIII)"

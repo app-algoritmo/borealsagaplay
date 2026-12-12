@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-07
 imagem: "/estatico/img/materias/scar-barco-orkney.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una playa de dunas y hierba bajo un cielo de tormenta, con la forma de un barco alargado delimitada por piedras y remaches de hierro en el suelo abierto; dentro de ella, tres siluetas tendidas y, al lado, una placa de hueso con el dibujo de un dragón y una espada, bajo la luz fría de la mañana."
 fontes:
   - "Entrada «Scar boat burial», obra de referencia"

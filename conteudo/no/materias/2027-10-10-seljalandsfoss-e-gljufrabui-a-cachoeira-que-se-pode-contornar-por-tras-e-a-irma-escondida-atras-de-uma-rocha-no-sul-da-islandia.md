@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/seljalandsfoss-e-gljufrabui-a-cachoeira-que-se-pode-contornar-por-tras-e-a-irma-escondida-atras-de-uma-rocha-no-sul-da-islandia.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en høy, smal foss som faller fra en grønn bergvegg ned i et basseng med klart vann på Sør-Island, med en steinsti som går rundt baksiden av fallet, der en person i regnjakke ser på vannforhenget mot lyset; i det fjerne en andre foss halvt skjult bak en stor steinblokk i en trang canyon."
 fontes:
   - "South Iceland (south.is): side om fossen Seljalandsfoss"

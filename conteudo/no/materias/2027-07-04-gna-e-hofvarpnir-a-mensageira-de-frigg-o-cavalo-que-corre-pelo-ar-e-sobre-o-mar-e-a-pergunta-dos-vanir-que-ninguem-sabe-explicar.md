@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/gna-a-mensageira-de-frigg-e-o-cavalo-hofvarpnir-que-corre-pelo-ar-e-sobre-o-mar.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en kvinne i lett kappe som rir en grå hest gjennom luften over et mørkt hav med hvite bølger, med lave skyer som åpner seg for henne, svakt lys over den fjerne kysten og noen små skikkelser som ser opp."
 fontes:
   - "Gylfaginning av Snorre Sturluson (Island, omkring 1220), kapitlet med listen over gudinnene"

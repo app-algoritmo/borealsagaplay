@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/uniao-de-kalmar-a-coroa-de-tres-reinos-em-1397.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una ceremonia de coronación en una iglesia de piedra, con un joven de manto rojo arrodillado ante un altar y, a su lado, una reina con velo y corona dorada, rodeados de nobles de tres reinos con estandartes de colores distintos."
 fontes:
   - "Obras de referencia en inglés, artículo «Kalmar Union»"

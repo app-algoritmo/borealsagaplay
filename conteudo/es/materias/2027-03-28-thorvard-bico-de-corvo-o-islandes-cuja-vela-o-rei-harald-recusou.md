@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-28
 imagem: "/estatico/img/materias/thorvard-vela-do-navio.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un barco nórdico de casco largo bajo una gran vela de rayas que corta las olas frente a un puerto de madera, con un rey observando desde el muelle y, a su lado, un noble con capa gris y túnica escarlata señalando la vela."
 fontes:
   - "Þorvarðs þáttr krákunefs («El cuento de Thorvard Pico de Cuervo»), traducción de Eiður Eyþórsson para We Vikings, a partir de la Morkinskinna (GKS 1009 fol.) y la Flateyjarbók (GKS 1005 fol.), según la edición de Guðni Jónsson, Íslenzk fornrit VI (1943)"

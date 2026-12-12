@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/o-gigante-finn-e-a-catedral-de-lund-a-lenda-do-santo-lars-o-nome-descoberto-na-cancao-de-ninar-e-o-gigante-de-pedra-abracado-a-coluna-da-cripta.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de la cripta de una catedral románica sueca, con gruesas columnas de piedra y bóvedas bajas, y una figura de piedra de un gigante abrazada a una columna, mientras en un rincón una mujer mece a un niño a la luz tenue de una lámpara."
 fontes:
   - "Kulturportal Lund, texto sobre la leyenda del gigante Finn y la catedral de Lund"

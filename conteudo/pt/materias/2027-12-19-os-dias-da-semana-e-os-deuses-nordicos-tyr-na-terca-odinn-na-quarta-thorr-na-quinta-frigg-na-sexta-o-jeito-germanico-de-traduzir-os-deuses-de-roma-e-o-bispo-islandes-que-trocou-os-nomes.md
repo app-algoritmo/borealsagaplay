@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/os-dias-da-semana-e-os-deuses-nordicos-tyr-na-terca-odinn-na-quarta-thorr-na-quinta-frigg-na-sexta-o-jeito-germanico-de-traduzir-os-deuses-de-roma-e-o-bispo-islandes-que-trocou-os-nomes.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de quatro grandes pedras de entalhe lado a lado numa campina verde ao amanhecer, cada uma com um desenho de um deus: um guerreiro de uma só mão, um velho de chapéu e capa com corvos, um homem de barba ruiva com martelo e uma mulher de manto com colar."
 fontes:
   - "Texto de referência sobre os nomes dos dias da semana nas línguas germânicas"

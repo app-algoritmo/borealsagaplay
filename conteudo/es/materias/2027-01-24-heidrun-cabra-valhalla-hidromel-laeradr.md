@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-24
 imagem: "/estatico/img/materias/heidrun-cabra-valhalla-hidromel.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una cabra de pelaje claro de pie sobre el tejado de escudos dorados de un gran salón de madera, mordisqueando las hojas de un árbol enorme de ramas retorcidas; de la ubre cae un hilo dorado de hidromiel en un gran caldero de hierro, mientras guerreros barbudos alzan cuernos para beber abajo, bajo un cielo de nubes anaranjadas."
 fontes:
   - "Obras de referencia sobre «Heiðrún» (Grímnismál, Gylfaginning, Hyndluljóð, árbol Læraðr, ciervo Eikþyrnir, hipótesis de Liberman, etimología discutida)"

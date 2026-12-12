@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/laevateinn-a-arma-forjada-por-loki.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en tynn, mørk stav, mellom sverd og tryllestav, som ligger på en jernkiste med ni hengelåser i en kjeller av stein under en kappekledd kvinnefigur som vokter den, og i bakgrunnen et vindu med en gylden hane på en gren."
 fontes:
   - "Den poetiske Edda, Fjölsvinnsmál, strofe 25 til 27 (Bugges utgave)"

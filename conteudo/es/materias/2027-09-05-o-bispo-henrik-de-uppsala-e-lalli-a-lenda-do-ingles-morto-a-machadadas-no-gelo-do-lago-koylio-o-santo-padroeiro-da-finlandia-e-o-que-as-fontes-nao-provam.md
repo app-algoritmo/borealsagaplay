@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/o-bispo-henrik-de-uppsala-e-lalli-a-lenda-do-ingles-morto-a-machadadas-no-gelo-do-lago-koylio-o-santo-padroeiro-da-finlandia-e-o-que-as-fontes-nao-provam.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un lago helado en Finlandia al final del invierno, bajo un cielo gris, con un obispo de barba blanca y mitra sencilla de pie sobre el hielo, el báculo en la mano, frente a un campesino de gorro de piel que levanta un hacha, y, en la orilla, una hilera de pinos y un trineo con un caballo parado; a lo lejos, una pequeña iglesia de madera."
 fontes:
   - "Obras de referencia sobre «Henry, Bishop of Uppsala» (leyenda, Lalli, reliquias, Turku, patrón de Finlandia, dudas sobre su existencia)"

@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/gongu-hrolfs-saga-o-gigante-que-andava-a-pe-o-cavalo-dulcifal-a-traicao-de-vilhjalmr-e-o-anao-mondull.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um guerreiro nórdico enorme de capa de pele caminhando a pé por uma estrada de terra batida na Rússia medieval, com um cavalo branco ricamente arreado ao lado sem montaria, uma jovem de vestido azul ao seu lado, um companheiro de aparência traiçoeira atrás dele, florestas de bétulas e uma cidade de madeira com cúpulas ao fundo."
 fontes:
   - "Göngu-Hrólfs saga, saga lendária islandesa (fornaldarsaga), texto islandês da Netútgáfan (snerpa.is) e em Guðni Jónsson e Bjarni Vilhjálmsson (eds.), Fornaldarsögur Norðurlanda (Reykjavík, 1943–1944)"

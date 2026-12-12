@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/o-limerick-viking-da-ilha-do-rei-e-a-batalha-de-sulcoit-brian-boru-e-mathgamain-contra-os-nordicos-numa-emboscada-na-floresta.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una isla fluvial en la Irlanda del siglo X, con casas de madera y una empalizada de un asentamiento nórdico a orillas de un río ancho, barcos de proa alta amarrados y, al fondo, un bosque donde guerreros irlandeses se esconden entre los árboles."
 fontes:
   - "Annals of Inisfallen y Annals of Ulster, registros sobre Sulcoit y Limerick"

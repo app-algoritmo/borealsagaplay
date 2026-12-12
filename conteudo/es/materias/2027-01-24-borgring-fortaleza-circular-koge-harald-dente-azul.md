@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-24
 imagem: "/estatico/img/materias/borgring-fortaleza-circular-koge.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración aérea de un gran fuerte circular vikingo en una llanura verde de Selandia, con un muro de tierra de unos diez metros de ancho coronado por una empalizada de estacas puntiagudas; dos puertas se abren en lados opuestos, una de ellas con restos quemados y humo fino; un arroyo corre al oeste y un pequeño lago brilla al norte, bajo un cielo azul de verano."
 fontes:
   - "Obras de referencia sobre «Borgring» (localización, descubrimiento, excavaciones de 1971–72 y 2014, dimensiones, puertas, fortalezas del tipo trelleborg, Harald Diente Azul, Unesco 2023; se apoya en la investigación de Søren Sindbæk y del Danish Castle Centre)"

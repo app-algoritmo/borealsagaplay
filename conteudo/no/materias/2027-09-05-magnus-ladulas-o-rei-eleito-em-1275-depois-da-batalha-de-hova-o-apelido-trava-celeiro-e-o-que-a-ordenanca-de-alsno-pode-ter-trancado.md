@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/magnus-ladulas-o-rei-eleito-em-1275-depois-da-batalha-de-hova-o-apelido-trava-celeiro-e-o-que-a-ordenanca-de-alsno-pode-ter-trancado.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor svensk gård sent på sommeren, med en trelåve hvis dobbelte dører lukkes av to bønder med en tykk eketverrbjelke, mens en biskop og en ridder i ringbrynje ser på fra veikanten uten å kunne komme inn; i bakgrunnen gylne åkre og en himmel med lave skyer."
 fontes:
   - "Oppslagsverk om «Magnus III of Sweden» (fødsel, hertugdømme, slaget ved Hova, valg i Mora, tilnavnet Ladulås, Alsnö-forordningen, barn, død i 1290)"

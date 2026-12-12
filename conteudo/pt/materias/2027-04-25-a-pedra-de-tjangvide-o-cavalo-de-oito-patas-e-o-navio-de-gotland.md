@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/a-pedra-de-tjangvide.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma grande laje de calcário gravada, com um cavalo de oito patas e um pequeno cavaleiro a quem uma mulher oferece um chifre de beber, um homem com arco atrás dela, e embaixo um navio longo de vela larga, com runas gravadas nas bordas, num prado de Gotland."
 fontes:
   - "Obras de referência em inglês, artigo \"Tjängvide image stone\", com a descrição da pedra, da inscrição e das interpretações"

@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/o-fragmento-de-finnsburg-hnaef-e-os-sessenta-guerreiros-no-salao-sitiado.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av angelsaksiske krigere med runde skjold som forsvarer den doble døra til en stor tømmerhall om natten, med angripernes fakler som rykker fram i snøen og en høvding i rød kappe som står i inngangen og løfter spydet."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Fight at Finnsburg»"

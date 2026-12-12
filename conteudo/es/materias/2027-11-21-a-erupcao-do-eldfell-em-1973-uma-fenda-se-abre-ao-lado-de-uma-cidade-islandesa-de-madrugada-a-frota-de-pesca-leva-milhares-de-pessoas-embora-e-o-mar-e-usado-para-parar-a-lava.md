@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/a-erupcao-do-eldfell-em-1973-uma-fenda-se-abre-ao-lado-de-uma-cidade-islandesa-de-madrugada-a-frota-de-pesca-leva-milhares-de-pessoas-embora-e-o-mar-e-usado-para-parar-a-lava.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una ciudad pequeña de casas de colores junto a un puerto, con una larga fisura en el suelo que suelta coladas de lava roja y una cortina de fuego en la colina, nubes de ceniza en el cielo oscuro, barcos de pesca que salen del puerto llenos de gente con mantas y un chorro de agua de mar lanzado sobre la lava con mangueras."
 fontes:
   - "Wikipedia, entrada «Eldfell»"

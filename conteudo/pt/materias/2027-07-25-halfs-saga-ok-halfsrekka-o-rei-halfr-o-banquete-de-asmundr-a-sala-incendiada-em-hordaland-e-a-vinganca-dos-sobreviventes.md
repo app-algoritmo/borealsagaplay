@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/halfs-saga-ok-halfsrekka-o-rei-halfr-o-banquete-de-asmundr-e-a-sala-incendiada-em-hordaland.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma grande sala de madeira norueguesa em chamas à noite, com guerreiros barbudos de cotas de malha rompendo as paredes de tábuas, fogo e fumaça subindo ao telhado, um rei de manto vermelho de espada na mão no centro e um homem de capa ao longe observando as chamas."
 fontes:
   - "Hálfs saga ok Hálfsrekka, saga lendária islandesa (fornaldarsaga), em Guðni Jónsson e Bjarni Vilhjálmsson (eds.), Fornaldarsögur Norðurlanda (Reykjavík, 1943–1944)"

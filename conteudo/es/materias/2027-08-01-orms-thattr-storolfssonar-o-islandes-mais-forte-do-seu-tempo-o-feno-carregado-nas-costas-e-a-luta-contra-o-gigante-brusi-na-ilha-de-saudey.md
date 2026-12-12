@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/orms-thattr-storolfssonar-o-islandes-forte-na-ilha-de-sauday-diante-do-gigante-brusi-e-do-gato.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre nórdico enorme y musculoso con capa corta que empuña una pértiga de fresno ante la entrada de una cueva en una isla rocosa envuelta en niebla, con un gigante barbudo de anchas espaldas saliendo de la oscuridad, un enorme gato gris a su lado, un barco de proa alta varado en la playa y olas oscuras al fondo."
 fontes:
   - "Orms þáttr Stórólfssonar, en la Flateyjarbók, en Óláfs saga Tryggvasonar en mesta (texto en nórdico antiguo disponible en heimskringla.no)"

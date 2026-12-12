@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-13
 imagem: "/estatico/img/materias/hymir-caldeirao-thor.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un salón helado de gigantes, donde un dios pelirrojo y musculoso, de barba espesa, levanta sobre su cabeza un caldero enorme, con las asas golpeándole los talones, mientras un gigante de barba cubierta de hielo y una anciana de muchas cabezas lo observan al fondo."
 fontes:
   - "*Edda poética*, *Hymiskviða* (Codex Regius, h. 1270)"

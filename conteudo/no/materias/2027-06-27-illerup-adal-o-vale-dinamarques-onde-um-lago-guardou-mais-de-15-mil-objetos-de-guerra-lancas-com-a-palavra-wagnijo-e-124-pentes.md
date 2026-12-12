@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/illerup-adal-o-vale-onde-um-lago-guardou-milhares-de-armas-sacrificadas.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en rolig innsjø med lave bredder i skumringen, med spydspisser, runde skjold og beinkammer lagt ut på et utgravingsbord i forgrunnen, og arkeologer i enkle klær som arbeider med pensler ved siden av en grøft."
 fontes:
   - "Utgravinger i Illerup Ådal, på Øst-Jylland, fra 1950 til 1956 og fra 1975 til 1985, og senere studier av stedet"

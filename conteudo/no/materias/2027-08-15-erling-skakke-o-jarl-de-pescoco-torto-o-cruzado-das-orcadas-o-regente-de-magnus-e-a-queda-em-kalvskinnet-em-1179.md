@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/erling-skakke-o-jarl-de-pescoco-torto-com-o-cruzado-rognvaldr-kali-na-sicilia-e-a-emboscada-de-rydjokul-na-neve.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en norsk stormann med hodet lett skjevt til den ene siden, i ringbrynje og grønn kappe, som rir gjennom snøen i en skog; foran ham kommer to menn med spyd ut bak trærne i et bakhold, og en pil treffer rytterens skulder."
 fontes:
   - "Snorre Sturlason, Heimskringla; Fagrskinna (utg. Alison Finlay, Brill, 2004)"

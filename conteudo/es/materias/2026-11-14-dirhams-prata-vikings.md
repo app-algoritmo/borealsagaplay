@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-14
 imagem: "/estatico/img/materias/dirhams-prata.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un mercader nórdico en una tienda, con una pequeña balanza de platillos sobre un paño, monedas de plata cortadas en pedazos y pesas de bronce, y al fondo barcos en la orilla de un río"
 fontes:
   - "Hallazgos de tesoros de plata de los siglos IX y X en Escandinavia y el Báltico, estudiados por numismáticos"

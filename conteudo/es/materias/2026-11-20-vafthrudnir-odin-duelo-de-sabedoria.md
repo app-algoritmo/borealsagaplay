@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-20
 imagem: "/estatico/img/materias/vafthrudnir-duelo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un viajero de sombrero ancho y manto azul sentado frente a un gigante de barba gris en un salón de piedra iluminado por una hoguera, con un tablero de piedras blancas y negras entre los dos y runas grabadas en la pared"
 fontes:
   - "Autor desconocido, *Edda poética* (*Vafþrúðnismál*, manuscrito Codex Regius, hacia 1270)"

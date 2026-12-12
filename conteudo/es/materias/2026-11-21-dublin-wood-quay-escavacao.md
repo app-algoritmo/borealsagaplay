@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-21
 imagem: "/estatico/img/materias/dublin-wood-quay.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una excavación arqueológica a orillas de un río, con paredes de varas trenzadas de casas antiguas expuestas en la tierra oscura, arqueólogos arrodillados con palas pequeñas, cajas de zapatos de cuero y peines de hueso sobre una mesa y, al fondo, una ciudad moderna con grúas"
 fontes:
   - "Patrick F. Wallace, *The Viking Age Buildings of Dublin* (Royal Irish Academy, 1992)"

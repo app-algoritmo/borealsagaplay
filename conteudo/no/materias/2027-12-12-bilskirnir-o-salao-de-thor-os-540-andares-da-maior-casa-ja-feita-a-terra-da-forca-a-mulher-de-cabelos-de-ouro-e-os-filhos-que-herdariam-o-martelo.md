@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/bilskirnir-o-salao-de-thor-os-540-andares-da-maior-casa-ja-feita-a-terra-da-forca-a-mulher-de-cabelos-de-ouro-e-os-filhos-que-herdariam-o-martelo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en enorm hall i mørkt tre med mange etasjer, med et høyt lagdelt tak dekket av trespon, under en stormhimmel med lyn mellom skyene, en vogn trukket av to bukker som står foran den store døra og en kvinne med gyllent hår i inngangen som ser mot horisonten."
 fontes:
   - "Den poetiske Edda, Grímnismál, strofe 23 og 24, i Bellows' oversettelse"

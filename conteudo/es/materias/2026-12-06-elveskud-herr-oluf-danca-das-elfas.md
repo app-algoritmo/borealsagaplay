@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-06
 imagem: "/estatico/img/materias/elveskud-danca.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un bosque de abedules al amanecer, con un caballero de capa azul parado junto a su caballo ante un corro de elfas de velos claros que bailan sobre la niebla; una de ellas tiende la mano, mientras al fondo se ve, pequeña, la luz de una casa de campo."
 fontes:
   - "Svend Grundtvig (ed.), *Danmarks gamle Folkeviser*, n.º 47 «Elveskud» (Copenhague, 1853 en adelante)"

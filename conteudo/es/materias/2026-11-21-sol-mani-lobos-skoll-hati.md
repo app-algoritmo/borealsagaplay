@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-21
 imagem: "/estatico/img/materias/sol-mani.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer en un carro dorado tirado por dos caballos, cruzando un cielo rojizo, con un gran lobo de pelaje oscuro corriendo detrás con la boca abierta y, al fondo, una luna pálida guiada por un joven a pie sobre las nubes"
 fontes:
   - "Snorri Sturluson, *Edda prosaica* (*Gylfaginning*, capítulos sobre el sol, la luna y los lobos, hacia 1220)"

@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-17
 imagem: "/estatico/img/materias/islendingabok-ari-livro-islandeses.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en prest i enkel drakt som skriver ved lysskjær ved et trebord, på pergament, med et hornblekkhus og fjærpenner ved siden av; bak ham viser et smalt vindu en lavaslette og blålige fjell, og på en hylle ligger pergamentruller og en liten utskåret trebåt."
 fontes:
   - "Oppslagsverk om «Íslendingabók» (forfatterskap, datering, versjoner, innhold, håndskriftene AM 113 a og b fol., Jón Erlendsson)"

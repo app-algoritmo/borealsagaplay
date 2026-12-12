@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-19
 imagem: "/estatico/img/materias/gefjon-arado.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una diosa de manto claro guiando a cuatro enormes bueyes con un arado, abriendo un surco profundo en la tierra a la orilla de un lago, con un trozo de suelo desprendiéndose y deslizándose hacia el mar bajo un cielo de crepúsculo"
 fontes:
   - "Snorri Sturluson, *Edda en prosa* (*Gylfaginning*, prólogo de la primera parte, hacia 1220)"

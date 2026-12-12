@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/hattatal-snorri-e-as-formas-do-verso.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um homem de meia-idade com túnica verde-escura sentado a uma mesa de madeira em um salão islandês, escrevendo com pena num pergaminho cheio de linhas curtas, com pergaminhos enrolados e uma lamparina de óleo ao lado, e uma janela estreita com luz fria."
 fontes:
   - "Obras de referência em inglês, artigo \"Háttatal\""

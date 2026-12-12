@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/svartebok-o-livro-negro-noruegues-de-feiticos-vinjeboka-sob-o-piso-da-igreja-e-o-mago-cyprianus.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en liten bok med mørkt omslag og gulnede sider som ligger åpen på en trebrett, med symboler og et sverd tegnet med blekk, et lys ved siden av, bjelken i en trekirke bak og tykk skygge i hjørnene."
 fontes:
   - "Oppslaget «svartebok» i Store norske leksikon om norske trolldomsbøker, Vinjeboka og Cyprianus"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/torsaker-1675-o-maior-julgamento-de-bruxas-da-suecia-os-71-executados-num-so-dia-o-testemunho-das-criancas-e-a-pedra-de-memoria-de-1975.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en lav svensk ås i grå og grønne toner, under en overskyet høsthimmel, med en stor minnestein av granitt som står på toppen og ved foten en liten blomsterbukett; i bakgrunnen en rød trekirke mellom furuer og en grusvei som stiger opp fra dalen."
 fontes:
   - "Wikipedia på engelsk: «Torsåker witch trials»"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/magnus-ladulas-o-rei-eleito-em-1275-depois-da-batalha-de-hova-o-apelido-trava-celeiro-e-o-que-a-ordenanca-de-alsno-pode-ter-trancado.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una gran granja sueca a finales del verano, con un granero de madera cuyas puertas dobles están cerrando dos campesinos con una gruesa tranca de roble, mientras que, al borde del camino, un obispo y un caballero de cota de malla miran desde lejos sin poder entrar; al fondo, campos dorados y un cielo de nubes bajas."
 fontes:
   - "Obras de referencia sobre «Magnus III of Sweden» (nacimiento, ducado, batalla de Hova, elección en Mora, apodo Ladulås, Ordenanza de Alsnö, hijos, muerte en 1290)"

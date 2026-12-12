@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-21
 imagem: "/estatico/img/materias/hogbacks-lapides-em-forma-de-casa.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un cementerio de iglesia inglesa con varias lápidas de piedra abovedadas como tejados de casa, con tejas esculpidas en los lados y animales en los extremos; un oso de piedra abraza una de ellas, bajo un cielo nublado."
 fontes:
   - "Corpus of Anglo-Saxon Stone Sculpture, volumen VI"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-21
 imagem: "/estatico/img/materias/sneglu-halli-na-corte.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un salón de rey nórdico con un poeta islandés de capa gastada de pie ante el trono, sonriendo, un rey de barba rubia con un cuenco de gachas delante, y un enano de la corte trayendo un cerdo asado en una fuente."
 fontes:
   - "Sneglu-Halla þáttr, en Morkinskinna y Flateyjarbók"

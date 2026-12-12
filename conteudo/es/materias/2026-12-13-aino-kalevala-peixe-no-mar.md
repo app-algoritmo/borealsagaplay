@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-13
 imagem: "/estatico/img/materias/aino-lago-kalevala.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una muchacha de vestido claro y trenzas rubias llorando sentada en una roca a la orilla de un lago nórdico al atardecer, con abedules al fondo; en el agua, un pequeño pez plateado salta cerca de un anciano de barba gris sentado en una barca, con una caña de pescar en la mano."
 fontes:
   - "Elias Lönnrot, *Kalevala* (1835, edición antigua; 1849, edición final), Runo 4"

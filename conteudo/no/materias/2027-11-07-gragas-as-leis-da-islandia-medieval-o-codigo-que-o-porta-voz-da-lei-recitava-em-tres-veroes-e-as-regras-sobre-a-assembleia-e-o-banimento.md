@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/gragas-as-leis-da-islandia-medieval-o-codigo-que-o-porta-voz-da-lei-recitava-em-tres-veroes-e-as-regras-sobre-a-assembleia-e-o-banimento.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor slette av lava og gress med en lav klippe i bakgrunnen, der en mann i ullkappe og skjegg, stående på en hevet stein, resiterer foran en folkemengde av menn og kvinner som sitter på bakken og står rundt, mellom telt av torv og stein; et åpent pergament ligger i forgrunnen på en stein, under en sommerhimmel med lyse skyer."
 fontes:
   - "Laws of Early Iceland: Grágás, oversatt av Andrew Dennis, Peter Foote og Richard Perkins (University of Manitoba Press, 1980), tilgjengelig gjennom prosjektet Canadian Mysteries"

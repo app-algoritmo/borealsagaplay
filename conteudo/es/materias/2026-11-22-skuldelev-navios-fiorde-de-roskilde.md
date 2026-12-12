@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-22
 imagem: "/estatico/img/materias/skuldelev-navios.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un canal estrecho de aguas tranquilas en un fiordo danés, visto desde arriba, con cinco cascos de madera de distintos tamaños parcialmente sumergidos y cargados de piedras, mientras en una orilla unos arqueólogos con ropa de lana observan, y al fondo se ve una ciudad de tejados de paja"
 fontes:
   - "Ole Crumlin-Pedersen y Olaf Olsen (eds.), *The Skuldelev Ships I* (Viking Ship Museum / Danish National Museum, 2002)"

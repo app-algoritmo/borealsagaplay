@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-29
 imagem: "/estatico/img/materias/largs-1263.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una playa escocesa con barcos de proa alta varados entre las olas bajo un cielo tormentoso, soldados nórdicos con yelmo y escudo reunidos en la arena ante una colina donde se ve una tropa de lanceros, con un rey de capa roja al fondo"
 fontes:
   - "Sturla Þórðarson, *Hákonar saga Hákonarsonar* (hacia 1265), trad. G. W. Dasent, *Icelandic Sagas*, vol. IV (Rolls Series, 1894)"

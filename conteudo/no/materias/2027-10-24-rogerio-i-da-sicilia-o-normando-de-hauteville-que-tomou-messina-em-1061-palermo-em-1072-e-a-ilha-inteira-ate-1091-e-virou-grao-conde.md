@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/rogerio-i-da-sicilia-o-normando-de-hauteville-que-tomou-messina-em-1061-palermo-em-1072-e-a-ilha-inteira-ate-1091-e-virou-grao-conde.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en befestet by i lys stein ved havet, med palmer og kupler, inntatt ved daggry; en normannisk ridder i ringbrynje og nesehjelm går inn til fots gjennom den åpne porten, ved siden av soldater med turban og en munk i mørk drakt med et pergament; i bakgrunnen skip i havnen og en vulkan med røyk."
 fontes:
   - "Engelsk Wikipedia: «Roger I of Sicily»"

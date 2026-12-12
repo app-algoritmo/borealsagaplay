@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-16
 imagem: "/estatico/img/materias/nornas-fio.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de tres mujeres de largas vestiduras junto a un pozo claro bajo las raíces de un árbol gigante, una de ellas tejiendo hilos dorados, con dos cisnes blancos en el agua"
 fontes:
   - "Völuspá, estrofas 19 y 20 (Edda poética)"

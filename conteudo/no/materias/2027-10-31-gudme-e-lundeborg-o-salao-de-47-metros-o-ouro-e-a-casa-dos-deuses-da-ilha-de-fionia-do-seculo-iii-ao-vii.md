@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/gudme-e-lundeborg-o-salao-de-47-metros-o-ouro-e-a-casa-dos-deuses-da-ilha-de-fionia-do-seculo-iii-ao-vii.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor hall av planker og tømmerstolper på en gresskledd slette på øya Fyn, med en bred inngang i midten og røyk som stiger fra taket; rundt den dusinvis av mindre gårder og, i bakgrunnen, en strand med handelsbåter trukket opp på sanden; i forgrunnen et lite sølvansikt og gullringer på en klut."
 fontes:
   - "Danmarks Nationalmuseum, sidene «Gudme – gold, gods and people» og «Gudme – the prince's hall» (natmus.dk)"

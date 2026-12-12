@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/ibn-rusta-e-o-livro-dos-tesouros-preciosos-a-ilha-dos-rus-a-espada-herdada-a-traducao-discutida-de-limpos-e-sujos-e-a-identificacao-com-ibn-dasta.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um escriba de turbante sentado no chão sobre um tapete, com um livro aberto e uma pena, diante de uma ilha coberta de mata cercada por um lago ou mar; na ilha, homens de cabelo comprido e espadas à cintura; ao lado do escriba, uma balança de contas e um rolo de pergaminho."
 fontes:
   - "Wikipédia em inglês: «Ibn Rusta»"

@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/skald-helga-saga-o-poeta-rumo-a-groenlandia.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en trebåt med høy stavn som går inn i en snødekt fjord på Grønland, med en torvgård i det fjerne og, i stavnen, en mann i kappe og hette som står med en pergamentrull i hånden, under en blek vinterhimmel."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Skáld-Helga saga»"

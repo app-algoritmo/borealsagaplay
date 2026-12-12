@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-20
 imagem: "/estatico/img/materias/eyrbyggja-froda.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una granja islandesa de turba por la noche, con figuras pálidas y empapadas de pie ante la puerta, hombres con capa que sostienen antorchas en semicírculo frente a ellas y la cabeza de una foca que emerge del suelo de tierra batida a la luz del fuego"
 fontes:
   - "Autor desconocido, *Eyrbyggja saga* (saga islandesa del siglo XIII), en *Íslenzk fornrit* IV (Hið íslenzka fornritafélag, 1935)"

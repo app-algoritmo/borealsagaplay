@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/skarphedinn-o-filho-de-njall-que-saltou-de-gelo-em-gelo-no-markarfljot.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en høy, sterk mann i mørk kappe med en langskaftet øks som hopper fra en isblokk til en annen over en frossen elv, med lyse isflak rundt seg, en torvgård i bakgrunnen og en blek vinterhimmel."
 fontes:
   - "Njåls saga (*Brennu-Njáls saga*), islandsk saga skrevet mellom 1270 og 1290, kap. 92 og utover"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/as-expedicoes-dos-rus-ao-mar-caspio-de-864-a-1041-os-ataques-a-barda-os-500-navios-de-913-e-a-metade-da-pilhagem-entregue-aos-cazares.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en flåte lave, lange båter som glir over et bredt, flatt hav ved daggry, med kysten av en by med leirmurer i bakgrunnen; menn med hjelm og runde skjold som ror; i baugen på den fremste båten peker en mann i rød kappe mot kysten; måker på himmelen."
 fontes:
   - "Engelsk Wikipedia: «Caspian expeditions of the Rus'»"

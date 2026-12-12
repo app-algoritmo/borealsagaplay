@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/kvasir-e-o-hidromel-da-poesia-o-homem-nascido-da-saliva-dos-deuses-os-anoes-fjalar-e-galar-e-as-tres-vasilhas-de-sangue-com-mel.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en steinhule i fakkellys, med to lave skjeggete skikkelser, dverger med hette, rundt tre kar, en kjele og to trebøtter, med en gylden væske; i bakgrunnen, i skygge, silhuetten av en høy, vis mann som ligger på bakken tildekket med en kappe; en tråd av honningfarget lys renner fra karene."
 fontes:
   - "Engelsk Wikipedia: «Kvasir»"

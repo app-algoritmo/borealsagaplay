@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-21
 imagem: "/estatico/img/materias/fanitullen-melodia-do-diabo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un sótano de granja noruega a la luz de faroles, con un violinista de violín adornado sentado en un barril de cerveza; bajo la mesa, una pezuña hendida en lugar del pie y, en lo alto de la escalera, un hombre con una bandeja dejando caer el cuenco."
 fontes:
   - "Norsk Kornølfestival, «Fanitullen» (artículo del 18 de junio de 2019)"

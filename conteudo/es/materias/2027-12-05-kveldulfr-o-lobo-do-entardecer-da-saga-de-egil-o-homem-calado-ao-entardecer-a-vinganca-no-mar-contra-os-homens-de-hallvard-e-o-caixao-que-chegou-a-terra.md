@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/kveldulfr-o-lobo-do-entardecer-da-saga-de-egil-o-homem-calado-ao-entardecer-a-vinganca-no-mar-contra-os-homens-de-hallvard-e-o-caixao-que-chegou-a-terra.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un barco vikingo de madera en un mar frío al atardecer, con una vela cuadrada a rayas, un hombre alto y anciano de barba gris de pie en la proa, de capa oscura, mirando el horizonte, escudos de colores a lo largo de la borda, olas tranquilas, un pequeño ataúd de madera flotando a lo lejos y la costa de Islandia con montañas azuladas y nieve al fondo."
 fontes:
   - "Saga de Egil (Egils saga Skallagrímssonar), traducción inglesa del sitio Sagadb, capítulos 1 y 19 a 28"

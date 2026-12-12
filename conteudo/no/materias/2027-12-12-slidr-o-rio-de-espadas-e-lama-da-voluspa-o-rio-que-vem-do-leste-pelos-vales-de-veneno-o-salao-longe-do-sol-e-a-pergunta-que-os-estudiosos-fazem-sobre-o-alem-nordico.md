@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/slidr-o-rio-de-espadas-e-lama-da-voluspa-o-rio-que-vem-do-leste-pelos-vales-de-veneno-o-salao-longe-do-sol-e-a-pergunta-que-os-estudiosos-fazem-sobre-o-alem-nordico.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en trang, mørk dal under en grå himmel uten sol, med en bred elv av grumset sølvfarget vann som renner mellom svarte steiner, blader av rustent metall som stikker opp i gjørma på breddene, en skikkelse i ullkappe som står ved kanten og ser i stillhet og en stor hall med lavt tak i det fjerne, med skjellete vegger."
 fontes:
   - "Den poetiske Edda, Völuspá, strofene om elva Slíðr og hallen på Náströnd (Bellows' oversettelse)"

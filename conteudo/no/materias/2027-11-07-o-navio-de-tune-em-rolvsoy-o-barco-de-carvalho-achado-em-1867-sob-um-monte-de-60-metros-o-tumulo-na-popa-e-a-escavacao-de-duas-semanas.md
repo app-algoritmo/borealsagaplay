@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/o-navio-de-tune-em-rolvsoy-o-barco-de-carvalho-achado-em-1867-sob-um-monte-de-60-metros-o-tumulo-na-popa-e-a-escavacao-de-duas-semanas.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor jordhaug dekket av gress på en norsk slette, med en åpen utgravning øverst som viser baugen og eikeplankene til et langt skip nedgravd i leire; i forgrunnen menn fra 1800-tallet i frakker og hatter, med spader og trillebårer, og en skjegget herre som skriver i en notatbok, under overskyet høsthimmel."
 fontes:
   - "Store norske leksikon, oppslaget «Tuneskipet»"

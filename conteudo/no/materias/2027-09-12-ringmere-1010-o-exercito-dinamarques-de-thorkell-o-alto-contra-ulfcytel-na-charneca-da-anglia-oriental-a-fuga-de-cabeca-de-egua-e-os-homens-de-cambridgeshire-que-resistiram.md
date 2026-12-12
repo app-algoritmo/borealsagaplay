@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/ringmere-1010-o-exercito-dinamarques-de-thorkell-o-alto-contra-ulfcytel-na-charneca-da-anglia-oriental-a-fuga-de-cabeca-de-egua-e-os-homens-de-cambridgeshire-que-resistiram.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en lav hei i Øst-Anglia en maidag, med lyng og grunne tjern; i midten holder en tett gruppe menn med runde skjold, fra Cambridgeshire, linjen mot hjelmkledde danske krigere, mens en rytter i blå kappe til venstre flykter i galopp med ryggen til, og forlater resten av den engelske hæren; røyk fra en brennende landsby stiger i det fjerne."
 fontes:
   - "Anglo-Saxon Chronicle, årene 1010 og 1011 (engelsk oversettelse)"

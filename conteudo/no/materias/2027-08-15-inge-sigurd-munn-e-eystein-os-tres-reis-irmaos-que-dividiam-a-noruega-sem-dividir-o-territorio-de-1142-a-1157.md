@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/inge-sigurd-munn-e-eystein-tres-reis-irmaos-da-noruega-diante-de-uma-mesa-em-bergen-1155-um-corcunda-um-boca-e-um-chegado-da-escocia.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en trehall i Bergen, med tre menn ved et bord: en ung pukkelrygget med gult, krøllet hår, en gutt med bredt ansikt og stor munn og en mørkhudet mann av middels høyde i skotske klær; i bakgrunnen ser væpnede vakter fra døren."
 fontes:
   - "Snorre Sturlason, Heimskringla, sagaen om Haralds sønner; Fagrskinna; Morkinskinna"

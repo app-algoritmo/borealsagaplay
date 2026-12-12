@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/brunost-o-queijo-marrom-da-noruega-que-e-feito-de-soro-a-leiteira-anne-hov-e-o-creme-que-parecia-desperdicio.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración del interior de una pequeña cabaña de verano de pastores en Noruega, con una joven de 17 años con delantal y pañuelo en la cabeza removiendo con una pala de madera un gran caldero de cobre sobre el fuego, lleno de un líquido dorado que se oscurece; al lado, bloques de queso marrón y una tabla de madera, mientras por la puerta abierta se ve un valle verde con montañas al fondo."
 fontes:
   - "TINE: «Brunostens historie» (la historia del brunost)"

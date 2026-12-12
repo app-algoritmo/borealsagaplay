@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/seljalandsfoss-e-gljufrabui-a-cachoeira-que-se-pode-contornar-por-tras-e-a-irma-escondida-atras-de-uma-rocha-no-sul-da-islandia.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma cachoeira alta e estreita caindo de um paredão verde sobre uma poça de água clara no sul da Islândia, com um caminho de pedra que contorna a parte de trás da queda, onde uma pessoa de capa de chuva olha a cortina de água contra a luz; ao longe, uma segunda cachoeira meio escondida atrás de um grande bloco de rocha num desfiladeiro estreito."
 fontes:
   - "South Iceland (south.is): página sobre a cachoeira Seljalandsfoss"

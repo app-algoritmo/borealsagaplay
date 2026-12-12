@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/o-cardeal-nicholas-breakspear-chegando-a-noruega-em-1152-com-denarios-de-sao-pedro-e-a-criacao-do-arcebispado-de-nidaros.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en kardinal i rød kappe som går i land på en trekai i Nidaros, med en pung med sølvmynter i hånden; i bakgrunnen ser norske soldater i rustning overrasket på, og en steinkirke under bygging reiser seg på høyden."
 fontes:
   - "oppslagsverk (engelsk), oppslaget «Pope Adrian IV», med kildene som er oppgitt, blant dem Duggan og Beck"

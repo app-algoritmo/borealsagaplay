@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/strangford-lough-em-877-vikings-claros-contra-vikings-escuros-num-combate-a-beira-do-lago-irlandes-e-o-rei-dos-escuros-caiu.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor tidevannsfjord i Nord-Irland ved daggry, med grønne holmer og en steinete strand, to grupper norrøne krigere som står mot hverandre på stranden, den ene med lyse skjold og den andre med mørke skjold, spyd og økser i lufta, langskip på land i sanden og lave skyer."
 fontes:
   - "Ulsterannalene, innføringene for årene 875 og 877"

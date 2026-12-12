@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/thorsteins-thattr-stangarhoggs-o-duelo-no-monte.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos hombres que se baten en duelo junto a un montículo de tierra en Islandia, uno más joven, de pelo claro y una marca en la frente, otro mayor y de hombros anchos, ambos con espadas en mano y con escudos de madera ya partidos, bajo un cielo de nubes bajas."
 fontes:
   - "Jason Doctor, «The saga of Þorsteinn Staff-Struck», Icelandic Roots (noviembre de 2021)"

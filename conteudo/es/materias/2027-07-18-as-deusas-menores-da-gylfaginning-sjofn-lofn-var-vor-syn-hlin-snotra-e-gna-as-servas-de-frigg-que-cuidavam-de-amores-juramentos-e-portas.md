@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/as-deusas-menores-da-gylfaginning-sjofn-lofn-var-vor-syn-hlin-snotra-e-gna-as-servas-de-frigg-que-cuidavam-de-amores-juramentos-e-portas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de ocho figuras femeninas con capas de colores en un gran salón nórdico de madera, cada una con un objeto distinto: un corazón de oro, un anillo de juramento, una puerta de madera tallada, un caballo de cascos brillantes y un libro de runas, bajo vigas oscuras y luz de hogar."
 fontes:
   - "Snorri Sturluson, Edda prosaica, «Gylfaginning» (hacia 1220), la lista de las diosas"

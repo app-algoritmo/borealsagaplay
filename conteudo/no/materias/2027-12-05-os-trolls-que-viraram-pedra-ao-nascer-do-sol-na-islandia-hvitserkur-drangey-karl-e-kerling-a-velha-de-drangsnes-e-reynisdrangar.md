@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/os-trolls-que-viraram-pedra-ao-nascer-do-sol-na-islandia-hvitserkur-drangey-karl-e-kerling-a-velha-de-drangsnes-e-reynisdrangar.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en steinete kyst på Island ved daggry, med en stor mørk klippe formet som et dyr som står ved havkanten, to høyere steinsøyler i en fjord i bakgrunnen, en øy med bratte vegger ved horisonten, rolige bølger, en rosa og oransje himmel med de første solstrålene og en liten, fjern fiskebåt."
 fontes:
   - "Gray Line Iceland, tekst «4 Stories of Trolls who turned into Rocks»"

@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/megingjord-o-cinto-e-as-luvas-de-thor.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um cinto largo de couro escuro com fivela de metal e um par de luvas de ferro grossas pousados sobre uma pedra plana, ao lado de um martelo de cabo curto, num salão de madeira iluminado por brasas, sem pessoas."
 fontes:
   - "Snorri Sturluson, Edda em prosa, Gylfaginning (cerca de 1220), sobre o cinto e as luvas"

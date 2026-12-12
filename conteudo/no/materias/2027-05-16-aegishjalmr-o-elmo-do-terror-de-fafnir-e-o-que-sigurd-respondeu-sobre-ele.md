@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/aegishjalmr-o-elmo-do-terror-de-fafnir.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en gammel, mørknet jernhjelm med lav kam som ligger på en haug med gull inne i en fuktig hule, ved siden av ribbeina og halen til en enorm falt drage, med en lyshåret helt i det fjerne."
 fontes:
   - "Den poetiske Edda, Fáfnismál, strofe 16 og 17 (Bellows' oversettelse)"

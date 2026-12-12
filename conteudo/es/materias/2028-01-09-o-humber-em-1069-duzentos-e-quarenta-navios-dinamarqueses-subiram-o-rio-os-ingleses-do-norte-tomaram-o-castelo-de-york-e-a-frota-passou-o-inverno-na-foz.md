@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/o-humber-em-1069-duzentos-e-quarenta-navios-dinamarqueses-subiram-o-rio-os-ingleses-do-norte-tomaram-o-castelo-de-york-e-a-frota-passou-o-inverno-na-foz.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un amplio estuario de río en el norte de Inglaterra al amanecer, una flota de decenas de drakkars con velas rayadas remontando la corriente, ingleses del norte y guerreros daneses de escudos redondos avanzando juntos por una orilla hacia un castillo de tierra y madera en llamas, humo que sube de la ciudad al fondo y un cielo de invierno."
 fontes:
   - "Crónica anglosajona, entradas de los años 1069 y 1070"

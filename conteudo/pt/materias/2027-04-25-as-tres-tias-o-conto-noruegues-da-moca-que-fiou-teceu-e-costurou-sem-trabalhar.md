@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/as-tres-tias-da-fiandeira.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de três velhas de aparência estranha em volta de uma jovem num quarto de palácio, uma de nariz muito longo junto à roca, outra de costas corcundas junto ao tear e a terceira de olhos vermelhos e grandes costurando uma camisa, com linho espalhado pelo chão e luz de vela."
 fontes:
   - "Asbjørnsen e Moe, \"The Three Aunts\", em Popular Tales from the Norse, tradução de George Webbe Dasent, Projeto Gutenberg nº 8933"

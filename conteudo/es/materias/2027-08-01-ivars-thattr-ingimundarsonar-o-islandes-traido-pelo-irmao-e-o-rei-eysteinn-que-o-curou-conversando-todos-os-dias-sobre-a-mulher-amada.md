@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/ivars-thattr-ingimundarsonar-o-poeta-islandes-triste-e-o-rei-eysteinn-conversando-ao-lado-do-fogo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos hombres sentados uno junto al otro en un banco de madera junto a una chimenea en una sala de un palacio real noruego de madera, el rey con capa roja y corona sencilla inclinado con amabilidad hacia un joven islandés de mirada triste y pelo claro que sostiene las manos entre las rodillas, con una nieve fina cayendo tras la ventana."
 fontes:
   - "Ívars þáttr Ingimundarsonar, en la Morkinskinna (siglo XIII)"

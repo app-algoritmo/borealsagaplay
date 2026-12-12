@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-14
 imagem: "/estatico/img/materias/finfolk-barco-orcades.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un mar gris de niebla cerca de las islas Orcadas, con un barco de pesca seguido por un barco estrecho de proa oscura y remos largos, remado por un hombre alto y delgado; sobre el agua, el contorno de una isla cubierta por la bruma y, en la popa del barco de pesca, una cruz de tiza dibujada en la madera."
 fontes:
   - "Obras de referencia sobre «Finfolk» (descripción, Finfolkaheem, Hildaland, fuentes citadas)"

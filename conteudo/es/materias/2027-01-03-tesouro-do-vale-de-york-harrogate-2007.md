@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-03
 imagem: "/estatico/img/materias/vale-de-york-tesouro-prata.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un campo de pasto inglés en un frío día de enero, con un hombre y un niño con abrigo de invierno sosteniendo un detector de metales, y un hoyo poco profundo donde aparece un vaso de plata dorada lleno de monedas, con una pulsera gruesa de oro y trozos de plata cortada al lado; al fondo, una valla de piedra baja, ovejas y un cielo claro."
 fontes:
   - "Obras de referencia sobre «Vale of York Hoard» (descubrimiento, contenido, datación, investigación de tesoro, adquisición, origen de los objetos)"

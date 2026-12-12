@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/a-erupcao-do-eldfell-em-1973-uma-fenda-se-abre-ao-lado-de-uma-cidade-islandesa-de-madrugada-a-frota-de-pesca-leva-milhares-de-pessoas-embora-e-o-mar-e-usado-para-parar-a-lava.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en liten by med fargerike hus ved en havn, med en lang sprekk i bakken som slipper ut strømmer av rød lava og et ildteppe på høyden, askeskyer på den mørke himmelen, fiskebåter som forlater havnen fulle av folk med tepper og en stråle av sjøvann som sprøytes over lavaen fra slanger."
 fontes:
   - "Wikipedia, oppslaget «Eldfell»"

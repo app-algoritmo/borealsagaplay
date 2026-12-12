@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/haustlong-o-escudo-de-thjodolfr.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran escudo redondo de madera apoyado en la pared de un salón, con dos escenas pintadas, un águila gigante que se lleva a una mujer con manzanas y un dios de barba pelirroja que alza un martillo ante un gigante de piedra, a la luz de una antorcha."
 fontes:
   - "Obras de referencia en inglés, artículo «Haustlöng»"

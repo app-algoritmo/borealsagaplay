@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-14
 imagem: "/estatico/img/materias/ragnar-cobras.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un guerrero nórdico de pantalones peludos dentro de un pozo de piedra lleno de serpientes, con la cabeza erguida, mientras un rey con corona lo observa desde lo alto"
 fontes:
   - "*Ragnars saga loðbrókar* (siglo XIII)"

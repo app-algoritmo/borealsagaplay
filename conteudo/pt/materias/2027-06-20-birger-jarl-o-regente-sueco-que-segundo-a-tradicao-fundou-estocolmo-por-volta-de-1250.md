@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/birger-jarl-o-regente-que-segundo-a-tradicao-fundou-estocolmo-em-1252.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um chefe medieval de manto verde e coroa de duque, de pé sobre uma pequena ilha rochosa num lago, com toras de madeira empilhadas ao lado, barcos de comerciantes ao fundo e uma torre de pedra ainda em construção."
 fontes:
   - "Obras de referência em inglês, artigo \"Birger Jarl\""

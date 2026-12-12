@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/piteas-de-massalia-o-grego-que-foi-ate-thule-por-volta-de-325-a-c-o-sol-que-nao-se-punha-o-pulmao-do-mar-e-o-ambar-na-foz-de-um-rio-germanico.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et gresk skip med bredt skrog og firkantseil på et grått nordlig hav ved sommergry, med en lav sol som nesten berører horisonten uten å forsvinne; foran ligger flytende isblokker og en tykk tåke som blander vann og luft, og en mann i kappe i baugen måler skyggen av en stang festet i et trestativ; på stranden i bakgrunnen glitrer ravkorn i skummet."
 fontes:
   - "Strabon, Geografi (kritikk og sitater av Pytheas)"

@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/tupilaq-o-monstro-vingador-que-o-angakkuq-fazia-segundo-a-crenca-inuite-da-groenlandia-e-as-figuras-de-presa-de-narval-que-hoje-se-esculpem.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en isete strand på Grønland under en blekblå himmel, med et trebord med små elfenbensskulpturer av underlige skapninger med tenner og klør, ved siden av en tranlampe; i bakgrunnen isfjell i fjorden og fargerike trehus i lia."
 fontes:
   - "Wikipedia på engelsk: «Tupilaq»"

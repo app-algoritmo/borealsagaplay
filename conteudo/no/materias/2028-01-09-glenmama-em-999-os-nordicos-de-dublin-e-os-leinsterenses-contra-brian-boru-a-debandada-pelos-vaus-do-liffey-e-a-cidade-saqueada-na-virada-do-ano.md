@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/glenmama-em-999-os-nordicos-de-dublin-e-os-leinsterenses-contra-brian-boru-a-debandada-pelos-vaus-do-liffey-e-a-cidade-saqueada-na-virada-do-ano.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en irsk vinterdal med lave åser og frossen beitemark, norrøne krigere med runde skjold og irer i tunikaer og kapper som flykter over et grunt elvevad, spyd og økser i lufta, en jordborg på en haugtopp og røyken fra en trebygd by langt unna under en grå himmel."
 fontes:
   - "Ulsterannalene, innføringen for året 999"

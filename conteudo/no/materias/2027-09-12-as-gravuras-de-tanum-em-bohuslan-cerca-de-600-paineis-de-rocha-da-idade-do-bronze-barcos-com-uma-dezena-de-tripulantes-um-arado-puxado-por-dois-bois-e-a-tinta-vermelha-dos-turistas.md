@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/as-gravuras-de-tanum-em-bohuslan-cerca-de-600-paineis-de-rocha-da-idade-do-bronze-barcos-com-uma-dezena-de-tripulantes-um-arado-puxado-por-dois-bois-e-a-tinta-vermelha-dos-turistas.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor hellebergflate av grå granitt polert av isen, i skråningen av en grønn dal i Bohuslän sent på ettermiddagen, dekket av risset figurer: båter med krum baug og et dusin mennesker på rad, en mann med en plog trukket av to okser, en vogn med hjul og jegere med buer; noen riller er malt knallrøde, og en gruppe besøkende ser på på avstand uten å gå på berget."
 fontes:
   - "Oppslagsverk om helleristningene i Tanum (UNESCOs verdensarv, 1994): flater, motiver, datering, forskningshistorie og vern"

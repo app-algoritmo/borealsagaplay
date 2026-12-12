@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-17
 imagem: "/estatico/img/materias/hauksbok-haukr-manuscrito.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mesa de madera en una granja islandesa, con un gran códice abierto sobre un atril inclinado, las páginas cubiertas de letras y de tablas de números; un hombre de mediana edad con túnica de lana y capucha, de expresión atenta, escribe con una pluma, y al fondo hay un hogar bajo encendido y estantes con otros libros."
 fontes:
   - "Obras de referencia sobre «Hauksbók» (compilador, fecha según Stefán Karlsson, contenido, partes AM 371 4to, AM 544 4to y AM 675 4to)"

@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/dannebrog-a-bandeira-que-caiu-do-ceu-em-lyndanisse.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma colina diante de um acampamento medieval ao entardecer, onde um bispo de manto claro, de pé, levanta os dois braços ao céu, enquanto guerreiros ao fundo erguem as espadas e, acima deles, uma bandeira vermelha com uma cruz branca desce lentamente entre as nuvens."
 fontes:
   - "Obras de referência em inglês, artigo \"Flag of Denmark\""

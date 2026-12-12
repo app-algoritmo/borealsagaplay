@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-07
 imagem: "/estatico/img/materias/vittra-gado-subterraneo-suecia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un prado del norte, con piedras grandes y musgo bajo un cielo de final de tarde; entre las piedras, una abertura oscura de la que sale una luz tenue, y un pequeño rebaño de vacas de pelaje claro pastando cerca, vigilado de lejos por una figura de ropas grises."
 fontes:
   - "Obras de referencia sobre «Vittra» (ser femenino del norte de Suecia, relación con el ganado, comparación con la hulder y el skogsrå)"

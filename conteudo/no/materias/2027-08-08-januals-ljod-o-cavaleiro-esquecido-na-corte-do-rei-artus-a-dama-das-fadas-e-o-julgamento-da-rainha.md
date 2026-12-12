@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/januals-ljod-o-cavaleiro-janual-a-dama-das-fadas-e-a-rainha-nos-strengleikar.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en gullhåret dame i blå kjole på en hvit palfrey som rir inn i en stor middelaldersk steinsal full av baroner, foran en ridder med bøyd hode og en kronet dronning som ser bort, med fire jomfruer til fots foran hesten og et vindu med gyllent lys bak."
 fontes:
   - "Robert Cook og Mats Malm (utg. og overs.), Strengleikar: An Old Norse Translation of Twenty-One Old French Lais (Uppsala, 2006)"

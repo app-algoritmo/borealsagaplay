@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/brough-of-birsay-nas-orcades-a-ilha-da-mare-onde-ficam-uma-aldeia-picta-casas-nordicas-e-uma-igreja-romanica.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una pequeña isla rocosa unida a tierra por una franja de arena mojada con la marea baja, con bajos cimientos de piedra de casas y las ruinas de una pequeña iglesia románica de piedra, sobre hierba rala y viento; en primer plano, una piedra picta erguida con símbolos grabados y una pareja de visitantes con abrigos, bajo un cielo nublado y un mar agitado."
 fontes:
   - "Historic Environment Scotland, página de historia de Brough of Birsay"

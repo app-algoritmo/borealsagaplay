@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/a-viagem-da-kon-tiki-em-1947-seis-homens-e-um-papagaio-saem-do-peru-numa-balsa-de-troncos-de-balsa-e-chegam-101-dias-depois-ao-recife-de-raroia-no-pacifico.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en flåte av lyse stokker bundet med tau, med en liten bambushytte med palmebladtak og et stort firkantet seil malt med et skjeggete ansikt, som seiler på åpent hav med høye bølger og klar himmel, med seks menn om bord, noen flyvefisker i luften og en grønn papegøye på masten."
 fontes:
   - "Wikipedia, oppslaget «Kon-Tiki expedition»"

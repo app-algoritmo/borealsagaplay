@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/herr-mannelig-a-balada-sueca-da-mulher-do-monte-que-oferece-doze-cavalos-doze-moinhos-e-uma-espada-dourada-para-casar-com-um-cavaleiro.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma floresta sueca ao entardecer, com um cavaleiro de capa azul parado diante de uma colina musgosa onde uma figura feminina de cabelos longos e vestido escuro oferece uma espada dourada e uma camisa de seda, com cavalos ao fundo e uma lua clara."
 fontes:
   - "H. Aminson, Bidrag till Södermanlands äldre kulturhistoria, vol. I (1877), pp. 21–23, e vol. 3 (1882)"

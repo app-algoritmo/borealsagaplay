@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/o-volsi-e-o-rei-olavo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de tres viajeros con capas grises de distinta altura ante la puerta de una granja de madera en un cabo noruego al anochecer, con la luz del hogar saliendo por la puerta y un caballo en el prado al lado."
 fontes:
   - "Obras de referencia en inglés, artículo «Völsa þáttr», con el resumen del relato de la Flateyjarbók y la nota sobre el culto"

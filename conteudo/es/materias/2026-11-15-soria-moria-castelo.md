@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-15
 imagem: "/estatico/img/materias/soria-moria.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un castillo dorado que brilla en lo alto de una colina entre pinos al atardecer, con un muchacho de capa y un barco pequeño en una bahía a lo lejos"
 fontes:
   - "Asbjørnsen y Moe, Norske Folkeeventyr (cuentos populares noruegos)"

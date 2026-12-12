@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/piteas-de-massalia-e-a-viagem-a-tule-por-volta-de-325-a-c-o-grego-que-descreveu-o-sol-da-meia-noite-e-o-mar-congelado-no-norte-e-o-livro-perdido-que-os-antigos-chamaram-de-mentira.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un barco mercante griego de madera con vela cuadrada de lino y un ojo pintado en la proa, navegando en un mar frío y gris junto a una costa lejana de rocas oscuras y bloques de hielo flotando, bajo un cielo claro y bajo en el que el sol toca el horizonte a medianoche, con un hombre de túnica y barba corta de pie en la proa, con un pergamino en las manos, mirando al frente."
 fontes:
   - "Wikipedia, entrada «Pytheas»"

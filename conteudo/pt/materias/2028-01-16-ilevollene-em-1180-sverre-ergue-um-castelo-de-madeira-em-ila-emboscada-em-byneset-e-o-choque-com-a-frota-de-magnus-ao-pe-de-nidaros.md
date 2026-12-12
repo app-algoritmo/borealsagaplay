@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/ilevollene-em-1180-sverre-ergue-um-castelo-de-madeira-em-ila-emboscada-em-byneset-e-o-choque-com-a-frota-de-magnus-ao-pe-de-nidaros.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma planície à beira de um fiorde norueguês no fim da primavera, um castelo de madeira com paliçada de troncos pontudos, guerreiros birkebeiner de capas de casca de bétula e escudos redondos saindo pelo portão, navios de guerra de proa alta com velas arriadas ao fundo, uma pequena ilha com um mosteiro, montanhas ao longe e um céu claro."
 fontes:
   - "Claus Krag, artigo sobre a batalha em Store norske leksikon"

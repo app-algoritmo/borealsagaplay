@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/o-barco-de-hjortspring-cinco-pranchas-de-tilia-costuradas-com-fibra-de-casca-a-ilha-de-als-um-exercito-derrotado-e-as-armas-afundadas-por-volta-de-350-a-c.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un barco estrecho de madera clara, sin quilla, de casco delgado y extremos levantados en forma de pico, hundido hasta la borda en una turbera oscura bajo un cielo gris; dentro, montones de escudos redondos de madera, lanzas y espadas dobladas; en la orilla, dos arqueólogos con abrigos de lana y palas miran hacia abajo, mientras al fondo se adivina el contorno de una isla baja."
 fontes:
   - "Lex.dk, «Hjortspringfundet» (datación, armas, tripulación, interpretación como ofrenda, réplica)"

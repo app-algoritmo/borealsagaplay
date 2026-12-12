@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/skarphedinn-o-filho-de-njall-que-saltou-de-gelo-em-gelo-no-markarfljot.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre alto y fuerte, con capa oscura y un hacha de mango largo, saltando de un bloque de hielo a otro sobre un río helado, con placas de hielo claras alrededor, una granja de turba al fondo y un cielo pálido de invierno."
 fontes:
   - "Saga de Njáll (*Brennu-Njáls saga*), saga islandesa compuesta entre 1270 y 1290, cap. 92 y siguientes"

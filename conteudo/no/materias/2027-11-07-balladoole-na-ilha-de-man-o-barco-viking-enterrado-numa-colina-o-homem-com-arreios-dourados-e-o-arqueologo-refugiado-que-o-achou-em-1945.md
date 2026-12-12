@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/balladoole-na-ilha-de-man-o-barco-viking-enterrado-numa-colina-o-homem-com-arreios-dourados-e-o-arqueologo-refugiado-que-o-achou-em-1945.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en grønn høyde over havet på Isle of Man, med omrisset av en lang båt markert av en rad steiner øverst, et lite gammelt steinkapell ved siden av og heller-graver rundt; i forgrunnen arbeider en arkeolog med briller i frakk og hatt og to menn med spader og siler i en åpen grøft, under en himmel med raske skyer."
 fontes:
   - "Manx National Heritage, siden om vikingbåtgraven på Balladoole, på Chapel Hill"

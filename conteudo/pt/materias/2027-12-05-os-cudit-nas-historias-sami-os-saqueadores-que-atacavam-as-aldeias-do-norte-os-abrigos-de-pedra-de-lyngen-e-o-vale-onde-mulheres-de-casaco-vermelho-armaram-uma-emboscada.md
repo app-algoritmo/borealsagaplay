@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/os-cudit-nas-historias-sami-os-saqueadores-que-atacavam-as-aldeias-do-norte-os-abrigos-de-pedra-de-lyngen-e-o-vale-onde-mulheres-de-casaco-vermelho-armaram-uma-emboscada.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um vale estreito e rochoso do norte da Noruega no fim do verão, com grandes pedras soltas nas encostas, um grupo de pessoas de casacos de lã vermelha e azul no alto de uma encosta olhando para baixo, uma tenda de turfa pequena escondida entre blocos de pedra e montanhas azuladas ao fundo sob um céu pálido."
 fontes:
   - "Nordlige Folk, texto \"Legends about Russian looting in Lyngen\", reedição de um relato de 1845"

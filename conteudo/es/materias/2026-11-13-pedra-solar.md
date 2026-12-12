@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-13
 imagem: "/estatico/img/materias/pedra-solar.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un navegante nórdico en la proa de un barco levantando un cristal transparente hacia un cielo gris, con un rayo dorado que atraviesa el cristal y revela dónde se esconde el sol"
 fontes:
   - "*Rauðúlfs þáttr*, en la *Flateyjarbók* (finales del siglo XIV)"

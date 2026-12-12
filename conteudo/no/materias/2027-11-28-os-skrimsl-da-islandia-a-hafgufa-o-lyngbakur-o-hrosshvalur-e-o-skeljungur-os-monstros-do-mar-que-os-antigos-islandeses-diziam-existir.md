@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/os-skrimsl-da-islandia-a-hafgufa-o-lyngbakur-o-hrosshvalur-e-o-skeljungur-os-monstros-do-mar-que-os-antigos-islandeses-diziam-existir.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et grått fjordhav i skumringen, med en liten båt med råseil i det fjerne og, i vannet, en stor mørk form dekket av lyng og gress, som en rar øy, med to steiner som likner neseborene ved siden av, trege bølger, måker og et snøfjell i bakgrunnen."
 fontes:
   - "Konungs skuggsjá, Kongespeilet, norsk tekst fra 1200-tallet"

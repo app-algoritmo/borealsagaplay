@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/egill-contra-ljotr-o-palido-o-duelo-na-ilha-de-vors-na-saga-de-egill-quando-o-poeta-lutou-no-lugar-de-um-jovem-para-salvar-uma-familia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran círculo de piedras bajas marcado en el césped de una isla ventosa, con dos hombres con escudo redondo y espada frente a frente, uno de capa oscura y cabello negro, el otro enorme con la boca apretada sobre el escudo, con un grupo de gente de la granja mirando a lo lejos, un joven delgado de pie junto a una mujer mayor, y el mar gris detrás."
 fontes:
   - "Egils saga Skalla-Grímssonar, capítulo 64, en traducción inglesa clásica"

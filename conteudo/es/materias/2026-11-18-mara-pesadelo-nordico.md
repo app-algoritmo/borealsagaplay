@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-18
 imagem: "/estatico/img/materias/mara-pesadelo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un establo de madera al amanecer, con dos caballos de crines enredadas en nudos, un cubo volcado en el suelo, la puerta entreabierta y una sombra fina y larga que desaparece por la rendija, bajo una luz azulada"
 fontes:
   - "Snorri Sturluson, *Heimskringla* (hacia 1230), en especial la *Ynglinga saga*"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/sparrsatra-em-1247-os-camponeses-de-uppland-de-holmger-knutsson-contra-a-cavalaria-pesada-do-rei-erik-os-prados-alagados-e-o-fim-da-liberdade-do-leidang.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av lave, oversvømte enger ved siden av en liten steinkirke i Sverige, ryttere i ringbrynjer, hjelmer og tunge lanser som rykker fram mot bønder til fots med ljåer, økser og trebelagte skjold, hester som står fast i gjørma, en sjef i grå kappe foran bøndene, bjørkeskog i bakgrunnen og en overskyet himmel."
 fontes:
   - "Sigtunaannalene, innføringen for året 1247"

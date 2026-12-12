@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/islandbridge-em-919-sitric-caech-contra-o-rei-supremo-niall-glundub-e-a-batalha-em-que-morreram-seis-reis-irlandeses.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma ampla planície ao lado de um rio sob um céu de fim de verão, duas grandes massas de guerreiros se encontrando, de um lado vikings com escudos redondos e lanças e de outro irlandeses com escudos de umbigo saliente e lanças de haste verde, estandartes, poeira levantada e uma cidade de madeira com paliçada ao longe."
 fontes:
   - "Anais do Ulster, entrada do ano de 919"

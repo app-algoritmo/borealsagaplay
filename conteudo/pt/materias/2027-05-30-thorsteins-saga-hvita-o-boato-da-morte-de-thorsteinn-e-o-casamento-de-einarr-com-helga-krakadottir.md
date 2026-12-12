@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/thorsteins-saga-hvita-o-boato-da-morte.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um homem de capa branca, jovem e magro, parado diante da porta de uma fazenda islandesa de turfa, ao entardecer, enquanto dentro da casa uma moça de véu branco e um homem de túnica vermelha se viram para ele, surpresos, com a luz de uma lamparina no rosto."
 fontes:
   - "Obras de referência em inglês, artigo \"Þorsteins saga hvíta\""

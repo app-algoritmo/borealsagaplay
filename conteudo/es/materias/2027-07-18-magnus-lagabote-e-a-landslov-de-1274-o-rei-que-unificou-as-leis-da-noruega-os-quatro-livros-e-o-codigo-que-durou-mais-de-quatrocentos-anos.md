@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/magnus-lagabote-e-a-landslov-de-1274-o-rei-que-unificou-as-leis-da-noruega-os-quatro-livros-e-o-codigo-que-durou-quatrocentos-anos.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran libro de pergamino abierto sobre una mesa de madera en un salón medieval noruego, con un escriba de manto oscuro escribiendo con una pluma junto a una vela, montones de pieles curtidas, un rey con corona observando de pie y la luz del atardecer entrando por una ventana estrecha."
 fontes:
   - "Parlamento de Noruega (Stortinget), páginas históricas sobre la Landslov de Magnus Lagabøte y el jubileo de 2024"

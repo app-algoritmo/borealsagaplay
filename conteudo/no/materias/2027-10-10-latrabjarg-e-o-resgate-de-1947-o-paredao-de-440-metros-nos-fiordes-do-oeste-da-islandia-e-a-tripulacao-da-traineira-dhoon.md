@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/latrabjarg-e-o-resgate-de-1947-o-paredao-de-440-metros-nos-fiordes-do-oeste-da-islandia-e-a-tripulacao-da-traineira-dhoon.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en svært høy, mørk klippe over et urolig hav, dekket av snø og is, i nordvest på Island; øverst firer bønder med tykke tau bundet rundt livet seg ned bergveggen; nedenfor, blant bølgene, en liten fiskebåt grunnstøtt mellom steiner og sjøfolk som holder seg fast i en kabel; i bakgrunnen sjøfugl og en snøfull natt."
 fontes:
   - "Engelsk Wikipedia: «Látrabjarg» (mål, fugl)"

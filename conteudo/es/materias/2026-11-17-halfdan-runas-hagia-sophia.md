@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-17
 imagem: "/estatico/img/materias/halfdan-hagia-sophia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre de barba rubia y cota de malla agachado en una galería de mármol claro de una gran basílica, grabando runas en un parapeto con la punta de un cuchillo, mientras la luz entra por una ventana alta"
 fontes:
   - "Estudios de epigrafía rúnica sobre las inscripciones de Santa Sofía y del León del Pireo"

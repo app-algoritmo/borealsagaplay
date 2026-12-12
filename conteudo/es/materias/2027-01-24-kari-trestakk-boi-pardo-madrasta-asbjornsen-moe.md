@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-24
 imagem: "/estatico/img/materias/kari-trestakk-boi-pardo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una niña con capa de madera, de tablas atadas, parada junto a un gran buey pardo en un bosque cuyas hojas son de cobre, con un castillo al fondo; el buey tiene un paño extendido sobre la hierba, lleno de comida; más lejos, un troll de piel gris acecha entre los troncos, y rayos de luz anaranjada atraviesan la espesura."
 fontes:
   - "Obras de referencia sobre «Katie Woodencloak» (Kari Trestakk; colección de Asbjørnsen y Moe, Norske Folkeeventyr; Red Fairy Book de Andrew Lang; tipo ATU 510A; variantes de Valdres y Telemark; mención de Olcott, 1928)"

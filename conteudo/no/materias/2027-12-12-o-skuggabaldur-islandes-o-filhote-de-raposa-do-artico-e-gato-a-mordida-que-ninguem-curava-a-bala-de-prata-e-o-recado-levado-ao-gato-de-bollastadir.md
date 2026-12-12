@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/o-skuggabaldur-islandes-o-filhote-de-raposa-do-artico-e-gato-a-mordida-que-ninguem-curava-a-bala-de-prata-e-o-recado-levado-ao-gato-de-bollastadir.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en islandsk li av mørk stein og tynt gress ved nattens frambrudd, med et grått dyr med lang snute og tykk hale, halvt rev og halvt katt, som står foran en stein, en jeger med hette og et gammelt gevær i det fjerne og en liten gård med torvtak der en katt sitter øverst."
 fontes:
   - "Episode av serien Folklore Friday, fra podcasten All Things Iceland, om skuggabaldur"

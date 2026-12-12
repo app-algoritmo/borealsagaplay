@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/o-chifre-e-a-flauta-de-ljungby-o-criado-que-cavalgou-ate-a-pedra-dos-trolls-na-noite-de-natal-o-aviso-que-ele-recebeu-e-os-objetos-que-um-marechal-mandou-devolver.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma noite de inverno no campo do sul da Suécia, com neve sobre um campo aberto, uma grande pedra erguida sobre pilares dourados que brilham, um cavaleiro de capa escura galopando em direção a uma ponte levadiça de uma casa senhorial de madeira, pequenas figuras de trolls correndo atrás dele e estrelas no céu."
 fontes:
   - "Herman Hofberg, Swedish Fairy Tales, tradução inglesa de W. H. Myers (Project Gutenberg), conto sobre o chifre e a flauta de Ljungby"

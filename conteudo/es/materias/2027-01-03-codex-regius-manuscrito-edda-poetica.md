@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-03
 imagem: "/estatico/img/materias/codex-regius-manuscrito-edda.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran libro medieval abierto sobre una mesa de madera en una sala de piedra con una ventana estrecha, páginas de pergamino oscuro con líneas de escritura apretada e iniciales de colores; al lado, una pluma, un tintero de cuerno y una vela, y al fondo una estantería con otros códices y una bandera islandesa antigua."
 fontes:
   - "Britannica, «Codex Regius» y «Poetic Edda» (fecha, número de poemas, páginas, historia del manuscrito)"

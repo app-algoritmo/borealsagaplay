@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-07
 imagem: "/estatico/img/materias/uunartoq-disco-de-sol.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un disco de madera clara con muescas triangulares alrededor del borde y un agujero en el centro, sujeto por un pasador vertical que proyecta una sombra fina sobre líneas grabadas; al fondo, la cubierta de un barco de madera en un mar frío y un sol bajo y dorado."
 fontes:
   - "Entrada «Uunartoq Disc», obra de referencia"

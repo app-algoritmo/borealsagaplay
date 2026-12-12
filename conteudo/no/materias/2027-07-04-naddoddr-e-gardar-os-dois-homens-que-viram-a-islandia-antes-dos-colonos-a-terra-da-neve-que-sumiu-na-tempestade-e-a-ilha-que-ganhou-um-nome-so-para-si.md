@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/naddoddr-e-gardar-os-dois-homens-que-viram-a-islandia-antes-dos-colonos-snaeland-e-gardarsholmr.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en båt med høy stavn og stripete råseil på et grått hav, med en snødekt fjellkyst foran, snøfnugg som faller og kaldt morgenlys over vannet."
 fontes:
   - "Landnámabók, bosetningsboka (Island, 1100- og 1200-tallet), Haukr Erlendssons versjon, om Naddoddr, Garðarr og Náttfari"

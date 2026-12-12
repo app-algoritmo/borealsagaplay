@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/islandbridge-e-kilmainham-em-dublin-os-tumulos-vikings-achados-com-a-construcao-da-ferrovia-as-aquarelas-de-1846-e-o-parque-do-memorial.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en elvebredd med en gresslette og en åpen grøft, der arbeidere fra 1800-tallet i frakker og hatter graver grus ved siden av en jernbanelinje under bygging; i forgrunnen maler en herre i gehrock en akvarell av et gammelt sverd og en oval spenne på et sammenleggbart bord, under overskyet himmel."
 fontes:
   - "Dublins minneprogram, siden om vikinggravene på Islandbridge og Kilmainham, fra Irlands statlige byggherre OPW"

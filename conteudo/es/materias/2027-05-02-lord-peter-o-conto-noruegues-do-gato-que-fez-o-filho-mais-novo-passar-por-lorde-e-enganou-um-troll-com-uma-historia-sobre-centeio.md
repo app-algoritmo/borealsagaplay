@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/lord-peter-o-gato-e-o-castelo-de-prata.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gato gris de pie sobre las patas traseras, con cara seria, junto a un joven de ropa sencilla, ante un castillo de plata con portones de estaño, plata y oro, mientras el carruaje del rey llega por un camino con rebaños de ovejas y caballos."
 fontes:
   - "Peter Christen Asbjørnsen y Jørgen Moe, en la traducción inglesa de George Webbe Dasent, «Lord Peter», en Popular Tales from the Norse (Proyecto Gutenberg)"

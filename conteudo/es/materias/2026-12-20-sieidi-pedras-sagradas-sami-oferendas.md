@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-20
 imagem: "/estatico/img/materias/sieidi-pedra-sami.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una enorme roca aislada en la costa norte de Noruega, con forma de figura sentada, entre abedules, con cuernos de reno y espinas de pescado dispuestos ante ella y pequeños objetos de metal brillando en la tierra; al fondo, el mar gris bajo el sol bajo de la tarde, y una mujer sámi con gorro azul y manto bordado que ofrece algo, con la cabeza gacha."
 fontes:
   - "*Religions* (MDPI), v. 11, n.º 7, art. 317 (2020), «Introduction» (sieidi, ofrendas, fuentes históricas e investigación moderna)"

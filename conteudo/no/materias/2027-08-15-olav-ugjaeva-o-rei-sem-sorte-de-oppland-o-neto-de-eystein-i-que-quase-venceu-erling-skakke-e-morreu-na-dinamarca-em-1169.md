@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/o-jovem-pretendente-olav-ugjaeva-aclamado-rei-por-camponeses-de-oppland-ao-lado-de-sigurd-agnhatt-em-1166.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ung mann i blå kappe som løftes på et skjold av bønder og krigere i en dal i Oppland, med fjell bak; ved siden av ham løfter en eldre mann med grått skjegg og grå hette armen; på bakken ligger spyd, brødkurver og tynn snø."
 fontes:
   - "Heimskringla og Fagrskinna (kongesagaer)"

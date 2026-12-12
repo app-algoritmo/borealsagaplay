@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/sigurd-o-poderoso-a-cabeca-na-sela-e-o-dente-do-rival.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um campo aberto nas Highlands escocesas, onde um guerreiro de cabelo louro e capa vermelha cavalga um cavalo escuro, com uma cabeça cortada amarrada à sela por uma corda, enquanto ao longe se veem os corpos de soldados caídos entre montes de turfa e colinas cobertas de névoa."
 fontes:
   - "Obras de referência em inglês, artigo \"Sigurd Eysteinsson\""

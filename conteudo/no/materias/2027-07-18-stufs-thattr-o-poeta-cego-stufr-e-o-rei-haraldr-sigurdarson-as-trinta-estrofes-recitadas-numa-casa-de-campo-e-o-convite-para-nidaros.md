@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/stufs-thattr-o-poeta-cego-stufr-e-o-rei-haraldr-sigurdarson-as-trinta-estrofes-recitadas-numa-casa-de-campo-e-o-convite-para-nidaros.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av interiøret i en norsk middelaldergård om natten, med et tent ildsted, en blind mann med kort skjegg som sitter og resiterer med hevet hånd, en konge i rød kappe og skjegg som står og lytter, forbløffede bønder rundt og mørke trebjelker."
 fontes:
   - "Morkinskinna, kapittelet om Stúfr enn blindi (verket satt sammen omkring 1220; håndskriften GKS 1009 fol., omkring 1275)"

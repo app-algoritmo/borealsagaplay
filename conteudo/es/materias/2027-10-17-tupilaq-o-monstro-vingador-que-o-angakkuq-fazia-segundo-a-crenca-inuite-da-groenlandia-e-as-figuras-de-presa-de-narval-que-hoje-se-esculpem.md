@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/tupilaq-o-monstro-vingador-que-o-angakkuq-fazia-segundo-a-crenca-inuite-da-groenlandia-e-as-figuras-de-presa-de-narval-que-hoje-se-esculpem.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una playa helada de Groenlandia bajo un cielo azul pálido, con una mesa de madera donde hay pequeñas tallas de marfil de criaturas extrañas, con dientes y garras, junto a una lámpara de aceite; al fondo, icebergs en el fiordo y casas de madera de colores en la ladera."
 fontes:
   - "Wikipedia en inglés: «Tupilaq»"

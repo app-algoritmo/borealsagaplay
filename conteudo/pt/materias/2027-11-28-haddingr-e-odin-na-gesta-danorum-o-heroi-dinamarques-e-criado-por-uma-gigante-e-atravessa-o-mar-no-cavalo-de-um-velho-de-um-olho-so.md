@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/haddingr-e-odin-na-gesta-danorum-o-heroi-dinamarques-e-criado-por-uma-gigante-e-atravessa-o-mar-no-cavalo-de-um-velho-de-um-olho-so.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um velho alto de capa azul escura, com um olho só e chapéu largo de abas caídas, levando um jovem guerreiro de cabelos loiros diante de si em um cavalo cinza de oito patas que corre sobre as ondas de um mar escuro, com gaivotas ao redor e uma costa de pedra ao fundo."
 fontes:
   - "Saxo Gramático, Gesta Danorum, livro I"

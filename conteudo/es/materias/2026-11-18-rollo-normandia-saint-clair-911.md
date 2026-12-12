@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-18
 imagem: "/estatico/img/materias/rollo-sena.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un jefe vikingo de barba oscura y cota de malla junto a un noble franco de manto azul, estrechándose las manos ante una tienda en la orilla de un río, con barcos de proa en forma de dragón anclados detrás y jinetes observando desde lejos"
 fontes:
   - "Dudón de San Quintín, *De moribus et actis primorum Normanniae ducum* (hacia 1015)"

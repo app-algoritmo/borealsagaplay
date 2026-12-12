@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-13
 imagem: "/estatico/img/materias/hnefatafl-tabuleiro.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos vikingos jugando un juego de tablero de madera con piezas de hueso y vidrio a la luz de una hoguera en una casa larga"
 fontes:
   - "*Saga de las Orcadas* y *Saga de Hervör y Heidrek*, con menciones al juego (siglos XIII-XIV)"

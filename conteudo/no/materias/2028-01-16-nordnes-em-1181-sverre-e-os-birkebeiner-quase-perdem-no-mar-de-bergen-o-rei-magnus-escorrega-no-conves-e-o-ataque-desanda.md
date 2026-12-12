@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/nordnes-em-1181-sverre-e-os-birkebeiner-quase-perdem-no-mar-de-bergen-o-rei-magnus-escorrega-no-conves-e-o-ataque-desanda.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en norsk fjord foran en trebygd havneby, to krigsskip med høy forstavn side om side med skjold hengt langs borda og krigere med spyd og økser som kjemper på dekk, en konge i rød kappe som sklir og faller, andre skip rundt med rorkarer som hviler, fjell i bakgrunnen og en grå himmel."
 fontes:
   - "Claus Krag, artikkel om slaget ved Nordnes i Store norske leksikon"

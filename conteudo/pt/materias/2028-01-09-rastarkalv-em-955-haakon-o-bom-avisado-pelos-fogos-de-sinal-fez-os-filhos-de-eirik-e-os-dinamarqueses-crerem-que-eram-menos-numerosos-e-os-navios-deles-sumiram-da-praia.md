@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/rastarkalv-em-955-haakon-o-bom-avisado-pelos-fogos-de-sinal-fez-os-filhos-de-eirik-e-os-dinamarqueses-crerem-que-eram-menos-numerosos-e-os-navios-deles-sumiram-da-praia.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma ilha costeira da Noruega com uma praia de pedras e um morro de grama, uma pilha de pedras com fogo de sinal no alto, guerreiros nórdicos de escudos redondos e capas descendo da colina contra invasores que correm para a água, drácares vazios à deriva ao longe, nuvens de vento e mar cinzento."
 fontes:
   - "Heimskringla, saga de Haakon, o Bom, de Snorri Sturluson"

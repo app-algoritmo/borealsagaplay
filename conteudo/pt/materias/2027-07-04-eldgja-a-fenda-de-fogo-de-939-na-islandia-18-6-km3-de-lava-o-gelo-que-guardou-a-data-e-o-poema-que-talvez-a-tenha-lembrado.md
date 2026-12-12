@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/eldgja-a-fenda-de-fogo-de-939-na-islandia-cinzas-lava-e-o-verao-que-nao-veio.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma longa fenda vulcânica aberta num vale escuro, com lava laranja correndo em dois rios, uma coluna de cinzas subindo ao céu cinzento e, na margem, uma fazenda de turfa pequena e distante."
 fontes:
   - "Estudos de vulcanologia e testemunhos em núcleos de gelo sobre a erupção da Eldgjá, com datação de 2015 a 2024"

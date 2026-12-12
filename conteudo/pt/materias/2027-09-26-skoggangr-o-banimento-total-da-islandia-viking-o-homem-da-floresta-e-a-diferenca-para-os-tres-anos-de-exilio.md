@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/skoggangr-o-banimento-total-da-islandia-viking-o-homem-da-floresta-e-a-diferenca-para-os-tres-anos-de-exilio.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma paisagem de lava e bétulas baixas no interior da Islândia ao entardecer, com um homem de capa de lã e gorro caminhando sozinho com um cajado, longe das casas de turfa que aparecem pequenas ao fundo; diante dele, uma rocha com uma pequena fogueira apagada, e um corvo preto pousado num galho seco, sob céu cinzento e montanhas ao longe."
 fontes:
   - "Norse Mythology for Smart People: «Outlawry in the Viking Age»"

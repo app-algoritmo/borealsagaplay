@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/tollund-e-grauballe-dois-homens-da-idade-do-ferro-achados-na-turfeira-perto-de-silkeborg-o-lacao-no-pescoco-o-corte-na-garganta-e-o-mingau-da-ultima-refeicao.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma turfeira da Jutlândia ao amanhecer, com neblina baixa sobre a água escura e duas figuras deitadas de lado, em posição de sono, parcialmente cobertas de musgo e turfa: uma com um gorro de pele de carneiro e um laço fino no pescoço, a outra de cabelo escuro; dois homens de capa de lã, com pás, olham para baixo à beira do poço de turfa."
 fontes:
   - "Lex.dk, «Tollundmanden» (descoberta em 1950, datação, enforcamento, última refeição, Ellingpigen)"

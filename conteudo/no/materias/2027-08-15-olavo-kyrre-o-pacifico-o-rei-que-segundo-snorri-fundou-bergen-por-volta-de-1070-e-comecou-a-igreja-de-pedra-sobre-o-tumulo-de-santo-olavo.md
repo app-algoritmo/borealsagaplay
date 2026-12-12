@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/olavo-kyrre-o-rei-da-paz-fundando-bjorgvin-bergen-por-volta-de-1070-e-a-igreja-de-pedra-sobre-o-tumulo-de-santo-olavo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en norsk fjord i skumringen med trehus som reiser seg langs stranden, der byen Bergen blir til; på en høyde stabler arbeidere store steinblokker til en kirke, og en konge i blå kappe følger rolig med på arbeidet ved siden av et krigsskip som er trukket på land."
 fontes:
   - "Snorre Sturlason, Heimskringla, Óláfs saga kyrra (omkring 1225)"

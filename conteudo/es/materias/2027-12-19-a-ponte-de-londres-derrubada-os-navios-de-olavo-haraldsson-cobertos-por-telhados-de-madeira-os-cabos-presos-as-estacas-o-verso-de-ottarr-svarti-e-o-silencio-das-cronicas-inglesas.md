@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/a-ponte-de-londres-derrubada-os-navios-de-olavo-haraldsson-cobertos-por-telhados-de-madeira-os-cabos-presos-as-estacas-o-verso-de-ottarr-svarti-e-o-silencio-das-cronicas-inglesas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un ancho puente de madera sobre un río gris al amanecer, con drakkars de proa alta debajo, techos de ramas trenzadas cubriendo las cubiertas, hombres con escudos en alto remando con fuerza, gruesos cables atados a los pilotes y el puente empezando a inclinarse, con casas de madera al fondo."
 fontes:
   - "Heimskringla, saga de San Olaf, la «sexta batalla» en Londres (pasaje en traducción inglesa)"

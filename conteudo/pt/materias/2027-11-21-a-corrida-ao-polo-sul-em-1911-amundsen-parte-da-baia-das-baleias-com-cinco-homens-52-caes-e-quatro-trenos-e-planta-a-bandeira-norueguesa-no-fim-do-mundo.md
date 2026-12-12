@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/a-corrida-ao-polo-sul-em-1911-amundsen-parte-da-baia-das-baleias-com-cinco-homens-52-caes-e-quatro-trenos-e-planta-a-bandeira-norueguesa-no-fim-do-mundo.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de cinco homens de roupas de pele e lã e quatro trenós puxados por muitos cães correndo numa planície branca e plana, com o sol baixo à direita, montanhas distantes e uma tenda pequena ao longe, com uma bandeira de pano vermelho, branco e azul fincada num mastro de madeira na neve."
 fontes:
   - "Wikipédia, verbete «Amundsen's South Pole expedition»"

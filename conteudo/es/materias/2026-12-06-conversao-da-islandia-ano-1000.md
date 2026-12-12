@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-06
 imagem: "/estatico/img/materias/conversao-islandia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de la Roca de la Ley en Thingvellir, con una llanura rodeada de acantilados de lava, cientos de personas en grupos de tiendas de colores y, en primer plano, un hombre de capa gruesa tumbado en el suelo con el rostro cubierto; a lo lejos, un grupo de cristianos con una cruz de madera y un grupo de paganos con estandartes se miran frente a frente."
 fontes:
   - "Ari Þorgilsson, *Íslendingabók* (hacia 1122–1133), capítulo 7"

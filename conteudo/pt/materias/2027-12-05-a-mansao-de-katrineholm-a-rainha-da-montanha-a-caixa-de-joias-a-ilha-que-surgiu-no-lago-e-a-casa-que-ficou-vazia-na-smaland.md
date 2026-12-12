@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/a-mansao-de-katrineholm-a-rainha-da-montanha-a-caixa-de-joias-a-ilha-que-surgiu-no-lago-e-a-casa-que-ficou-vazia-na-smaland.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma velha mansão escura de madeira à beira de uma cachoeira num rio negro do sul da Suécia, com portões fechados e janelas pregadas, uma pequena ilha de pedra no meio de um lago ao anoitecer, um barco a remo na margem e uma mulher de vestido longo de pé na margem, com uma caixa pequena nas mãos."
 fontes:
   - "Herman Hofberg, Swedish Fairy Tales, tradução inglesa de W. H. Myers (Project Gutenberg), conto sobre a mansão de Katrineholm"

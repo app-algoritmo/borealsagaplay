@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/gripisspa-o-tio-que-prediz-o-destino-de-sigurd.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av det indre av en tømmerhall, der en gammel mann med hvitt skjegg og grå kappe, sittende på en høy benk, snakker med en lyshåret ung kriger som står foran ham, mens et lavt ildsted lyser opp et sverd ved gutten belte og, på veggen, et brodert tøy viser en drage."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Grípisspá»"

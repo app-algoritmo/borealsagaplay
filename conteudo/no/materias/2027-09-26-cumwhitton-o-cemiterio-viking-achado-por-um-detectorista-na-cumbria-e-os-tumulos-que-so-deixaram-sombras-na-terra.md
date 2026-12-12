@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/cumwhitton-o-cemiterio-viking-achado-por-um-detectorista-na-cumbria-e-os-tumulos-que-so-deixaram-sombras-na-terra.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en pløyd åker i Eden-dalen i Cumbria i Nord-England, med arkeologer i hette og hansker som knesitter ved to rader med grunne groper i mørk jord; i en av gropene ligger et rustent sverd og to ovale bronsespenner på en lys flekk i form av en kropp, mens en mann i frakk og caps med metalldetektor ser på på avstand, under overskyet himmel."
 fontes:
   - "Oxford Archaeology: «Cumwhitton» (historien om utgravingen)"

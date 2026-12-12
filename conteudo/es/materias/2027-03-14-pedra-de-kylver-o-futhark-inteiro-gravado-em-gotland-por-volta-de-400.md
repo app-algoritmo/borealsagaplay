@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-14
 imagem: "/estatico/img/materias/kylver-futhark-em-pedra.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una losa plana de caliza clara, vista desde arriba, con una hilera de runas rayadas en orden, un pequeño árbol de trazos al final de la hilera y una palabra simétrica debajo; al fondo, la tierra abierta de una sepultura en Gotland."
 fontes:
   - "Terje Spurkland, Norwegian Runes and Runic Inscriptions (2005)"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/helreid-brynhildar-a-carruagem-de-brynhildr.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un carro de madera ricamente decorado, rodeado de llamas bajas, que lleva a una mujer de largo cabello claro y manto rojo por un camino de piedra hacia una casa de piedra en una ladera, donde una giganta con capa oscura espera en la puerta, bajo un cielo gris."
 fontes:
   - "Obras de referencia en inglés, artículo «Helreið Brynhildar»"

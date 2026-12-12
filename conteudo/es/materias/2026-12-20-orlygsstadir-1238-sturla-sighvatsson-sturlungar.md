@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-20
 imagem: "/estatico/img/materias/orlygsstadir-1238-campo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un campo abierto en el norte de Islandia, a finales del verano, con dos grandes líneas de hombres armados con escudos y lanzas encontrándose en una ladera; en primer plano, guerreros cayendo y una bandera derribada, y al fondo montañas azuladas y un fiordo estrecho."
 fontes:
   - "Obras de referencia sobre «Battle of Örlygsstaðir» (fecha, jefes, efectivos, bajas y fuentes)"

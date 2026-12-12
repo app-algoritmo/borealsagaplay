@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/turgeis-na-irlanda-por-volta-de-845-o-chefe-viking-dos-lagos-do-centro-a-captura-por-mael-sechnaill-e-o-afogamento-no-lago-owel.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor irsk innsjø omkranset av siv, lav tåke og grønne åser, et vikinglangskip med utskåret stavn forankret nær en holme med en tregjerde-palisade, irske krigere i små uthulte kanoer som nærmer seg stille, et steinkloster med høykors på bredden og vannfugler som flyr."
 fontes:
   - "Ulsterannalene, innføringen for året 845"

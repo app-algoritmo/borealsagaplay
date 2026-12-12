@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/buttercup-e-a-bruxa-do-saco.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una bruja con capa oscura que carga un saco pesado a la espalda por un bosque de abetos al final de la tarde, mientras un niño redondo y sonriente sale por un agujero del saco, junto a una raíz de abeto y una gran piedra."
 fontes:
   - "Asbjørnsen y Moe, «Buttercup» (Smørbukk), en Popular Tales from the Norse, traducción de George Webbe Dasent, cuento XVIII, Proyecto Gutenberg n.º 8933"

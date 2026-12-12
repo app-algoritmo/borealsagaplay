@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/sigurd-o-poderoso-a-cabeca-na-sela-e-o-dente-do-rival.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et åpent landskap i de skotske høylandene, der en lyshåret kriger i rød kappe rir på en mørk hest, med et avhogd hode bundet til salen med en snor, mens man i det fjerne ser falne soldater mellom torvhauger og tåkelagte åser."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Sigurd Eysteinsson»"

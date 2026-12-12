@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/hova-em-1275-o-duque-magnus-e-os-soldados-dinamarqueses-e-alemaes-enfrentam-o-rei-valdemar-a-fuga-para-a-noruega-e-a-coroa-que-mudou-de-cabeca.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um campo aberto da Suécia no começo do verão, dois grupos de guerreiros de cota de malha, elmos, lanças e escudos pintados se enfrentando num campo aberto, um duque de manto verde à frente, bandeiras de tecido no vento, bosques de abetos ao fundo e um céu azul com nuvens baixas."
 fontes:
   - "Estudos modernos sobre a história da Suécia no século XIII"

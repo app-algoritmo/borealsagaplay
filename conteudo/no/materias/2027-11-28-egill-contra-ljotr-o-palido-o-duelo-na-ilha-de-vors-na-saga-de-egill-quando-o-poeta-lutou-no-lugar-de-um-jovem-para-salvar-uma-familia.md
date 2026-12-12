@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/egill-contra-ljotr-o-palido-o-duelo-na-ilha-de-vors-na-saga-de-egill-quando-o-poeta-lutou-no-lugar-de-um-jovem-para-salvar-uma-familia.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor ring av lave steiner markert i gresset på en vindfull øy, med to menn med runde skjold og sverd som står mot hverandre, den ene i mørk kappe med svart hår, den andre enorm med munnen klemt rundt skjoldet, med en gruppe gårdsfolk som ser på på avstand, en spinkel ung mann ved siden av en eldre kvinne, og det grå havet bak."
 fontes:
   - "Egils saga Skalla-Grímssonar, kapittel 64, i klassisk engelsk oversettelse"

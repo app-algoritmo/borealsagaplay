@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/a-pedra-de-bjorketorp-a-maldicao-em-runas-contra-quem-a-quebrar.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma pedra rúnica alta e estreita entre dois menires lisos num campo de relva ao amanhecer, com runas gravadas na face e musgo na base, árvores baixas ao fundo e névoa fina ao nível do chão."
 fontes:
   - "Inscrição de Björketorp (Blekinge, Suécia), em proto-nórdico, século VI ou VII, com a de Stentoften, Istaby e Gummarp na mesma região"

@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/kjalnesinga-saga-bui-esja-e-o-templo-em-chamas.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en høy, blek ung mann med en lærslynge i hånden, stående foran et brennende tretempel om natten, med en stor trollkvinne med langt, mørkt hår bak seg i fjellsiden, under en himmel full av gnister."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Kjalnesinga saga», og en bloggkommentar om sagaen"

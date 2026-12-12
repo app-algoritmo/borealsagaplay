@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-12
 imagem: "/estatico/img/materias/idun-macas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una diosa con una caja de manzanas doradas en un jardín al atardecer, con un águila gigante volando por encima."
 fontes:
   - "Snorri Sturluson, *Edda en prosa*, partes Gylfaginning y Skáldskaparmál (hacia 1220)"

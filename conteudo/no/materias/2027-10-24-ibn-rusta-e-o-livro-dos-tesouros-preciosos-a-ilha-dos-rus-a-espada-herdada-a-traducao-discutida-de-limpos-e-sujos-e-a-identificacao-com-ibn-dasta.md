@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/ibn-rusta-e-o-livro-dos-tesouros-preciosos-a-ilha-dos-rus-a-espada-herdada-a-traducao-discutida-de-limpos-e-sujos-e-a-identificacao-com-ibn-dasta.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en skriver med turban som sitter på et teppe på bakken, med en oppslått bok og en fjærpenn, foran en skogkledd øy omgitt av en innsjø eller et hav; på øya menn med langt hår og sverd i beltet; ved siden av skriveren en vektskål og en pergamentrull."
 fontes:
   - "Engelsk Wikipedia: «Ibn Rusta»"

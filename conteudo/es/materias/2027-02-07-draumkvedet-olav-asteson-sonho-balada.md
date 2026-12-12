@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-07
 imagem: "/estatico/img/materias/draumkvedet-olav-asteson.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre dormido en un lecho de paja en una casa de madera de Telemark, con la nieve del invierno en las ventanas; sobre él, en forma de niebla, aparecen un páramo de espinas, un puente muy alto y un fuego negro, a la luz de una vela."
 fontes:
   - "Obras de referencia sobre «Draumkvedet» (identificación, versión medieval tardía, recopilación en Lårdal y Kviteseid, argumento, composiciones)"

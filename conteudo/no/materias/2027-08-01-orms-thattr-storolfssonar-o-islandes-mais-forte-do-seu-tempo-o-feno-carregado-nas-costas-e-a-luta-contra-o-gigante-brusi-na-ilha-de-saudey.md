@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/orms-thattr-storolfssonar-o-islandes-forte-na-ilha-de-sauday-diante-do-gigante-brusi-e-do-gato.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en diger, muskuløs norrøn mann i kort kappe som svinger en askestav foran inngangen til en hule på en klippeøy innhyllet i tåke, med en bredskuldret, skjegget jotun som kommer ut av mørket, en stor grå katt ved siden av, en høystavnet båt på land på stranden og mørke bølger bak."
 fontes:
   - "Orms þáttr Stórólfssonar, i Flateyjarbók, i Óláfs saga Tryggvasonar en mesta (norrøn tekst tilgjengelig på heimskringla.no)"

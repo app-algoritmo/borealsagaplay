@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/avaldsnes-a-sede-de-harald-cabelo-belo-no-estreito-de-karmsund.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et trangt sund med gråblått hav sett fra en høyde, med en liten middelalderkirke av stein og en høy, skrå steinnål ved siden av, mens et langt skip med firkantet seil passerer gjennom sundet og, i forgrunnen, en stor gresskledd gravhaug."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Avaldsnes»"

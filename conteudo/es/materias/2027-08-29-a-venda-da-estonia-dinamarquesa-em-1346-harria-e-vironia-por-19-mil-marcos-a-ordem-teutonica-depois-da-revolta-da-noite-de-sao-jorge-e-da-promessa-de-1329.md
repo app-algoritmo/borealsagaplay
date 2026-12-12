@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/a-venda-da-estonia-dinamarquesa-em-1346-harria-e-vironia-por-19-mil-marcos-a-ordem-teutonica-depois-da-revolta-da-noite-de-sao-jorge-e-da-promessa-de-1329.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una colina rocosa sobre una ciudad portuaria báltica a última hora de la tarde, con un pequeño castillo de piedra en lo alto y una iglesia de torre puntiaguda al lado; en el patio, un enviado de capa azul entrega un pergamino con sello a un caballero de manto blanco con cruz negra, mientras en el puerto, abajo, barcos de velas rayadas descargan barriles."
 fontes:
   - "Obras de referencia sobre «Danish Estonia» (venta en 1346, revuelta de 1343, Reval, obispado de 1240, derechos de Lübeck en 1248)"

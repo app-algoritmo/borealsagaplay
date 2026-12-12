@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/hereward-the-wake-o-ingles-que-resistiu-aos-normandos-na-ilha-de-ely-o-saque-de-peterborough-com-os-dinamarqueses-em-1070-e-a-gesta-herewardi.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en engelsk myr ved daggry, med lav tåke, siv og en smal tømmerveg; i forgrunnen en langhåret angelsaksisk kriger med rundt skjold, ved siden av en normannisk ridder med nesehjelm på bredden; i bakgrunnen silhuetten av en øy med et kloster og, på vannet, et skip med høy bue."
 fontes:
   - "Engelsk Wikipedia: «Hereward the Wake»"

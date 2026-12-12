@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/lagertha-a-escudeira-de-saxo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en kvinne med utslått hår og et rundt skjold foran en rekke krigere i slagorden på en overskyet strand, med en rekke høystavnede skip i bakgrunnen og, ved siden av henne, en bjørn og en stor hund som ligger rolige i sanden."
 fontes:
   - "Saxo Grammaticus, Gesta Danorum, bok IX (engelsk oversettelse av Oliver Elton, 1894), passasjen om Ladgerda"

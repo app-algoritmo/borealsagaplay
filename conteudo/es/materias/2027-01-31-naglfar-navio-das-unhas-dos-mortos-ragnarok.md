@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-31
 imagem: "/estatico/img/materias/naglfar-navio-das-unhas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un barco gigantesco y pálido, de casco rugoso hecho de astillas curvas como uñas, deslizándose por un mar oscuro bajo un cielo agrietado; en la cubierta, una multitud de siluetas monstruosas y un gigante al timón, mientras en la orilla se ve, en primer plano, una mano humana con las uñas bien cortadas."
 fontes:
   - "Obras de referencia sobre «Naglfar» (Völuspá, Gylfaginning caps. 43 y 51, Skáldskaparmál, etimología, paralelos indoeuropeos, piedra rúnica de Tullstorp, referencias modernas)"

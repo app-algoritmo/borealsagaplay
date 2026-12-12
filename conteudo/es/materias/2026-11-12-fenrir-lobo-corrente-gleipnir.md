@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-12
 imagem: "/estatico/img/materias/fenrir-gleipnir-2.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un lobo gigante envuelto en una cinta luminosa, con un guerrero con la mano en la boca del animal y otros dioses nórdicos observando en una costa rocosa bajo una tormenta"
 fontes:
   - "Snorri Sturluson, *Edda en prosa*, parte Gylfaginning (hacia 1220)"

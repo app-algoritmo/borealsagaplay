@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/glaumbaer-no-skagafjordur-a-fazenda-de-turfa-onde-as-sagas-poem-karlsefni-gudridur-e-o-filho-snorri-nascido-na-vinlandia.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma fazenda islandesa de casas de turfa, com paredes de pedra e telhados cobertos de grama e fachadas de madeira, ligadas por um corredor, num vale verde com montanhas ao fundo; no primeiro plano, uma pequena igreja de madeira, uma mulher e um menino caminhando por um caminho de terra e um barco de velas quadradas ao longe, num fiorde calmo."
 fontes:
   - "Saga dos Groenlandeses e Saga de Érico, o Vermelho, em tradução e edição de referência"

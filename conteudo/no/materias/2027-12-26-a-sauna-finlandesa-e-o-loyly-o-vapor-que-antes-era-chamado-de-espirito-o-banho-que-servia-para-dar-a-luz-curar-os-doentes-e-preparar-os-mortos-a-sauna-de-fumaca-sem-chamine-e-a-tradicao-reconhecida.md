@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/a-sauna-finlandesa-e-o-loyly-o-vapor-que-antes-era-chamado-de-espirito-o-banho-que-servia-para-dar-a-luz-curar-os-doentes-e-preparar-os-mortos-a-sauna-de-fumaca-sem-chamine-e-a-tradicao-reconhecida.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en liten badstue av mørke stokker ved en finsk innsjø i skumringen, med røyk som kommer ut gjennom sprekkene i hytta, en kvinne med oppsatt hår som heller en øse vann over en haug med varme steiner inni den, bjørkeris som henger på veggen og tynn snø langs innsjøens bredd."
 fontes:
   - "Oppslagstekst om badstukulturen i Finland, fra UNESCO-listen"

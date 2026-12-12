@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/thorsteins-thattr-skelks-o-demonio-da-latrina-e-o-grito-de-starkadr-na-corte-de-olaf-tryggvason.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um jovem guerreiro nórdico de pé à noite diante da porta baixa de uma latrina de madeira numa grande propriedade de um rei, com uma criatura escura e magra de olhos brilhantes à sua frente, ele com mantos enrolados na cabeça, uma luz fraca de lamparina no chão e ao fundo uma pequena torre de sino de madeira sob um céu estrelado."
 fontes:
   - "Þorsteins þáttr skelks, na Flateyjarbók, em Óláfs saga Tryggvasonar en mesta (século XIV)"

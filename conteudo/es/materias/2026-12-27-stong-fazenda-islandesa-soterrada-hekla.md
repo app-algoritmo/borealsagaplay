@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-27
 imagem: "/estatico/img/materias/stong-fazenda-hekla-cinza.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un valle islandés cubierto de ceniza y musgo con un volcán de cima blanca al fondo, donde una granja medieval de turba, larga y baja, tiene el tejado verde y una hilera de piedras en los cimientos; en el patio, una mujer con velo y un hombre con capa traen leña, y una pequeña iglesia de turba aparece más allá."
 fontes:
   - "Obras de referencia sobre «Þjóðveldisbærinn Stöng» (localización, sepultura en 1104, reconstrucción de 1974–1977, iglesia de 2000)"

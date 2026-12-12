@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/wareham-exeter-e-swanage-de-876-a-877-o-juramento-dos-dinamarqueses-sobre-o-anel-sagrado-a-fuga-noturna-e-os-cento-e-vinte-navios-perdidos-na-tempestade.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en kyst med hvite klipper i Sør-England i storm, med høye bølger som brytes mot svaberg, flere vikingskip med utskårne stavner som kantrer og brekker i bakgrunnen, en gruppe danske krigere med runde skjold som ser på fra stranda og lave svarte skyer over havet."
 fontes:
   - "Referansetekst om Alfred den store og felttogene 876 til 878"

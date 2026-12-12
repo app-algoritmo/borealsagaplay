@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/os-cudit-nas-historias-sami-os-saqueadores-que-atacavam-as-aldeias-do-norte-os-abrigos-de-pedra-de-lyngen-e-o-vale-onde-mulheres-de-casaco-vermelho-armaram-uma-emboscada.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en trang, steinete dal i Nord-Norge sent på sommeren, med store løse steiner i liene, en gruppe mennesker i røde og blå ulljakker på toppen av en bakke som ser ned, en liten torvhytte skjult mellom steinblokker og blålige fjell i bakgrunnen under en blek himmel."
 fontes:
   - "Nordlige Folk, tekst \"Legends about Russian looting in Lyngen\", nytrykk av en beretning fra 1845"

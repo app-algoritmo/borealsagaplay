@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-21
 imagem: "/estatico/img/materias/bosa-saga-sala-do-rei.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un salón de madera con un rey sentado en el trono y, ante él, un hombre robusto de capa oscura junto a una mujer anciana con velo, con los brazos alzados; sobre una mesa, una bolsa de cuero llena de monedas y, al fondo, un tesorero encogido."
 fontes:
   - "Obras de referencia sobre «Bósa saga ok Herrauðs» (personajes, argumento, ediciones y traducciones)"

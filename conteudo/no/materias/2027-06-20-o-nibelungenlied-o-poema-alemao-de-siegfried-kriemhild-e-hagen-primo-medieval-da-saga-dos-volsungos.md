@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/o-nibelungenlied-siegfried-kriemhild-e-o-tesouro-dos-nibelungos.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en helt i kort kappe ved en bred elv i skumringen, med en dronning i rød kjole som gråter ved siden av, en kriger med mørk hjelm som følger med bak et tre og en gullkiste halvveis nedsunket i elvebredden."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Nibelungenlied»"

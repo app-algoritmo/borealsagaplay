@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/kveld-ulfr-o-lobo-da-noite-o-pai-de-skalla-grimr-que-morreu-no-mar-e-o-caixao-na-praia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un ataúd de madera oscura tumbado de lado, varado en una playa de guijarros al atardecer, con olas frías, un largo barco lejano sobre el agua gris y una franja de luz naranja en el horizonte."
 fontes:
   - "Egils saga Skalla-Grímssonar (Islandia, siglo XIII), capítulos iniciales sobre Kveld-Úlfr, Þórólfr y Skalla-Grímr"

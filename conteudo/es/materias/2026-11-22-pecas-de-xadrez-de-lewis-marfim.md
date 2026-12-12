@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-22
 imagem: "/estatico/img/materias/lewis-xadrez.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mesa de madera con un tablero y piezas de ajedrez medievales de marfil claro, entre ellas un rey sentado con la espada en el regazo, una reina con la mano en la mejilla, un obispo y un guerrero de ojos desorbitados mordiendo el borde del escudo, iluminadas por una vela, con un mapa de islas al fondo"
 fontes:
   - "David Caldwell, Mark Hall y Caroline Wilkinson, \"The Lewis hoard of gaming pieces\", *Medieval Archaeology* 53 (2009)"

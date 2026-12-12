@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-11
 imagem: "/estatico/img/materias/olof-skotkonung-rei-de-sigtuna.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um rei de coroa simples e capa vermelha em pé numa colina de Uppsala, com uma assembleia de homens ao redor, e uma grande moeda de prata com a figura de um busto em primeiro plano."
 fontes:
   - "Obras de referência em inglês, artigo \"Olof Skötkonung\", que resume Adão de Bremen, a Heimskringla de Snorri e outras fontes"

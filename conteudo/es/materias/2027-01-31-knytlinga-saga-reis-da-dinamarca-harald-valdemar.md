@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-31
 imagem: "/estatico/img/materias/knytlinga-saga-reis-dinamarca.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un rey de corona dorada sentado en un trono de madera en un salón danés, con un escriba islandés de manto oscuro registrando las hazañas en un pergamino a su lado; al fondo, por una ventana, un barco largo llega a una costa con ídolos de madera de varias cabezas, y se alza una cruz en la playa."
 fontes:
   - "Obras de referencia sobre «Knýtlinga saga» (fecha, autoría, reyes de Dinamarca, Valdemar II, Heimskringla, vendos y dioses eslavos, Svantevit en Arkona, Gartz, conversiones, traducción de Hermann Pálsson y Paul Edwards, 1986)"

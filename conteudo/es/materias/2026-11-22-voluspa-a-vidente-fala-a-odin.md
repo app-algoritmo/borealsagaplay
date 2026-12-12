@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-22
 imagem: "/estatico/img/materias/voluspa-vidente.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una anciana de capa oscura y bastón sentada en una piedra alta, con el rostro vuelto hacia un hombre tuerto, de sombrero ancho y manto azul, que la escucha de pie; alrededor, runas luminosas flotan en el aire y, al fondo, un gran árbol y un cielo en llamas"
 fontes:
   - "*Völuspá*, en la *Edda poética* (Codex Regius, hacia 1270) y en la versión del *Hauksbók* (principios del siglo XIV)"

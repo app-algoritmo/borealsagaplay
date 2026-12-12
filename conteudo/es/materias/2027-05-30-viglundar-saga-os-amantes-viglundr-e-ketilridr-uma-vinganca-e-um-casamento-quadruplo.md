@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/viglundar-saga-os-amantes-e-a-emboscada-no-palheiro.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran pajar en el campo, al atardecer, con hombres armados escondidos detrás y, a lo lejos, un joven y una joven de la mano por el sendero, sin darse cuenta, bajo el cielo anaranjado de un verano islandés."
 fontes:
   - "Obras de referencia en inglés, artículo «Víglundar saga»"

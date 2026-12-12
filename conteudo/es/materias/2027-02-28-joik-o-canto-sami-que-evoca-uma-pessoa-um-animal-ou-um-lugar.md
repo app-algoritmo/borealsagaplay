@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-28
 imagem: "/estatico/img/materias/joik-cantor-sami-tundra.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una llanura nevada al crepúsculo, con renos a lo lejos, y, en primer plano, una persona con traje sami azul y rojo, con los ojos cerrados y la boca abierta, cantando de cara al paisaje; líneas finas de luz salen de su boca y dibujan una montaña."
 fontes:
   - "Obras de referencia sobre «Joik» (nombres, características, historia, retomada, artistas)"

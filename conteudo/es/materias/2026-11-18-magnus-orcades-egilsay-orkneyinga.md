@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-18
 imagem: "/estatico/img/materias/magnus-egilsay.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un joven de manto claro arrodillado en una pequeña iglesia de piedra en una isla llana al amanecer, rezando con las manos juntas, mientras en la playa ocho barcos de proa de dragón acaban de fondear junto a dos barcos menores"
 fontes:
   - "Autor desconocido, *Orkneyinga saga*, la Saga de los Condes de las Órcadas (hacia 1200, escrita en Islandia)"

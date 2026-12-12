@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/orm-ungersvend-e-o-gigante-de-bern-o-jovem-mais-humilde-da-mesa-que-aceita-o-desafio-o-pai-acordado-no-tumulo-a-espada-birting-o-duelo-de-dois-dias-e-a-vinganca-na-irlanda.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un campo abierto al anochecer con un gran túmulo de tierra cubierto de hierba y un viejo rey con armadura saliendo de él con una espada en la mano, un joven de cabellos claros arrodillado ante él, un enorme gigante de piel gris a lo lejos y runas marcadas en una piedra."
 fontes:
   - "Texto de referencia sobre la balada danesa de Orm Ungersvend"

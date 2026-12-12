@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/borgund-a-igreja-de-madeira-de-cerca-de-1200-com-cabecas-de-dragao.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en mørk trekirke med flere overlappende tak, med drakehoder på mønene, ved siden av et eget klokketårn, i en grønn norsk dal omgitt av fjell, under lave skyer."
 fontes:
   - "Engelskspråklig Oppslagsverk om artikkelen «Borgund Stave Church»"

@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/fotevik-4-de-junho-de-1134-a-batalha-em-que-erik-emune-venceu-o-rei-niels-o-filho-magnus-morreu-e-a-cavalaria-pesada-chegou-a-escandinavia.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma baía de águas calmas na Escânia ao amanhecer, com uma praia de areia clara onde um grupo de cavaleiros de cota de malha e escudos coloridos avança em fila para dentro da água rasa; mais ao fundo, vários navios de proa alta e velas listradas, e no céu, nuvens baixas com um fio de luz dourada."
 fontes:
   - "Obras de referência sobre \"Battle of Fotevik\" (data, local, causas, resultado, baixas)"

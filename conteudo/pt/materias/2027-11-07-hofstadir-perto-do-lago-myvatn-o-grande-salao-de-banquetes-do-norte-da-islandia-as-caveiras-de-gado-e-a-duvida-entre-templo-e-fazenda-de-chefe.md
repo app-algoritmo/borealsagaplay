@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/hofstadir-perto-do-lago-myvatn-o-grande-salao-de-banquetes-do-norte-da-islandia-as-caveiras-de-gado-e-a-duvida-entre-templo-e-fazenda-de-chefe.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um grande salão comprido de turfa e madeira, com telhado coberto de grama, numa planície islandesa com um lago de águas calmas e montanhas ao fundo; ao longo das vigas do telhado, fileiras de caveiras de gado, ovelhas e cabras, e diante da porta uma pequena multidão de homens e mulheres de lã e capas, com tochas ao entardecer."
 fontes:
   - "Verbete «Hofstaðir», enciclopédia de arqueologia, que resume as escavações de 1908, dos anos 1960 e de 1992 a 2002"

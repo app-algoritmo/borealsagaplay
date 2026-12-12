@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-14
 imagem: "/estatico/img/materias/absalon-castelo-de-havn.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un pequeño castillo de piedra caliza en una isla baja junto a un estrecho gris, con un barco de madera que descarga grandes bloques en el muelle y un obispo de capa oscura que señala la muralla en construcción; barcas de pesca al fondo."
 fontes:
   - "Saxo Gramático, Gesta Danorum (hacia 1200)"

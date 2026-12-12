@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/os-gufihtar-do-folclore-sami-o-povo-que-vive-em-montes-de-terra-e-em-cavernas-debaixo-do-chao-tenta-levar-as-criancas-para-longe-do-acampamento-e-nao-gosta-de-ser-incomodado.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una colina baja cubierta de musgo y abedules enanos en la tundra del norte al anochecer, con una pequeña abertura oscura en un montículo de tierra de donde sale una luz tenue, un niño pequeño con gorro rojo parado al borde de un campamento sami con tiendas cónicas al fondo, y renos a lo lejos."
 fontes:
   - "Estudio de antropología sobre el folclore sami y el regreso de las historias tradicionales, que cita el museo sami de Varanger"

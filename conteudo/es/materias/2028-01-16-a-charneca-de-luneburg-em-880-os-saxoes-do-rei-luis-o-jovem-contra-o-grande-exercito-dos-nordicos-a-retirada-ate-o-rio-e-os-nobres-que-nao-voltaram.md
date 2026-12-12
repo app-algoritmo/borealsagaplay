@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/a-charneca-de-luneburg-em-880-os-saxoes-do-rei-luis-o-jovem-contra-o-grande-exercito-dos-nordicos-a-retirada-ate-o-rio-e-os-nobres-que-nao-voltaram.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un brezal helado del norte de Alemania en invierno, sajones con escudos redondos y lanzas retrocediendo en desorden hacia un río oscuro, daneses con hachas y cotas de malla avanzando tras ellos, un noble de manto azul cayendo al agua, brezo seco y escarcha en el suelo y un cielo blanco y frío."
 fontes:
   - "Anales de Fulda, entrada del año 880"

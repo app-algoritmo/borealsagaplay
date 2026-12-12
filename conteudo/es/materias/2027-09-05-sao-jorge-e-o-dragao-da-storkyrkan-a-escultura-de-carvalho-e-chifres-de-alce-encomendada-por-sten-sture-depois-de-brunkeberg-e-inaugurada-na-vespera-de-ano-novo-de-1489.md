@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/sao-jorge-e-o-dragao-da-storkyrkan-a-escultura-de-carvalho-e-chifres-de-alce-encomendada-por-sten-sture-depois-de-brunkeberg-e-inaugurada-na-vespera-de-ano-novo-de-1489.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración del interior de una gran iglesia de ladrillo de Estocolmo, a la luz de las velas, donde una enorme escultura de madera muestra a un caballero con armadura sobre un caballo encabritado, lanza en mano, contra un dragón de lomo cubierto de púas de cuerno; en un grupo a su lado, una joven arrodillada en oración y un cordero, y fieles de capas oscuras miran desde abajo."
 fontes:
   - "Obras de referencia sobre «Saint George and the Dragon (Notke)» (encargo, inauguración en 1489, medidas, materiales, princesa y cordero, funciones, copia de 1912, atribución)"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/hingston-down-em-838-os-dinamarqueses-que-desembarcaram-entre-os-cornicos-a-alianca-contra-o-rei-egberto-de-wessex-e-a-ultima-batalha-entre-cornicos-e-saxoes-do-oeste.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una colina de brezal verde y granito en Cornualles con vientos fuertes, guerreros córnicos de escudos pintados y guerreros daneses de escudos redondos lado a lado, un ejército sajón de lanzas en alto subiendo la colina frente a ellos, barcos de proa tallada en la playa al fondo y nubes bajas sobre el mar."
 fontes:
   - "Texto de referencia sobre la batalla de Hingston Down, de 838"

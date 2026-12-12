@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-29
 imagem: "/estatico/img/materias/mannen-casa.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una casa noruega de troncos con tejado de turba, una vaca colgada de una cuerda junto a la chimenea y un hombre de camisa blanca izado por el otro extremo de la cuerda, mientras una mujer con pañuelo en la cabeza llega corriendo al patio con un cuchillo en la mano y un cerdo huye entre las gallinas"
 fontes:
   - "Peter Christen Asbjørnsen y Jørgen Moe, *Norske Folkeeventyr* (1841 a 1844), cuento «Mannen som skulle stelle hjemme»"

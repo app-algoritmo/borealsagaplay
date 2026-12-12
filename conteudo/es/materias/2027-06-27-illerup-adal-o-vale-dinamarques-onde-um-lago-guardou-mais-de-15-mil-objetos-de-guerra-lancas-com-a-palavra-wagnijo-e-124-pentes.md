@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/illerup-adal-o-vale-onde-um-lago-guardou-milhares-de-armas-sacrificadas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un lago tranquilo de orillas bajas al atardecer, con puntas de lanza, escudos redondos y peines de hueso dispuestos sobre una mesa de excavación en primer plano, y arqueólogos con ropa sencilla trabajando con pinceles junto a una zanja."
 fontes:
   - "Excavaciones en Illerup Ådal, en Jutlandia oriental, de 1950 a 1956 y de 1975 a 1985, y estudios posteriores del yacimiento"

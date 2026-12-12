@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-14
 imagem: "/estatico/img/materias/grettir-glamr.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un guerrero fuerte, en medio de un salón de madera con el techo derrumbándose, ante una figura pálida y alta caída de espaldas, cuyos ojos brillan bajo la luz de la luna que surge entre las nubes"
 fontes:
   - "Grettis saga Ásmundarsonar, capítulos 32 a 35 (siglo XIV), en traducción de William Morris y Eiríkr Magnússon, 1869"

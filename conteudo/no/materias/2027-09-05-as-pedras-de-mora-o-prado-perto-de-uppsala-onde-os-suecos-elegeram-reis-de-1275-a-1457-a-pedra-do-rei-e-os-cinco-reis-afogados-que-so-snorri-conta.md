@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/as-pedras-de-mora-o-prado-perto-de-uppsala-onde-os-suecos-elegeram-reis-de-1275-a-1457-a-pedra-do-rei-e-os-cinco-reis-afogados-que-so-snorri-conta.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en fuktig, flat eng nær Uppsala, tidlig på sommeren, med en folkemengde av menn i ullkapper som sitter og står i en halvsirkel, og i midten en stor flat stein omgitt av mindre, oppreiste steiner; på steinen løfter en mann i rød tunika hånden, mens en gammel mann med hvitt skjegg, lovsigemannen, taler foran ham; i det fjerne et kirketårn."
 fontes:
   - "Oppslagsverk om «Stones of Mora» (sted, ting, valg, steiner, ødeleggelse, Knivstas våpen)"

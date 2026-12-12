@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-28
 imagem: "/estatico/img/materias/hjuki-e-bil-seguem-a-lua.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos niños pequeños caminando por el cielo nocturno detrás de una luna llena, cargando al hombro una vara larga con un cubo de madera colgado; abajo, una fuente brilla entre árboles oscuros."
 fontes:
   - "Snorri Sturluson, Edda en prosa (Gylfaginning, capítulo 11, «Del Sol y de la Luna»)"

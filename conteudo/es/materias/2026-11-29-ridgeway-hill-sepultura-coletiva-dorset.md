@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-29
 imagem: "/estatico/img/materias/ridgeway-hill.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una excavación arqueológica en una colina verde al atardecer, con arqueólogos con ropa moderna arrodillados junto a una zanja rectangular, tiendas blancas al fondo, máquinas de obra detenidas y, a lo lejos, el mar en calma bajo nubes bajas"
 fontes:
   - "Louise Loe y otros, *\"Given to the Ground\": A Viking Age Mass Grave on Ridgeway Hill, Weymouth* (Dorset Natural History and Archaeological Society, 2014)"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-19
 imagem: "/estatico/img/materias/kaupang-mercado.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un puerto vikingo en una bahía tranquila con barcos de casco ancho fondeados, mercaderes pesando plata en una balanza de bronce ante una tienda de madera, cajas, pieles y vasijas de cerámica sobre un muelle, casas bajas y una colina verde al fondo"
 fontes:
   - "Dagfinn Skre (ed.), *Kaupang in Skiringssal* (resultados de las excavaciones de 2000 a 2003, Universidad de Oslo)"

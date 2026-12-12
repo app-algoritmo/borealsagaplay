@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/ismantorp-a-fortaleza-circular-de-oland-com-nove-portoes-95-casas-de-pedra-e-uma-teoria-sobre-para-que-ela-servia.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um grande anel de muralha baixa de pedra calcária no meio de uma floresta de Öland, visto de cima, com nove aberturas nas laterais e fileiras de fundações de casas pequenas dispostas como raios de roda em volta de uma praça central; luz verde entre as árvores e, no chão, musgo sobre as pedras."
 fontes:
   - "Verbete «Ismantorp Fortress», obra de referência"

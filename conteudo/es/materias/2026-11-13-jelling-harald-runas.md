@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-13
 imagem: "/estatico/img/materias/jelling-harald-runas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una gran piedra rúnica vikinga con inscripciones talladas en un campo verde de Dinamarca al amanecer, junto a un túmulo en forma de montículo"
 fontes:
   - "Museo Nacional de Dinamarca, página sobre la piedra de Jelling"

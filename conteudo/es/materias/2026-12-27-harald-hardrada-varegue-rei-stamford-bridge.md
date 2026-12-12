@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-27
 imagem: "/estatico/img/materias/harald-hardrada-stamford.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un guerrero nórdico muy alto, de capa roja y cota de malla, de pie en la proa de un barco de proa alta en un mar gris, mirando una costa verde de Inglaterra; al fondo, cientos de velas rayadas y una ciudad de cúpulas doradas dibujada en el horizonte, como recuerdo de Oriente."
 fontes:
   - "Obras de referencia sobre «Harald Hardrada» (nacimiento, Stiklestad, Rus', Guardia Varega, reinado, 1066, fuentes y epíteto)"

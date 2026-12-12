@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/o-fragmento-de-finnsburg-hnaef-e-os-sessenta-guerreiros-no-salao-sitiado.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de guerreros anglosajones con escudos redondos defendiendo la puerta doble de un gran salón de madera de noche, con las antorchas de los atacantes avanzando por la nieve y un jefe con capa roja de pie en la entrada, levantando la lanza."
 fontes:
   - "Obras de referencia en inglés, artículo «Fight at Finnsburg»"

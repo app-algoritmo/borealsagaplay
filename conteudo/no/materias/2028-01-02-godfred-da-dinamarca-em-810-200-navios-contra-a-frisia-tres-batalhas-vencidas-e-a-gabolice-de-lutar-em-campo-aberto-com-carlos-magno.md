@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/godfred-da-dinamarca-em-810-200-navios-contra-a-frisia-tres-batalhas-vencidas-e-a-gabolice-de-lutar-em-campo-aberto-com-carlos-magno.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en lav, flat kyst med kanaler, en enorm flåte av skip med enkle stavner og firkantede seil som kommer til stranda, danske krigere med runde skjold og spyd som går i land i formasjon, en mur av jord og tre langt unna på en grønn slette, måker på himmelen og klart sommerlys."
 fontes:
   - "Annales regni Francorum (Annalene for det frankiske riket), innføringene for årene 804 til 811"

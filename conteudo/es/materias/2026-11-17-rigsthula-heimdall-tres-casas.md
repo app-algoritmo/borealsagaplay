@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-17
 imagem: "/estatico/img/materias/rigsthula-casas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un viajero alto y de piel clara con capa gris llamando a la puerta de una humilde casa de turba, con otras dos casas al fondo, una de granja bien cuidada y otra de salón noble con columnas talladas, al atardecer"
 fontes:
   - "*Rígsþula*, poema nórdico antiguo conservado de forma incompleta en el manuscrito Codex Wormianus (hacia 1350)"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/dirraquio-18-de-outubro-de-1081-a-batalha-em-que-robert-guiscard-derrotou-aleixo-i-comneno-e-os-varegues-da-guarda-imperial-foram-destruidos.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una llanura de otoño ante una ciudad amurallada junto al mar, con dos grandes líneas de soldados que se encuentran; de un lado, caballeros normandos de cota de malla y lanzas bajas, del otro, hombres con hachas de mango largo y escudos redondos que avanzan delante de la línea imperial; al fondo, barcos en la bahía y una iglesia pequeña."
 fontes:
   - "Wikipedia en inglés: «Battle of Dyrrhachium (1081)»"

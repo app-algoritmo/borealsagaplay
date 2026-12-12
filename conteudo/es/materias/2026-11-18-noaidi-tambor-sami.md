@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-18
 imagem: "/estatico/img/materias/noaidi-tambor.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre sami de gorro azul y túnica con bordes rojos, sentado en una tienda de lona ante una pequeña hoguera, golpeando con un martillo de hueso un tambor ovalado de piel lleno de figuras pintadas, mientras un anillo de latón salta sobre ellas"
 fontes:
   - "Johannes Schefferus, *Lapponia* (1673)"

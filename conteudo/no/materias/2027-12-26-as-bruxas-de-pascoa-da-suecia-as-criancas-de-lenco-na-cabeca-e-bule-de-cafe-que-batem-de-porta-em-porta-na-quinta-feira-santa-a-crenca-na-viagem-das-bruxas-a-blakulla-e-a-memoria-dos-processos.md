@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/as-bruxas-de-pascoa-da-suecia-as-criancas-de-lenco-na-cabeca-e-bule-de-cafe-que-batem-de-porta-em-porta-na-quinta-feira-santa-a-crenca-na-viagem-das-bruxas-a-blakulla-e-a-memoria-dos-processos.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en svensk trehusgate i april, med to barn utkledd som gamle koner, med fargerike skaut, lange skjørt og malte kinn, ett med en kaffekanne og ett med en kost, som banker på døra til et rødt hus der en kvinne smiler, med smeltende snø på bakken."
 fontes:
   - "Oppslagstekst om påskeheksene i Sverige, i det åpne leksikonet"

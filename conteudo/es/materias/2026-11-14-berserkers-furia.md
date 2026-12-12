@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-14
 imagem: "/estatico/img/materias/berserker-furia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un guerrero nórdico vestido con una piel de oso, con los ojos desorbitados, mordiendo el borde de su propio escudo, ante una muralla de escudos enemiga en una playa"
 fontes:
   - "Þorbjörn Hornklofi, *Haraldskvæði* o *Hrafnsmál* (hacia el año 900)"

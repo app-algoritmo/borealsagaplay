@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-27
 imagem: "/estatico/img/materias/thorfinn-orcades-conde.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una isla de campos verdes y acantilados sobre el mar del Norte, con un conde nórdico de capa azul y pelo oscuro de pie en la proa de un barco, mirando hacia una playa donde hay otra flota fondeada; al fondo, las ruinas de una pequeña iglesia de piedra en un islote unido a la tierra por una franja de arena."
 fontes:
   - "Obras de referencia sobre «Thorfinn the Mighty» (padres, reinado, Karl Hundason, Rögnvald, Roma, muerte, tabla «tradición frente a corroboración»)"

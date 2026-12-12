@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/geysir-o-geiser-da-islandia-que-deu-nome-a-todos-os-outros-do-verbo-nordico-jorrar-ao-ano-de-1294.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en islandsk dal med damp og lys jord, med en høy søyle av kokende vann som stiger opp fra et rundt basseng av hvit stein mot den blå himmelen; i forgrunnen ser reisende i ullkapper på på avstand, og i bakgrunnen spruter en mindre kilde med korte mellomrom."
 fontes:
   - "Britannica: «Geysir»"

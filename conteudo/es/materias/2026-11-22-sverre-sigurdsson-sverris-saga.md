@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-22
 imagem: "/estatico/img/materias/sverre-rei.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre de mediana edad, de barba corta y mirada firme, con un manto sencillo y una corona pequeña, de pie ante una fila de soldados con escudos de madera y botas envueltas en corteza de abedul, en una colina fría con fiordos al fondo"
 fontes:
   - "*Sverris saga*, ed. Gustav Indrebø (Det Norske Historiske Kildeskriftfond, 1920)"

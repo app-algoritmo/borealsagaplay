@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-07
 imagem: "/estatico/img/materias/bardar-saga-snaefellsjokull.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un glaciar de cima redondeada sobre una península costera de Islandia, con una figura alta de capucha gris y un largo bastón con gancho caminando por la nieve; abajo, en la costa, una casa de turba y un pequeño bloque de hielo a la deriva en el mar, y a lo lejos el contorno de un caballo."
 fontes:
   - "Obras de referencia sobre «Bárðar saga Snæfellsáss» (argumento, Gestr, Raknarr, datación, manuscritos, ediciones)"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-31
 imagem: "/estatico/img/materias/pedra-de-kensington-minnesota.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor grå steinhelle dekket av runer, lent mot en prærie i Minnesota ved solnedgang, midt ute på marka; en bonde med bredbremmet hatt og en spade ved siden av ser på steinen, mens en forsker med briller undersøker runene med et forstørrelsesglass i bakgrunnen."
 fontes:
   - "Oppslagsverk om «Kensington Runestone» (funnet i 1898, Olof Ohman, innskriften, undersøkelsene i 1899 og 1910, Holand, Smithsonian i 1948, Moltke, Wahlgren, Blegen, Wolter, konsensus, museet i Alexandria)"

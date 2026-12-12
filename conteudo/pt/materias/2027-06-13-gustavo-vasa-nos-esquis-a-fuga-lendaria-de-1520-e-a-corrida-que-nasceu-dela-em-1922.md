@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/gustavo-vasa-nos-esquis-e-a-origem-da-corrida-vasaloppet.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um homem de capa e gorro de lã deslizando de esquis por uma floresta nevada da Suécia, seguido de dois esquiadores velozes ao longe, sob um céu de inverno pálido, sem sangue e sem armas à vista."
 fontes:
   - "Obras de referência em inglês, artigos sobre Gustavo Vasa e Vasaloppet"

@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/os-irmaos-de-bakki-os-tres-tolos-islandeses-o-balde-de-sol-e-a-lua-que-parecia-um-navio-de-guerra.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma casa de turfa sem janelas no norte da Islândia ao entardecer, com três irmãos de gorro e casaco de lã diante da porta; um deles carrega um balde de madeira cheio de luz dourada e outro aponta assustado para uma lua cheia enorme sobre as montanhas, enquanto um cavalo marrom espera ao lado."
 fontes:
   - "Recontos em inglês do conto «Bakkabræður», publicados em 2011 (blog «Reading in Reykjavík») e em 2017 (jornal «Post-Journal»)"

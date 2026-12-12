@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/florvag-em-1194-os-birkebeiner-de-sverre-atacaram-antes-do-amanhecer-perderam-a-bandeira-e-uma-corrente-forte-virou-a-mare-contra-os-eyjarskeggjar.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en smal vik på kysten nær Bergen ved daggry, titalls norrøne krigsskip side om side, noen høyere enn andre, krigere med skjold og spyd som kjemper fra dekk til dekk, ødelagte årer som flyter, en sterk strøm som drar skip mot midten av bukta, røyk og vintertåke over åsene."
 fontes:
   - "Sverres saga, hovedkilden om slaget, skrevet på Sverres side"

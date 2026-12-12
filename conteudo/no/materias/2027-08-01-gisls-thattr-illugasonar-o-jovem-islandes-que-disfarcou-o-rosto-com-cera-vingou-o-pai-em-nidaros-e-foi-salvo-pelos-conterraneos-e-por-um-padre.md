@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/gisls-thattr-illugasonar-o-jovem-islandes-com-cera-no-rosto-e-a-fuga-de-barco-em-nidaros.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ung norrøn mann med ansikt merket av herdet voks som hopper inn i en liten båt full av ved på en elvegate i en norsk trebyen ved daggry, med en liten båtfører som ror, en såret kriger som ligger i gaten bak og en prest i mørk kjortel som løper etter en gruppe væpnede menn."
 fontes:
   - "Gísls þáttr Illugasonar, norrøn tekst tilgjengelig på heimskringla.no"

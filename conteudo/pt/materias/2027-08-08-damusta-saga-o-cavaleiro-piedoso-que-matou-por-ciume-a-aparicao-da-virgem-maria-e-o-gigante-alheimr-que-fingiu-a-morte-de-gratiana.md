@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/damusta-saga-o-cavaleiro-piedoso-que-matou-por-ciume-a-virgem-maria-e-o-gigante-alheimr.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um cavaleiro de armadura clara e manto azul, de joelhos diante de uma capela de pedra à noite, com a Virgem Maria, de manto azul e coroa de estrelas, pairando em luz suave sobre ele, e ao fundo, atrás da capela, um gigante de pele cinzenta e barba escura segurando um frasco de vidro."
 fontes:
   - "Marianne E. Kalinke e P. M. Mitchell, Bibliography of Old Norse-Icelandic Romances (Cornell University Press, 1985)"

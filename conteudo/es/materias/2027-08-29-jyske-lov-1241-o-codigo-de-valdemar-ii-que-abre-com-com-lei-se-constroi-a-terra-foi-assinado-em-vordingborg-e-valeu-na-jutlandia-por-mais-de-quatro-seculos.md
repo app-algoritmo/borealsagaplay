@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/jyske-lov-1241-o-codigo-de-valdemar-ii-que-abre-com-com-lei-se-constroi-a-terra-foi-assinado-em-vordingborg-e-valeu-na-jutlandia-por-mais-de-quatro-seculos.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran salón de piedra de un castillo danés, con ventanas altas y luz clara, donde un rey de barba gris y corona dorada levanta un gran pergamino ante una fila de nobles y obispos de túnicas coloridas; sobre la mesa, un tintero, plumas de ganso y un cáliz, y en la pared, un tapiz de cacerías."
 fontes:
   - "Lex.dk, entrada «Jyske Lov» (1241, Vordingborg, estructura, prólogo, fuentes canónicas, manuscritos, traducciones, vigencia hasta 1683 y, en Sønderjylland, hasta 1900)"

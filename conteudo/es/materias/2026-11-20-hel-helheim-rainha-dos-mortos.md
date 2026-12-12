@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-20
 imagem: "/estatico/img/materias/hel-ponte.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer alta con la mitad del rostro pálida y la mitad azul oscura, de pie ante un gran salón de piedra oscura bajo un cielo gris, con un puente cubierto de oro sobre un río negro al fondo y un pequeño jinete que llega"
 fontes:
   - "Snorri Sturluson, *Edda en prosa* (*Gylfaginning*, capítulos sobre Hel y sobre el viaje de Hermóðr, hacia 1220)"

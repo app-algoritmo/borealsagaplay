@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/a-pedra-de-dynna-em-hadeland-os-tres-reis-magos-a-cavalo-e-a-inscricao-de-gunnvor-que-mandou-fazer-uma-ponte-em-memoria-da-filha-astrid.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en høy rosa sandsteins runestein reist ved en sti på Hadeland, med tre utskårne ryttere under en stjerne og rader av runer langs kanten; i forgrunnen står en kvinne i blå kappe og hvitt skaut foran steinen, ved siden av en liten trebro over en bekk; i bakgrunnen ligger jorder, en gård og et vann under en klar ettermiddagshimmel."
 fontes:
   - "Store norske leksikon, oppslag «Dynnasteinen» (Dynna, Gran, Hadeland, N 68)"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/a-pedra-de-bjorketorp-a-maldicao-em-runas-contra-quem-a-quebrar.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en høy, smal runestein mellom to glatte menhirer på en gresseng i morgengryet, med runer risset inn i flaten og mose ved foten, lave trær bak og tynn tåke langs bakken."
 fontes:
   - "Björketorp-innskriften (Blekinge, Sverige), på urnordisk, 500- eller 600-tallet, sammen med Stentoften, Istaby og Gummarp i samme område"

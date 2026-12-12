@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-29
 imagem: "/estatico/img/materias/harbard-barqueiro.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un estrecho de aguas oscuras al atardecer, con un hombre fuerte de barba rojiza parado en la orilla y, al otro lado, un barquero de barba gris y sombrero ancho, de pie en un pequeño barco, ambos con los brazos abiertos como quien discute, con montañas al fondo"
 fontes:
   - "*Edda poética*, *Hárbarðsljóð* (Codex Regius, hacia 1270, y fragmento AM 748 I 4to)"

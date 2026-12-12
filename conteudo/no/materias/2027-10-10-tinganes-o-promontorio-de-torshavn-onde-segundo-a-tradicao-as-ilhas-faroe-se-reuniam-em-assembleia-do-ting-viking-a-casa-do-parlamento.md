@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/tinganes-o-promontorio-de-torshavn-onde-segundo-a-tradicao-as-ilhas-faroe-se-reuniam-em-assembleia-do-ting-viking-a-casa-do-parlamento.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et nes av mørk stein i en bukt, dekket av trehus med gresstak og vegger malt i rødt og svart, mellom to havner; på berget gamle risp som markerer sitteplasser, og øverst en liten festning av stein; trebåter ankret i stille vann og en himmel med lave skyer."
 fontes:
   - "Færøyenes regjering (government.fo): «Tinganes – a brief historical guide»"

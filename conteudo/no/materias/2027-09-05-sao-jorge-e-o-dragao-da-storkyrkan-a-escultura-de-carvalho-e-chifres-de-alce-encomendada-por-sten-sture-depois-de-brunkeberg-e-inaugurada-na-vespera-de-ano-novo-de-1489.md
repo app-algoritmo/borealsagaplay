@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/sao-jorge-e-o-dragao-da-storkyrkan-a-escultura-de-carvalho-e-chifres-de-alce-encomendada-por-sten-sture-depois-de-brunkeberg-e-inaugurada-na-vespera-de-ano-novo-de-1489.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av det indre av en stor teglsteinskirke i Stockholm, i levende lys, hvor en enorm treskulptur viser en ridder i rustning på en stigende hest, med lansen i hånden, mot en drage med ryggen full av hornpigger; i en gruppe ved siden av en ung kvinne som ber på knærne og et lam, og kirkegjengere i mørke kapper ser opp nedenfra."
 fontes:
   - "Oppslagsverk om «Saint George and the Dragon (Notke)» (bestilling, innvielse i 1489, mål, materialer, prinsesse og lam, funksjoner, kopi fra 1912, tilskrivning)"

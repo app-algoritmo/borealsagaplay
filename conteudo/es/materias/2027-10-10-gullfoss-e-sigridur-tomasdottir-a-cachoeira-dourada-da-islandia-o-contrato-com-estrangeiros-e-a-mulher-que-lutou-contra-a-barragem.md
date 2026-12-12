@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/gullfoss-e-sigridur-tomasdottir-a-cachoeira-dourada-da-islandia-o-contrato-com-estrangeiros-e-a-mulher-que-lutou-contra-a-barragem.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una gran cascada en dos escalones que cae en un cañón estrecho de roca oscura, con bruma que sube; en la orilla, una mujer con falda larga y chal, de pie, mira con firmeza el agua, con una carpeta de papeles en la mano y una casa de turba al fondo; a su lado, un monumento de piedra con un relieve de su rostro."
 fontes:
   - "Agencia Ambiental de Islandia (umhverfisstofnun.is): «Gullfoss: culture and history»"

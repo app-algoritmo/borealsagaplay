@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/a-peste-negra-chega-a-noruega-em-1349-o-navio-ingles-que-atracou-no-vagen-em-bergen-o-padre-islandes-einar-haflidason-que-contou-a-historia-os-oitenta-mortos-levados-a-uma-igreja-num-so-dia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración del puerto de Bergen en otoño, con un barco de comercio de casco ancho y vela cuadrada junto a las casas de madera del muelle, niebla baja sobre el agua, pocas personas en la calle mojada y montañas oscuras al fondo."
 fontes:
   - "Texto de referencia sobre la peste negra en Noruega, de una enciclopedia noruega"

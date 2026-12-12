@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/westness-em-rousay-o-cemiterio-nordico-das-orcades-o-tumulo-de-uma-mulher-com-duas-fibulas-e-os-barcos-enterrados-no-seculo-ix.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una ladera verde junto al mar en una isla escocesa, con un cementerio de pequeñas fosas y dos barcos de madera enterrados hasta el borde; en primer plano, dos grandes fíbulas ovaladas de bronce y una pequeña fíbula de estilo celta sobre un paño; al fondo, una casa larga de piedra y turba y el mar en calma."
 fontes:
   - "Registro del sitio «Westness, Rousay», Canmore (Historic Environment Scotland)"

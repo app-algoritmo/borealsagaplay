@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/hjalti-skeggjason-o-chefe-banido-no-althing-por-um-verso-sobre-freyja-e-a-lei-unica-do-ano-1000.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um chefe islandês de capa azul e barba curta a cavalo, à frente de um grupo armado que desce uma encosta rumo a uma planície com uma grande fenda de rocha, sob um céu de verão com nuvens baixas."
 fontes:
   - "Njáls saga e Kristni saga (Islândia, século XIII), nos episódios da conversão e do Althing do ano 1000"

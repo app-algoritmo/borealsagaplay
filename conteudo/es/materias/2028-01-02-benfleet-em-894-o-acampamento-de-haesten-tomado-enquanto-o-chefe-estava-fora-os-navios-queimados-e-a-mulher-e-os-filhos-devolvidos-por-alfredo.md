@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/benfleet-em-894-o-acampamento-de-haesten-tomado-enquanto-o-chefe-estava-fora-os-navios-queimados-e-a-mulher-e-os-filhos-devolvidos-por-alfredo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un campamento vikingo fortificado junto a un arroyo de marea, con una empalizada de madera, tiendas y barcos varados en el barro, guerreros sajones y londinenses entrando por la puerta con escudos en alto, hogueras encendidas, humo subiendo de los cascos quemados y fardos de telas y utensilios apilados en el patio."
 fontes:
   - "Crónica Anglosajona, entradas de los años 893 y 894"

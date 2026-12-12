@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/a-estatueta-de-eyrarland-o-pequeno-homem-de-bronze-sentado-o-martelo-em-forma-de-cruz-e-a-duvida-se-e-thor-ou-uma-peca-de-jogo.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma vitrine de museu com luz suave, mostrando uma pequena estatueta de bronze de um homem barbudo sentado numa cadeira, segurando com as duas mãos um martelo de cabo curto cuja cabeça tem formato de cruz; ao fundo, desfocados, aparecem a silhueta de um fiorde coberto de neve numa fotografia antiga e uma etiqueta de museu escrita à mão."
 fontes:
   - "Museu Nacional da Islândia (Þjóðminjasafn): exposição «Making of a Nation»"

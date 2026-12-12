@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-31
 imagem: "/estatico/img/materias/batalha-de-fulford-1066.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una batalla al amanecer junto a un río y a un pantano: de un lado, guerreros noruegos con escudos redondos y hachas avanzan en filas; del otro, ingleses de cota de malla retroceden entre juncos y barro; al fondo, la silueta de una ciudad amurallada y una flota de barcos largos anclados en un río."
 fontes:
   - "Obras de referencia sobre «Battle of Fulford» (fecha, Harald Hardrada, Tostig, Edwin y Morcar, río Ouse, pantano de Fordland, Riccall, York, Stamford Bridge, Hastings, cifras, Orderico Vital)"

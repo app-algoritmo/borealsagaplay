@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/ljosvetninga-saga-gudmundr-e-os-ljosvetningar.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor trehall i en dal i Nord-Island, der en høvding i blå kappe med en gullring på armen argumenterer stående foran en gruppe væpnede menn, mens en gammel mann med hette i et hjørne ser ut til å sove med hodet hvilende i hånden."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Ljósvetninga saga»"

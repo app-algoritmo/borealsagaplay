@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-16
 imagem: "/estatico/img/materias/heimdall-bifrost.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un guerrero de armadura clara en lo alto de una fortaleza de roca, sosteniendo un gran cuerno, junto a un puente de arcoíris que cruza el cielo sobre un valle de nubes"
 fontes:
   - "Völuspá, Völuspá hin skamma y Rígsþula (Edda poética)"

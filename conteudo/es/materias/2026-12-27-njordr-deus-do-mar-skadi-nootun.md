@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-27
 imagem: "/estatico/img/materias/njordr-deus-mar-nootun.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una ensenada nórdica al amanecer, con un dios de barba clara y capa azul de pie en la proa de un barco de pesca, extendiendo la mano hacia el viento que hincha la vela; al fondo, una casa de madera a la orilla del agua con gaviotas alrededor y, en lo alto de una montaña nevada lejana, la silueta de una mujer con esquís y arco."
 fontes:
   - "Obras de referencia sobre «Njörðr» (atestaciones en la Edda poética, en la Edda en prosa y en la Heimskringla; matrimonio con Skaði; etimología; debate académico)"

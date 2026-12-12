@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/o-voo-do-dirigivel-norge-em-1926-amundsen-ellsworth-e-nobile-saem-de-svalbard-passam-sobre-o-polo-norte-e-pousam-no-alasca-tres-dias-depois.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et langt sølvfarget luftskip som flyr lavt over et hav av ujevn is, med en liten gondol under og propeller på sidene, og noen mennesker som ser ut gjennom små vinduer, med tre flagg i ulike farger som faller gjennom luften mot isen, under en himmel med lyse skyer og lav sol."
 fontes:
   - "Wikipedia, oppslaget «Norge (airship)»"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/sutton-hoo-o-navio-de-27-metros-enterrado-em-suffolk-o-capacete-e-o-rei-que-ninguem-achou.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et stort tre-skip med høy stavn gravlagt i en grøft på åpen mark, sett ovenfra, med en arkeolog i flat lue som knær ved siden av en jernnagle, en bronsehjelm som skinner i nærheten og sommerhimmel bak."
 fontes:
   - "Basil Browns utgravinger (1938–1939) ved Sutton Hoo og senere rapporter, nå i British Museum"

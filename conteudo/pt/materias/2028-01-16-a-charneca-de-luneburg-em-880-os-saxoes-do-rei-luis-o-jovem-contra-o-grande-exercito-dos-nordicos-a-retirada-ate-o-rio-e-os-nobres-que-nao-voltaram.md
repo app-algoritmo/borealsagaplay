@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/a-charneca-de-luneburg-em-880-os-saxoes-do-rei-luis-o-jovem-contra-o-grande-exercito-dos-nordicos-a-retirada-ate-o-rio-e-os-nobres-que-nao-voltaram.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma charneca gelada do norte da Alemanha no inverno, saxões de escudos redondos e lanças recuando em desordem em direção a um rio escuro, dinamarqueses de machados e cotas de malha avançando atrás deles, um nobre de manto azul caindo na água, urzes secas e geada no chão e um céu branco e frio."
 fontes:
   - "Anais de Fulda, entrada do ano de 880"

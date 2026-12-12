@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/halfdan-o-negro-o-rei-que-se-afogou-no-gelo-do-lago-rand-o-sonho-dos-cachos-de-cabelo-e-o-corpo-dividido-em-quatro-tumulos.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en rekke trekjelker som krysser en islagt sjø om våren i skumringen, med sprukket mørk is foran, redde hester, skjeggete menn i kapper som holder tømmene, blålige fjell i bakgrunnen og svart vann som viser seg i en åpning i isen."
 fontes:
   - "Snorre Sturluson, Heimskringla, «Halfdanar saga svarta» (omkring 1230)"

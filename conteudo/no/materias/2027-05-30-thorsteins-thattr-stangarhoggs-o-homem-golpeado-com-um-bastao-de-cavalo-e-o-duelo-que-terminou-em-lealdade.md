@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/thorsteins-thattr-stangarhoggs-o-duelo-no-monte.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av to menn som duellerer ved en jordhaug på Island, en yngre med lyst hår og et merke i pannen, en eldre og bredskuldret, begge med sverd i hånden og med trebeskjold som allerede er splittet, under en himmel med lave skyer."
 fontes:
   - "Jason Doctor, «The saga of Þorsteinn Staff-Struck», Icelandic Roots (november 2021)"

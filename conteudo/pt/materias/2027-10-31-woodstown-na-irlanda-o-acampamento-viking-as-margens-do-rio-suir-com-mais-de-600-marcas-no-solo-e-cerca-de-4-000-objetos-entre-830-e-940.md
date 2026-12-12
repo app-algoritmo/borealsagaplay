@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/woodstown-na-irlanda-o-acampamento-viking-as-margens-do-rio-suir-com-mais-de-600-marcas-no-solo-e-cerca-de-4-000-objetos-entre-830-e-940.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um campo verde junto a um rio largo na Irlanda, com valas escuras desenhando um grande recinto na terra, pequenas oficinas de madeira dentro dele, pesos de balança e pedaços de prata sobre um pano e um barco de remos puxado à margem; ao fundo, colinas suaves sob um céu nublado."
 fontes:
   - "National Monuments Service, Irlanda, informação sobre o sítio de Woodstown, Co. Waterford"

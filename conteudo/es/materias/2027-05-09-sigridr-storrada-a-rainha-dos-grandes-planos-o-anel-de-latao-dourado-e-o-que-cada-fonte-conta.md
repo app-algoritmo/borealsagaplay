@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/sigridr-o-anel-dourado-falso.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer con capa larga y corona sencilla, sentada a la mesa de madera de un salón, examinando de cerca un gran anillo dorado que un orfebre con delantal sostiene a la luz de una vela, mientras un hombre alto con capa azul observa desde el fondo con los brazos cruzados."
 fontes:
   - "Obras de referencia en inglés, artículo «Sigrid the Haughty», con los pasajes de Heimskringla (Haralds saga gráfeldar, Óláfs saga Tryggvasonar, Separate Saga of St. Olaf, Magnúss saga ins góða), Yngvars saga víðförla, Hervarar saga, Saxo Grammaticus, Thietmar de Merseburgo y Adán de Bremen"

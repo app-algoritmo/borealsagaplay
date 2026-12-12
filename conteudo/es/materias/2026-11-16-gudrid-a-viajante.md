@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-16
 imagem: "/estatico/img/materias/gudrid-viajante.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer de manto azul de pie en la proa de un barco vikingo, con la mirada puesta en un mar de icebergs bajo el sol bajo, y una vela cuadrada de rayas rojas detrás"
 fontes:
   - "Saga de Erik el Rojo (Eiríks saga rauða)"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/frojel-o-porto-viking-de-gotland-onde-se-refinava-prata-importada-com-contas-do-oriente-e-cristal-do-caucaso.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en skjermet vik på vestkysten av en øy i Østersjøen, med en vikingbåt med råseil trukket opp på en grusstrand og menn i tunikaer og luer som losser kasser, skinn og sekker; ved siden av et åpent verksted med en liten tent esse, skålvekter og en benk med halskjeder av rav- og karneolperler, under klar kveldshimmel."
 fontes:
   - "Archaeology (magasinet til Archaeological Institute of America): «Hoards of the Vikings» (2017)"

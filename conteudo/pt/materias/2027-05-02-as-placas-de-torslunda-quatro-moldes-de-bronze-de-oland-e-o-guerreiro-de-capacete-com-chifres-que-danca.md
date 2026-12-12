@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/torslunda-as-quatro-matrizes-de-bronze.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de quatro placas de bronze quadradas dispostas sobre um pano escuro: numa, dois guerreiros com capacetes de javali caminham com lanças, noutra, um homem com chifres dança ao lado de um homem coberto por pele de lobo, noutra, um homem segura um animal por uma corda, e na última, um homem fica entre dois ursos."
 fontes:
   - "Obras de referência em inglês, artigo \"Torslunda plates\", com a descrição dos quatro moldes, a datação e as interpretações"

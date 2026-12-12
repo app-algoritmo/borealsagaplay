@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/as-cores-dos-vikings-garanca-pastel-dos-tintureiros-musgo-de-clava-e-o-corante-amarelo-que-ninguem-identificou.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un patio de tintorería de una casa vikinga, con ollas de cobre sobre pequeñas hogueras, una mujer de pañuelo blanco que sumerge hilos de lana en un caldo rojo con un palo de madera, y madejas ya teñidas de rojo, azul, marrón y amarillo colgadas de una cuerda; a su lado, manojos de plantas secas y un cubo, y una casa de turba al fondo bajo un cielo despejado."
 fontes:
   - "Artículo «Blue Ribbon» (Vassar), síntesis de estudios científicos sobre los tintes de la era vikinga (800–1066) en el norte de Europa"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/o-exilio-do-arcebispo-jon-raude-em-1282-a-fuga-de-nidaros-para-skara-na-suecia-a-morte-em-21-de-dezembro-e-o-corpo-devolvido-um-ano-depois.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un camino nevado entre pinos al anochecer, donde dos clérigos de capas oscuras y capuchas cabalgan deprisa hacia un bosque, el mayor llevando una cruz arzobispal envuelta en un paño, mientras detrás, a lo lejos, soldados con antorchas salen de una ciudad de piedra junto a un fiordo."
 fontes:
   - "Diplomatarium Norvegicum, documentos sobre el conflicto entre la Iglesia y el consejo de regencia (1280–1282)"

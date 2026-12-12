@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-12
 imagem: "/estatico/img/materias/tres-bodes.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración al estilo de libro infantil de tres machos cabríos de distintos tamaños cruzando un puente de madera, con un troll de ojos grandes asomando por debajo."
 fontes:
   - "Peter Christen Asbjørnsen y Jørgen Moe, *Norske Folkeeventyr* (Cuentos populares noruegos), publicado a partir de 1841"

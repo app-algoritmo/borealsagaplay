@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-14
 imagem: "/estatico/img/materias/ragnarok-batalha.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una llanura bajo un cielo oscuro y rojo, donde dioses nórdicos y un lobo gigante se enfrentan, con una serpiente marina al fondo y fuego en el horizonte"
 fontes:
   - "*Völuspá*, poema de la *Edda poética* (manuscrito Codex Regius, hacia 1270)"

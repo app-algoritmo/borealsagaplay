@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/stenkil-o-rei-sueco-entre-uppsala-e-sigtuna-a-hervarar-saga-adao-de-bremen-o-bispado-o-templo-e-a-guerra-civil-que-veio-depois-dele.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un rey de barba gris y capa azul sentado en un banco de madera entre dos construcciones: a la izquierda, un gran templo de techo dorado entre árboles altos; a la derecha, una iglesia de madera recién levantada con una cruz; ante él, un clérigo y un hombre de armas de pie, cada uno a un lado."
 fontes:
   - "Wikipedia en inglés: «Stenkil»"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/vadmal-o-tecido-de-la-que-era-dinheiro-na-islandia-a-medida-de-seis-covados-e-as-mulheres-que-o-teciam.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración del interior de una casa de turba islandesa con un gran telar vertical con pesas de piedra, ante el cual una mujer con vestido de lana y toca teje una pieza de paño gris en sarga; a su lado, otra mujer extiende un rollo de tela sobre una mesa y lo mide con una vara de madera marcada, mientras un mercader con capa observa, a la luz de una lámpara de piedra."
 fontes:
   - "Michèle Hayeur Smith: «Thorir's bargain: gender, vaðmál and the law», World Archaeology (2014)"

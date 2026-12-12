@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/o-tumulo-de-kivik-o-maior-monumento-funerario-da-idade-do-bronze-na-escandinavia-dez-lajes-gravadas-e-uma-procissao-com-trombas-lur.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor rund steinrøys ved Østersjøen i skumringen, med en åpning i flanken som viser en kiste av grå steinheller; på hellene ser man innrisset et skip, en vogn med eikehjul og en rekke skikkelser i lange tunikaer, og en gruppe små mennesker nærmer seg røysen mens de blåser i lange, krumme bronsehorn."
 fontes:
   - "Store norske leksikon, «Kivikgraven» (funnet i 1748, oppbygning, ristninger, undersøkelsen i 1931)"

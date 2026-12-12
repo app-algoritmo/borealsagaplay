@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/parcevals-saga-ok-valvens-thattr-o-jovem-parceval-e-a-pergunta-que-nao-fez-no-castelo-do-rei-ferido.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un joven caballero de cabello rubio y armadura sencilla ante la puerta de un castillo al anochecer, mirando una fila de personas que cruza un salón iluminado al fondo, con una lanza que sangra y una doncella con un plato dorado, mientras él, callado, sujeta las riendas del caballo."
 fontes:
   - "Marianne E. Kalinke y P. M. Mitchell, Bibliography of Old Norse-Icelandic Romances (Cornell University Press, 1985)"

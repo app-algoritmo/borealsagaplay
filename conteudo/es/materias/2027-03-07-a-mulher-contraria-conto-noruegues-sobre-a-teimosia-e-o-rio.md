@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-07
 imagem: "/estatico/img/materias/mulher-contraria-rio.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un campo de trigo dorado a orillas de un río de aguas claras, donde un campesino de camisa blanca busca de rodillas en la orilla, mirando río arriba, mientras, a lo lejos, cerca de una pequeña cascada, algo claro flota contra la corriente; vecinos con varas de arrastre bajan por la orilla al fondo."
 fontes:
   - "Entrada «The Contrary-Minded Woman», obra de referencia"

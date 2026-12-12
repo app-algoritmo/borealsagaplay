@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/aslaug-kraka-a-cebola-e-a-rede.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ung kvinne med langt hår som er pakket inn i et fiskenett som dekker skuldre og armer, med en løk mellom tennene og en hund ved siden av seg, som står foran en mann i rød kappe og enkel krone ved kanten av en fjord, med det lave torvhuset på en gård i bakgrunnen."
 fontes:
   - "Engelskspråklig Oppslagsverk om artikkelen «Aslaug», med opplysningene fra Snorres Edda, Vølsunga saga og sagaen om Ragnar Lodbrok og analysen til Marilyn Jurich (1998)"

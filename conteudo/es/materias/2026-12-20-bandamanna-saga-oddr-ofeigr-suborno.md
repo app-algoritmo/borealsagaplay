@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-20
 imagem: "/estatico/img/materias/bandamanna-oddr-ofeigr.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un valle islandés con un gran campamento de tiendas de piedra y turba durante la asamblea, y un anciano de capa oscura y bastón conversando en voz baja con dos hombres al pie de una roca; al fondo, un joven de gesto contrariado que viene de una granja y la luz clara de un día de verano sobre el lago y las montañas."
 fontes:
   - "Obras de referencia sobre «Bandamanna saga» (resumen, manuscritos, datación y bibliografía)"

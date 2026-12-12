@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-21
 imagem: "/estatico/img/materias/toponimos-danelaw-mapa.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un mapa antiguo de la costa este de Inglaterra, con pequeños círculos que marcan poblados y, junto a cada uno, un nombre terminado en -by, -thorpe o -thwaite escrito a mano; alrededor del mapa, olas y un barco de proa alta."
 fontes:
   - "viking.no, texto sobre topónimos escandinavos en Inglaterra (elementos, Danelaw, concentración en Lincolnshire)"

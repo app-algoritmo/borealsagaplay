@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/skogafoss-e-o-bau-de-thrasi-a-cachoeira-de-60-metros-do-sul-da-islandia-o-tesouro-sob-a-agua-e-o-anel-na-porta-da-igreja.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma cachoeira larga e alta caindo reta sobre uma bacia de água clara no sul da Islândia, com um paredão de rocha verde e musgo dos lados; na margem, três homens de capa e corda tentam puxar um baú escuro meio submerso, e um deles segura um grande anel de ferro solto; ao fundo, uma pequena igreja de madeira com uma porta escura."
 fontes:
   - "Agência Ambiental da Islândia (ust.is): texto sobre Skógafoss e o baú de Þrasi"

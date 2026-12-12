@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-06
 imagem: "/estatico/img/materias/magnus-ulster-1103.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una playa irlandesa al amanecer, con un drakar varado y guerreros noruegos de escudos redondos avanzando por un campo de hierba; entre la vegetación baja, lanceros irlandeses escondidos preparan una emboscada, mientras un rey de capa roja y piernas al descubierto mira hacia atrás."
 fontes:
   - "Snorri Sturluson, *Heimskringla*, «Saga de Magnus Pies Descalzos» (hacia 1230; trad. Lee M. Hollander, University of Texas Press, 1964)"

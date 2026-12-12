@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/jarlmanns-saga-ok-hermanns-os-irmaos-de-criacao-a-noiva-de-miklagardr-e-a-danca-dos-elfos.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en gruppe langhårede alver i lyse klær som danser i ring hånd i hånd på en måneopplyst gressplen, foran en ung ridder i rød kappe som ser på på avstand, og et portrett av en mann malt på pergament som ligger på en stein, i en islandsk bjørkelund."
 fontes:
   - "Agnete Loth (utg.), Late Medieval Icelandic Romances (Editiones Arnamagnæanæ, serie B, København, 1962–1965)"

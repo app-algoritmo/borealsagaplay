@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-07
 imagem: "/estatico/img/materias/aurvandil-dedo-estrela.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gigante de barba pelirroja, con un martillo en la cintura, vadeando un río ancho y helado bajo un cielo oscuro, con una cesta de mimbre a la espalda; de la cesta sale un pie descalzo y, en lo alto, una estrella blanca brilla entre bloques de hielo a la deriva."
 fontes:
   - "Snorri Sturluson, Edda prosaica (Skáldskaparmál), según el resumen de la entrada «Aurvandill» de las obras de referencia"

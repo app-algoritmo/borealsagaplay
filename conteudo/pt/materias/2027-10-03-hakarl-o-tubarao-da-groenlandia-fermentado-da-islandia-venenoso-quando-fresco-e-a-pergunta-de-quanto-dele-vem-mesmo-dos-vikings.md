@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/hakarl-o-tubarao-da-groenlandia-fermentado-da-islandia-venenoso-quando-fresco-e-a-pergunta-de-quanto-dele-vem-mesmo-dos-vikings.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um galpão de madeira na costa islandesa, com pedaços de carne clara de tubarão pendurados em ripas ao vento do mar; no chão, uma cova rasa coberta de pedras e cascalho, e dois homens de lã grossa cortam cubos de carne numa tábua, ao lado de um copinho de bebida clara, enquanto a neve cai lá fora."
 fontes:
   - "Gastro Obscura (Atlas Obscura): «Hákarl»"

@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-07
 imagem: "/estatico/img/materias/rindr-mae-de-vali.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer de pie ante un árbol de corteza clara, con una astilla de madera marcada con signos rayados caída a sus pies; al fondo, una figura con capucha y sombrero de alas anchas espera entre troncos de abedules, en un invierno de cielo gris."
 fontes:
   - "Obras de referencia sobre «Rindr» (Gylfaginning, Sigurðardrápa de Kormákr Ögmundarson, Baldrs draumar, Grógaldr, Gesta Danorum de Saxo, etimología)"

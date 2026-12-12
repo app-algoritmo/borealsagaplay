@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/ivens-saga-o-cavaleiro-iven-a-fonte-encantada-e-o-leao-na-versao-nordica-de-chretien.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ridder i ringbrynje og blå kappe til hest ved siden av en stor gyllen løve, foran en steinkilde under en furu i en lysning i skogen, med et metallkar som henger i en kjede over vannet og tordenskyer som samler seg bak trærne."
 fontes:
   - "Marianne E. Kalinke, King Arthur, North-by-Northwest: The Matière de Bretagne in Old Norse-Icelandic Romances (Museum Tusculanum, København, 1981)"

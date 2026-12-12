@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/cimbros-e-teutoes-120-a-101-a-c-o-povo-que-saiu-da-jutlandia-derrotou-roma-em-noreia-e-arausio-e-foi-vencido-por-mario-em-aquae-sextiae-e-vercellae.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una larga fila de carros de bueyes cubiertos de cuero cruzando una llanura de hierba alta al amanecer, con hombres de capa de lana y escudos redondos de madera caminando al lado, mujeres y niños en los carros, caballos de carga, montañas nevadas al fondo y un cielo pálido con nubes bajas."
 fontes:
   - "Plutarco, Vida de Mario"

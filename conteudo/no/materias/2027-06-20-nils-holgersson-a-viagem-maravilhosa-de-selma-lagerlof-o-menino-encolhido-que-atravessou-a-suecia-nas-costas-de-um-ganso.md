@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/nils-holgersson-o-menino-encolhido-que-atravessou-a-suecia-nas-costas-de-um-ganso.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en bitteliten gutt i bondeklær og hvit lue som rir på en stor hvit gås i flukt over et lappeteppe av svenske jorder, innsjøer og skoger, med en flokk villgjess foran."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «The Wonderful Adventures of Nils»"

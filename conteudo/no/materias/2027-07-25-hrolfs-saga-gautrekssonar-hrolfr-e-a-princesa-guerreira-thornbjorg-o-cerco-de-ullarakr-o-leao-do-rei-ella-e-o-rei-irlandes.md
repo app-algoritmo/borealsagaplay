@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/hrolfs-saga-gautrekssonar-hrolfr-e-a-princesa-guerreira-thornbjorg-o-cerco-de-ullarakr-e-o-rei-irlandes.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en festning av tre og stein på en høyde under beleiring, med et enormt angrepstårn av tre som skyves av norrøne krigere, forsvarere som kaster steiner og bøtter med vann og bek fra murene, en ung kvinnelig kriger i rustning og hjelm med sverdet i hånden i et tårn og bannere i vinden."
 fontes:
   - "Hrólfs saga Gautrekssonar, islandsk sagnasaga (fornaldarsaga), islandsk tekst fra Netútgáfan (snerpa.is) og i Guðni Jónsson og Bjarni Vilhjálmsson (red.), Fornaldarsögur Norðurlanda (Reykjavík, 1943–1944)"

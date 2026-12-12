@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/knud-lavard-o-duque-de-schleswig-morto-na-floresta-de-haraldsted-em-7-de-janeiro-de-1131-e-o-filho-que-nasceu-uma-semana-depois.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en bøkeskog midt på vinteren på øya Sjælland, med snø på greinene og svakt lys sent på ettermiddagen, der en rytter i blå kappe og hertugkrans stiger av hesten i en lysning; i bakgrunnen, mellom stammene, skimtes noen ridende menn som venter i stillhet, og lenger bort tårnet på en hvit romansk steinkirke."
 fontes:
   - "Oppslagsverk om «Canute Lavard» (fødsel, hertugdømmet Slesvig, drapet 7. januar 1131, gravlegging i Ringsted, helligkåring, kult)"

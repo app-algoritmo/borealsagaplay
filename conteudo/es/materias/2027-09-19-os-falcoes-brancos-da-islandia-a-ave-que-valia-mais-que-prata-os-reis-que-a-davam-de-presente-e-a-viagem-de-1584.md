@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/os-falcoes-brancos-da-islandia-a-ave-que-valia-mais-que-prata-os-reis-que-a-davam-de-presente-e-a-viagem-de-1584.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un barco mercante de madera en alta mar en la Edad Media, con perchas forradas de lana en la cubierta inferior y halcones blancos de pecho claro posados en ellas, encapuchados; un hombre de gorro ofrece trozos de carne a una de las aves, mientras otro revisa las plumas de una segunda, bajo un cielo gris con gaviotas a lo lejos."
 fontes:
   - "Artículo «The Norwegian medieval kings were known to give the best gifts: falcons» (ScienceNorway, 26 de marzo de 2022)"

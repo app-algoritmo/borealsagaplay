@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/danca-de-roda-das-ilhas-faroe-onde-a-balada-se-canta-de-mao-dada.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um círculo de homens e mulheres de mãos dadas dentro de um salão de madeira, com lamparinas acesas nas paredes, vestidos com trajes tradicionais de lã, os pés marcando o passo e um cantor à frente guiando a roda, numa noite de inverno."
 fontes:
   - "Hammershaimb, Færøsk Anthologi (1891), com as baladas faroesas"

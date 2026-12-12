@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/hornstrandir-e-a-raposa-do-artico-a-unica-mamifera-terrestre-nativa-da-islandia-e-a-reserva-sem-estradas-onde-ela-e-protegida.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en liten rev med blågrå pels og korte ører som står på en skråning av gress og stein over en rolig fjord, med flate fjelltopper i bakgrunnen og en liten båt ankret i det fjerne; nær et hi leker to valper, og en sjøfugl flyr over den klare sommerhimmelen."
 fontes:
   - "Guide to Iceland: «The Arctic Fox» (bestand, kosthold, jakt, Hornstrandir)"

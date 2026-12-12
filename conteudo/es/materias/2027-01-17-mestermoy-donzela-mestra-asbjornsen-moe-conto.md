@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-17
 imagem: "/estatico/img/materias/mestermoy-donzela-mestra-conto.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un establo de madera inmenso y sucio, en un escenario de cuento noruego, con una joven de pañuelo en la cabeza y falda roja que sostiene una escoba de ramas junto a un príncipe de abrigo azul que mira el montón de estiércol; por la puerta, al fondo, se ve la sombra de un gigante grande de barba oscura sobre un bosque de abetos."
 fontes:
   - "Obras de referencia sobre «The Master Maid» (Norske Folkeeventyr, Anne Godlid, tipo ATU 313, argumento, variantes, traducciones de Dasent y Lang)"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/turgeis-na-irlanda-por-volta-de-845-o-chefe-viking-dos-lagos-do-centro-a-captura-por-mael-sechnaill-e-o-afogamento-no-lago-owel.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran lago irlandés rodeado de juncos, niebla baja y colinas verdes, un barco largo vikingo de proa tallada anclado cerca de una isla pequeña con una empalizada de madera, guerreros irlandeses en pequeñas canoas excavadas acercándose en silencio, un monasterio de piedra con una cruz alta en la orilla y aves acuáticas volando."
 fontes:
   - "Anales del Ulster, entrada del año 845"

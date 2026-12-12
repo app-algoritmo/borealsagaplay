@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-28
 imagem: "/estatico/img/materias/urnes-portal-norte-entalhado.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una iglesia de madera oscura, de varios tejados superpuestos de tablas, a orillas de un fiordo bajo un cielo claro, con, en primer plano, una tabla de madera tallada en líneas finas, con animales y serpientes entrelazados en un dibujo de curvas elegantes."
 fontes:
   - "Obras de referencia sobre «Urnes Stave Church» (lugar, fechas, iglesias anteriores, fragmentos reaprovechados, estilo Urnes, lecturas del portal, UNESCO)"

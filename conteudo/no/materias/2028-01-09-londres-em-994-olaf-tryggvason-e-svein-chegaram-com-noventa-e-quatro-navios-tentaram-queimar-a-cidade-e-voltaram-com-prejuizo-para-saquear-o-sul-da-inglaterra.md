@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/londres-em-994-olaf-tryggvason-e-svein-chegaram-com-noventa-e-quatro-navios-tentaram-queimar-a-cidade-e-voltaram-com-prejuizo-para-saquear-o-sul-da-inglaterra.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en murt by av tre og stein ved elva Themsen ved daggry, titalls norrøne langskip som beveger seg opp elva mot en by, forsvarere med skjold og spyd ved bredden, slukkede fakler i vannet, tynn røyk og en klar septemberhimmel."
 fontes:
   - "Den angelsaksiske krønike, innføringen for året 994"

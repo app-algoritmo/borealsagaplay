@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/viglundar-saga-os-amantes-e-a-emboscada-no-palheiro.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor høystakk på landet i skumringen, med væpnede menn skjult bak den og, i det fjerne, en ung mann og en ung kvinne som holder hverandre i hånden på stien uten å merke noe, under den oransje himmelen en islandsk sommer."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Víglundar saga»"

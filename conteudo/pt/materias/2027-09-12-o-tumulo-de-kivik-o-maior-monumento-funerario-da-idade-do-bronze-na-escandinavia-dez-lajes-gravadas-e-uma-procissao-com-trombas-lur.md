@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/o-tumulo-de-kivik-o-maior-monumento-funerario-da-idade-do-bronze-na-escandinavia-dez-lajes-gravadas-e-uma-procissao-com-trombas-lur.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um grande monte circular de pedras soltas à beira do mar Báltico, ao entardecer, com uma fresta aberta no flanco que mostra um baú de lajes de pedra cinzenta; sobre as lajes veem-se, gravados, um navio, um carro de rodas raiadas e uma fila de figuras de túnica longa, e um grupo de pessoas pequenas se aproxima do monte soprando longas trombas curvas de bronze."
 fontes:
   - "Store norske leksikon, «Kivikgraven» (descoberta em 1748, estrutura, gravuras, investigação de 1931)"

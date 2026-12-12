@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/o-urso-branco-do-rei-haakon-o-presente-de-1252-ao-rei-henrique-iii-da-inglaterra-o-tratador-noruegues-e-a-corda-comprida-para-pescar-no-tamisa.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av de lyse steinmurene til Tower of London over bredden av elven Themsen ved daggry, der en hvit bjørn med munnkurv, holdt av et langt tau, svømmer i det grå vannet og fisker, mens en vokter i grønn ullkappe holder enden av tauet på bredden, og tilskuere ser på fra kaia."
 fontes:
   - "engelske kongelige ordrer fra 1252 og 1253 om bjørnen, sitert i moderne verk (John Stow, Survey of London, 1733; William Smith, 1833)"

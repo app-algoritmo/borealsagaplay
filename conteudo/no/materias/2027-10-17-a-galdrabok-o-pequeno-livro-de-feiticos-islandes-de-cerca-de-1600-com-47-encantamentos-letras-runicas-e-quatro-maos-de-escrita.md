@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/a-galdrabok-o-pequeno-livro-de-feiticos-islandes-de-cerca-de-1600-com-47-encantamentos-letras-runicas-e-quatro-maos-de-escrita.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et mørkt trebord i lys fra et stearinlys, med en liten lærbok som ligger åpen og viser runebokstaver og symboler tegnet med blekk, et stykke pergament med et stjerneformet stavtegn og et blekkhus med fjærpenn; i bakgrunnen et lavt vindu med snø utenfor."
 fontes:
   - "Engelsk Wikipedia: «Galdrabók»"

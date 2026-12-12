@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/elveskud-a-balada-dos-elfos-o-cavaleiro-que-cavalgava-para-o-proprio-casamento-a-danca-na-clareira-a-recusa-que-custou-a-vida-e-o-caminho-dos-versos-dinamarqueses-ate-o-rei-dos-elfos-de-goethe.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en skoglysning ved daggry med lav tåke, en ridder i blå kappe og skinnstøvler på en grå hest, en ring av kvinner i lyse kjoler og langt hår som danser på gresset, en av dem som rekker en hånd mot ridderen og store mørke trær rundt."
 fontes:
   - "Oppslagsverk om Elveskud, med sammendraget fra katalogen The Types of the Scandinavian Medieval Ballad og versjonene per land"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/blomsholm-o-navio-de-pedra-de-41-metros-o-circulo-de-pedras-de-38-metros-e-os-sete-campos-de-sepulturas-perto-de-stromstad-em-bohuslan.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en åpen eng på vestkysten av Sverige ved skumring, med et enormt steinskip tegnet i bakken av høye steiner i baug og hekk og lave midtskips, ved siden av en bred sirkel av store blokker med en stein i midten; i bakgrunnen en lav, rund haug og en furuskog."
 fontes:
   - "Oppslag «Blomsholm», oppslagsverk"

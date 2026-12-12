@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/aclea-e-sandwich-em-851-350-navios-no-estuario-do-tamisa-canterbury-e-londres-tomadas-e-a-primeira-batalha-naval-inglesa-contra-os-dinamarqueses.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en bred grå elvemunning med en enorm flåte av skip med utskårne stavner og stripete seil som rykker fram på rekke, små saksiske skip med brede skrog som omringer og entrer noen av dem, hevede årer, tau kastet mellom skrogene, måker på himmelen og en lav sandkyst i bakgrunnen."
 fontes:
   - "Den angelsaksiske krøniken, innføringen for året 851"

@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-16
 imagem: "/estatico/img/materias/draugen-nevoa.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una figura sombría con impermeable empapado en un barco partido por la mitad, en medio de una niebla densa sobre el mar oscuro, con un farol débil y un pequeño barco de pesca al fondo"
 fontes:
   - "Colecciones de folclore noruego del siglo XIX, como las de Peter Christen Asbjørnsen y Rikard Berge"

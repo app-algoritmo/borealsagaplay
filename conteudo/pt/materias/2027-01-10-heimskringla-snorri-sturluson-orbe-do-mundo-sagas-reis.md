@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-10
 imagem: "/estatico/img/materias/heimskringla-snorri-orbe-mundo.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma fazenda islandesa de chefe, em turfa e madeira, ao entardecer, com um homem de meia-idade e manto escuro sentado a uma escrivaninha, escrevendo à luz de uma lamparina de óleo sobre um grande pergaminho; ao redor, rolos e códices empilhados, uma janela estreita com vista para um campo verde e uma montanha distante."
 fontes:
   - "Obras de referência sobre \"Heimskringla\" (autoria, título, manuscritos, escopo, Óláfs saga helga, Haraldr harðráði, fontes, crítica histórica)"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/eymund-hringsson-e-as-peles-de-castor-e-zibelina-o-chefe-nordico-que-levou-600-homens-a-novgorod-em-1015-serviu-a-iaroslav-na-guerra-dos-filhos-de-vladimir-e-acabou-em-polotsk.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran galpón de madera en un mercado de Nóvgorod del siglo XI, donde un jefe nórdico de barba roja y capa de lana pone sobre una mesa un montón de pieles de castor y cebellina de pelo oscuro y brillante, ante un príncipe de manto azul y pierna algo rígida; al fondo, decenas de guerreros con capas y cascos redondos esperan junto a barcos de casco ancho amarrados en el río."
 fontes:
   - "Wikipedia, entrada «Eymundar þáttr hrings»"

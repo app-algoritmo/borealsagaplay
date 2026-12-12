@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/galdra-loftur-o-estudante-de-holar-e-o-livro-vermelho.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Nattlig illustrasjon av det indre av en kirke av torv og tømmer på Island, der en ung student i mørk kappe, i lyset fra ett enkelt stearinlys, bøyer seg over en åpen grav i gulvet og drar opp en bok med rødt omslag, mens en lang skygge faller over veggen."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Loftur Þorsteinsson»"

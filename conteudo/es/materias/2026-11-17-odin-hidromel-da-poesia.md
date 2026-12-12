@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-17
 imagem: "/estatico/img/materias/odin-hidromel.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una gran águila dorada volando sobre montañas nevadas con un hilo de hidromiel brillante que le cae del pico, perseguida por otra águila oscura, y al fondo una cueva en la roca con tres grandes jarras"
 fontes:
   - "Snorri Sturluson, *Edda en prosa*, partes *Skáldskaparmál* y *Gylfaginning* (hacia 1220)"

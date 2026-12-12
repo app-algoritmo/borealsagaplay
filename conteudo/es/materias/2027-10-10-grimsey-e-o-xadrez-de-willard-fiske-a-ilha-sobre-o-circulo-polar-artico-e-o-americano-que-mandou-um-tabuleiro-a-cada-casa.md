@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/grimsey-e-o-xadrez-de-willard-fiske-a-ilha-sobre-o-circulo-polar-artico-e-o-americano-que-mandou-um-tabuleiro-a-cada-casa.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una isla pequeña y plana de hierba y roca en el frío mar del norte, con unas pocas casas de madera de colores y una esfera de piedra sobre una línea blanca trazada en el suelo; dentro de una sala sencilla, dos habitantes con ropa gruesa juegan al ajedrez en una mesa de madera a la luz de una ventana, y una estantería guarda libros y fotografías."
 fontes:
   - "Wikipedia en inglés: «Grímsey» (Círculo Polar Ártico, población, área, Fiske)"

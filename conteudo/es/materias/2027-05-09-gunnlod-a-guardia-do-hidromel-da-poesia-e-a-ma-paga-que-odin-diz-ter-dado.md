@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/gunnlod-a-guardia-do-hidromel.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer alta con vestido oscuro y cabello trenzado sentada en un taburete de oro dentro de una cueva de piedra iluminada con antorchas, con tres grandes vasijas de barro alineadas ante ella, mientras un hombre con capa y sombrero de ala ancha, de pie, alza una copa pequeña en la mano."
 fontes:
   - "Obras de referencia en inglés, artículo «Gunnlöð», con los pasajes de Hávamál (estrofas 105 y 108, traducción de Orchard, 1997) y de Skáldskaparmál (caps. 57-58, traducción de Faulkes, 1987)"

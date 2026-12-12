@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/thorleifr-o-poeta-do-jarl-o-navio-queimado-pelo-jarl-hakon-o-poema-que-fez-o-cabelo-dele-cair-a-figura-de-madeira-com-um-coracao-humano-e-o-pastor-que-aprendeu-versos-no-tumulo.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma planície aberta junto a uma falha de rocha escura na Islândia, com um monte de terra coberto de relva e uma pedra em pé, um jovem pastor de capa de lã sentado sobre o monte olhando para o céu da madrugada, uma figura alta de madeira escura caminhando devagar ao longe e montanhas azuladas atrás."
 fontes:
   - "Þorleifs þáttr jarlaskálds, conto islandês transmitido na Flateyjarbók, dentro da versão longa da saga de Óláfr Tryggvason"

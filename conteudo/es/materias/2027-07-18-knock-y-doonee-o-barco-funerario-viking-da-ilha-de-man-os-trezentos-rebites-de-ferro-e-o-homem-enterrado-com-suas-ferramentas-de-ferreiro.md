@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/knock-y-doonee-o-barco-funerario-viking-da-ilha-de-man-os-trezentos-rebites-de-ferro-e-o-homem-enterrado-com-suas-ferramentas-de-ferreiro.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una colina verde azotada por el viento en el norte de una isla del mar de Irlanda, con la forma de un barco de madera de unos nueve metros enterrado, remaches de hierro oxidados brillando en la tierra, herramientas, una espada y un escudo al lado y una pequeña capilla de piedra al fondo."
 fontes:
   - "Manx National Heritage, registro del yacimiento «Knock y Doonee ship burial», Andreas, isla de Man"

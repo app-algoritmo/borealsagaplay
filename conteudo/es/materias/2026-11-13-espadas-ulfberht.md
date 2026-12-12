@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-13
 imagem: "/estatico/img/materias/espadas-ulfberht.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un herrero vikingo martilleando una espada incandescente sobre un yunque, entre chispas, en un taller de piedra"
 fontes:
   - "Anne Stalsberg, estudio sobre producción y distribución de las espadas Ulfberht, *Zeitschrift für Archäologie des Mittelalters* (2008)"

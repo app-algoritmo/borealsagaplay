@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/hereward-the-wake-o-ingles-que-resistiu-aos-normandos-na-ilha-de-ely-o-saque-de-peterborough-com-os-dinamarqueses-em-1070-e-a-gesta-herewardi.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um pântano inglês ao amanhecer, com névoa baixa, juncos e uma calçada de toras estreita; em primeiro plano, um guerreiro anglo-saxão de cabelo comprido e escudo redondo, ao lado de um cavaleiro normando de capacete de nariz na margem; ao fundo, a silhueta de uma ilha com uma abadia e, na água, um navio de proa alta."
 fontes:
   - "Wikipédia em inglês: «Hereward the Wake»"

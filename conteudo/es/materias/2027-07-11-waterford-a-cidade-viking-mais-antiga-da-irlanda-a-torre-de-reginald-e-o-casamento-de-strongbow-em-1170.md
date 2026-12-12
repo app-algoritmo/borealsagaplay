@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/waterford-a-cidade-viking-mais-antiga-da-irlanda-a-torre-de-reginald-e-o-casamento-de-strongbow-em-1170.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una torre de piedra gris, redonda y baja, a orillas de un río ancho, con barcos vikingos de proa curva amarrados en el muelle, casas de madera con techo de paja al fondo y un cielo claro de fin de tarde."
 fontes:
   - "Annals of the Four Masters y otros anales irlandeses, entradas sobre la llegada de los vikingos al río Suir"

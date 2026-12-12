@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/a-pedra-de-ledberg-o-homem-de-pe-na-boca-da-fera-a-formula-magica-thistill-mistill-kistill-e-a-duvida-entre-odin-e-fenrir.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stående stein med avrundet topp på en eng i Östergötland ved skumring; på forsiden et bånd med runer og en utskåret figur der foten til en mann går inn i munnen på et firbent dyr, med en hjelmkledd mann liggende med utstrakte armer under; i bakgrunnen en steinkirke og en truende stormhimmel."
 fontes:
   - "Oppslag «Ledberg stone» (Ög 181), oppslagsverk"

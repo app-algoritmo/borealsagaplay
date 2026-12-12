@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/a-deriva-do-fram-em-1893-1896-nansen-e-johansen-deixam-o-navio-preso-no-gelo-avancam-de-esqui-ate-86-13-6-n-invernam-numa-cabana-de-pedra-e-encontram-um-ingles-na-neve.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av to menn i ull- og pelsklær som drar en slede full av utstyr over et ujevnt isfelt, med en kajakk festet til sleden og noen hunder foran, under en klar og kald himmel, med et skip med bred skrog som sitter fast i isen i det fjerne og et lite flagg på sleden."
 fontes:
   - "Wikipedia, oppslaget «Nansen's Fram expedition»"

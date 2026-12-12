@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-06
 imagem: "/estatico/img/materias/maeshowe-camara.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración del interior de una cámara de piedra, con grandes losas cuidadosamente encajadas, iluminada por la luz de una antorcha; varios hombres con capas gruesas y barbas oscuras graban runas en la pared con la punta de un cuchillo, mientras una nieve débil entra por el pasillo de acceso."
 fontes:
   - "*Orkneyinga saga* (hacia 1200), trad. Hermann Pálsson y Paul Edwards (Penguin Classics, 1978), episodio de 1153"

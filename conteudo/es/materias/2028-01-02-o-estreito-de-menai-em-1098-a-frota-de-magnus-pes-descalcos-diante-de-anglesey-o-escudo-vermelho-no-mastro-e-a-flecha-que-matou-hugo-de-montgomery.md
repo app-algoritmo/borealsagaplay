@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/o-estreito-de-menai-em-1098-a-frota-de-magnus-pes-descalcos-diante-de-anglesey-o-escudo-vermelho-no-mastro-e-a-flecha-que-matou-hugo-de-montgomery.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un estrecho de aguas verdes entre una isla baja y una costa montañosa, seis barcos largos de proa tallada con un escudo rojo en el mástil del primero, guerreros noruegos con arcos y escudos redondos en la borda, caballeros normandos de cota de malla alineados en la playa con escudos en forma de cometa, flechas cruzando el aire y nubes bajas."
 fontes:
   - "Texto de referencia sobre la batalla del estrecho de Menai, de 1098"

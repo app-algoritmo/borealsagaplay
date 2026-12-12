@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/gungnir-a-lanca-de-odin.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et spyd med mørkt skaft og blank metallspiss som står oppreist i en snødekt bakke ved daggry, med runer risset inn i spissen, to ravner i nærheten og omrisset av en tømmerhall i bakgrunnen."
 fontes:
   - "Snorre Sturluson, Snorres Edda, Skáldskaparmál (omkring 1220), om skattene dvergene laget"

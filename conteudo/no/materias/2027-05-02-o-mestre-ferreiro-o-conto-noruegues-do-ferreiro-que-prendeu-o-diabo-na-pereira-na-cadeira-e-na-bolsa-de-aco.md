@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/o-mestre-ferreiro-e-o-diabo-na-bolsa.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en sterk smed i lær-forkle som hamrer på en stålpung på ambolten, med en liten djevel med horn som blir klemt inne i den, ved siden av et pæretre fullt av frukt og en lenestol, i en smie opplyst av ilden."
 fontes:
   - "Peter Christen Asbjørnsen og Jørgen Moe, eventyr i George Webbe Dasents engelske oversettelse, «The Master-Smith», i Popular Tales from the Norse (Project Gutenberg)"

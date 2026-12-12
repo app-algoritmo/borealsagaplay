@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/caca-de-aves-nos-penhascos-das-faroe-os-homens-descidos-por-corda-as-redes-de-puffins-e-a-partilha-do-que-se-pega.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un acantilado vertical en las islas Feroe sobre un mar agitado, con un hombre de gorro de lana colgado de una larga cuerda de cáñamo, sosteniendo una red de mango largo para atrapar aves de pecho blanco que vuelan a su altura; arriba, un grupo de hombres sujeta la cuerda y, más abajo, en una repisa de hierba, frailecillos de picos coloridos y huevos en un nido, bajo nubes bajas."
 fontes:
   - "Artículo científico sobre la caza de aves en las Feroe (Fróðskaparrit), con técnicas, especies, reparto de la captura y registros legales de 1741 a 1873"

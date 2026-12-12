@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/halfdan-o-negro-o-rei-que-se-afogou-no-gelo-do-lago-rand-o-sonho-dos-cachos-de-cabelo-e-o-corpo-dividido-em-quatro-tumulos.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una fila de trineos de madera cruzando un lago helado en primavera al atardecer, con hielo agrietado y oscuro por delante, caballos asustados, hombres con capa y barba sujetando las riendas, montañas azuladas al fondo y agua negra asomando por una abertura del hielo."
 fontes:
   - "Snorri Sturluson, Heimskringla, «Halfdanar saga svarta» (hacia 1230)"

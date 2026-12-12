@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/ramund-o-jovem-na-balada-dinamarquesa-o-heroi-que-recusa-as-roupas-da-rainha-a-espada-red-dimling-os-sete-gigantes-derrotados-e-o-desafio-ao-imperador.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma paisagem de montanhas e floresta de abetos ao entardecer com um jovem guerreiro loiro de capa verde empunhando uma espada vermelha, sete gigantes enormes de pedra e pele caídos pelo vale e um imperador de coroa dourada ao longe, diante de uma tenda."
 fontes:
   - "Texto de referência sobre a balada Ramund hin Unge, da tradição dinamarquesa de baladas"

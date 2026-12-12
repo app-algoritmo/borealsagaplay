@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-17
 imagem: "/estatico/img/materias/lussi-chama.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una niña en camisón blanco cruzando un patio de nieve de noche con una sola vela en la mano, mientras una hilera de sombras altas cabalga al fondo entre ráfagas de viento y copos de nieve"
 fontes:
   - "Colecciones de folclore noruego y sueco de los siglos XIX y XX sobre la Navidad y las costumbres de invierno"

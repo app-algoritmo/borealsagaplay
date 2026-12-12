@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/grims-saga-lodinkinna-grimr-bochecha-peluda-a-noiva-transformada-em-troll-a-baleia-encalhada-e-o-duelo-contra-sorkvir.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una playa rocosa de Gandvík bajo un cielo gris, con una enorme ballena varada en las rocas, un guerrero nórdico de barba oscura y una mejilla cubierta de pelo de pie con un hacha, dos mujeres troll de piel oscura en silueta cerca de una cueva y un barco de proa alta en el agua."
 fontes:
   - "Gríms saga loðinkinna, saga legendaria islandesa (fornaldarsaga), en Guðni Jónsson y Bjarni Vilhjálmsson (eds.), Fornaldarsögur Norðurlanda (Reikiavik, 1943–1944)"

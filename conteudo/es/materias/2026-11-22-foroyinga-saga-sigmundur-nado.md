@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-22
 imagem: "/estatico/img/materias/foroyinga-nado.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una ensenada de acantilados verdes y oscuros en las islas Feroe bajo un cielo gris, con un hombre fuerte de pelo mojado nadando en aguas agitadas hacia una playa de arena oscura, mientras, en la costa detrás de él, hombres armados observan desde una colina"
 fontes:
   - "*Færeyinga saga*, ed. Ólafur Halldórsson (Stofnun Árna Magnússonar, 1987)"

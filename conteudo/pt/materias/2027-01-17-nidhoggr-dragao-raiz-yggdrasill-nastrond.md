@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-17
 imagem: "/estatico/img/materias/nidhoggr-dragao-raiz-yggdrasill.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma caverna funda sob as raízes de uma árvore imensa, com uma serpente alada de escamas escuras e olhos pálidos enroscada numa raiz grossa que ela morde; ao fundo, uma névoa gelada e um salão de ossos e espinhas, e, subindo pelo tronco, um pequeno esquilo de pelo avermelhado."
 fontes:
   - "Obras de referência sobre \"Nidhogg\" (Gylfaginning, Grímnismál, Völuspá; Náströnd; Ratatoskr; etimologia)"

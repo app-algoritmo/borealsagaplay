@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/haugsnes-1246-a-maior-batalha-da-islandia-o-campo-de-pedras-em-skagafjordur-e-as-cruzes-de-ferro.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma planície verde e plana ao pé de montanhas com neve, coberta por centenas de pedras cinzentas dispostas em fileiras, algumas com pequenas cruzes de ferro escuro, sob um céu aberto de primavera e com uma casa de turfa branca ao longe."
 fontes:
   - "Sturla Þórðarson, Íslendinga saga (século XIII), parte da Sturlunga saga"

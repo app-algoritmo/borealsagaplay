@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/hildigunn-o-manto-manchado.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma mulher alta de cabelo escuro preso e vestido azul, de pé num salão de madeira com tapeçarias nas paredes, jogando um grande manto vermelho com manchas escuras sobre os ombros de um homem sentado num assento alto, que levanta os braços para se proteger, enquanto fogo arde na lareira ao fundo."
 fontes:
   - "The Story of Burnt Njal, tradução inglesa de George Webbe Dasent (1861), na edição do site Sacred Texts, capítulos 94 e 115"

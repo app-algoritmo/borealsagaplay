@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-18
 imagem: "/estatico/img/materias/brynhildr-fogo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer de armadura clara dormida sobre una colina rocosa, rodeada de un anillo de llamas altas y un muro de escudos, mientras un jinete de capa azul con la espada en la mano se acerca a caballo a través del fuego"
 fontes:
   - "Autor desconocido, *Völsunga saga*, la Saga de los Volsungos (siglo XIII)"

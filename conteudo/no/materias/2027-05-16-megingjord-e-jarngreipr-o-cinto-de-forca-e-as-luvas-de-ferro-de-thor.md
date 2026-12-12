@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/megingjord-o-cinto-e-as-luvas-de-thor.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et bredt, mørkt lærbelte med metallspenne og et par tykke jernhansker som ligger på en flat stein ved siden av en hammer med kort skaft, i en tømmerhall opplyst av glør, uten mennesker."
 fontes:
   - "Snorre Sturluson, Snorres Edda, Gylfaginning (omkring 1220), om beltet og hanskene"

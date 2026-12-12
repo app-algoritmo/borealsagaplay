@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-18
 imagem: "/estatico/img/materias/amleth-loucura.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un joven de pelo oscuro y ropas manchadas de ceniza sentado junto al hogar de un salón de madera, con una mirada atenta tras la expresión vacía, mientras un hombre con manto observa desde una sombra y tres cartas de pergamino están sobre la mesa"
 fontes:
   - "Saxo Gramático, *Gesta Danorum*, libros III y IV (hacia 1200)"

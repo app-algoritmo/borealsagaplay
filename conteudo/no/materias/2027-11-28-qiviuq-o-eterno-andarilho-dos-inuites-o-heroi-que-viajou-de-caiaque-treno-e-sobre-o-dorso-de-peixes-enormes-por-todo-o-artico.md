@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/qiviuq-o-eterno-andarilho-dos-inuites-o-heroi-que-viajou-de-caiaque-treno-e-sobre-o-dorso-de-peixes-enormes-por-todo-o-artico.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en mann i jakke av reinskinn som står i en skinnkajakk og padler over et mørkt rolig hav mellom isblokker, med en kort harpun festet ved siden, en hvit bjørn langt unna på isen, nordlys i grønt på himmelen og, bak, silhuetten av en steinete kyst med en steinøy."
 fontes:
   - "Franz Boas, The Folk-lore of the Eskimo, Journal of American Folklore, 1904"

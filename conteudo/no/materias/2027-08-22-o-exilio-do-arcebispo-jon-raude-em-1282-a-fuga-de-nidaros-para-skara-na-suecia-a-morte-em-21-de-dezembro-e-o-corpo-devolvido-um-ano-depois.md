@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/o-exilio-do-arcebispo-jon-raude-em-1282-a-fuga-de-nidaros-para-skara-na-suecia-a-morte-em-21-de-dezembro-e-o-corpo-devolvido-um-ano-depois.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en snødekt vei mellom furutrær i skumringen, der to geistlige i mørke kapper og hetter rir hardt mot en skog, den eldste bærer et erkebiskopelig kors pakket inn i et tøystykke, mens soldater med fakler i det fjerne strømmer ut av en steinby ved en fjord."
 fontes:
   - "Diplomatarium Norvegicum, dokumenter om konflikten mellom kirken og formynderrådet (1280–1282)"

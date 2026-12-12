@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/sao-jorge-e-o-dragao-da-storkyrkan-a-escultura-de-carvalho-e-chifres-de-alce-encomendada-por-sten-sture-depois-de-brunkeberg-e-inaugurada-na-vespera-de-ano-novo-de-1489.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração do interior de uma grande igreja de tijolo de Estocolmo, com luz de vela, onde uma enorme escultura de madeira mostra um cavaleiro de armadura sobre um cavalo erguido, de lança em punho, contra um dragão de dorso cheio de pontas de chifre; num grupo ao lado, uma jovem ajoelhada em prece e um cordeiro, e fiéis de capas escuras olham de baixo."
 fontes:
   - "Obras de referência sobre \"São Jorge e o Dragão (Notke)\" (encomenda, inauguração em 1489, medidas, materiais, princesa e cordeiro, funções, cópia de 1912, atribuição)"

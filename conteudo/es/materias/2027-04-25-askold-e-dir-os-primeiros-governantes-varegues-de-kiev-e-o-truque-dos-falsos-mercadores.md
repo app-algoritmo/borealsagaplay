@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/askold-e-dir-os-primeiros-de-kiev.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un muelle en un río ancho de la antigua Rus', con barcos de madera llenos de guerreros escondidos bajo pieles y un hombre de pie con un niño en brazos, mientras dos jefes bajan de la colina a saludar a los supuestos mercaderes, al atardecer."
 fontes:
   - "Obras de referencia en inglés, artículo «Askold and Dir», con el resumen de la Crónica Primaria, la Primera Crónica de Nóvgorod y al-Mas'udi"

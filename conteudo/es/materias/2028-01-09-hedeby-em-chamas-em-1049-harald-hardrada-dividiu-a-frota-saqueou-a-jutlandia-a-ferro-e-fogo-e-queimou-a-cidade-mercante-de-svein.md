@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/hedeby-em-chamas-em-1049-harald-hardrada-dividiu-a-frota-saqueou-a-jutlandia-a-ferro-e-fogo-e-queimou-a-cidade-mercante-de-svein.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una ciudad mercantil de madera al borde de una bahía poco profunda en el sur de Jutlandia de noche, techos y paredes en llamas, guerreros nórdicos de escudos redondos y capas bajando de drakkars con antorchas en la mano, vecinos y mercaderes huyendo por el muelle, barcas ancladas y humo oscuro contra un cielo enrojecido."
 fontes:
   - "Heimskringla, saga de Harald Sigurdsson, de Snorri Sturluson"

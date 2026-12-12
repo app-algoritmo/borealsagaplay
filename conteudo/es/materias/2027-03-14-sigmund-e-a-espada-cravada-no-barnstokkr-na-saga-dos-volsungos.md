@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-14
 imagem: "/estatico/img/materias/sigmund-espada-no-tronco.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran salón de madera con hogueras a lo largo del suelo y un árbol enorme en el centro, cuyas ramas atraviesan el techo; un hombre joven tira de una espada clavada en el tronco mientras, al fondo, un viejo de sombrero de ala caída y manto manchado sale por la puerta."
 fontes:
   - "Saga de los Volsungos, capítulo 3 (traducción inglesa de William Morris y Eiríkr Magnússon, 1870)"

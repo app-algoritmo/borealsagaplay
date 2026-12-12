@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/januals-ljod-o-cavaleiro-janual-a-dama-das-fadas-e-a-rainha-nos-strengleikar.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una dama de cabellos dorados y vestido azul sobre un palafrén blanco, entrando a caballo en un gran salón de piedra medieval lleno de barones, ante un caballero con la cabeza baja y una reina con corona que aparta la mirada, con cuatro doncellas a pie delante del caballo y una ventana con luz dorada al fondo."
 fontes:
   - "Robert Cook y Mats Malm (eds. y trads.), Strengleikar: An Old Norse Translation of Twenty-One Old French Lais (Upsala, 2006)"

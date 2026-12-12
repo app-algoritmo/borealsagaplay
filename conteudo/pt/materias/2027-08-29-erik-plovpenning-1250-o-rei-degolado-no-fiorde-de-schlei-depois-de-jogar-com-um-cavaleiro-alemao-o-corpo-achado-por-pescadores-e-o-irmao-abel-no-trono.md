@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/erik-plovpenning-1250-o-rei-degolado-no-fiorde-de-schlei-depois-de-jogar-com-um-cavaleiro-alemao-o-corpo-achado-por-pescadores-e-o-irmao-abel-no-trono.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um fiorde estreito ao amanhecer, com neblina baixa sobre a água cinzenta e um castelo de pedra ao fundo; no primeiro plano, dois pescadores de gorros de lã puxam uma rede cheia numa pequena barca, e na rede, entre peixes, aparece o contorno de um corpo envolto em capa azul-escura, enquanto uma segunda barca se afasta ao longe na névoa."
 fontes:
   - "Obras de referência sobre \"Eric IV of Denmark\" (apelido, imposto do arado, assassinato em 10 de agosto de 1250, sepultamento, filhos)"

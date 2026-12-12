@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/askold-e-dir-os-primeiros-de-kiev.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração do cais de um rio largo na Rus' antiga, com barcos de madeira cheios de guerreiros escondidos sob peles e um homem de pé carregando uma criança, enquanto dois chefes vêm da colina saudar os supostos mercadores, ao entardecer."
 fontes:
   - "Obras de referência em inglês, artigo \"Askold and Dir\", com o resumo da Crônica Primária, da Primeira Crônica de Novgorod e de al-Mas'udi"

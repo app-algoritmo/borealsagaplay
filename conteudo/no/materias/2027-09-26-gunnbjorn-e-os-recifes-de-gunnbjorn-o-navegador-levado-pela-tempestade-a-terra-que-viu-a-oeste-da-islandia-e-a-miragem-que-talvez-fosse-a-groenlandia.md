@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/gunnbjorn-e-os-recifes-de-gunnbjorn-o-navegador-levado-pela-tempestade-a-terra-que-viu-a-oeste-da-islandia-e-a-miragem-que-talvez-fosse-a-groenlandia.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et vikingskip med råseil og revet seil som vugger på et grått, urolig hav under lave skyer, med mannskap i kapper som peker mot en rekke steinete holmer og en hvit isbre som viser seg i tåka i vest, mens rormannen i ullue holder styreåra med begge hender og måker flyr rundt masta."
 fontes:
   - "HeritageDaily: «The Vikings of Greenland» (2021)"

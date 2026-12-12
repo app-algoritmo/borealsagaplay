@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-18
 imagem: "/estatico/img/materias/mjolnir-forja.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos enanos de barbas trenzadas en una fragua en una cueva, uno golpeando un martillo de mango corto sobre el yunque y el otro soplando un fuelle, con una mosca posada en su brazo y oro y brasas iluminando las paredes"
 fontes:
   - "Snorri Sturluson, *Edda en prosa* (*Skáldskaparmál*, hacia 1220)"

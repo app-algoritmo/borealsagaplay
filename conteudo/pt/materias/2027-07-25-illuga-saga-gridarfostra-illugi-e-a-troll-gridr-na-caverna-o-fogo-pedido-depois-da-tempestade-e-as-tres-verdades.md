@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/illuga-saga-gridarfostra-illugi-e-a-troll-na-caverna-o-fogo-pedido-na-tempestade-e-as-tres-verdades.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma caverna escura num penhasco à beira-mar, com uma fogueira acesa no meio, um jovem guerreiro nórdico de cabelos claros sentado sem medo diante de uma mulher troll de rosto marcado e mãos grandes que segura uma faca, uma jovem bonita ao fundo e um barco de proa alta danificado na água ao longe sob neve."
 fontes:
   - "Illuga saga Gríðarfóstra, saga lendária islandesa (fornaldarsaga), em Guðni Jónsson e Bjarni Vilhjálmsson (eds.), Fornaldarsögur Norðurlanda (Reykjavík, 1943–1944)"

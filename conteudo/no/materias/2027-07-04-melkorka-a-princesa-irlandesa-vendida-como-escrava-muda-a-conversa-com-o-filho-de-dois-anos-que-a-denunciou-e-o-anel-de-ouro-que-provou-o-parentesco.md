@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/melkorka-a-princesa-irlandesa-vendida-como-escrava-muda-o-anel-de-ouro-e-o-filho.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en kvinne i mørk kappe og flettet hår som sitter alene ved døra til et torvhus på Island, med en liten gutt ved siden av, en grønn bakke bak og en gullring som skinner i hånden hennes."
 fontes:
   - "Laxdæla saga (Island, 1200-tallet), kapitlene om kjøpet av Melkorka og Ólafrs reise til Irland"

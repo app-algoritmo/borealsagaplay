@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/hallgerdr-langbrok-cabelo-longo.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma mulher alta de cabelo tão longo que cobre os ombros e as costas, de pé diante de uma porta de madeira, de braços cruzados, enquanto um homem de armadura leve olha para ela do outro lado de um salão com poucas luzes."
 fontes:
   - "Obras de referência em inglês, artigo \"Hallgerðr Höskuldsdóttir\", com a Landnámabók e a Saga de Njáll"

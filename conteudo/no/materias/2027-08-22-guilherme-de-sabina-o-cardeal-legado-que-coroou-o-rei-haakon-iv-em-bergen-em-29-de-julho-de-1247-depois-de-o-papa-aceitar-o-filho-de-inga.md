@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/guilherme-de-sabina-o-cardeal-legado-que-coroou-o-rei-haakon-iv-em-bergen-em-29-de-julho-de-1247-depois-de-o-papa-aceitar-o-filho-de-inga.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av interiøret i en kirke av tre og stein i Bergen, der en kardinal i rød kappe og hvit mitra løfter en gullkrone over hodet på en knelende konge i blå kappe, foran biskoper, stormenn og en dronning, med tente lys og gyllent lys som kommer inn gjennom vinduene."
 fontes:
   - "Sturla Þórðarson, Hákonar saga Hákonarsonar (1264–65), om kroningen og kongens ektefødthet"

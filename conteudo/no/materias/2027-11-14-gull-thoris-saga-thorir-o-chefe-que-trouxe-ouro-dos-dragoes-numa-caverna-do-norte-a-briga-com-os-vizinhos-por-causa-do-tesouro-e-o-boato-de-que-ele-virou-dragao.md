@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/gull-thoris-saga-thorir-o-chefe-que-trouxe-ouro-dos-dragoes-numa-caverna-do-norte-a-briga-com-os-vizinhos-por-causa-do-tesouro-e-o-boato-de-que-ele-virou-dragao.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en norrøn høvding med mørkt skjegg og ullkappe, med en øks i den ene hånden og en fakkel i den andre, som går inn i en hule av svart stein blant snødekte fjell, mens det i det mørke dypet glitrer en haug med gullmynter og ringer og en stor slange med korte vinger løfter hodet, under en grønnaktig nordlyshimmel sett gjennom åpningen av hulen."
 fontes:
   - "Wikipedia, oppslaget «Gull-Þóris saga»"

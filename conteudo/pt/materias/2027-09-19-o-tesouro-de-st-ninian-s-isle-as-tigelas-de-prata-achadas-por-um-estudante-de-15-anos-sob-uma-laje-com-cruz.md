@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/o-tesouro-de-st-ninian-s-isle-as-tigelas-de-prata-achadas-por-um-estudante-de-15-anos-sob-uma-laje-com-cruz.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma escavação arqueológica ao lado das ruínas de uma pequena igreja medieval numa ilha costeira das Shetland, com um rapaz de uns quinze anos de camisa e calças de lona ajoelhado num buraco debaixo de uma laje de pedra gravada com uma cruz; no fundo escuro dele reluzem tigelas de prata empilhadas viradas para baixo, e um professor de chapéu observa ao lado, sob céu claro e mar azul."
 fontes:
   - "National Museums Scotland: «St Ninian's Isle Treasure»"

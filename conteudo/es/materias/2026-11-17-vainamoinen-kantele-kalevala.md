@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-17
 imagem: "/estatico/img/materias/vainamoinen-kantele.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un anciano de barba blanca y larga sentado en una piedra a la orilla de un lago finlandés, tocando un kantele de madera clara, con alces, aves y peces reunidos alrededor bajo una aurora verdosa"
 fontes:
   - "Elias Lönnrot, *Kalevala* (primera edición de 1835, versión ampliada de 1849), compilación de poesía oral finlandesa y carelia"

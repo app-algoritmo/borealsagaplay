@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/gjallarhorn-o-chifre-de-heimdallr.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et stort, buet horn av mørkt metall med gullbånd som ligger over en digert trerot ved siden av en brønn med mørkt vann, under en morgenhimmel, med en mann i hvit kappe langt unna, sett bakfra, med hånden på hoften."
 fontes:
   - "Snorre Sturluson, Snorres Edda, Gylfaginning, kapittel 15, 27 og 51 (omkring 1220)"

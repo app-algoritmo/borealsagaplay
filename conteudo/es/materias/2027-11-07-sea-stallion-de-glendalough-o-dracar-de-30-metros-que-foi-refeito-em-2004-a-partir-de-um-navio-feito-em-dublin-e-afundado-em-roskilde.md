@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/sea-stallion-de-glendalough-o-dracar-de-30-metros-que-foi-refeito-em-2004-a-partir-de-um-navio-feito-em-dublin-e-afundado-em-roskilde.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran barco vikingo largo, de casco oscuro, con unos sesenta remos fuera y una vela cuadrada a rayas rojas y blancas llena de viento, que navega en un mar agitado de olas oscuras bajo un cielo gris; en cubierta, decenas de tripulantes con capas de lana reman y sujetan cuerdas."
 fontes:
   - "Museo de los Barcos Vikingos, Roskilde, página «Sea Stallion from Glendalough»"

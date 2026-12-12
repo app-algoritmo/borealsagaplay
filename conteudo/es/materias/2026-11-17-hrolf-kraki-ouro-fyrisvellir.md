@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-17
 imagem: "/estatico/img/materias/hrolf-ouro.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un rey nórdico a caballo galopando por una llanura al amanecer y esparciendo monedas y anillos de oro tras de sí, mientras jinetes de capas oscuras desmontan para recogerlos"
 fontes:
   - "Snorri Sturluson, *Edda en prosa*, parte *Skáldskaparmál* (hacia 1220)"

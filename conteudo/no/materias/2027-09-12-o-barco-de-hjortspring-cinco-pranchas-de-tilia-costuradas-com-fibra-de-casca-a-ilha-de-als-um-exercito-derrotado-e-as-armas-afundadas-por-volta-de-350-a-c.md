@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/o-barco-de-hjortspring-cinco-pranchas-de-tilia-costuradas-com-fibra-de-casca-a-ilha-de-als-um-exercito-derrotado-e-as-armas-afundadas-por-volta-de-350-a-c.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en smal båt av lyst tre, uten kjøl, tynnskallet og med oppadbøyde endestavner som nebb, sunket til rekka i en mørk torvmyr under en grå himmel; inni ligger hauger av runde treskjold, spyd og bøyde sverd; på bredden ser to arkeologer i ullfrakker, med spader, ned, mens omrisset av en lav øy skimtes bak."
 fontes:
   - "Lex.dk, «Hjortspringfundet» (datering, våpen, mannskap, tolkning som offer, kopi)"

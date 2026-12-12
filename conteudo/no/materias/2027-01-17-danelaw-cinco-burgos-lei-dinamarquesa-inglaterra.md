@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-17
 imagem: "/estatico/img/materias/danelaw-cinco-burgos-inglaterra.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en engelsk slette med åkre og myrer tidlig på 900-tallet, med en bosetning av tømmerhus omgitt av en grøft og en palisade, og en jordvei der en blandet gruppe menn i ullkapper krangler ved en stein; i det fjerne en bro og en steinkirke under lave skyer."
 fontes:
   - "Oppslagsverk om «Danelaw» (navnets opprinnelse, traktaten mellom Alfred og Guthrum, de fem byene, utstrekning, stedsnavn, gjenerobringen ved Edvard den eldre)"

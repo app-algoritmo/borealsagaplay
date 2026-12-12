@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/helhest-o-cavalo-de-tres-pernas-da-morte-que-ronda-o-cemiterio-dinamarques.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um cavalo cinzento e magro com apenas três pernas, parado entre lápides cobertas de névoa num cemitério dinamarquês ao anoitecer, ao lado de uma igreja de tijolos de torre quadrada, com um homem pálido ao longe, de pé junto ao muro, olhando para ele."
 fontes:
   - "Grimm, Deutsche Mythologie (1835), e Finnur Magnússon (1826)"

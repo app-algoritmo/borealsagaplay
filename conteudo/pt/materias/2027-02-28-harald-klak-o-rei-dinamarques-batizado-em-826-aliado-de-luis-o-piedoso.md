@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-28
 imagem: "/estatico/img/materias/harald-klak-batismo.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma igreja de pedra do século IX, com um imperador de manto azul e coroa de pé ao lado de um homem nórdico de barba loira que recebe água sobre a cabeça de um bispo, diante de uma multidão de homens e mulheres de capas simples; ao fundo, um barco de casco escuro no rio."
 fontes:
   - "Obras de referência sobre \"Harald Klak\" (quem foi, disputa de 812, exílio, batismo de 826, Rüstringen, últimos anos, família, fontes)"

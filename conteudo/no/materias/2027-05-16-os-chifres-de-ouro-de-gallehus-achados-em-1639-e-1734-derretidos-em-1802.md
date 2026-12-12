@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/chifres-de-ouro-de-gallehus.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av to store, buede gullhorn dekket av horisontale bånd med dyr, slanger og menneskefigurer i relieff, utstilt på en mørk pute i et gammelt museumsrom, med et forstørrelsesglass og en skissebok ved siden av."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Golden Horns of Gallehus» (funn, mål, innskrift DR 12, tyveriet i 1802)"

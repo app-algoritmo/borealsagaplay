@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-21
 imagem: "/estatico/img/materias/bjarni-sem-bussola.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un barco nórdico de vela cuadrada en medio de un mar gris envuelto en niebla; en la proa, un capitán señala una costa verde y baja, y la tripulación lo mira pidiéndole que desembarque, pero él sujeta el timón con firmeza."
 fontes:
   - "Grænlendinga saga (Saga de los Groenlandeses)"

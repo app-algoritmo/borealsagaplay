@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/borgund-a-igreja-de-madeira-de-cerca-de-1200-com-cabecas-de-dragao.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una iglesia de madera oscura de varios tejados superpuestos, con cabezas de dragón en las cumbreras, junto a un campanario separado, en un valle verde de Noruega rodeado de montañas, bajo nubes bajas."
 fontes:
   - "Obras de referencia en inglés, artículo «Borgund Stave Church»"

@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/gongu-hrolfs-saga-o-gigante-que-andava-a-pe-o-cavalo-dulcifal-a-traicao-de-vilhjalmr-e-o-anao-mondull.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en enorm norrøn kriger i pelskappe som går til fots langs en jordvei i middelalderens Russland, med en rikt pyntet hvit hest ved siden av uten rytter, en ung kvinne i blå kjole ved hans side, en forræderisk utseende følgesvenn bak ham, bjørkeskoger og en tre-by med kupler i bakgrunnen."
 fontes:
   - "Göngu-Hrólfs saga, islandsk sagnasaga (fornaldarsaga), islandsk tekst fra Netútgáfan (snerpa.is) og i Guðni Jónsson og Bjarni Vilhjálmsson (red.), Fornaldarsögur Norðurlanda (Reykjavík, 1943–1944)"

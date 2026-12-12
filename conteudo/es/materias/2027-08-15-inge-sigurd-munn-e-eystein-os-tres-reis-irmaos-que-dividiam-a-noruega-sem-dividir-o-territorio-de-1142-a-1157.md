@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/inge-sigurd-munn-e-eystein-tres-reis-irmaos-da-noruega-diante-de-uma-mesa-em-bergen-1155-um-corcunda-um-boca-e-um-chegado-da-escocia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una sala de madera en Bergen, con tres hombres sentados ante una mesa: un joven jorobado de pelo rizado y amarillo, un muchacho de rostro ancho y boca grande y un hombre moreno de estatura media con ropas escocesas; al fondo, guardias armados observan desde la puerta."
 fontes:
   - "Snorri Sturluson, Heimskringla, saga de los hijos de Harald; Fagrskinna; Morkinskinna"

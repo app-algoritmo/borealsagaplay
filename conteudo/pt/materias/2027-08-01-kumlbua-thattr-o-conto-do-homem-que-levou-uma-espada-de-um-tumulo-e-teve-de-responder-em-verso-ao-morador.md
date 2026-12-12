@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/kumlbua-thattr-o-morador-do-tumulo-que-pede-a-espada-de-volta-num-sonho.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um homem nórdico adormecido numa cama de madeira numa casa de turfa à luz fraca de uma lamparina, enquanto diante dele surge em sonho uma figura alta e pálida de um morador de túmulo com um grande machado de haste comprida na mão, uma espada sobre a mesa e uma mulher dormindo ao lado, com um monte funerário coberto de grama visto por uma janela."
 fontes:
   - "Kumlbúa þáttr, em Guðni Jónsson (ed.), Íslendinga sögur, vol. IV: Breiðfirðinga sögur; e em Þórhallur Vilmundarson e Bjarni Vilhjálmsson (eds.), Harðar saga, Íslenzk fornrit XIII (Reykjavík, 1991), pp. 451–455"

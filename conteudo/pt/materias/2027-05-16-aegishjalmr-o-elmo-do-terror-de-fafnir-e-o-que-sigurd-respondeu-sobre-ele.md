@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/aegishjalmr-o-elmo-do-terror-de-fafnir.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um elmo antigo de ferro escurecido com uma crista baixa, pousado sobre uma pilha de ouro dentro de uma caverna úmida, ao lado das costelas e da cauda de um dragão enorme caído, com um herói de cabelo claro à distância."
 fontes:
   - "Edda poética, Fáfnismál, estrofes 16 e 17 (tradução de Bellows)"

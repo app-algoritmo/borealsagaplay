@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/eldgja-a-fenda-de-fogo-de-939-na-islandia-cinzas-lava-e-o-verao-que-nao-veio.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en lang vulkansk sprekk åpnet i en mørk dal, med oransje lava som renner i to elver, en askesøyle som stiger mot den grå himmelen og, ved kanten, en liten fjern torvgård."
 fontes:
   - "Vulkanologiske studier og isbore-kjerner om Eldgjá-utbruddet, datert av studier fra 2015 til 2024"

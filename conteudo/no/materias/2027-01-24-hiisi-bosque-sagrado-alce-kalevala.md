@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-24
 imagem: "/estatico/img/materias/hiisi-bosque-sagrado-alce.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en lund med mørke graner på en høyde, med en glenne lyst opp av blåaktig lys; i midten en underlig elg med hode av råtten ved, gevir av pil og bein av kvister og siv, med tomme øyne; en jeger i ulveskinnskappe rygger tilbake mellom stammene med bue i hånden, under en blek måne."
 fontes:
   - "Oppslagsverk om «Hiisi» (etymologi, estisk hellig lund, gravfelthypotesen, trylleviser, Agricola, Kalevala runo VI til XXVI, den kristne djevelen; bygger på Abercromby, Lönnrot, Tallgren, Koski og Wessman)"

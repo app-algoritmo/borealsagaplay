@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/lundehund-o-cao-noruegues-de-seis-dedos-que-entrava-nas-tocas-dos-papagaios-do-mar-e-quase-desapareceu.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et gresskledd fjell over havet på Lofoten i Norge, med en liten brun hund med brettede ører og hvite flekker som går med hodet først inn i et trangt hull mellom steinene, med forbena spredt til sidene; i bakgrunnen venter en fisker i ullue, og lunder med fargerike nebb flyr over bølgene, under en sen ettermiddagshimmel."
 fontes:
   - "American Kennel Club: «Norwegian Lundehund: history behind the breed»"

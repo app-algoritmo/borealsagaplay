@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-24
 imagem: "/estatico/img/materias/vatnsdaela-saga-vale-islandia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un valle verde y ancho del norte de Islandia, con un río claro serpenteando entre colinas bajas; un hombre de manto azul y un amuleto colgado del cuello, de pie sobre una piedra, mira el valle que tiene delante; detrás de él, una mujer de velo oscuro señala hacia el norte, y a lo lejos se ve la bahía, bajo nubes bajas y blancas."
 fontes:
   - "Obras de referencia sobre «Vatnsdæla saga» (resumen, Ingimundr Þorsteinsson, Hafrsfjord, hechicera, manuscritos AM 445 b 4to, AM 559 4to y AM 942 4to, datación, bibliografía)"

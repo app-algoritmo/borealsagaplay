@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-14
 imagem: "/estatico/img/materias/urso-rabo-curto-gelo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un oso pardo sentado de espaldas en un lago helado, con el rabo sumergido en un agujero redondo del hielo; a su lado, una zorra pelirroja con una ristra de peces en la boca observa desde lejos, bajo un cielo pálido de invierno con pinos cubiertos de nieve."
 fontes:
   - "Peter Christen Asbjørnsen y Jørgen Moe, Norske Folkeeventyr, cuento «Hvorfor bjørnen er stubbrumpet»"

@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/audun-dos-fiordes-do-oeste-e-o-urso-polar-o-islandes-pobre-que-gastou-tudo-num-urso-da-groenlandia-recusou-da-lo-ao-rei-harald-e-o-levou-ao-rei-sweyn-da-dinamarca.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um jovem islandês de capuz e túnica de lã no convés de um navio de madeira, segurando uma corrente grossa presa a um grande urso-polar de pelo branco amarelado que se apoia na amurada, sobre um mar cinzento e frio com blocos de gelo, enquanto um navio maior de vela listrada e uma costa de montanhas nevadas aparecem ao fundo, sob nuvens baixas e luz clara de manhã."
 fontes:
   - "Wikipédia, verbete «The Tale of Auðun of the West Fjords»"

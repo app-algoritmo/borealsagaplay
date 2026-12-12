@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-12
 imagem: "/estatico/img/materias/egil-poema.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un poeta vikingo en un salón a la luz de las velas, recitando ante un rey y una reina sentados, con guerreros observando desde las sombras."
 fontes:
   - "*Saga de Egil* (*Egils saga Skallagrímssonar*), principios del siglo XIII, autoría incierta, a menudo atribuida a Snorri Sturluson"

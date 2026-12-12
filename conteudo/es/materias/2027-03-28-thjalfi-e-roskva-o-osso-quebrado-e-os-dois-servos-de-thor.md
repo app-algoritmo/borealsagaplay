@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-28
 imagem: "/estatico/img/materias/thjalfi-osso-da-coxa-de-bode.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una sala de granja junto al fuego, con Thor levantando un martillo sobre dos pieles de macho cabrío extendidas y huesos limpios, mientras un niño asustado y una niña observan, y uno de los machos cabríos se levanta cojeando."
 fontes:
   - "Snorri Sturluson, Edda en prosa (Gylfaginning, capítulos 44 a 47)"

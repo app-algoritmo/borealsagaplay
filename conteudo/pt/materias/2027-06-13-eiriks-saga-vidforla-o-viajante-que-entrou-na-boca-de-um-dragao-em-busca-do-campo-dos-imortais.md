@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/eirek-o-viajante-e-o-campo-dos-imortais-na-saga-de-eiriks-saga-vidforla.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um viajante medieval de capa ao lado de um companheiro, diante de uma ponte de pedra sobre um rio escuro e de um dragão enorme de boca aberta, com uma terra ensolarada de riachos de mel e uma torre suspensa no ar ao fundo, sob uma luz dourada."
 fontes:
   - "Eiríks saga víðförla, tradução de Tunstall (texto e notas)"

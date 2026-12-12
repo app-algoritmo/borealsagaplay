@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/o-monumento-de-hunnestad.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un prado en el sur de Suecia con varias piedras altas de runas y de imágenes en círculo, una que muestra a una mujer montada en un lobo gigante con dos serpientes en las manos, otra a un hombre de abrigo largo y casco puntiagudo con un hacha al hombro, al amanecer."
 fontes:
   - "Obras de referencia en inglés, artículo «Hunnestad Monument», con los pasajes sobre Ole Worm, la destrucción, las piedras DR 282–286 y el redescubrimiento de 2020"

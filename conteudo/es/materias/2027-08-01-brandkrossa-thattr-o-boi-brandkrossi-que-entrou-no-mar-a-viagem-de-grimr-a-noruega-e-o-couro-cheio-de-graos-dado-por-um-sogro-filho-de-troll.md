@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/brandkrossa-thattr-o-boi-brandkrossi-nadando-para-o-mar-e-o-gigante-geitir-na-noruega.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran buey rojo de cuernos fuertes y mirada furiosa nadando en mar abierto al amanecer, alejándose de una costa islandesa con un granjero nórdico de pie en la playa mirando desde lejos, y al fondo, en una isla montañosa, una casa de piedra de un hombre muy alto con su hija de pelo largo en la puerta."
 fontes:
   - "Jón Jóhannesson (ed.), «Brandkrossa þáttur», en Austfirðinga sögur, Íslenzk fornrit XI (Reikiavik, 1950), pp. 183–191"

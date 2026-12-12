@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/fornjotr-e-a-genealogia-gelada-de-hversu-noregr-byggdist-hler-logi-e-kari-o-rei-thorri-o-sacrificio-do-meio-do-inverno-e-a-origem-do-nome-noruega.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma paisagem nórdica de montanhas cobertas de neve sob uma aurora, com uma figura gigantesca de capa de gelo ao fundo e, à frente, três figuras ao lado de um mar agitado, uma fogueira e um vento que arrasta flocos de neve, além de esquis de madeira apoiados numa árvore."
 fontes:
   - "«Hversu Noregr byggðist» («Como a Noruega foi povoada»), na Flateyjarbók"

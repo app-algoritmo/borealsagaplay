@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-06
 imagem: "/estatico/img/materias/erico-york.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una ciudad amurallada de piedra y madera a orillas de un río, bajo un cielo gris, con un rey de barba rubia y capa roja, con un hacha al cinto, bajando de un caballo ante una iglesia de piedra; guerreros con escudos lo acompañan."
 fontes:
   - "*Crónica anglosajona*, manuscritos D y E, años 947–954 (trad. Michael Swanton, *The Anglo-Saxon Chronicles*, Phoenix, 2000)"

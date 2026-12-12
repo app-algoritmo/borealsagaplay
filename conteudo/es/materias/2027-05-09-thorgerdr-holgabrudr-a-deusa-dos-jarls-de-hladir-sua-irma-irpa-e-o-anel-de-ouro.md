@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/thorgerdr-holgabrudr-a-deusa-dos-jarls.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un templo de madera oscura donde se ve, al fondo, la imagen tallada de una mujer sentada con un gran anillo de oro en el brazo, y delante de ella un hombre con capa inclinado, con las manos alzadas, mientras la luz de una pequeña hoguera tiembla en las paredes de troncos."
 fontes:
   - "Obras de referencia en inglés, artículo «Þorgerðr Hölgabrúðr and Irpa», con los pasajes de Skáldskaparmál, Jómsvíkinga saga, Njáls saga, Færeyinga saga, Harðar saga y Þorleifs þáttr jarlsskálds"

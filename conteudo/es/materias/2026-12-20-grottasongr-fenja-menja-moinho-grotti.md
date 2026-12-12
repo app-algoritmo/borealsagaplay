@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-20
 imagem: "/estatico/img/materias/grotti-moinho-fenja.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos gigantas de brazos fuertes haciendo girar una enorme piedra de molino en una sala fría de noche, con oro y luz saliendo de la piedra y humo de un incendio lejano por la ventana; al fondo, un rey dormido en el trono, y a la derecha un barco hundiéndose en un remolino de agua blanca."
 fontes:
   - "Obras de referencia sobre «Grottasöngr» (resumen de la *Edda en prosa* y del poema, con bibliografía de Larrington, Orchard y Tolley)"

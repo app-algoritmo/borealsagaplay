@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-07
 imagem: "/estatico/img/materias/scar-barco-orkney.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en strand med sanddyner og gress under stormfull himmel, med formen av en lang båt markert av steiner og jernnagler i den åpne bakken; inni den tre liggende silhuetter og, ved siden av, en beinplate med risset drage og sverd, i det kalde morgenlyset."
 fontes:
   - "Oppslagsverk om «Scar boat burial»"

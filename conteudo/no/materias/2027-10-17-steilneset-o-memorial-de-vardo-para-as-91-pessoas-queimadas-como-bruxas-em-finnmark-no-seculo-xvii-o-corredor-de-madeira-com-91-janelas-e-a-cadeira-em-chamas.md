@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/steilneset-o-memorial-de-vardo-para-as-91-pessoas-queimadas-como-bruxas-em-finnmark-no-seculo-xvii-o-corredor-de-madeira-com-91-janelas-e-a-cadeira-em-chamas.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en lang gang av lyst tre på påler ved et kaldt hav i skumringen, med en rad små opplyste vinduer langs veggen; ved siden av en mørk glasskube der man ser en metallstol med flammer som stiger opp av setet, omgitt av speil; på himmelen lave skyer og et lysbånd."
 fontes:
   - "Engelsk Wikipedia: «Steilneset Memorial»"

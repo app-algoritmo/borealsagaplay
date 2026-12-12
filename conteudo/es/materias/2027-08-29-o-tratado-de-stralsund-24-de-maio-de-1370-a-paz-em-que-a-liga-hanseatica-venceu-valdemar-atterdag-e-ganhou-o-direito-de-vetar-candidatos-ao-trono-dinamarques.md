@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/o-tratado-de-stralsund-24-de-maio-de-1370-a-paz-em-que-a-liga-hanseatica-venceu-valdemar-atterdag-e-ganhou-o-direito-de-vetar-candidatos-ao-trono-dinamarques.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración del interior de una gran sala de piedra de un ayuntamiento del Báltico, con arcos góticos y luz suave de ventanas altas, donde mercaderes de capas oscuras y sombreros y un enviado de abrigo azul están de pie alrededor de una larga mesa con pergaminos y sellos de cera; en la pared, un escudo de la ciudad y, al fondo, la ventana muestra mástiles de barcos en el puerto."
 fontes:
   - "Obras de referencia sobre «Treaty of Stralsund (1370)» (fecha, partes, negociadores, cláusulas)"

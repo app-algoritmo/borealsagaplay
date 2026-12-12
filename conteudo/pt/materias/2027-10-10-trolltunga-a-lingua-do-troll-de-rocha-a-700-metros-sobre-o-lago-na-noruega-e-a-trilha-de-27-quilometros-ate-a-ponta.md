@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/trolltunga-a-lingua-do-troll-de-rocha-a-700-metros-sobre-o-lago-na-noruega-e-a-trilha-de-27-quilometros-ate-a-ponta.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma lâmina horizontal de rocha cinzenta saindo de uma parede de montanha sobre um lago comprido e verde-azulado no fundo de um vale norueguês; na ponta da rocha, uma pequena figura de caminhante de mochila olha o vazio; no céu, nuvens baixas, e ao longe uma trilha marcada com pilhas de pedra entre rochas nuas."
 fontes:
   - "Wikipédia em inglês: «Trolltunga» (altura, formação, popularidade, segurança)"

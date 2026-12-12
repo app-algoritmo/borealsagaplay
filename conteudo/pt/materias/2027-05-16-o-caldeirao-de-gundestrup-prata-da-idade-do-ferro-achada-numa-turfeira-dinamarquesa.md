@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/caldeirao-de-gundestrup-prata-na-turfeira.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um grande caldeirão de prata com placas em relevo de figuras com chifres e rodas, desmontado e com as placas empilhadas dentro da base, numa turfeira escura ao amanhecer, com duas pás de madeira encostadas e nevoeiro baixo, sem pessoas."
 fontes:
   - "Obras de referência em inglês, artigo \"Gundestrup cauldron\" (descoberta, datação, motivos, debate sobre origem)"

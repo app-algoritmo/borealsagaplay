@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-12
 imagem: "/estatico/img/materias/capacete-gjermundbu.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración al estilo de museo de un casco vikingo de hierro redondo, sin cuernos, junto a una cota de malla y un escudo de madera."
 fontes:
   - "Museo de Historia Cultural de la Universidad de Oslo, información sobre el casco de Gjermundbu"

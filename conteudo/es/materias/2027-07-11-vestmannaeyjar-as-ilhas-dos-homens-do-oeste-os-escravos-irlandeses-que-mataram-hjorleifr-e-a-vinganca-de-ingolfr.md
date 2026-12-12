@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/vestmannaeyjar-as-ilhas-dos-homens-do-oeste-os-escravos-irlandeses-que-mataram-hjorleifr-e-a-vinganca-de-ingolfr.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un grupo de hombres con ropa de lana rasgada corriendo por una playa de grava oscura hacia un bote pequeño, con acantilados verdes de islas en el mar al fondo, bajo un cielo nublado, y una hoguera apagada en la arena."
 fontes:
   - "Landnámabók, relato sobre Hjörleifr Hróðmarsson e Ingólfr Arnarson"

@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-14
 imagem: "/estatico/img/materias/gull-thoris-saga-ouro-dragoes.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en nordisk kriger i mørk kappe ved munningen av en fuktig hule ved siden av en foss, med kister og gullmynter bak seg og skyggen av en drage sammenrullet over skatten; i det fjerne de grønne åsene i en islandsk fjord under en himmel med lave skyer."
 fontes:
   - "Oppslagsverk om «Gull-Þóris saga» (miljø, handling, forfatterskap tilskrevet Sturla Þórðarson)"

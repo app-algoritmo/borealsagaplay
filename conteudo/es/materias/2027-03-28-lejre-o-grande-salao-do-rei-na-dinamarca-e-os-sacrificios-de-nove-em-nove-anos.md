@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-28
 imagem: "/estatico/img/materias/lejre-salao-do-rei.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un enorme salón de madera de techo bajo y largo, con paredes de tablas y humo saliendo por el tejado, en una colina verde de Selandia, con un túmulo redondeado al fondo y figuras pequeñas caminando hacia la puerta al atardecer."
 fontes:
   - "«Archaeology and the Legendary Hleidargard», página sobre Lejre y la saga de Hrólfr Kraki, Universidad de California, Los Ángeles (viking.ucla.edu), con referencia a las excavaciones de Tom Christensen en 1986-1988"

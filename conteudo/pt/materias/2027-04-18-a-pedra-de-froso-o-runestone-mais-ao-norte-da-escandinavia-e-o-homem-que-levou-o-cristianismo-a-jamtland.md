@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-18
 imagem: "/estatico/img/materias/a-pedra-de-froso.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma pedra rúnica ao lado de um embarcadouro de balsa num estreito de águas calmas, com uma ponte de madeira em construção ao fundo e três homens trabalhando, um deles gravando runas na pedra."
 fontes:
   - "Obras de referência em inglês, artigo \"Frösö Runestone\" (J RS1928;66)"

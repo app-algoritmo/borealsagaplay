@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/brentford-em-1016-edmundo-persegue-os-dinamarqueses-de-cnut-ate-o-tamisa-a-travessia-do-rio-sob-ataque-e-uma-vitoria-inglesa-que-custou-caro.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en bred bredd av elva Themsen ved daggry, engelske krigere med runde skjold og spyd som krysser et grunt vad mellom sivene, dansker med økser og ringbrynjer som trekker seg tilbake langs den andre bredden, trebåter fortøyd i bakgrunnen, et kongelig banner i lufta og lav tåke over vannet."
 fontes:
   - "Den angelsaksiske krøniken, innføringen for året 1016"

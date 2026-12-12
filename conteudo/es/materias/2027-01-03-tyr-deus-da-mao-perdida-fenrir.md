@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-03
 imagem: "/estatico/img/materias/tyr-deus-mao-fenrir.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un dios nórdico de barba corta y mirada firme, con el brazo derecho terminado en un muñón vendado, junto a un enorme lobo gris atado con una cadena fina como una cinta, en una isla de roca oscura bajo un cielo de tormenta; al fondo, otros dioses observando en silencio, y una espada con una runa en forma de flecha grabada en la hoja."
 fontes:
   - "Obras de referencia sobre «Týr» (etimología, Tácito, altar de Housesteads, Hymiskviða, Sigrdrífumál, Lokasenna, Gylfaginning, Skáldskaparmál, runas, arqueología, debate académico)"

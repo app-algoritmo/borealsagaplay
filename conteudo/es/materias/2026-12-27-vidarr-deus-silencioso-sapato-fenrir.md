@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-27
 imagem: "/estatico/img/materias/vidarr-sapato-fenrir.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un campo de hierba alta y arbustos bajo un cielo rojo de fin del mundo, donde un dios callado, de capa verde oscuro, apoya un enorme zapato de cuero remendado sobre la mandíbula inferior de un lobo gigantesco y sujeta con la mano la mandíbula de arriba; al fondo, la silueta de Odín caído y el resplandor del fuego de Surtr."
 fontes:
   - "Obras de referencia sobre «Víðarr» (Edda poética, Edda prosaica, cruz de Gosforth y teorías)"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-15
 imagem: "/estatico/img/materias/gudrun-sonhos.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer islandesa con toca blanca ante una granja de turba al atardecer, con cuatro siluetas de hombres desenfocadas al fondo y un fiordo gris"
 fontes:
   - "Laxdæla saga (Saga de los habitantes del Valle del Salmón)"

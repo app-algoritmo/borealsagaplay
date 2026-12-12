@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/o-urso-branco-do-rei-haakon-o-presente-de-1252-ao-rei-henrique-iii-da-inglaterra-o-tratador-noruegues-e-a-corda-comprida-para-pescar-no-tamisa.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração das muralhas de pedra clara da Torre de Londres sobre as margens do rio Tâmisa ao amanhecer, onde um urso branco de focinheira, preso por uma corda longa, nada na água cinzenta e pesca, enquanto um tratador de capa de lã verde segura a ponta da corda na margem, e curiosos observam do cais."
 fontes:
   - "ordens régias inglesas de 1252 e 1253 sobre o urso, citadas em obras modernas (John Stow, Survey of London, 1733; William Smith, 1833)"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/darradarljod-o-tear-das-valquirias.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una cabaña de piedra de noche, vista desde fuera, donde doce mujeres con mantos oscuros tejen ante un gran telar vertical, con hilos largos y pesos redondos de piedra colgando, mientras un hombre con capa, en la oscuridad exterior, las observa."
 fontes:
   - "Njáls saga, capítulo 157, que conserva el poema Darraðarljóð (saga islandesa del siglo XIII)"

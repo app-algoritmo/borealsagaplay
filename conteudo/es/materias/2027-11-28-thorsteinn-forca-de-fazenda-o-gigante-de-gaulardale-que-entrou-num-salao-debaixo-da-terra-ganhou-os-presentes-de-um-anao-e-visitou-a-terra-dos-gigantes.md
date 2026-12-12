@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/thorsteinn-forca-de-fazenda-o-gigante-de-gaulardale-que-entrou-num-salao-debaixo-da-terra-ganhou-os-presentes-de-um-anao-e-visitou-a-terra-dos-gigantes.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre enorme de capa verde, de pie ante un gran salón de piedra entre la niebla y un bosque oscuro, con un enano pequeño de barba gris que le entrega una camisa blanca, un anillo de plata y una piedra negra, con un águila posada en una roca al lado, y al fondo las sombras de gigantes caminando por una llanura fría."
 fontes:
   - "Þorsteins þáttr bæjarmagns, narración breve islandesa conservada en manuscritos medievales"

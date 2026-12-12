@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/folkvangr-o-campo-de-freyja.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma ampla campina verde ao entardecer, com um grande salão de madeira em forma de navio no centro, onde uma deusa loura de manto de penas recebe guerreiros que chegam a pé pela relva."
 fontes:
   - "Obras de referência em inglês, artigo \"Fólkvangr\", com as passagens do Grímnismál, da Gylfaginning (cap. 24) e da Saga de Egil"

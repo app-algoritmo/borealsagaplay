@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-28
 imagem: "/estatico/img/materias/gautrek-penhasco-da-familia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un rey cazador perdido en un bosque de Götaland llegando, de noche, a una casa aislada donde lo recibe una familia de rostros flacos; al fondo, bajo la luna, un alto acantilado de piedra gris destaca entre los pinos."
 fontes:
   - "Gautreks saga (versiones corta y larga), conservada en manuscritos tardíos; texto escrito a finales del siglo XIII"

@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/hromundar-saga-gripssonar-o-tumulo-de-thrainn-a-espada-mistilteinn-a-feiticeira-cisne-e-o-casamento-com-svanhvit.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av innsiden av en haug av stein og jord i lyset fra en fakkel, med en hettekledd norrøn kriger med falskt skjegg og sverd i hånden foran en gjenganger med langt skjegg på en steintrone, ringer og et gullhalsbånd som glitrer på gulvet og et kort sverd på knærne til den døde."
 fontes:
   - "Hrómundar saga Gripssonar, islandsk sagnasaga (fornaldarsaga), i Guðni Jónsson og Bjarni Vilhjálmsson (red.), Fornaldarsögur Norðurlanda (Reykjavík, 1943–1944)"

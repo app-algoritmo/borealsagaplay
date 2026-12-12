@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/al-tartushi-em-hedeby-o-viajante-de-tortosa-que-visitou-a-cidade-dos-vikings-e-achou-o-canto-deles-pior-que-o-latido-de-caes.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una calle de madera de la ciudad comercial de Hedeby, cerca del mar Báltico, con casas de tablones y tejados de paja; un viajero de turbante claro y túnica larga, con un cuaderno de pergamino en la mano, mira sorprendido a un grupo de hombres y mujeres de ojos delineados de negro que cantan a coro a la puerta de una casa, y un animal cuelga de un poste junto a la entrada."
 fontes:
   - "Texto «Source material: Al-Tarsushi visits Hedeby» (schoolshistory.org.uk), con el pasaje sobre Schleswig"

@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-20
 imagem: "/estatico/img/materias/fylgja-espirito-neve.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre de capa caminando solo por un camino de nieve al atardecer, con su sombra convertida en una gran figura de lobo delante de él; al fondo, la luz de una granja, y una mujer de velo pálido, casi transparente, parada junto al camino bajo un árbol de ramas desnudas."
 fontes:
   - "Hurstwic, «Supernatural Beings» (fylgjur como espíritus guardianes)"

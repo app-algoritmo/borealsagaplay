@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/sedna-a-mulher-do-mar-dos-inuites-a-moca-que-nao-quis-casar-caiu-do-barco-do-pai-e-virou-a-dona-das-focas-das-morsas-e-das-baleias.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en kvinne med langt mørkt hår som flyter på bunnen av et dypblått hav, omgitt av seler, en hvalross og en hval som svømmer rundt henne, med bobler som stiger, en beinkam som har falt ved siden av henne og, høyt oppe, det svake lyset fra isen og skyggen av en kajakk."
 fontes:
   - "Franz Boas, The Central Eskimo, beretning fra Baffin samlet på 1880-tallet"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/a-mina-de-cobre-de-falun-em-1288-o-bispo-de-vasteras-e-a-fatia-de-um-oitavo-o-primeiro-documento-da-stora-kopparberg-e-o-desabamento-da-vespera-de-sao-joao-de-1687.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et enormt krater åpnet i en rødlig steinås i Mellom-Sverige, med trestiger, vinsjer og bøtter som går nedover veggene, gruvearbeidere med luer og skinnforklær som kjører malm i trillebårer og, ved kanten av gruven, en biskop i lilla kappe med en sammenrullet pergamentrull som snakker med en rødskjegget mann; ovnsrøyk i det fjerne."
 fontes:
   - "Oppslagsverk om «Falun Mine» (begynnelsen på gruvedriften, dokumentet fra 1288, produksjon, sammenraset i 1687, UNESCOs verdensarv, slutten i 1992)"

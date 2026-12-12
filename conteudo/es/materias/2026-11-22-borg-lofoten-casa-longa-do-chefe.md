@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-22
 imagem: "/estatico/img/materias/borg-casa-longa.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una enorme casa larga de turba y madera, de tejado bajo y largo, en una llanura verde ante montañas oscuras y el mar, con humo saliendo del techo, personas con ropa de lana en la entrada y un barco varado en la playa al fondo"
 fontes:
   - "Gerd Stamsø Munch, Olav Sverre Johansen y Else Roesdahl (eds.), *Borg in Lofoten* (Tapir Academic Press, 2003)"

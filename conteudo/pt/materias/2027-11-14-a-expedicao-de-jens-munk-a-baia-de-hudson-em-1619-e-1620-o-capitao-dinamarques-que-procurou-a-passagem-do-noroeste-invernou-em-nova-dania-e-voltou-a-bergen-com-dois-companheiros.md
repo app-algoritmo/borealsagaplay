@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/a-expedicao-de-jens-munk-a-baia-de-hudson-em-1619-e-1620-o-capitao-dinamarques-que-procurou-a-passagem-do-noroeste-invernou-em-nova-dania-e-voltou-a-bergen-com-dois-companheiros.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de dois navios de madeira de velas recolhidas, um fragata e um pequeno veleiro, presos num mar de gelo branco e azulado perto de uma costa baixa de abetos escuros e neve, com homens de casacos pesados e gorros de pele andando sobre o gelo ao lado dos cascos, puxando um trenó com lenha, sob um céu pálido de inverno e um sol baixo."
 fontes:
   - "Wikipédia, verbete «Jens Munk»"

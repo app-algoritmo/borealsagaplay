@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-13
 imagem: "/estatico/img/materias/sevilha-guadalquivir.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un ancho río tranquilo al atardecer, con barcos vikingos de proa en forma de dragón remontando la corriente hacia una ciudad de muros bajos y alminares blancos; en la orilla, soldados con turbante y jinetes se reúnen bajo estandartes verdes, y sube humo de algunas casas."
 fontes:
   - "Ibn al-Qūṭiyya (m. 977), *Ta'rīkh iftitāḥ al-Andalus* (relato del ataque de 844)"

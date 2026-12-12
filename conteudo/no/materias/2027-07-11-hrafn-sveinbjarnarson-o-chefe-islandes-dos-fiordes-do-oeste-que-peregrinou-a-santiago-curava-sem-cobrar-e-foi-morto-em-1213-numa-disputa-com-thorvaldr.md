@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/hrafn-sveinbjarnarson-o-chefe-islandes-que-curava-sem-cobrar-a-peregrinacao-a-santiago-e-a-morte-em-1213.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en middelaldrende mann i mørkegrønn kappe og kort skjegg som knelet ved en syk mann på en treseng inne i et torvhus og legger på en bandasje, med urter og en liten bok på et bord og en islandsk fjord sett gjennom vinduet."
 fontes:
   - "Hrafns saga Sveinbjarnarsonar (1200-tallet), bevart i to versjoner og også inne i Sturlunga saga"

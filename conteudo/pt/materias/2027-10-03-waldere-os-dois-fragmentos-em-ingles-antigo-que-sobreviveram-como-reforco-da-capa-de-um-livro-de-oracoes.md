@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/waldere-os-dois-fragmentos-em-ingles-antigo-que-sobreviveram-como-reforco-da-capa-de-um-livro-de-oracoes.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um scriptorium medieval com um monge curvado sobre uma mesa de madeira, lendo à luz de uma vela uma folha de pergaminho rasgada com linhas de escrita; ao lado, uma capa de livro de couro aberta onde se vê a folha dobrada como reforço, e ao fundo, numa tapeçaria, dois guerreiros duelando com espadas."
 fontes:
   - "Obras de referência sobre Waldere e a lenda de Waltharius"

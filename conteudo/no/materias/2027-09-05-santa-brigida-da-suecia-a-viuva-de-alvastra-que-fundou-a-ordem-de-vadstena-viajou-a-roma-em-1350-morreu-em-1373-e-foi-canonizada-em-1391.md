@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/santa-brigida-da-suecia-a-viuva-de-alvastra-que-fundou-a-ordem-de-vadstena-viajou-a-roma-em-1350-morreu-em-1373-e-foi-canonizada-em-1391.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en moden kvinne i hvit slør og mørkegrå kappe som sitter ved et enkelt trebord i et rom av stein i Roma, med en fjærpenn i hånden over et ark pergament, et tent lys og et lite kors på veggen; gjennom det smale vinduet i bakgrunnen ser man tak og en kuppel i skumringen."
 fontes:
   - "Oppslagsverk om «Bridget of Sweden» (fødsel, ekteskap, reiser, Alvastra, Vadstena-ordenen, Roma, Jerusalem, død i 1373, kanonisering, tvil om tilskrevne bønner)"

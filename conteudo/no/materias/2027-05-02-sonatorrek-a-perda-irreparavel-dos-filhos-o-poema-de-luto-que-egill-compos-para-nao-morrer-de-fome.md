@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/sonatorrek-o-poema-do-pai-em-luto.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en sterk gammel mann med grått skjegg som sitter på kanten av en trebenk med bøyd hode, med en ung kvinne med flettet hår ved siden av seg som rekker ham en trestav med innskårne runer, i et hus av stein og torv lyst opp av en liten lampe."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Sonatorrek», med oppbygningen i sju deler, meteret, overleveringen i håndskriftene og forskernes syn"

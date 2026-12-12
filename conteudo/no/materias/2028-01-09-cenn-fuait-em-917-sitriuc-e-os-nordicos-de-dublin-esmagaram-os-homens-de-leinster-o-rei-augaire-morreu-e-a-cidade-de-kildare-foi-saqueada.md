@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/cenn-fuait-em-917-sitriuc-e-os-nordicos-de-dublin-esmagaram-os-homens-de-leinster-o-rei-augaire-morreu-e-a-cidade-de-kildare-foi-saqueada.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en grønn, fuktig slette i Irland med en norrøn leir omgitt av en trepalisade, norrøne krigere med runde skjold som kommer ut gjennom porten mot en irsk styrke i uorden, spyd og økser, en elv og en kyst i bakgrunnen, langskip på vannet og tunge skyer."
 fontes:
   - "Ulsterannalene, innføringene for årene 916 og 917"

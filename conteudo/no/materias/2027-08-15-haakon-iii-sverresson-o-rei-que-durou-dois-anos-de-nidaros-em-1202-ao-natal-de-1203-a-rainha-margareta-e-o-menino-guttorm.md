@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/o-jovem-rei-haakon-sverresson-eleito-no-thing-de-nidaros-na-primavera-de-1202-diante-dos-birkebeiner.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en lyshåret ung mann i rød kappe midt i en ring av krigere på Nidaros-tinget om våren; bak ham en kvinne i blått slør og en liten gutt i lys tunika; i bakgrunnen steinkirken og feltetelt."
 fontes:
   - "Sverres saga og baglersagaene, skrevet på 1200-tallet, kort tid etter hendelsene"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/onfim-o-menino-de-novgorod-as-cascas-de-betula-de-1260-com-letras-cavaleiros-e-uma-fera-que-diz-eu-sou-uma-fera.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en gutt i ulltunika og med kort hår, som sitter ved et trebord i et hus i Novgorod og skriver med en stilus på et stykke bjørkenever; på neveren står bokstaver fra det kyrilliske alfabetet, en rytter med lanse på en hest og en falt mann, og ved siden av ligger en bunke andre sammenrullede neverstykker og et lys, i lyset fra vinduet."
 fontes:
   - "Artikkelen «Onfim wuz here: on the unlikely art of a medieval Russian boy» (Literary Hub), om bjørkeneverbrevene nr. 199–210"

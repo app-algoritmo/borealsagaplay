@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/ormurin-langi-a-balada-faroesa-do-navio-de-olaf.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en vinternatt i et hus av stein og torv på Færøyene, der en gruppe mennesker i ullklær holder hverandre i hendene i en ring og synger rundt et ildsted, mens det på veggen henger et maleri av et stort vikingskip med slangehode."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Ormurin Langi»"

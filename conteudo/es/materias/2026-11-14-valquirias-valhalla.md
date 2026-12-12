@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-14
 imagem: "/estatico/img/materias/valquirias-valhalla.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una valquiria con armadura montada en un caballo blanco sobre un campo de batalla al atardecer, con guerreros caídos en el suelo y, al fondo, un gran salón cuyo tejado parece hecho de escudos dorados"
 fontes:
   - "Grímnismál, Vafþrúðnismál y Lokasenna, en la Edda poética (manuscritos del siglo XIII)"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/os-brinquedos-das-criancas-vikings-cavalinhos-barcos-e-espadas-de-madeira-e-o-barco-achado-num-poco-em-orland.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av interiøret i et vikinglangthus i skinnet fra bålet, med tre barn i ulltunikaer som sitter på stampet jordgulv og leker: ei jente skyver en liten trebåt med hull til mast, en gutt holder et lekesverd av tre og et mindre barn drar en liten trehest etter seg i en snor, mens ei kvinne spinner i bakgrunnen."
 fontes:
   - "Danmarks Nationalmuseum: «Children in the Viking period»"

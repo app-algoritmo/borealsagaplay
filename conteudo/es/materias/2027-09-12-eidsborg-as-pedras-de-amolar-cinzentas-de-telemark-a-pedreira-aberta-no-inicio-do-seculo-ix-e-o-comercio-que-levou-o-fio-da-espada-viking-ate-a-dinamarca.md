@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/eidsborg-as-pedras-de-amolar-cinzentas-de-telemark-a-pedreira-aberta-no-inicio-do-seculo-ix-e-o-comercio-que-levou-o-fio-da-espada-viking-ate-a-dinamarca.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una ladera de montaña en Telemark en verano, con una cantera abierta en la roca gris y hombres con túnicas de lana cortando largas y finas lascas de piedra con cuñas de hierro; al lado, mulas y carros llevan fardos de piedras de afilar ladera abajo; en primer plano, un herrero afila una espada en una piedra gris alargada, y al fondo se ve un lago estrecho con un barco largo."
 fontes:
   - "Proyecto de investigación «Eidsborg Rock» (Museo de Historia Cultural de la Universidad de Oslo y Museo de Telemark Occidental, proyecto de 2023 a 2027)"

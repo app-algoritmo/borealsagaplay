@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/thorrablot-o-banquete-de-meio-de-inverno-na-islandia.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor islandsk hall opplyst av lykter en vinternatt, med lange bord full av trebrett med spekemat og mørkt brød, og folk i ullklær som står og synger med hevede begre, mens snøen sees gjennom vinduet."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Þorrablót»"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-07
 imagem: "/estatico/img/materias/haensa-thoris-saga-feno.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una granja islandesa en invierno, con un gran montón de heno cubierto de nieve junto a un establo de turba; un hombre de aspecto severo corta el paso con los brazos cruzados, mientras tres vecinos, de capas y capuchas, discuten con él bajo un cielo gris."
 fontes:
   - "Obras de referencia sobre «Hænsa-Þóris saga» (argumento, Ari Þorgilsson en la Íslendingabók, Magnus VI, objeción en el Althing en 1281, manuscrito AM 162 G fol)"

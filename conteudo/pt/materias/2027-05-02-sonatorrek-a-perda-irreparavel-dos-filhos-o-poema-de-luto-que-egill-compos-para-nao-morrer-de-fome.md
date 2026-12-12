@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/sonatorrek-o-poema-do-pai-em-luto.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um homem velho e forte de barba grisalha sentado à beira de uma cama de madeira, de cabeça baixa, com uma jovem de cabelo trançado ao lado oferecendo-lhe um bastão de madeira com runas entalhadas, numa casa de pedra e turfa iluminada por uma pequena lamparina."
 fontes:
   - "Obras de referência em inglês, artigo \"Sonatorrek\", com a estrutura em sete partes, a métrica, a transmissão dos manuscritos e as opiniões dos estudiosos"

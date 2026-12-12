@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/nisa-9-de-agosto-de-1062-a-batalha-naval-da-noite-inteira-em-que-harald-hardrada-venceu-o-rei-sveinn-estridsson-na-costa-de-halland-e-o-jarl-hakon-ivarsson-salvou-o-rei-sem-saber-quem-era.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av to flåter av skip med høy bue bundet side om side i to lange rekker, i en bukt om natten, med fakler og bål på dekkene speilet i det mørke vannet; midt i den ene rekken et større skip med drageformet bue; i forgrunnen en mann med hjelm som rekker ut en hånd til en annen som holder seg fast i en åre i vannet."
 fontes:
   - "Engelsk Wikipedia: «Battle of Niså»"

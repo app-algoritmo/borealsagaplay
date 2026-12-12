@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/westness-em-rousay-o-cemiterio-nordico-das-orcades-o-tumulo-de-uma-mulher-com-duas-fibulas-e-os-barcos-enterrados-no-seculo-ix.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en grønn li ved havet på en skotsk øy, med et gravfelt av små graver og to trebåter nedgravd til kanten; i forgrunnen to store ovale bronsespenner og en liten spenne i keltisk stil på en klut; i bakgrunnen et langhus av stein og torv og det rolige havet."
 fontes:
   - "Områderegister «Westness, Rousay», Canmore (Historic Environment Scotland)"

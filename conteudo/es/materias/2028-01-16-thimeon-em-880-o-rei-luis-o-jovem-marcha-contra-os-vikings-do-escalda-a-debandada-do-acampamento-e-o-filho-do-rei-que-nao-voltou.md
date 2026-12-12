@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/thimeon-em-880-o-rei-luis-o-jovem-marcha-contra-os-vikings-do-escalda-a-debandada-do-acampamento-e-o-filho-do-rei-que-nao-voltou.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un campo de invierno con poca nieve en Valonia, guerreros francos a caballo y a pie con escudos y lanzas atacando un campamento vikingo de tiendas y barcos varados en la orilla de un río, vikingos con hachas corriendo en desbandada, un rey de manto rojo y corona al frente, estandartes al viento y humo gris en el aire."
 fontes:
   - "Anales de la época sobre las guerras de Luis el Joven contra los vikingos"

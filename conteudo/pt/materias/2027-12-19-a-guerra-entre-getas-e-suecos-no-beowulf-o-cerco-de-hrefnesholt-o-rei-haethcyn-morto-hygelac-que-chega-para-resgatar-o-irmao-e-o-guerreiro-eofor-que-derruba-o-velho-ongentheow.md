@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/a-guerra-entre-getas-e-suecos-no-beowulf-o-cerco-de-hrefnesholt-o-rei-haethcyn-morto-hygelac-que-chega-para-resgatar-o-irmao-e-o-guerreiro-eofor-que-derruba-o-velho-ongentheow.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma colina de floresta escura ao entardecer com um velho rei de barba branca, escudo e elmo, cercado por guerreiros de escudos redondos que avançam pela encosta, bandeiras de pano ao vento e um machado no alto sendo erguido."
 fontes:
   - "Texto de referência sobre o poema Beowulf e a guerra entre os getas e os suecos"

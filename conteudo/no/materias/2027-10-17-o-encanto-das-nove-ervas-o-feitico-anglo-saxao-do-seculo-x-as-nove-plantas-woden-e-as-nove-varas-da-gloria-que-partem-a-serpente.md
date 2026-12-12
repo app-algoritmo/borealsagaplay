@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/o-encanto-das-nove-ervas-o-feitico-anglo-saxao-do-seculo-x-as-nove-plantas-woden-e-as-nove-varas-da-gloria-que-partem-a-serpente.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et angelsaksisk munkebord med ni små bunter av ulike urter lagt i rad, en steinmorter og et åpent manuskript med gamle bokstaver; på bordet en tegnet steinslange på et pergament delt i ni deler; i bakgrunnen et smalt vindu med mykt lys."
 fontes:
   - "Engelsk Wikipedia: «Nine Herbs Charm»"

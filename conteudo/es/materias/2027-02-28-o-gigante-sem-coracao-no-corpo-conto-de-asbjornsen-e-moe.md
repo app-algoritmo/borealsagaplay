@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-28
 imagem: "/estatico/img/materias/gigante-sem-coracao-pedra.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un lago de aguas oscuras con una pequeña isla, una iglesia de madera sobre ella y, delante del espectador, un joven príncipe de capa azul sosteniendo un huevo en la mano, con un lobo gris a su lado, un cuervo posado en su hombro y un salmón saltando en el agua; al fondo, la silueta de un castillo con seis estatuas de piedra en el patio."
 fontes:
   - "Obras de referencia sobre «The Giant Who Had No Heart in His Body» (argumento, Asbjørnsen y Moe, tipo ATU 302, variantes, alma externa)"

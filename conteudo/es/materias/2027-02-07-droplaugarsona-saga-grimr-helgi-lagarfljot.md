@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-07
 imagem: "/estatico/img/materias/droplaugarsona-saga-irmaos.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos hermanos jóvenes, de capa y lanza, parados a la orilla de un lago largo y estrecho del este de Islandia, con montañas bajas al fondo; a su lado, una mujer mayor, con pañuelo en la cabeza, observa el horizonte desde una casa de turba."
 fontes:
   - "Obras de referencia sobre «Droplaugarsona saga» (argumento, datación, relación con la Fljótsdæla saga)"

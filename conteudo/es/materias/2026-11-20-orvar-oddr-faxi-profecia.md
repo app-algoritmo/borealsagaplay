@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-20
 imagem: "/estatico/img/materias/orvar-odd-faxi.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un viejo guerrero de barba blanca y manto oscuro de pie en un campo abierto, con la punta de una lanza tocando un cráneo de caballo medio enterrado en la hierba, del que emerge una víbora, y tres flechas finas clavadas en el suelo a su lado"
 fontes:
   - "Autor desconocido, *Örvar-Odds saga* (saga legendaria islandesa, siglos XIII y XIV)"

@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/cumwhitton-o-cemiterio-viking-achado-por-um-detectorista-na-cumbria-e-os-tumulos-que-so-deixaram-sombras-na-terra.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um campo arado no vale do Eden, na Cúmbria, no norte da Inglaterra, com arqueólogos de capuz e luvas ajoelhados em duas fileiras de covas rasas na terra escura; num dos buracos aparecem uma espada enferrujada e dois broches ovais de bronze sobre uma mancha clara em forma de corpo, enquanto um homem de casaco e boné com um detector de metais observa de longe, sob céu nublado."
 fontes:
   - "Oxford Archaeology: «Cumwhitton» (história da escavação)"

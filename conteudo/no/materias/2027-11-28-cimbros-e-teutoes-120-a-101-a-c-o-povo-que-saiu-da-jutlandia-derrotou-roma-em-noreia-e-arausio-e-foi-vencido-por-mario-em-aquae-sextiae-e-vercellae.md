@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/cimbros-e-teutoes-120-a-101-a-c-o-povo-que-saiu-da-jutlandia-derrotou-roma-em-noreia-e-arausio-e-foi-vencido-por-mario-em-aquae-sextiae-e-vercellae.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en lang rekke oksekjerrer dekket med lær som krysser en slette med høyt gress ved daggry, med menn i ullkapper og runde treskjold som går ved siden av, kvinner og barn i kjerrene, pakkhester, snødekte fjell i bakgrunnen og en blek himmel med lave skyer."
 fontes:
   - "Plutark, Marius' liv"

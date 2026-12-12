@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-20
 imagem: "/estatico/img/materias/ribe-mercado.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una calle de mercado a orillas de un río en la Dinamarca del siglo VIII, con hileras de pequeñas casas de madera y tiendas, carros con barriles y pieles, mercaderes de capas de colores negociando y una balanza de plata sobre una mesa"
 fontes:
   - "Claus Feveile (ed.), *Ribe Studier: Det ældste Ribe* (Jysk Arkæologisk Selskab, 2006)"

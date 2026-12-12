@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/as-sete-corredeiras-do-dnieper-e-seus-nomes-nordicos-o-relato-do-imperador-constantino-sobre-como-os-rus-arrastavam-os-barcos-o-carvalho-dos-galos-e-o-vigia-que-ficava-de-olho-nos-pechenegues.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en bred elv i Øst-Europa tidlig på sommeren, med mørke steiner som stikker opp av det hvite vannet i et stryk, menn i ulltunikaer som bærer en uthult stokkbåt på skuldrene langs bredden, andre som bærer bører på ryggen og en utkikk oppe på en stein som speider mot steppen under en klar himmel."
 fontes:
   - "Konstantin VII Porfyrogennetos, De Administrando Imperio, kapittel 9, engelsk oversettelse av R. J. H. Jenkins"

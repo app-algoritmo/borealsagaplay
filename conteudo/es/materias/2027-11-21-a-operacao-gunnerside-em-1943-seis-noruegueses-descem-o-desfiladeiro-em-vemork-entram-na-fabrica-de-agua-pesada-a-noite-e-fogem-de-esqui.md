@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/a-operacao-gunnerside-em-1943-seis-noruegueses-descem-o-desfiladeiro-em-vemork-entram-na-fabrica-de-agua-pesada-a-noite-e-fogem-de-esqui.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un grupo de seis hombres vestidos de blanco, con esquís a la espalda y mochilas, bajando una ladera nevada de noche hacia una fábrica de piedra con chimeneas y luces tenues, con un desfiladero oscuro al fondo y un puente, con un guardia con capote caminando a lo lejos y un farol pequeño en el suelo."
 fontes:
   - "Wikipedia, entrada «Operation Gunnerside»"

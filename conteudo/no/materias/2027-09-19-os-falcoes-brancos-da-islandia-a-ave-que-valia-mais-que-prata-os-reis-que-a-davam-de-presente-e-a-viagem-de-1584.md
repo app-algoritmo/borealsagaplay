@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/os-falcoes-brancos-da-islandia-a-ave-que-valia-mais-que-prata-os-reis-que-a-davam-de-presente-e-a-viagem-de-1584.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et tresskip som seiler for åpent hav i middelalderen, med ullkledde sittestenger på underdekket og hvite falker med lys bryst som sitter på dem, med hette; en mann i lue holder fram kjøttbiter til en av fuglene, mens en annen sjekker fjærene på en annen, under grå himmel med måker i det fjerne."
 fontes:
   - "Artikkelen «The Norwegian medieval kings were known to give the best gifts: falcons» (ScienceNorway, 26. mars 2022)"

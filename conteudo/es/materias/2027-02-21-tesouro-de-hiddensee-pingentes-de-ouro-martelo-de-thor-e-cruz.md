@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-21
 imagem: "/estatico/img/materias/tesouro-de-hiddensee-joias.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una playa de isla báltica al amanecer, con un hombre agachado en la arena húmeda descubriendo un pequeño haz de joyas de oro, entre ellas colgantes en forma de cruz con puntas redondeadas, bajo un cielo despejado después de la tormenta."
 fontes:
   - "Obras de referencia sobre «Hiddensee treasure» (hallazgo, composición, peso, datación, museos)"

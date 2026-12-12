@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-07
 imagem: "/estatico/img/materias/thorkell-o-alto-guerreiro.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un guerrero muy alto, con cota de malla y capa oscura, de pie en la proa de un barco largo anclado en una playa de guijarros, con un grupo de hombres armados detrás; al fondo, las murallas y la torre de una catedral en una ciudad inglesa, bajo un cielo cargado."
 fontes:
   - "Obras de referencia sobre «Thorkell the Tall» (vida, Canterbury en 1009 y 1011, Ælfheah, Æthelred, Canuto, condado de Anglia Oriental, exilio y 1023)"

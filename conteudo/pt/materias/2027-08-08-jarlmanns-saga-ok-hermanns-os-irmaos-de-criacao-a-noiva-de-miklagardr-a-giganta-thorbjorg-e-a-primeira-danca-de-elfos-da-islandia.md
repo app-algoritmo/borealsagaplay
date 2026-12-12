@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/jarlmanns-saga-ok-hermanns-os-irmaos-de-criacao-a-noiva-de-miklagardr-e-a-danca-dos-elfos.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um grupo de elfos de cabelos longos e vestes claras dançando em círculo de mãos dadas num gramado ao luar, diante de um jovem cavaleiro de capa vermelha que observa de longe, e uma pintura de retrato de um homem num pergaminho pousada sobre uma pedra, num bosque de bétulas islandês."
 fontes:
   - "Agnete Loth (ed.), Late Medieval Icelandic Romances (Editiones Arnamagnæanæ, Série B, Copenhague, 1962–1965)"

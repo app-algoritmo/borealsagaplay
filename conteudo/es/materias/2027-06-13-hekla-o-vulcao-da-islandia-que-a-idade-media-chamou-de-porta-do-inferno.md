@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/hekla-o-vulcao-islandes-que-a-idade-media-chamou-de-porta-do-inferno.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un volcán islandés de cima alargada cubierta de nieve, que suelta humo oscuro y un resplandor rojizo en una grieta, sobre una llanura de lava oscura y musgo, con ovejas a lo lejos y un cielo gris cargado."
 fontes:
   - "Obras de referencia en inglés, artículo «Hekla»"

@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-14
 imagem: "/estatico/img/materias/loki-sigyn.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una cueva oscura donde un dios atado a tres piedras se retuerce, mientras una mujer a su lado alza un cuenco para recoger el veneno que gotea de una serpiente en el techo"
 fontes:
   - "*Lokasenna*, poema de la *Edda poética* (manuscrito Codex Regius, hacia 1270)"

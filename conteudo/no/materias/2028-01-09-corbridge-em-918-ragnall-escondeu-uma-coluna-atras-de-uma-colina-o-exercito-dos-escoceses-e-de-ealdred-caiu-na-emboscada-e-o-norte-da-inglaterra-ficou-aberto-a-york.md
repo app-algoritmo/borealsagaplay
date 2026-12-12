@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/corbridge-em-918-ragnall-escondeu-uma-coluna-atras-de-uma-colina-o-exercito-dos-escoceses-e-de-ealdred-caiu-na-emboscada-e-o-norte-da-inglaterra-ficou-aberto-a-york.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en elvedal i Nord-England med en grønn ås i midten, norrøne krigere med runde skjold som kommer fram bak åsen med spyd og økser, krigere i kapper og lyse skjold som vender seg mot dem, elva Tyne og et vad i bakgrunnen, en gammel steinvei og en himmel med lave skyer."
 fontes:
   - "Ulsterannalene, innføringen om slaget ved Corbridge"

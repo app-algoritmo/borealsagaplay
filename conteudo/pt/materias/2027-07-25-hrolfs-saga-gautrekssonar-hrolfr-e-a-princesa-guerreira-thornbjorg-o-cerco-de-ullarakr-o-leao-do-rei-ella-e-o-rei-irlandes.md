@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/hrolfs-saga-gautrekssonar-hrolfr-e-a-princesa-guerreira-thornbjorg-o-cerco-de-ullarakr-e-o-rei-irlandes.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma fortaleza de madeira e pedra num monte sob cerco, com uma imensa torre de madeira de assalto sendo empurrada por guerreiros nórdicos, defensores jogando pedras e baldes de água e piche das muralhas, uma jovem guerreira de armadura e elmo com a espada em punho num torreão e estandartes ao vento."
 fontes:
   - "Hrólfs saga Gautrekssonar, saga lendária islandesa (fornaldarsaga), texto islandês da Netútgáfan (snerpa.is) e em Guðni Jónsson e Bjarni Vilhjálmsson (eds.), Fornaldarsögur Norðurlanda (Reykjavík, 1943–1944)"

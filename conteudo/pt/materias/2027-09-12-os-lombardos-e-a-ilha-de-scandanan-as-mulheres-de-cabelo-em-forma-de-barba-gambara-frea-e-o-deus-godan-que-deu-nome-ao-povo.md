@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/os-lombardos-e-a-ilha-de-scandanan-as-mulheres-de-cabelo-em-forma-de-barba-gambara-frea-e-o-deus-godan-que-deu-nome-ao-povo.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma praia ao amanhecer numa ilha do norte, com uma fileira de mulheres de vestidos longos e cabelo louro preso na frente do rosto como barbas, alinhadas ao lado de homens com escudos; ao fundo, numa janela aberta de uma casa alta voltada para o leste, a silhueta de um deus de chapéu largo e de barba olha para elas, e o primeiro sol sobe sobre o mar."
 fontes:
   - "Origo gentis Langobardorum (texto latino do século VII, preservado em três manuscritos)"

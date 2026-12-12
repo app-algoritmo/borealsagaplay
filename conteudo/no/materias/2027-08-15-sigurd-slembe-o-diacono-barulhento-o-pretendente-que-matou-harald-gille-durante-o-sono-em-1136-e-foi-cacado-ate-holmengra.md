@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/sigurd-slembe-o-diacono-pretendente-que-matou-harald-gille-dormindo-em-1136-fugindo-pela-floresta-noruega-ate-holmengra.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Nattillustrasjon av en mann med hette, i diakonens mørke klær under kappen, som løper gjennom en norsk furuskog med en slukket fakkel i hånden; bak ham, langt borte, lysene fra soldater med spyd, og en sølvblank fjord under månen."
 fontes:
   - "Snorre Sturlason, Heimskringla; Fagrskinna og Morkinskinna, som bruker den tapte sagaen Hryggjarstykki, av Eiríkr Oddsson"

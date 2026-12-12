@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/hnoss-e-gersemi-as-filhas-de-freyja-as-meninas-tao-belas-que-seus-nomes-viraram-palavras-para-tesouro-o-pai-que-partiu-em-viagem-e-o-pouco-que-os-textos-antigos-contam.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en trestue med lavt bål sent på ettermiddagen, to jenter med lyst hår og lindukker som sitter på gulvet og ordner ravperler og små gullgjenstander på et blått stoff, en høy kvinne med gyllent hår som står ved døra og ser snøen falle utenfor."
 fontes:
   - "Snorres Edda, Gylfaginning, kapittel 34 og 35 (oversatt av Faulkes), og Skáldskaparmál, navnelister (þulur)"

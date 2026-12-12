@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-10
 imagem: "/estatico/img/materias/bragi-deus-poesia-runas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un salón de madera de un jefe nórdico, con fuego central y vigas talladas, donde un hombre de barba trenzada, de pie, recita versos a oyentes sentados en bancos; sobre una mesa, un cuerno para beber, y al fondo escudos pintados colgados de la pared, a la cálida luz de las antorchas."
 fontes:
   - "Obras de referencia sobre «Bragi» (fuentes édicas y escáldicas, Bragi Boddason, etimología, interpretaciones de estudiosos)"

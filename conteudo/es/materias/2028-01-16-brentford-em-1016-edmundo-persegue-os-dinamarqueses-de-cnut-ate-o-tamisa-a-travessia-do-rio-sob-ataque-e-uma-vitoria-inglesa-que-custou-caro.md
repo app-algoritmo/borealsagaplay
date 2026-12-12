@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/brentford-em-1016-edmundo-persegue-os-dinamarqueses-de-cnut-ate-o-tamisa-a-travessia-do-rio-sob-ataque-e-uma-vitoria-inglesa-que-custou-caro.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una orilla ancha del río Támesis al amanecer, guerreros ingleses con escudos redondos y lanzas cruzando un vado poco profundo entre juncos, daneses con hachas y cotas de malla retrocediendo por la otra orilla, barcos de madera amarrados al fondo, un estandarte real en el aire y niebla baja sobre el agua."
 fontes:
   - "Crónica anglosajona, entrada del año 1016"

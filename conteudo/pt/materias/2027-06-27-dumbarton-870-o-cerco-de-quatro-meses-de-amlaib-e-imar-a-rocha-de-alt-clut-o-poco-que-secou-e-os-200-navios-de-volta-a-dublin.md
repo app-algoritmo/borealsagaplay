@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/dumbarton-870-o-cerco-de-quatro-meses-a-rocha-do-reino-de-alt-clut.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma rocha alta de duas pontas à beira de um rio largo, com uma fortaleza no alto, barcos longos vikings ancorados na margem com escudos nas bordas e uma tenda de acampamento ao pé da rocha, sob um céu pálido de inverno."
 fontes:
   - "Annals of Ulster, entrada sobre o cerco de Alt Clut e a frota de 200 navios que volta a Dublin (870–871)"

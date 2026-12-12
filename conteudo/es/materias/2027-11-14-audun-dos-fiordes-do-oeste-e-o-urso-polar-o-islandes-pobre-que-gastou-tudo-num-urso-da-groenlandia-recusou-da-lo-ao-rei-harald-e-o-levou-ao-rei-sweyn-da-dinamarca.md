@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/audun-dos-fiordes-do-oeste-e-o-urso-polar-o-islandes-pobre-que-gastou-tudo-num-urso-da-groenlandia-recusou-da-lo-ao-rei-harald-e-o-levou-ao-rei-sweyn-da-dinamarca.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un joven islandés de capucha y túnica de lana en la cubierta de un barco de madera, sosteniendo una cadena gruesa atada a un gran oso polar de pelaje blanco amarillento que se apoya en la borda, sobre un mar frío y gris con bloques de hielo, mientras un barco mayor de vela rayada y una costa de montañas nevadas aparecen al fondo, bajo nubes bajas y luz clara de mañana."
 fontes:
   - "Wikipedia, entrada «The Tale of Auðun of the West Fjords»"

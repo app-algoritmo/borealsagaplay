@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/kveld-ulfr-o-lobo-da-noite-o-pai-de-skalla-grimr-que-morreu-no-mar-e-o-caixao-na-praia.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en mørk trekiste som ligger på siden, skyllet opp på en rullesteinstrand i skumringen, med kalde bølger, et langskip langt borte på grått vann og et bånd av oransje lys ved horisonten."
 fontes:
   - "Egils saga Skalla-Grímssonar (Island, 1200-tallet), de første kapitlene om Kveld-Úlfr, Þórólfr og Skalla-Grímr"

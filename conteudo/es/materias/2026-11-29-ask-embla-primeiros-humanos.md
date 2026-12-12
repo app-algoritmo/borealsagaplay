@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-29
 imagem: "/estatico/img/materias/ask-embla.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una playa al amanecer, con dos troncos de árbol caídos en la arena, tres figuras altas de capas de colores inclinadas sobre ellos y una luz dorada que sale de la madera, con el mar en calma y montañas azules al fondo"
 fontes:
   - "*Edda poética*, *Völuspá*, estrofas 17 y 18 (Codex Regius, hacia 1270)"

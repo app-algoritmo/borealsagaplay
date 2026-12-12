@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/brough-of-birsay-nas-orcades-a-ilha-da-mare-onde-ficam-uma-aldeia-picta-casas-nordicas-e-uma-igreja-romanica.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en liten steinete øy forbundet med land av en stripe våt sand ved fjære sjø, med lave steinfundamenter av hus og ruinene av en liten romansk steinkirke, på kort gress i vinden; i forgrunnen en reist piktisk stein med innrissede symboler og et par besøkende i frakker, under overskyet himmel og urolig hav."
 fontes:
   - "Historic Environment Scotland, historiesiden for Brough of Birsay"

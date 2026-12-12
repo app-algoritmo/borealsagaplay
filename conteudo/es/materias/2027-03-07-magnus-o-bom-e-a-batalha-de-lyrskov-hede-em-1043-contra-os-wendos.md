@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-07
 imagem: "/estatico/img/materias/magnus-bom-lyrskov.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un brezal abierto al amanecer, con una línea de guerreros nórdicos de escudos redondos ante un joven rey de camisa roja de seda y hacha en alto, y en el cielo, en una niebla dorada, la silueta de un rey santo con corona; a lo lejos, una multitud de guerreros avanza."
 fontes:
   - "Entrada «Battle of Lyrskov Heath», obra de referencia"

@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/a-ponte-de-londres-derrubada-os-navios-de-olavo-haraldsson-cobertos-por-telhados-de-madeira-os-cabos-presos-as-estacas-o-verso-de-ottarr-svarti-e-o-silencio-das-cronicas-inglesas.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma ponte de madeira larga sobre um rio cinzento ao amanhecer, com navios longos de proa alta embaixo dela, telhados de varas trançadas cobrindo os conveses, homens de escudos erguidos remando com força, cabos grossos presos às estacas e a ponte começando a se inclinar, com casas de madeira ao fundo."
 fontes:
   - "Heimskringla, saga de Santo Olavo, a \"sexta batalha\" em Londres (trecho em tradução inglesa)"

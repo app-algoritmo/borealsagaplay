@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/a-batalha-de-kringen-em-26-de-agosto-de-1612-os-camponeses-de-gudbrandsdal-emboscam-mercenarios-escoceses-no-desfiladeiro-perto-de-otta-o-toque-de-chifre-de-prillar-guri-e-o-que-a-lenda-acrescentou.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un desfiladero estrecho entre un río de aguas claras y una ladera empinada de piedra y bosque de pinos, con campesinos noruegos de capucha y túnica de lana armados con ballestas, hoces y hachas bajando por la ladera, mientras soldados de tartán y casco de metal se agolpan en la orilla del río, y una mujer al fondo, en un peñasco, sopla un larga trompa de madera, bajo un cielo nublado de final de verano."
 fontes:
   - "Wikipedia, entrada «Battle of Kringen»"

@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/brattahlid-a-igreja-de-thjodhild-na-groenlandia.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma encosta verde à beira de um fiorde na Groenlândia, com uma pequena igreja de paredes de turfa e telhado de madeira, um cemitério em volta e, mais ao fundo, uma casa comprida e ovelhas pastando, sob um céu claro de verão e montanhas com neve ao longe."
 fontes:
   - "Obras de referência em inglês, artigo \"Brattahlíð\""

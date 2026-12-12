@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/gunnars-saga-keldugnupsfifls-o-tolo-que-foi-a-noruega.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un joven alto y torpe, de pelo revuelto y túnica sencilla, de pie en la cubierta de un barco de madera junto a su hermano, mirando una costa noruega de fiordos cubiertos de pinos, mientras los marineros a su alrededor lo miran con gesto divertido."
 fontes:
   - "Obras de referencia en inglés, artículo «Gunnars saga Keldugnúpsfífls»"

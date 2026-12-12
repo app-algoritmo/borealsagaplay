@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/helga-thattr-thorissonar-os-dois-chifres-grimr-e-a-mesa-de-natal-do-rei-olafr-tryggvason.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor trehall hos en norrøn konge på julenatten, med et langt gjestebudsbord, en konge i rød kappe som sitter i midten og to dystre menn som står ved inngangen med to store drikkehorn av sølv, en biskop i hvit drakt som løfter hånden i velsignelse over hornene, og lys som plutselig slukner."
 fontes:
   - "Helga þáttr Þórissonar, i Flateyjarbók, i Óláfs saga Tryggvasonar en mesta (norrøn tekst, utg. Guðni Jónsson og Bjarni Vilhjálmsson)"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/olavo-kyrre-o-rei-da-paz-fundando-bjorgvin-bergen-por-volta-de-1070-e-a-igreja-de-pedra-sobre-o-tumulo-de-santo-olavo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un fiordo noruego al atardecer con casas de madera que se alzan en la orilla, donde nace la ciudad de Bergen; en lo alto de una colina, unos obreros apilan grandes bloques de piedra para una iglesia, y un rey de capa azul observa la obra con calma junto a un barco de guerra varado."
 fontes:
   - "Snorri Sturluson, Heimskringla, Óláfs saga kyrra (hacia 1225)"

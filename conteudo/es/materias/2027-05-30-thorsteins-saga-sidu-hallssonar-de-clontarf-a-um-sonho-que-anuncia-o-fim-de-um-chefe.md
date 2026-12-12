@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/thorsteins-saga-sidu-hallssonar-clontarf-e-os-sonhos.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un barco de madera de proa alta, a remos, cruzando un mar gris al amanecer hacia una costa de rocas oscuras, con guerreros de escudos redondos sentados en los bancos y un hombre con capa de pie en la proa, mirando la tierra."
 fontes:
   - "Obras de referencia en inglés, artículo «Þorsteins saga Síðu-Hallssonar»"

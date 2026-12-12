@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/batalha-noturna-de-oslo-em-3-de-fevereiro-de-1161-o-rei-inge-cercado-por-tochas-e-o-jovem-haakon-ombros-largos-na-neve.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Nattillustrasjon av en snødekt mark foran Oslo, med fakler som brenner i en halvsirkel og to grupper krigere som står mot hverandre; i midten er en pukkelrygget konge i rød kappe omringet, mens en stor tenåring med brede skuldre og gult skjold rykker fram i snøen fra den andre siden."
 fontes:
   - "Snorre Sturlason, Heimskringla; Fagrskinna; Morkinskinna"

@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/shortshanks-e-as-tres-bruxas.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en fillete gutt i baugen på et lite treskip, foran tre gamle, krokete, enøyde hekser som står på stranden, med et sverd, et miniatyrskip og en tønne malt ved føttene, under en himmel sent på ettermiddagen."
 fontes:
   - "Asbjørnsen og Moe, «Shortshanks», i Popular Tales from the Norse, oversatt av George Webbe Dasent, eventyr XX, Project Gutenberg nr. 8933"

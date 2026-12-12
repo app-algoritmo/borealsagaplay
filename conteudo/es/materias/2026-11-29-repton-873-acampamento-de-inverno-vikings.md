@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-29
 imagem: "/estatico/img/materias/repton-acampamento.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un campamento fortificado a orillas de un río ancho en invierno, con un foso en forma de D, una pequeña iglesia de piedra que sirve de puerta, tiendas y barcos varados en la orilla, soldados con yelmo alrededor de hogueras y nieve fina sobre la hierba"
 fontes:
   - "Martin Biddle y Birthe Kjølbye-Biddle, «Repton and the Vikings», *Antiquity* 66 (1992)"

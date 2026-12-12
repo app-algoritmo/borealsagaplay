@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/mielikki-a-dona-da-floresta-na-tradicao-finlandesa-a-esposa-de-tapio-o-pedido-dos-cacadores-o-gado-nos-bosques-e-o-urso-criado-debaixo-de-um-abeto.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un bosque finlandés de abetos y abedules a finales del verano, con luz dorada entre los árboles, una figura femenina alta y serena de vestido verde, pelo largo con hojas y una cesta de bayas rojas junto a un gran abeto, una cría de oso marrón a su lado, un alce al fondo y arbustos de arándano en el suelo."
 fontes:
   - "Obras de referencia en inglés, artículo «Mielikki», sobre la mitología finlandesa"

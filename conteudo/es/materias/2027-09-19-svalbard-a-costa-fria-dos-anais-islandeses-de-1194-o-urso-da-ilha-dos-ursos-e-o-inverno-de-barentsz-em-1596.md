@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/svalbard-a-costa-fria-dos-anais-islandeses-de-1194-o-urso-da-ilha-dos-ursos-e-o-inverno-de-barentsz-em-1596.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un barco de madera de vela cuadrada en aguas heladas del Ártico, con marineros neerlandeses de gorro y abrigos gruesos que persiguen en dos botes pequeños a un oso polar que nada entre bloques de hielo; al fondo, una costa de picos recortados y nevados bajo un cielo gris y claro de verano ártico."
 fontes:
   - "Entrada «Svalbards historie» (Store norske leksikon), con la mención de 1194 en los anales islandeses, la Landnámabók y el viaje de Barentsz"

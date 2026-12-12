@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-21
 imagem: "/estatico/img/materias/bryggen-paus-de-runas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un muelle de madera medieval en Bergen con filas de casas de tablas de colores y, en primer plano, un comerciante sentado tallando runas con un cuchillo en un palo de pino, junto a montones de pescado seco y barriles."
 fontes:
   - "Bryggens Museum, Bergen (inscripciones rúnicas de Bryggen)"

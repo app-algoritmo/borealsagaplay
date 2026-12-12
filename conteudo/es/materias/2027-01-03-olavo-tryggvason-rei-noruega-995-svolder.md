@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-03
 imagem: "/estatico/img/materias/olavo-tryggvason-svolder.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran barco largo de guerra vikingo con una cabeza de dragón dorada en la proa, los remos alzados y escudos colgados de la borda, rodeado de barcos menores bajo un cielo gris en el mar de Svolder; un rey de capa roja y yelmo está de pie en la proa, y aparece una cruz junto a una estatua de madera de un dios caída en un campo."
 fontes:
   - "Obras de referencia sobre «Olaf Tryggvason» (origen, infancia, Inglaterra, bautizo, reino 995–1000, cristianización, Svolder, fuentes)"

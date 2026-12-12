@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/o-nascimento-de-surtsey-em-1963-um-vulcao-sobe-do-fundo-do-mar-ao-sul-da-islandia-cria-uma-ilha-nova-em-quatro-anos-e-vira-um-laboratorio-sem-gente.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma ilha nova e escura de rocha vulcânica saindo do mar azul-escuro, com uma coluna de fumaça cinzenta e vapor subindo de uma cratera baixa e faixas de lava vermelha brilhante descendo até a água, com um barco de pesca pequeno ao longe, gaivotas no ar e céu de nuvens carregadas."
 fontes:
   - "Wikipédia, verbete «Surtsey»"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-24
 imagem: "/estatico/img/materias/borre-cemiterio-montes-vestfold.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una hilera de grandes túmulos cubiertos de hierba bajo un cielo de final de tarde, en Vestfold, con el fiordo de Oslo brillando al fondo; en primer plano, un arreo de caballo de bronce adornado con animales entrelazados y nudos, apoyado en una piedra; un arqueólogo con una sonda de radar camina entre los túmulos, y la silueta de un barco largo se dibuja bajo el suelo."
 fontes:
   - "Obras de referencia sobre «Borre mound cemetery» (localización, túmulos, excavaciones de 1851–52, 1925 y 1989–91, estilo Borre, radar de penetración en el suelo de 2007, 2013 y 2019, puerto, Midgard Viking Center)"

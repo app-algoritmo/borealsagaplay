@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/a-peste-negra-chega-a-noruega-em-1349-o-navio-ingles-que-atracou-no-vagen-em-bergen-o-padre-islandes-einar-haflidason-que-contou-a-historia-os-oitenta-mortos-levados-a-uma-igreja-num-so-dia.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av havnen i Bergen om høsten, med et bredskrogget handelsskip med råseil liggende ved trehusene på kaia, lav tåke over vannet, få mennesker i den våte gata og mørke fjell i bakgrunnen."
 fontes:
   - "Oppslagstekst om svartedauden i Norge, fra et norsk leksikon"

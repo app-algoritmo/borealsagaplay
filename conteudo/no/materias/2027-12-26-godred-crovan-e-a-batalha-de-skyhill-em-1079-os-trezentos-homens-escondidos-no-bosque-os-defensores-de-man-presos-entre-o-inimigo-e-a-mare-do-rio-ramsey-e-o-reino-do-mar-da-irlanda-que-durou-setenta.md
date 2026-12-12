@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/godred-crovan-e-a-batalha-de-skyhill-em-1079-os-trezentos-homens-escondidos-no-bosque-os-defensores-de-man-presos-entre-o-inimigo-e-a-mare-do-rio-ramsey-e-o-reino-do-mar-da-irlanda-que-durou-setenta.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en skogkledd høyde ved en fiskehavn om natta, med et vikingskip med utskåret stavn trukket opp på stranda, en rekke krigere med runde skjold skjult mellom trærne, den smale havneelva full av flo og en lav måne over vannet i Irskesjøen."
 fontes:
   - "Oppslagstekst om Godred Crovan, konge av Man og Øyene"

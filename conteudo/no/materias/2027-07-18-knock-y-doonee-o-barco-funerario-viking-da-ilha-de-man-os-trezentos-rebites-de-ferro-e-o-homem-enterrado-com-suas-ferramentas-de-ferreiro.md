@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/knock-y-doonee-o-barco-funerario-viking-da-ilha-de-man-os-trezentos-rebites-de-ferro-e-o-homem-enterrado-com-suas-ferramentas-de-ferreiro.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en vindpisket grønn høyde nord på en øy i Irskesjøen, med omrisset av en trebåt på rundt ni meter begravd i den, rustne jernnagler som glimter i jorden, verktøy, et sverd og et skjold ved siden av og et lite steinkapell i bakgrunnen."
 fontes:
   - "Manx National Heritage, stedsregister «Knock y Doonee ship burial», Andreas, Isle of Man"

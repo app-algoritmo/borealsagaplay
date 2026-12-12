@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-21
 imagem: "/estatico/img/materias/sif-cabelo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer de largos cabellos dorados que brillan como trigo maduro, de pie en un campo al atardecer, con un dios de barba pelirroja a su lado sosteniendo un martillo y, al fondo, dos pequeñas figuras de enanos trabajando en una fragua"
 fontes:
   - "Snorri Sturluson, *Edda prosaica* (*Skáldskaparmál* y *Gylfaginning*, pasajes sobre Sif y sus hijos, hacia 1220)"

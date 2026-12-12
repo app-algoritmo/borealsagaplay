@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/alfhild-a-princesa-pirata.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et høystavnet langskip med stripete seil som seiler på et grått hav nær en klippekyst, med kvinner i enkle hjelmer og runde skjold langs rekka, og en av dem, vendt framover, som tar av seg hjelmen og lar langt hår falle ned, mens et annet skip nærmer seg."
 fontes:
   - "Saxo Grammaticus, Gesta Danorum, bok VII, passasjen om Alfhild og Alf"

@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/o-cavalo-islandes-a-raca-trazida-pelos-colonos-nordicos-que-ficou-isolada-por-mais-de-mil-anos-e-tem-uma-marcha-a-mais.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma paisagem islandesa de campos verdes e montanhas baixas, com um grupo de cavalos robustos de crina farta de cores variadas galopando; em primeiro plano, um cavaleiro de capa e túnica nórdica sobre um cavalo em tölt, com uma pata sempre apoiada no chão, e ao fundo um barco viking encalhado na praia."
 fontes:
   - "Visit Iceland: «The Icelandic Horse»"

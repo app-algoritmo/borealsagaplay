@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/islandbridge-em-919-sitric-caech-contra-o-rei-supremo-niall-glundub-e-a-batalha-em-que-morreram-seis-reis-irlandeses.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en vid slette ved en elv under en seinsommerhimmel, to store masser av krigere som møtes, vikinger med runde skjold og spyd på den ene siden og irer med skjold med fremstikkende buler og spyd med grønne skaft på den andre, standarter, oppvirvlet støv og en trebygd by med palisade langt unna."
 fontes:
   - "Ulsterannalene, innføringen for året 919"

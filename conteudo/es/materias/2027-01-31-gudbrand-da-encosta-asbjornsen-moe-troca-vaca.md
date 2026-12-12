@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-31
 imagem: "/estatico/img/materias/gudbrand-da-encosta-troca.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un granjero de sombrero de fieltro, caminando por un camino de montaña en Noruega, con un gallo bajo el brazo, y detrás de él un caballo, un cerdo, una cabra, una oveja y un ganso que ya ha cambiado, mostrados en siluetas claras en el camino; a lo lejos, una casa de troncos en la ladera, con una mujer sonriendo en la puerta."
 fontes:
   - "Obras de referencia sobre «Gudbrand on the Hill-side» (Asbjørnsen y Moe, Dasent en 1859, argumento, apuesta de cien táleros, Andersen en 1861, Johannes V. Jensen en 1939, temas, clasificación AT 1415)"

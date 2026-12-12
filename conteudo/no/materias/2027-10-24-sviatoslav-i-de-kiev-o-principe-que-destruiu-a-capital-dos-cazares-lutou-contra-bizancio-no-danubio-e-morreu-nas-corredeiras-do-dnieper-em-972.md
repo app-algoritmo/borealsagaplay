@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/sviatoslav-i-de-kiev-o-principe-que-destruiu-a-capital-dos-cazares-lutou-contra-bizancio-no-danubio-e-morreu-nas-corredeiras-do-dnieper-em-972.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en fyrste med nesten kalrakt hode, en lang lokk ved siden, kraftig bart og en stor gullring i øret, kledd i hvitt, sittende på en stubbe ved et bål på steppen, med et sal som pute; rundt ham sovende krigere på hestedekken; i bakgrunnen grunne båter som er dratt opp på bredden av en bred elv."
 fontes:
   - "Engelsk Wikipedia: «Sviatoslav I of Kiev»"

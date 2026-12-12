@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/hromundar-saga-gripssonar-o-tumulo-de-thrainn-a-espada-mistilteinn-a-feiticeira-cisne-e-o-casamento-com-svanhvit.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração do interior de um túmulo de pedra e terra à luz de uma tocha, com um guerreiro nórdico de capuz e barba falsa de espada em punho diante de um morto-vivo de barba longa sentado num trono de pedra, anéis e um colar de ouro brilhando no chão e uma espada curta pousada sobre os joelhos do morto."
 fontes:
   - "Hrómundar saga Gripssonar, saga lendária islandesa (fornaldarsaga), em Guðni Jónsson e Bjarni Vilhjálmsson (eds.), Fornaldarsögur Norðurlanda (Reykjavík, 1943–1944)"

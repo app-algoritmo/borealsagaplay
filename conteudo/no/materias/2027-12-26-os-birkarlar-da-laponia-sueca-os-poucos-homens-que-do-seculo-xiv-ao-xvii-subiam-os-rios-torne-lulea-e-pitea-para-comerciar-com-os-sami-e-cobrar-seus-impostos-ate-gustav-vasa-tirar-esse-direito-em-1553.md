@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/os-birkarlar-da-laponia-sueca-os-poucos-homens-que-do-seculo-xiv-ao-xvii-subiam-os-rios-torne-lulea-e-pitea-para-comerciar-com-os-sami-e-cobrar-seus-impostos-ate-gustav-vasa-tirar-esse-direito-em-1553.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en bred elv i Nord-Sverige tidlig om sommeren, med en robåt lastet med bylter og tre menn med ullhuer på en bredd med bjørketrær, en samisk leir med et kjegleformet telt og reinsdyr i bakgrunnen, og lyset fra en lys natt."
 fontes:
   - "Oppslagstekst om birkarlene og den svenske Lappmarken, basert på en studie av Samu Sarviaho fra 2020"

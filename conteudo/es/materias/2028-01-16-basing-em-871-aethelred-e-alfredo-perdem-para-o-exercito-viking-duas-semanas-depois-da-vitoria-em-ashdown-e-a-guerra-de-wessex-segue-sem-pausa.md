@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/basing-em-871-aethelred-e-alfredo-perdem-para-o-exercito-viking-duas-semanas-depois-da-vitoria-em-ashdown-e-a-guerra-de-wessex-segue-sem-pausa.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una finca real del sur de Inglaterra en pleno invierno, un gran salón de madera con techo de paja entre campos helados, sajones con escudos redondos y lanzas retrocediendo por el camino de tierra ante guerreros vikingos con hachas, dos hermanos con mantos azules y yelmos al frente de la tropa, humo en el aire y un cielo gris."
 fontes:
   - "Crónica anglosajona, entrada del año 871"

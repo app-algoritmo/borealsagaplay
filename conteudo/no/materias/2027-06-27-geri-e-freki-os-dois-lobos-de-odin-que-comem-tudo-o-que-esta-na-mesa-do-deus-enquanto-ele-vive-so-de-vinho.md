@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/geri-e-freki-os-dois-lobos-de-odin-que-comem-a-comida-da-mesa-do-deus.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av to store ulver, en grå og en brun, som sitter ved foten av en trone av tre i en hall med ild, med et fat kjøtt foran seg og, ved siden av tronen, et vinbeger i hånden til en skikkelse i kappe og bredbremmet hatt."
 fontes:
   - "*Grímnismál*, strofe 19, i den eldre Edda (Codex Regius, ca. 1270)"

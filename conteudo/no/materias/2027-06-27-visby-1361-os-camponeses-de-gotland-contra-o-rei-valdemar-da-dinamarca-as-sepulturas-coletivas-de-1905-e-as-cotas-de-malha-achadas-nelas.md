@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/visby-1361-os-camponeses-de-gotland-e-o-rei-valdemar-fora-da-muralha.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en eng foran en befestet middelalderby ved havet, med bønder i ringbrynje og brynjehette som står på en rekke, danske ryttere som nærmer seg i det fjerne og en sommerhimmel, uten blod eller grafiske scener."
 fontes:
   - "Studier av slaget ved Visby 27. juli 1361 (Korsbetningen) og av kong Valdemar IV av Danmark"

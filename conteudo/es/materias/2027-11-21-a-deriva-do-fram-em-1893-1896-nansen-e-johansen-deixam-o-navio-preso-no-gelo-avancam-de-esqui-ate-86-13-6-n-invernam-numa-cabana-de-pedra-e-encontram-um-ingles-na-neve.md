@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/a-deriva-do-fram-em-1893-1896-nansen-e-johansen-deixam-o-navio-preso-no-gelo-avancam-de-esqui-ate-86-13-6-n-invernam-numa-cabana-de-pedra-e-encontram-um-ingles-na-neve.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos hombres con ropa de lana y pieles tirando de un trineo cargado de equipo sobre un campo de hielo irregular, con un kayak atado al trineo y algunos perros delante, bajo un cielo claro y frío, con un barco de casco ancho atrapado en el hielo a lo lejos y una pequeña bandera clavada en el trineo."
 fontes:
   - "Wikipedia, entrada «Nansen's Fram expedition»"

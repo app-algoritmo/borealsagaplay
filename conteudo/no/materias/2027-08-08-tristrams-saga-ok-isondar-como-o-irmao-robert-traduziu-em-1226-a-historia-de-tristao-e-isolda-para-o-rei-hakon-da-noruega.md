@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/tristrams-saga-ok-isondar-o-irmao-robert-e-a-historia-de-tristao-e-isolda-traduzida-para-o-rei-hakon.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en munk i brun drakt som skriver på pergament ved et trebord i et steinskrivestue fra 1200-tallet, med en oppslått kodeks ved siden av, mens man gjennom et buet vindu ser en norsk fjord med et skip med hvitt seil og, på veggen bak, en liten statue av en lyshåret kvinne med krone."
 fontes:
   - "Marianne E. Kalinke (utg.), Norse Romance I: The Tristan Legend (Boydell & Brewer, D. S. Brewer, 1999)"

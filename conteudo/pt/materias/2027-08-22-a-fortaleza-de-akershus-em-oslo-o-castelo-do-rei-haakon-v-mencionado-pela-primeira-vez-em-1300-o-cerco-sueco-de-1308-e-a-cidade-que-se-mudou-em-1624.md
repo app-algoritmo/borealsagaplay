@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/a-fortaleza-de-akershus-em-oslo-o-castelo-do-rei-haakon-v-mencionado-pela-primeira-vez-em-1300-o-cerco-sueco-de-1308-e-a-cidade-que-se-mudou-em-1624.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma fortaleza medieval de pedra cinzenta sobre um promontório à beira do fiorde de Oslo, com torres de telhado cônico e muralhas, sob céu azul claro, enquanto no pé do morro soldados de cota de malha e arcos defendem a muralha contra um exército que avança pela neve, com estandartes azuis."
 fontes:
   - "Riksantikvaren, histórico da fortaleza de Akershus e de Bjørvika em 1624"

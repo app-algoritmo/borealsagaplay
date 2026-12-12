@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/snorralaug-em-reykholt-o-tanque-circular-de-agua-quente-de-snorri-sturluson-o-tunel-ate-a-casa-e-o-homem-morto-ali-em-1241.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et rundt steinbasseng med dampende vann på en grønn islandsk plen, omgitt av en lav steinmur og en liten steinhelle, med en høyde bak der det er en tredør som fører inn til en tunnel; i det fjerne en kirke med mørkt tak og lave fjell, og i forgrunnen en besøkende i frakk som ser på dampen."
 fontes:
   - "Guide to Iceland, siden om den varme kilden Snorralaug i Reykholt"

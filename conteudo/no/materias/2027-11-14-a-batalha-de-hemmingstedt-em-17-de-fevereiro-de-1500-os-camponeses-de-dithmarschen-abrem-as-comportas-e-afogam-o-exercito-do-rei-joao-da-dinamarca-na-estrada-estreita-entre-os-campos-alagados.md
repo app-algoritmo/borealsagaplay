@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/a-batalha-de-hemmingstedt-em-17-de-fevereiro-de-1500-os-camponeses-de-dithmarschen-abrem-as-comportas-e-afogam-o-exercito-do-rei-joao-da-dinamarca-na-estrada-estreita-entre-os-campos-alagados.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en trang vei av oppfylt jord mellom oversvømte marker og grå kanaler en kald vinterdag, med panserkledde riddere og spydsoldater som sitter fast i gjørme og vann til venstre og høyre, mens bønder i hetter og tykke kåper, med lange stenger og hakker, krysser kanalene med hopp og angriper, under en lav, mørk himmel, med en liten teglsteinskirke i bakgrunnen."
 fontes:
   - "Wikipedia, oppslaget «Battle of Hemmingstedt»"

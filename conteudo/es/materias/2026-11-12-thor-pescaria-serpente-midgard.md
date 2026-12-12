@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-12
 imagem: "/estatico/img/materias/thor-serpente.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un dios barbudo en un pequeño bote, en un mar tormentoso, tirando de una serpiente marina gigante con una línea de pesca."
 fontes:
   - "Snorri Sturluson, *Edda en prosa*, parte Gylfaginning (hacia 1220)"

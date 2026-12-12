@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-16
 imagem: "/estatico/img/materias/ibn-fadlan-rus.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un viajero de turbante y túnica azul, con un rollo de pergamino, ante hombres altos de barba rubia y tatuajes verdes, junto a un gran barco de madera en la orilla de un río ancho"
 fontes:
   - "Risala (Relato de viaje) de Ahmad ibn Fadlan, 921–922, en ediciones y traducciones modernas"

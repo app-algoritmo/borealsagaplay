@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/buttercup-e-a-bruxa-do-saco.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av ei heks i mørk kappe som bærer en tung sekk på ryggen gjennom en granskog sent på ettermiddagen, mens en rund, smilende gutt klatrer ut av et hull i sekken, ved siden av en granrot og en stor stein."
 fontes:
   - "Asbjørnsen og Moe, «Buttercup» (Smørbukk), i Popular Tales from the Norse, oversatt av George Webbe Dasent, eventyr XVIII, Project Gutenberg nr. 8933"

@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/lyktemenn-as-chamas-azuis-dos-pantanos-nordicos-as-criancas-sem-batismo-e-a-faisca-entre-bolhas-que-a-ciencia-propos-em-2025.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en nordisk myr om natten, med mørkt vann, siv og en liten trekirke med kirkegård i bakgrunnen, og små kalde blå flammer som svever over overflaten; en reisende i kappe og hatt, med en lykt i hånden, stopper på stien og ser på lysene, mens noen av dem ser ut til å lede bort fra stien, under en blek måne."
 fontes:
   - "Store norske leksikon: «lyktemenn»"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/fotevik-4-de-junho-de-1134-a-batalha-entre-o-rei-niels-e-erik-emune-na-escania-os-bispos-mortos-e-o-fim-da-guerra-civil-dinamarquesa-de-1131.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en bukt med grått vann i Skåne, med dusinvis av høystavnede skip trukket opp på sandstranden og soldater i ringbrynje og runde skjold som går i land; på høyden rir panserkledde ryttere med senkede lanser ned i linje mot en fotsoldathær, under en himmel med lave skyer, med et rødt banner i vinden."
 fontes:
   - "Oppslag «Battle of Fotevik», oppslagsverk"

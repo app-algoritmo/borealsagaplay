@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-03
 imagem: "/estatico/img/materias/haakon-jarl-lade-kark.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una granja nórdica a finales de otoño, con una gran casa de madera de techo de turba y un jarl de capa oscura y barba canosa sentado en una silla alta, rodeado de guerreros; al fondo, una pocilga de madera bajo la lluvia y un hombre con un cuchillo en la mano asomándose por la puerta, y por el fiordo, barcos con velas rayadas."
 fontes:
   - "Obras de referencia sobre «Haakon Sigurdsson» (origen, Lade, Harald Diente Azul, Hjörungavágr, Olaf Tryggvason, muerte en Rimul, memoria)"

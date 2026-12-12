@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/skule-bardsson-o-primeiro-duque-da-noruega-rei-por-um-inverno-e-morto-no-mosteiro-de-elgeseter.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et kloster i stein og tre som brenner om natten ved en elv, med væpnede menn i mørke kapper rundt, røyk som stiger mot en stjernehimmel og silhuetten av en fjord i det fjerne."
 fontes:
   - "Heimskringla, Fagrskinna, Morkinskinna og Orkneyinga saga, som dekker Norges politiske historie på 1100- og 1200-tallet"

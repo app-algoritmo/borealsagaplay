@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/skogafoss-e-o-bau-de-thrasi-a-cachoeira-de-60-metros-do-sul-da-islandia-o-tesouro-sob-a-agua-e-o-anel-na-porta-da-igreja.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en bred, høy foss som faller rett ned i et basseng med klart vann på Sør-Island, med en grønn mosegrodd bergvegg på begge sider; på bredden prøver tre menn i kapper med et tau å dra opp en mørk kiste som delvis ligger under vann, og en av dem holder en stor løs jernring; i bakgrunnen en liten trekirke med mørk dør."
 fontes:
   - "Islands miljøbyrå (ust.is): tekst om Skógafoss og Þrasis kiste"

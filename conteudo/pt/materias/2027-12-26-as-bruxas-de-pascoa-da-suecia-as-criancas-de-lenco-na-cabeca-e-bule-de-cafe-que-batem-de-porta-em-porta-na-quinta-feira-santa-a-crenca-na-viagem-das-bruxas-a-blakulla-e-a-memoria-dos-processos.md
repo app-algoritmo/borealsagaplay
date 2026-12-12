@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/as-bruxas-de-pascoa-da-suecia-as-criancas-de-lenco-na-cabeca-e-bule-de-cafe-que-batem-de-porta-em-porta-na-quinta-feira-santa-a-crenca-na-viagem-das-bruxas-a-blakulla-e-a-memoria-dos-processos.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma rua de aldeia sueca de madeira em abril, com duas crianças fantasiadas de velhas, de lenço colorido na cabeça, saia comprida e bochechas pintadas, uma com um bule e outra com uma vassoura, batendo à porta de uma casa vermelha onde uma mulher sorri, com neve derretida no chão."
 fontes:
   - "Texto de referência sobre as bruxas de Páscoa da Suécia, na enciclopédia aberta"

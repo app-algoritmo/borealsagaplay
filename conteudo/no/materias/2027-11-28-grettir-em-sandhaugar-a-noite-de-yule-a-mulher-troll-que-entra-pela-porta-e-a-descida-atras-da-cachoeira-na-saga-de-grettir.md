@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/grettir-em-sandhaugar-a-noite-de-yule-a-mulher-troll-que-entra-pela-porta-e-a-descida-atras-da-cachoeira-na-saga-de-grettir.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en svært stor mann i mørk kappe og brunt skjegg som står midt i et langt trerom om natten, med en liten lampe tent og inngangsdøra revnet, mens en enorm kvinneskikkelse med floket hår og et trau i hånden går inn; utenfor snø, ei elv med is og en høy klippe."
 fontes:
   - "Grettis saga Ásmundarsonar, kapittel 64 til 66"

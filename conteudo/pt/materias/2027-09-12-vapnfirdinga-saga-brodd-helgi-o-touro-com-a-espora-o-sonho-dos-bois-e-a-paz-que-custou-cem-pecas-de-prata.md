@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/vapnfirdinga-saga-brodd-helgi-o-touro-com-a-espora-o-sonho-dos-bois-e-a-paz-que-custou-cem-pecas-de-prata.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um vale de fiorde no leste da Islândia no fim do verão, com um campo de feno em primeiro plano onde dois grupos de homens armados se encaram em silêncio; ao fundo, um chefe de capa vermelha e peitoral de pedra chata observa de uma colina, e um touro ferido com uma espora presa na cabeça caminha entre os fardos de feno."
 fontes:
   - "Vápnfirðinga saga (saga islandesa do século XIII; tradução inglesa de John Tucker)"

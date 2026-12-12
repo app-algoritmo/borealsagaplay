@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-31
 imagem: "/estatico/img/materias/kalevipoeg-epopeia-estoniana.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un héroe gigante de hombros anchos, de pie en un bosque de abetos en Estonia, lanzando una piedra enorme sobre un lago al atardecer; a su lado, una espada de hoja oscura clavada en el suelo, y al fondo una mujer de pañuelo claro mirando la escena, mientras una pila de piedras de esquinas redondeadas aparece en primer plano."
 fontes:
   - "Obras de referencia sobre «Kalevipoeg» (Faehlmann en 1839, Kreutzwald, versiones de 1853, 1857–61 y 1862, veinte cantos, versos populares, Declaración de Independencia, traducciones, menciones antiguas, Widsith)"

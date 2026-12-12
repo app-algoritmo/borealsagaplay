@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/a-muralha-de-valdemar-na-danevirke-o-muro-de-cerca-de-7-metros-que-valdemar-i-ergueu-sobre-o-velho-aterro-e-os-30-quilometros-de-defesa-que-a-dinamarca-guardou-por-seculos.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en lang mur av røde teglstein og steiner oppå en stor gresskledd jordvoll, som krysser en grønn slette ved skumring, med jevne støttepilarer og et fundament av store granittblokker; i forgrunnen legger to murere i lærforklær teglstein ved hjelp av et stillas av tre, og bak dem en svingete elv og en gyllen himmel."
 fontes:
   - "Oppslagsverk om «Danevirke» (byggefaser, dendrokronologi, mål, Valdemarsmuren, UNESCO, 1864)"

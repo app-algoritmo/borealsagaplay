@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/eirik-ii-magnusson-o-rei-que-subiu-ao-trono-aos-doze-anos-casou-com-duas-princesas-e-travou-a-guerra-dos-proscritos-contra-a-dinamarca-de-1287-a-1295.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ung konge i blå kappe og gullkrone som står i baugen på et krigsskip av tre med skjold på armen, foran en klippekyst med en borg i bakgrunnen, mens væpnede menn i mørke kapper bak ham går i land fra et annet skip med seil stripet i rødt og hvitt."
 fontes:
   - "Knut Helle, Under kirke og kongemakt, 1130–1350 (Aschehougs Norgeshistorie, bind 3, 1995)"

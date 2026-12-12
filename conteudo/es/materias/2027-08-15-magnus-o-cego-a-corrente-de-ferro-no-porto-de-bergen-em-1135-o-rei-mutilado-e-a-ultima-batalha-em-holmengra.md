@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/magnus-o-cego-a-corrente-de-ferro-fechando-o-porto-de-bergen-em-1135-e-o-rei-cego-no-navio-em-holmengra.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración del puerto de Bergen en invierno, con una gruesa cadena de hierro tendida de una orilla a otra que cierra la bahía, y barcos de guerra atrapados tras ella; en primer plano, un rey de ojos vendados y capa azul es ayudado por un guardia a subir a un bote, bajo un cielo gris."
 fontes:
   - "Snorri Sturluson, Heimskringla, saga de Magnus el Ciego y Harald Gille, caps. 1 a 8"

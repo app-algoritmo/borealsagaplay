@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/thorleifs-thattr-jarlsskalds-o-poeta-que-recitou-o-verso-de-ofensa-diante-do-jarl-hakon.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en norrøn skald i blå kappe som står midt i en stor, fakkellyst trehall og peker med fingeren mot en tynnhåret jarl som sitter på et høysete blant krigere, mens en kvinneskygge i svart kappe svever bak tronen og et brennende skip vises i et vindu i bakgrunnen."
 fontes:
   - "Þorleifs þáttr jarlsskálds, i Flateyjarbók, i Óláfs saga Tryggvasonar en mesta (norrøn tekst tilgjengelig på heimskringla.no)"

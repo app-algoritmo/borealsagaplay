@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/ole-bull-o-violinista-de-bergen-que-fundou-um-teatro-em-noruegues-e-uma-colonia-na-pensilvania.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un violinista de pelo largo y casaca oscura tocando en un escenario de madera, con un violín claro bajo la barbilla, ante un público a la luz de las velas, y en una ventana al fondo una ciudad portuaria noruega con casas de madera junto a un fiordo."
 fontes:
   - "Obras de referencia en inglés, artículo «Ole Bull»"

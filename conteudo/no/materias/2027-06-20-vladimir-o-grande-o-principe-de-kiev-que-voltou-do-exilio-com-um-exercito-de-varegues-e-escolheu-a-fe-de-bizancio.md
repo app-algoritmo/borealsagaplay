@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/vladimir-o-grande-o-principe-de-kiev-que-voltou-com-varegues-e-escolheu-a-fe.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en middelalderfyrste i rød kappe og lyst skjegg på en høyde over Dnepr, med norrøne krigere i ringbrynje ved siden av, en by med kirker med gylne kupler i bakgrunnen og et gammelt trebilde som har falt om på bakken."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Vladimir the Great»"

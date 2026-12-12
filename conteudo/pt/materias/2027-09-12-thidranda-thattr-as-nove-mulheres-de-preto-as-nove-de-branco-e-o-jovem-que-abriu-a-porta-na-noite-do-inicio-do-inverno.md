@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/thidranda-thattr-as-nove-mulheres-de-preto-e-as-nove-de-branco-que-vieram-na-vespera-do-inverno-e-o-jovem-que-abriu-a-porta.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma fazenda de turfa no leste da Islândia numa noite escura de outono, com a porta de madeira entreaberta e um jovem de túnica azul parado no limiar, olhando para a campina; ao norte, nove mulheres a cavalo com mantos negros e espadas desembainhadas descem a encosta, e ao sul, nove mulheres de roupas claras em cavalos brancos se aproximam sob a lua."
 fontes:
   - "Flateyjarbók, «Þiðranda þáttr ok Þórhalls», inserido na saga de Óláfr Tryggvason (manuscrito islandês do fim do século XIV)"

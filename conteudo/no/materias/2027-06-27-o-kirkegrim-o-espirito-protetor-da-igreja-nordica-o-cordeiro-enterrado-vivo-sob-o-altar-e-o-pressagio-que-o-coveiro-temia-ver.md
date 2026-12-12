@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/kirkegrim-o-cordeiro-enterrado-sob-o-altar-que-vigia-a-igreja-de-noite.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en liten nordisk trekirke med smalt tårn om natten, med et hvitt lam med bleke øyne som står blant snødekte gravsteiner, og en graver med lue og lykt som viker redd tilbake i bakgrunnen, under en stjernehimmel."
 fontes:
   - "Henderson, Notes on the Folk-Lore of the Northern Counties of England and the Borders (1879), og Thorpe, Northern Mythology (1851)"

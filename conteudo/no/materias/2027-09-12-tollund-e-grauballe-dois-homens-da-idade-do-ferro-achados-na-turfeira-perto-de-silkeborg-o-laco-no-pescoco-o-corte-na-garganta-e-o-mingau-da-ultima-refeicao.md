@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/tollund-e-grauballe-dois-homens-da-idade-do-ferro-achados-na-turfeira-perto-de-silkeborg-o-lacao-no-pescoco-o-corte-na-garganta-e-o-mingau-da-ultima-refeicao.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en jylandsk torvmyr ved daggry, med lav tåke over det mørke vannet og to skikkelser som ligger på siden i søvnstilling, delvis dekket av mose og torv: den ene med en saueskinnslue og en tynn løkke om halsen, den andre med mørkt hår; to menn i ullkapper, med spader, ser ned fra kanten av torvgropa."
 fontes:
   - "Lex.dk, «Tollundmanden» (funnet i 1950, datering, hengning, siste måltid, Ellingpigen)"

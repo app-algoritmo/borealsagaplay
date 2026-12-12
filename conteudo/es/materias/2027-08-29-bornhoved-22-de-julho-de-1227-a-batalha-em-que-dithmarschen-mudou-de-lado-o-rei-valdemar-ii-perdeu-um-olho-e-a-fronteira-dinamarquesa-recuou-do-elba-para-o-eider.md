@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/bornhoved-22-de-julho-de-1227-a-batalha-em-que-dithmarschen-mudou-de-lado-o-rei-valdemar-ii-perdeu-um-olho-e-a-fronteira-dinamarquesa-recuou-do-elba-para-o-eider.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una llanura de prados y lagos en Holstein en un día caluroso de verano, donde dos líneas de jinetes de escudos coloridos chocan en un campo pisoteado; en primer plano, un grupo de hombres con horcas y hachas abandona las filas danesas y corre al otro lado, y al fondo, un jinete coronado con un ojo cubierto por una venda es llevado lejos por un caballero de cota de malla."
 fontes:
   - "Obras de referencia sobre «Battle of Bornhöved (1227)» (fecha, contendientes, desenlace, consecuencias)"

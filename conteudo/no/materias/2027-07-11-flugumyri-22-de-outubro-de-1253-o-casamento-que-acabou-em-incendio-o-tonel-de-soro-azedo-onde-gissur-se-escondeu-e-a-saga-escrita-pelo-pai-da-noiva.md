@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/flugumyri-1253-o-casamento-que-acabou-em-incendio-em-skagafjordur-o-tonel-de-soro-e-a-vinganca.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor islandsk gård av torv og tre som brenner om natten under en mørk høsthimmel, med kappekledde skikkelser med fakler rundt, en trebøtte ved bakveggen og, langt unna, silhuetten av snødekte fjell."
 fontes:
   - "Sturla Þórðarson, Íslendinga saga (1200-tallet), en del av Sturlunga saga"

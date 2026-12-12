@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/strangford-lough-em-877-vikings-claros-contra-vikings-escuros-num-combate-a-beira-do-lago-irlandes-e-o-rei-dos-escuros-caiu.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um grande lago de maré no norte da Irlanda ao amanhecer, com ilhotas verdes e uma praia de pedras, dois grupos de guerreiros nórdicos que se enfrentam na margem, um com escudos claros e outro com escudos escuros, lanças e machados no ar, drácares encalhados na areia e nuvens baixas."
 fontes:
   - "Anais do Ulster, entradas dos anos de 875 e 877"

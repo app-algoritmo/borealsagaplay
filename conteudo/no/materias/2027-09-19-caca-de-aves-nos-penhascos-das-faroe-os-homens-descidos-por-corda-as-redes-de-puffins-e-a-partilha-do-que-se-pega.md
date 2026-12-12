@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/caca-de-aves-nos-penhascos-das-faroe-os-homens-descidos-por-corda-as-redes-de-puffins-e-a-partilha-do-que-se-pega.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et loddrett fuglefjell på Færøyene over et urolig hav, med en mann i ullhue som henger i et langt hamptau og holder et langskaftet nett for å fange hvitbrystede fugler som flyr i høyde med ham; på toppen holder en gruppe menn i tauet, og lenger ned, på en gresshylle, sitter lunder med fargerike nebb og egg i en rede, under lave skyer."
 fontes:
   - "Vitenskapelig artikkel om fuglefangst på Færøyene (Fróðskaparrit), med teknikker, arter, deling av fangst og juridiske kilder fra 1741 til 1873"

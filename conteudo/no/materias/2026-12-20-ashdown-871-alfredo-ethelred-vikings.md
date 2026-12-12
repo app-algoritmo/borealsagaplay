@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-20
 imagem: "/estatico/img/materias/ashdown-871-colina.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en snødekt åsside i Berkshire ved daggry, med en rekke vikingkrigere med runde skjold på toppen, ved siden av et lite, skjevt tornetre, og saksiske krigere som klatrer oppover skråningen med skjold og spyd; en ung mann i rød kappe foran, som roper, og en annen gruppe i det fjerne, med en mann som går inn i et telt."
 fontes:
   - "Oppslagsverk om «Battle of Ashdown» (dato, ledere, oppstilling, usikkerheter og litteratur)"

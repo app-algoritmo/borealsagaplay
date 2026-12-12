@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/o-liber-census-daniae-o-livro-de-terras-e-rendas-do-rei-valdemar-ii-que-registra-por-escrito-pela-primeira-vez-muitos-lugares-da-dinamarca-e-da-estonia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una sala de piedra de la cancillería real, con ventanas estrechas y luz de final de tarde, donde un escribiente de túnica marrón y tonsura copia con una pluma en un gran pergamino abierto sobre un pupitre inclinado; a su lado, rollos y cuadernos apilados, un mapa esbozado de una costa recortada y una pequeña balanza para pesar plata."
 fontes:
   - "Obras de referencia sobre «Liber Census Daniae» (naturaleza del documento, reinado de Valdemar II, área cubierta, manuscritos, importancia)"

@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/hildisvini-o-javali-de-freyja.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en langhåret gudinne i rød kappe som rir på et stort villsvin med gylne bust langs en steinete vei mellom klipper, mot inngangen til en hule der en gammel kvinne i mørk kappe venter."
 fontes:
   - "Hyndluljóð, dikt bevart i Flateyjarbók (1300-tallet) og tatt med i utgaver av den poetiske Edda"

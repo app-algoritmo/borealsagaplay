@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-21
 imagem: "/estatico/img/materias/osborn-flauta-e-lebres.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en gutt i ulltrøye som sitter på en ås og spiller på en trepipe, omringet av dusinvis av harer som samler seg rundt ham; i det fjerne kongens slott og en prinsesse som ser fra et tårn."
 fontes:
   - "Peter Christen Asbjørnsen, Tales from the Fjeld, oversatt av George Webbe Dasent, eventyret «Osborn's Pipe» (Project Gutenberg, ebok 36385)"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/mirmanns-saga-o-conde-leproso-cecilia-da-sicilia-e-a-esposa-disfarcada-de-conde-hiringr.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una joven con armadura completa y yelmo cerrado, con un escudo con un blasón distinto del suyo, de pie sobre un caballero derrotado y caído en la tierra de un campo de batalla al amanecer, con caballeros al fondo y una bandera siciliana roja y dorada, mientras el yelmo de la vencedora deja ver un mechón de pelo largo."
 fontes:
   - "Desmond Slay (ed.), Mírmanns saga (Editiones Arnamagnæanæ, Serie A, Copenhague, 1997)"

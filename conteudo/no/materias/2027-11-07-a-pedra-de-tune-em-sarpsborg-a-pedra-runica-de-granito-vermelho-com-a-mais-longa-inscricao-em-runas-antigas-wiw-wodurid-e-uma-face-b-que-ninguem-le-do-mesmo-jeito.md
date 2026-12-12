@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/a-pedra-de-tune-em-sarpsborg-a-pedra-runica-de-granito-vermelho-com-a-mais-longa-inscricao-em-runas-antigas-wiw-wodurid-e-uma-face-b-que-ninguem-le-do-mesmo-jeito.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en høy stein av rødlig granitt, med rader av runer risset på begge de brede sidene, satt midt i en liten lav haug av steiner på en grønn mark ved siden av en trekirke; i forgrunnen tegner en mann i kappe og hatt fra 1600-tallet, med fjærpenn og papir, steinen, under klar himmel og raske skyer."
 fontes:
   - "Store norske leksikon, oppslaget «Tunesteinen»"

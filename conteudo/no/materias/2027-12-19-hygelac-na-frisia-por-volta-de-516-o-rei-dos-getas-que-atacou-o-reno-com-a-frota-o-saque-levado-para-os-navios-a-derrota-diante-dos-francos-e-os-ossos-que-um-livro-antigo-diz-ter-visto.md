@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/hygelac-na-frisia-por-volta-de-516-o-rei-dos-getas-que-atacou-o-reno-com-a-frota-o-saque-levado-para-os-navios-a-derrota-diante-dos-francos-e-os-ossos-que-um-livro-antigo-diz-ter-visto.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en bred elv med lave bredder og langskip med høy forstavn trukket opp på land, menn som bærer sekker og bylter ombord, frankiske soldater med runde skjold som kommer over en åker i bakgrunnen og en flat øy med enorme hvite bein på sanden."
 fontes:
   - "Oppslagstekst om Hygelac, med passasjene fra Gregor av Tours, Liber Historiae Francorum og Liber Monstrorum"

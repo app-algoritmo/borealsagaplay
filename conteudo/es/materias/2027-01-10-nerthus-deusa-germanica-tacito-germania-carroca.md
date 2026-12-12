@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-10
 imagem: "/estatico/img/materias/nerthus-deusa-carroca-tacito.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un bosque sagrado en una isla del norte, a la luz de final de tarde, donde bueyes blancos tiran despacio de un carro cubierto con una tela clara entre robles altos; un sacerdote camina al lado sin tocar el paño, personas observan en silencio a distancia, y al fondo se ve un lago tranquilo rodeado de juncos."
 fontes:
   - "Obras de referencia sobre «Nerthus» (Tácito, Germania, cap. 40; protogermánico *Nerþuz y Njörðr; incertidumbres de lugar, género y lectura del manuscrito)"

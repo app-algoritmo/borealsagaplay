@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/o-jovem-pretendente-olav-ugjaeva-aclamado-rei-por-camponeses-de-oppland-ao-lado-de-sigurd-agnhatt-em-1166.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un joven de capa azul alzado sobre un escudo por campesinos y guerreros en un valle de Oppland, con montañas al fondo; a su lado, un hombre mayor de barba gris y capucha gris levanta el brazo; en el suelo, lanzas, cestas de pan y nieve fina."
 fontes:
   - "Heimskringla y Fagrskinna (sagas de los reyes)"

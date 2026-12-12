@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/o-jovem-rei-haakon-sverresson-eleito-no-thing-de-nidaros-na-primavera-de-1202-diante-dos-birkebeiner.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um jovem de cabelos claros e capa vermelha ao centro de um círculo de guerreiros no thing de Nidaros, na primavera; atrás dele, uma mulher de véu azul e um menino pequeno de túnica clara; ao fundo, a igreja de pedra e tendas de campo."
 fontes:
   - "Sverris saga e as sagas dos Bagler, escritas no século XIII, pouco depois dos fatos"

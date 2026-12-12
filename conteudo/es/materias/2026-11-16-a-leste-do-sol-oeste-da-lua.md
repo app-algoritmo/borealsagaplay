@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-16
 imagem: "/estatico/img/materias/leste-do-sol.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una joven de capa roja sobre la espalda de un gran viento con forma de rostro que sopla, atravesando un cielo nocturno de estrellas y luna, con un castillo de hielo a lo lejos"
 fontes:
   - "Norske Folkeeventyr, de Peter Christen Asbjørnsen y Jørgen Moe (colección publicada a partir de 1841)"

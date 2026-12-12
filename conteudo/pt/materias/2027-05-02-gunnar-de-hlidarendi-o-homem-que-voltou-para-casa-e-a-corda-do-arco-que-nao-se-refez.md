@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/gunnar-de-lithend-a-colina-bonita.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um homem alto de manto azul parado numa estrada de terra, olhando para trás, para uma encosta verde e uma fazenda com telhado de turfa ao longe, enquanto um cavalo ao lado dele ergue a cabeça e outro homem segue a pé para um navio."
 fontes:
   - "Saga de Njáll (Brennu-Njáls saga), tradução inglesa de George Webbe Dasent, The Story of Burnt Njal, Projeto Gutenberg, cap. 48, 55 e 72 a 78"

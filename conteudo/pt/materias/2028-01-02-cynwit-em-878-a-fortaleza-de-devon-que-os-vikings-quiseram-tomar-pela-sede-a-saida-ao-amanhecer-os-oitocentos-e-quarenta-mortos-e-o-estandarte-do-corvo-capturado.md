@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/cynwit-em-878-a-fortaleza-de-devon-que-os-vikings-quiseram-tomar-pela-sede-a-saida-ao-amanhecer-os-oitocentos-e-quarenta-mortos-e-o-estandarte-do-corvo-capturado.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma colina verde sobre o mar em Devon ao nascer do sol, com uma fortaleza de terra e paliçada de madeira, guerreiros ingleses de cotas de malha saindo do portão contra guerreiros vikings de escudos redondos, um estandarte preto com um corvo caído na grama e navios de proa entalhada ao longe na água."
 fontes:
   - "Texto de referência sobre a batalha de Cynwit, de 878"

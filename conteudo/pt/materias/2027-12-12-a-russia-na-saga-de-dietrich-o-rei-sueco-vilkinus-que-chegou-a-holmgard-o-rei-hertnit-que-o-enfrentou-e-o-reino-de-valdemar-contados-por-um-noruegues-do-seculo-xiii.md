@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/a-russia-na-saga-de-dietrich-o-rei-sueco-vilkinus-que-chegou-a-holmgard-o-rei-hertnit-que-o-enfrentou-e-o-reino-de-valdemar-contados-por-um-noruegues-do-seculo-xiii.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma cidade de madeira à beira de um lago ao amanhecer, com torres baixas de troncos e um cais cheio de navios longos de proa alta, guerreiros de capas de lã descendo de um navio sob um estandarte azul e um grande salão de teto de palha no alto de uma colina, com neblina sobre a água."
 fontes:
   - "Þiðreks saga af Bern, sinopse dos capítulos 21 a 38 sobre Vilkinus, Hertnit, Osantrix e seus herdeiros"

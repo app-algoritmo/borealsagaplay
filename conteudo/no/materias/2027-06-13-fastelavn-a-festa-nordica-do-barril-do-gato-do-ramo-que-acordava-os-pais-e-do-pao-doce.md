@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/fastelavn-a-festa-nordica-do-barril-com-o-gato-pintado.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av barn kledd som katt, heks og ridder i en dansk vinterhage, som slår med en kølle på en trebøtte malt med en katt, hvorfra godteri og appelsiner faller, med fastelavnsboller på et bord og en ris pyntet med fjær."
 fontes:
   - "Engelskspråklig Oppslagsverk om artikkelen «Fastelavn»"

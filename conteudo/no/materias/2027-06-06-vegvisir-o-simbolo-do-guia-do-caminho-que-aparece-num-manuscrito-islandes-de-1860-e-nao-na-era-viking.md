@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/vegvisir-o-simbolo-do-manuscrito-huld-de-1860.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et ark med gammelt pergament, flekket og gulnet, på et trebord, med et stort symbol med åtte innskårne staver ordnet i en sirkel, tegnet med mørkt blekk, ved siden av en fjærpenn, et blekkhus og et lite messingkompass."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Vegvísir»"

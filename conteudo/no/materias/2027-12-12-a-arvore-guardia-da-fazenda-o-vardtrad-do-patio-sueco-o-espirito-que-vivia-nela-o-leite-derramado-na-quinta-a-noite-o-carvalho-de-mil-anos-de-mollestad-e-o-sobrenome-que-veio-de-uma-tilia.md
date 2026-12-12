@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/a-arvore-guardia-da-fazenda-o-vardtrad-do-patio-sueco-o-espirito-que-vivia-nela-o-leite-derramado-na-quinta-a-noite-o-carvalho-de-mil-anos-de-mollestad-e-o-sobrenome-que-veio-de-uma-tilia.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et gårdstun med røde tømmerhus ved skumring, med en enorm lind med rund krone i midten, en bolle melk og et krus øl satt ved foten av stammen, en kvinne med hvitt skaut og forkle som knestår ved siden av og et svakt lampelys i vinduet på huset bak."
 fontes:
   - "Caroline Brattberg, oppgave ved Lunds universitet (2025) om vårdträd i Småland, Skåne og Blekinge, med 77 opptegnelser fra folkelivsarkivet i Lund (1914 til 1957)"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/margarida-a-donzela-da-noruega-a-herdeira-do-trono-da-escocia-que-morreu-nas-orcadas-em-setembro-de-1290-a-caminho-da-coroacao-e-a-falsa-margarida-de-1301.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un barco de madera de vela cuadrada en un mar gris ante una costa de colinas verdes y bajas en las Órcadas, donde una niña de siete años de capa azul con ribetes de piel, tendida en la cubierta bajo una manta, es sostenida por un obispo de manto oscuro, mientras unos marineros preocupados la miran."
 fontes:
   - "G. W. S. Barrow, Robert Bruce and the Community of the Realm of Scotland (1965), y «A Kingdom in Crisis: Scotland and the Maid of Norway», Scottish Historical Review 69 (1990)"

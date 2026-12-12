@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/geysir-o-geiser-da-islandia-que-deu-nome-a-todos-os-outros-do-verbo-nordico-jorrar-ao-ano-de-1294.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um vale islandês de vapor e terra clara, com uma coluna alta de água fervente subindo de uma bacia circular de pedra branca em direção ao céu azul; em primeiro plano, viajantes de capas de lã olham de longe, e ao fundo uma pequena fonte menor jorra a intervalos curtos."
 fontes:
   - "Britannica: «Geysir»"

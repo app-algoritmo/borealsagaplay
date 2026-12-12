@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/gestilren-em-1210-a-batalha-em-que-o-rei-sverker-voltou-do-exilio-com-tropas-feitas-na-dinamarca-o-jarl-folke-caiu-ao-lado-dele-e-o-estandarte-do-rei-erik-foi-parar-nas-maos-de-snorri-sturluson.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en beitemark i Midt-Sverige i juli, med krigere i ringbrynjer og trekantede skjold som møtes mellom lave trær, en falt rytter, et blått banner med et gyllent kors holdt oppe av en mann til fots og lave skyer på himmelen."
 fontes:
   - "Oppslagstekst om slaget ved Gestilren i 1210"

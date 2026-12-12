@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/tristrams-saga-ok-isondar-o-irmao-robert-e-a-historia-de-tristao-e-isolda-traduzida-para-o-rei-hakon.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um monge de hábito marrom escrevendo num pergaminho sobre uma mesa de madeira num scriptorium de pedra do século XIII, com um códice aberto ao lado, enquanto através de uma janela em arco se vê um fiorde norueguês com um navio de vela branca e, na parede ao fundo, uma pequena estátua de uma mulher loira de coroa."
 fontes:
   - "Marianne E. Kalinke (ed.), Norse Romance I: The Tristan Legend (Boydell & Brewer, D. S. Brewer, 1999)"

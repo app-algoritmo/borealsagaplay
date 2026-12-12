@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/primstav-o-calendario-de-madeira-da-noruega.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración del interior de una casa de campo noruega de madera, con un campesino de camisa de lino sentado cerca del hogar, estudiando a la luz del fuego una larga vara de madera tallada con muescas y pequeños símbolos, mientras sobre la mesa hay un cuchillo y un cuenco de papilla."
 fontes:
   - "Store norske leksikon, artículo «primstav»"

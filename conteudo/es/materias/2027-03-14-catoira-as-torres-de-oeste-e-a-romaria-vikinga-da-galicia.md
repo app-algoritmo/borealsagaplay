@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-14
 imagem: "/estatico/img/materias/catoira-torres-de-oeste.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos torres de piedra en ruinas en la orilla de una ría tranquila, bajo un puente moderno; en el agua, un barco de proa alta y vela a rayas se acerca, mientras en la orilla personas vestidas de campesinos y de guerreros nórdicos se miran frente a frente."
 fontes:
   - "Concello de Catoira, «Historia» (catoira.gal)"

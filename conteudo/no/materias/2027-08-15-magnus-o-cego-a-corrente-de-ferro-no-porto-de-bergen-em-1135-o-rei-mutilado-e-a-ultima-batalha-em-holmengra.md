@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/magnus-o-cego-a-corrente-de-ferro-fechando-o-porto-de-bergen-em-1135-e-o-rei-cego-no-navio-em-holmengra.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av havnen i Bergen om vinteren, med en tykk jernkjede spent fra bred til bred som stenger bukta, og krigsskip fanget bak den; i forgrunnen blir en blindet konge i blå kappe hjulpet av en vakt opp i en båt under en grå himmel."
 fontes:
   - "Snorre Sturlason, Heimskringla, sagaen om Magnus den blinde og Harald Gille, kap. 1 til 8"

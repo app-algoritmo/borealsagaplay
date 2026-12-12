@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/olaf-cuaran-o-rei-de-dublin-e-de-york-expulso-do-trono-ingles-em-944-de-volta-em-949-derrubado-em-952-guerreiro-nas-terras-irlandesas-ate-a-derrota-de-tara-em-980-e-a-velhice-em-iona.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et vikingskip med utskåret stavn som kommer til en trekai ved en irsk elv ved daggry, med en brunskjegget konge i rød kappe i stavnen, krigere med runde skjold rundt seg og, i bakgrunnen, en by med stråtekte hus og et steintårn."
 fontes:
   - "Oppslagstekst om Amlaíb Cuarán og de nordiske kongene av Dublin og York"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/inga-de-varteig-a-mae-do-menino-haakon-a-prova-do-ferro-em-brasa-que-segundo-a-saga-garantiu-o-direito-do-filho-ao-trono-da-noruega.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una sala de piedra de una iglesia medieval noruega, donde una mujer de vestido azul y velo blanco camina despacio con las manos extendidas hacia delante, ante obispos de capa dorada y guerreros de capa de lana, mientras un niño de unos trece años observa de pie a su lado."
 fontes:
   - "Sturla Þórðarson, Hákonar saga Hákonarsonar (1264–65), fuente principal sobre Inga y su hijo"

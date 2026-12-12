@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/svantevit-em-arkona-o-idolo-de-quatro-cabecas-o-chifre-de-vinho-que-previa-a-colheita-e-o-templo-destruido-pelos-dinamarqueses-em-junho-de-1168.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración del cabo Arkona, en la isla de Rügen, al atardecer, con acantilados blancos sobre el mar Báltico y un gran templo de madera de tejado rojo rodeado por un alto muro de tierra; dentro del patio, una gran estatua de madera de cuatro cabezas sostiene un cuerno, y un sacerdote de túnica clara levanta una copa ante ella, mientras un caballo blanco espera a su lado."
 fontes:
   - "Obras de referencia sobre «Svetovit» (descripción del ídolo por Saxo, rituales, fuentes, destrucción en junio de 1168, incertidumbre académica)"

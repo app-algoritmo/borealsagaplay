@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/damusta-saga-o-cavaleiro-piedoso-que-matou-por-ciume-a-virgem-maria-e-o-gigante-alheimr.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ridder i lys rustning og blå kappe som kneler foran et steinkapell om natten, med Jomfru Maria, i blå kappe og stjernekrone, som svever i mykt lys over ham, og bak kapellet en gråhudet kjempe med mørkt skjegg som holder en glassflaske."
 fontes:
   - "Marianne E. Kalinke og P. M. Mitchell, Bibliography of Old Norse-Icelandic Romances (Cornell University Press, 1985)"

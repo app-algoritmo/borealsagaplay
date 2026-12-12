@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/husdrapa-o-salao-de-hjardarholt.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración del interior de un gran salón de madera iluminado por el fuego, con paneles pintados en las paredes y el techo que muestran un barco en llamas, un dios en una barca pequeña con una serpiente y dos figuras que se disputan un collar, mientras un poeta de pie recita ante los invitados."
 fontes:
   - "Obras de referencia en inglés, artículos «Húsdrápa» y «Úlfr Uggason»"

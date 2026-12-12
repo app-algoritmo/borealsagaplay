@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/eikthyrnir-o-cervo-do-valhalla-as-gotas-dos-chifres-que-caem-em-hvergelmir-e-os-rios-do-mundo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor hjort med mørk pels og enorme gevir som står på taket av en trehall med gulltak, og biter i greinene på et tre, med skinnende dråper som faller fra gevirene ned i en mørk kilde mellom røtter, under en dyp blå himmel."
 fontes:
   - "Grímnismál, i Den poetiske Edda"

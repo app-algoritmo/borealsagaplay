@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/thorvald-eiriksson-na-vinlandia-a-flecha-o-pedido-de-sepultura-com-cruzes-e-o-cabo-chamado-krossanes.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un cabo rocoso junto al mar, con una cruz sencilla de madera clavada en la hierba en lo alto y un barco de casco ancho y vela cuadrada fondeado en la cala de abajo; en primer plano, varios hombres con capas y gorros de lana llevan a un compañero en una camilla de telas y remos, bajo un cielo claro de final de tarde."
 fontes:
   - "Saga de los groenlandeses, en traducción de Keneva Kunz, publicada en The Sagas of Icelanders (Penguin, 2000) y disponible en el proyecto Canadian Mysteries"

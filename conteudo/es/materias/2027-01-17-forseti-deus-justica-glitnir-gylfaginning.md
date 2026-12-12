@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-17
 imagem: "/estatico/img/materias/forseti-deus-justica-glitnir.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran salón de madera clara sobre las nubes, con techo plateado y columnas doradas que brillan, al atardecer; en la puerta, un hombre barbudo con manto sencillo, sentado en un banco ancho, escucha a dos visitantes de aspecto cansado que discuten y después se dan la mano; al fondo, un cielo enrojecido."
 fontes:
   - "New World Encyclopedia, «Forseti» (Gylfaginning, salón de Glitnir, Fosite entre los frisones, etimología; se apoya en Orchard, Lindow y de Vries)"

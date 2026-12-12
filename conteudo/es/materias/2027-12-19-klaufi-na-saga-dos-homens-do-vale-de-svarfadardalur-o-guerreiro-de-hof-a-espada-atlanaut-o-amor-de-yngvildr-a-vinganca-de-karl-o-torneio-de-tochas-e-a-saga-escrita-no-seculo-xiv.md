@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/klaufi-na-saga-dos-homens-do-vale-de-svarfadardalur-o-guerreiro-de-hof-a-espada-atlanaut-o-amor-de-yngvildr-a-vinganca-de-karl-o-torneio-de-tochas-e-a-saga-escrita-no-seculo-xiv.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un valle estrecho del norte de Islandia entre montañas nevadas, con una granja de turba al fondo, un guerrero alto con espada y escudo en primer plano, una mujer de manto azul en la puerta y hombres de noche con antorchas encendidas corriendo por la nieve."
 fontes:
   - "Texto de referencia sobre la Svarfdæla saga y sus personajes"

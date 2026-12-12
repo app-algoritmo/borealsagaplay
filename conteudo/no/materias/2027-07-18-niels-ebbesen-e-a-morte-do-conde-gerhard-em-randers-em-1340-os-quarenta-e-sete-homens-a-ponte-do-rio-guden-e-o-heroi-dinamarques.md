@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/niels-ebbesen-e-a-morte-do-conde-gerhard-em-randers-em-1340-os-quarenta-e-sete-homens-a-ponte-do-rio-guden-e-o-heroi-dinamarques.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en liten flokk menn i ringbrynje og kapper som løper om natten gjennom en brolagt gate i en middelalderby i Danmark, med bindingsverkshus, tente fakler, en trebro over en mørk elv i bakgrunnen og en leder med hevet sverd foran."
 fontes:
   - "Lex.dk (Den Store Danske), oppslaget «Niels Ebbesen»"

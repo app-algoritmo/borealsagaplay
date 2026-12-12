@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-03
 imagem: "/estatico/img/materias/vale-de-york-tesouro-prata.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en engelsk beitemark en kald januardag, med en mann og en gutt i vinterjakker som holder en metalldetektor, og en grunn grop der et forgylt sølvkar fullt av mynter vises, med en tykk gullarmring og biter av kuttet sølv ved siden av; i bakgrunnen en lav steinmur, sauer og en klar himmel."
 fontes:
   - "Oppslagsverk om «Vale of York Hoard» (funn, innhold, datering, skattefunnundersøkelse, innkjøp, opphav til gjenstandene)"

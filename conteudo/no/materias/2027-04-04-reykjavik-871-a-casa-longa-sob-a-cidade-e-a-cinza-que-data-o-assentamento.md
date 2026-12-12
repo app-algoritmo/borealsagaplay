@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-04
 imagem: "/estatico/img/materias/reykjavik-871-salao-de-turfa.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon i snitt av en moderne kjeller av glass og betong med en stor torvhall fra vikingtiden bevart på gulvet, en steinarne i midten, trebenker og et mørkt bånd av aske i bakken, med besøkende som ser ned fra gangbroer."
 fontes:
   - "oppslagsverk på engelsk, artikkelen «The Settlement Exhibition», om utgravingen i Aðalstræti 16 og utstillingen (Reykjavík bymuseum)"

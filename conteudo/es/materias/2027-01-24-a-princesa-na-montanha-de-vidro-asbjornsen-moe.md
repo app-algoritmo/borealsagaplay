@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-24
 imagem: "/estatico/img/materias/princesa-montanha-de-vidro.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una montaña de cristal brillante, en forma de cono, bajo un cielo oscuro de verano; en lo alto, una princesa de vestido blanco sostiene tres manzanas de oro; al pie de la ladera, un caballero de armadura dorada, en un caballo de arreos de oro, empieza a subir dejando un rastro de chispas; a un lado, una multitud de caballeros con armaduras de latón y plata observa."
 fontes:
   - "Obras de referencia sobre «The Princess on the Glass Hill» (Norske Folkeeventyr; argumento; tipo ATU 530; variantes en Noruega, Alemania, Escandinavia, países bálticos, Irlanda y otros; hipótesis de origen de von Sydow, Boberg, Honti, Krohn y Dzagurov; lectura parcial del artículo)"

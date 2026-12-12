@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-14
 imagem: "/estatico/img/materias/tesouro-de-hoen-joias.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mesa de museo con un collar de pequeñas cuentas de vidrio de colores, monedas de plata de aspecto árabe, una hebilla de oro de tres lóbulos y un medallón bizantino, bajo una luz suave; al fondo, una ventana muestra un valle noruego con un río y una granja."
 fontes:
   - "Obras de referencia sobre «Hoen treasure» (hallazgo, escondite en la guerra, recuento, museo)"

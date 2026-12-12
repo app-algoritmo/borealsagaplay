@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/pedra-de-snoldelev-os-tres-chifres.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en grå runestein, høyere enn et menneske, som står på en grønn åker i Danmark, med rekker av runer og, nær toppen, tre drikkehorn flettet i en trekant, under en klar himmel sent på ettermiddagen."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Snoldelev Stone» (funn, innskrift, oversettelse, hornsymbolet)"

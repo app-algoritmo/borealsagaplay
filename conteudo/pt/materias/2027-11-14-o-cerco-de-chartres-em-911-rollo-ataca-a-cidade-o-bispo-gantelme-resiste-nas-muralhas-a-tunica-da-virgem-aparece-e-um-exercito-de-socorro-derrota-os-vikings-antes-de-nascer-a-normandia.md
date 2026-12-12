@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/o-cerco-de-chartres-em-911-rollo-ataca-a-cidade-o-bispo-gantelme-resiste-nas-muralhas-a-tunica-da-virgem-aparece-e-um-exercito-de-socorro-derrota-os-vikings-antes-de-nascer-a-normandia.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma cidade medieval murada sobre uma colina, com um bispo de manto claro e mitra no alto da muralha de pedra erguendo um tecido branco e dourado sob o sol, enquanto, lá embaixo, guerreiros de capacete simples e escudos redondos recuam diante de cavaleiros com lanças, entre barracas e fumaça de acampamento, sobre um campo verde atravessado por um rio."
 fontes:
   - "Wikipédia, verbete «Siege of Chartres (911)»"

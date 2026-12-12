@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/o-cerco-de-londres-em-1016-o-fosso-que-cnut-cavou-os-navios-arrastados-para-o-oeste-da-ponte-e-a-cidade-que-nao-se-rendeu.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en bymurt by ved en bred elv, med en trebro og steinmurer, danske krigere som graver en dyp grøft på sørbredden og drar skip over tømmerstokker til vestsiden av brua, forsvarere med skjold på murene, fakler, telt på en åker og en tung vårhimmel."
 fontes:
   - "Den angelsaksiske krøniken, innføringen for året 1016"

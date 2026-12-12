@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/dannebrog-a-bandeira-que-caiu-do-ceu-em-lyndanisse.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en høyde foran en middelalderleir i skumringen, der en biskop i lys kappe står og løfter begge armene mot himmelen, mens krigere i bakgrunnen løfter sverdene og over dem et rødt flagg med hvitt kors sakte siger ned mellom skyene."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Flag of Denmark»"

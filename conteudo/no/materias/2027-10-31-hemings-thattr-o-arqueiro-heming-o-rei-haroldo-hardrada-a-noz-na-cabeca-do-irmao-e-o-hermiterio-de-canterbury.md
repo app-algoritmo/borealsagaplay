@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/hemings-thattr-o-arqueiro-heming-o-rei-haroldo-hardrada-a-noz-na-cabeca-do-irmao-e-o-hermiterio-de-canterbury.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en norsk tømmerhall på festdag, med en ung lyshåret bueskytter i midten, buen hevet, som sikter på en nøtt på hodet til en gutt som venter med lukkede øyne; ved siden av en høy konge i rød kappe og lyst skjegg, med armene i kors, omgitt av hoffmenn, og utenfor en snødekt fjellside."
 fontes:
   - "«The Story of Heming», engelsk oversettelse av Vigfússon og Powell (1894), utgitt på sacred-texts.com"

@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/duggals-leidsla-a-visao-do-cavaleiro-irlandes-tnugdalus-traduzida-para-o-nordico-antigo-num-prologo-que-cita-um-rei-hakon-e-a-viagem-da-alma-pelo-ceu-e-pelo-inferno.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma paisagem de sonho medieval em três faixas: embaixo, um vale sombrio de rochas pontiagudas e fogos vermelhos; no meio, uma ponte estreita sobre um abismo; no alto, campos dourados e um muro de luz, com um cavaleiro de cota de malha conduzido por um anjo de asas brancas, de mão dada, no centro."
 fontes:
   - "Frei Marcus de Regensburg, Visio Tnugdali (pouco depois de 1149)"

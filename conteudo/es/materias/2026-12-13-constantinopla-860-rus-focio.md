@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-13
 imagem: "/estatico/img/materias/constantinopla-860-rus.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una enorme ciudad de altas murallas a orillas de un estrecho, con cúpulas doradas y torres, vista desde el mar; cientos de pequeños barcos de remos y velas cuadradas se acercan a la costa, mientras en la muralla clérigos de manto largo alzan un icono y una tormenta oscura se forma en el horizonte."
 fontes:
   - "Focio de Constantinopla, *Homilías* sobre el ataque de los rus (agosto de 860)"

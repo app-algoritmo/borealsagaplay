@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/fulla-a-criada-de-frigg.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una joven diosa de pelo suelto y banda dorada en la frente, junto a una reina sentada, con una pequeña caja de madera de fresno en las manos y un par de zapatos a sus pies, en un salón nórdico iluminado por el fuego."
 fontes:
   - "Obras de referencia en inglés, artículo «Fulla», con los pasajes del Grímnismál, la Gylfaginning (cap. 35 y 49), el Skáldskaparmál y el conjuro de Merseburgo"

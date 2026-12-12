@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/bergthora-ficamos-juntos.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer de cabello gris trenzado y vestido azul oscuro, de pie en la puerta de una gran casa de turba y madera al anochecer, con un anciano de barba blanca a su lado, mirando a un grupo de hombres con antorchas a lo lejos, y niños y criadas saliendo con calma por un lado de la casa."
 fontes:
   - "The Story of Burnt Njal, traducción inglesa de George Webbe Dasent (1861), en la edición del sitio Sacred Texts, capítulo «Njal's Burning»"

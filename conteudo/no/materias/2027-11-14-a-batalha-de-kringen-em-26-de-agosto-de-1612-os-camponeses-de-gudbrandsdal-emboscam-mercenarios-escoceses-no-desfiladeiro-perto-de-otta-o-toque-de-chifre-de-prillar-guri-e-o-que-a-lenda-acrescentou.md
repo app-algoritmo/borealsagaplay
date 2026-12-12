@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/a-batalha-de-kringen-em-26-de-agosto-de-1612-os-camponeses-de-gudbrandsdal-emboscam-mercenarios-escoceses-no-desfiladeiro-perto-de-otta-o-toque-de-chifre-de-prillar-guri-e-o-que-a-lenda-acrescentou.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et smalt skar mellom en klar elv og en bratt li av stein og furuskog, med norske bønder i hetter og ulltuniker bevæpnet med armbrøster, ljåer og økser som kommer ned lia, mens soldater i tartan og metallhjelmer trenger seg sammen på elvebredden, og en kvinne i bakgrunnen, på et berg, blåser i et langt trehorn, under en skyet sensommerhimmel."
 fontes:
   - "Wikipedia, oppslaget «Battle of Kringen»"

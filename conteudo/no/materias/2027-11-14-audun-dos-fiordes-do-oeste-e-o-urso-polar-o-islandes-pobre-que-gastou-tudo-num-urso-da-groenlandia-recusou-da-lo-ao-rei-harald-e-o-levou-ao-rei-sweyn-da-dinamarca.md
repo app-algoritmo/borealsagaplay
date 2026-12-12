@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/audun-dos-fiordes-do-oeste-e-o-urso-polar-o-islandes-pobre-que-gastou-tudo-num-urso-da-groenlandia-recusou-da-lo-ao-rei-harald-e-o-levou-ao-rei-sweyn-da-dinamarca.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ung islending i hette og ulltunika på dekket av et trebygget skip, som holder en tykk lenke festet til en stor isbjørn med gulhvit pels som lener seg mot rekka, over et kaldt, grått hav med isblokker, mens et større skip med stripete seil og en kyst av snødekte fjell vises i bakgrunnen, under lave skyer og klart morgenlys."
 fontes:
   - "Wikipedia, oppslaget «The Tale of Auðun of the West Fjords»"

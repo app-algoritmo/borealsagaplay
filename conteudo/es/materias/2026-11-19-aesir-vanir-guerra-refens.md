@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-19
 imagem: "/estatico/img/materias/aesir-vanir.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos grupos de dioses frente a frente en una llanura bajo un cielo tormentoso, de un lado guerreros con yelmo y lanza, del otro figuras de manto verde y dorado, con un muro de piedra roto entre ellos y dos rehenes cambiando de bando"
 fontes:
   - "Autor desconocido, *Edda poética* (*Völuspá*, estrofas 21 a 24, manuscritos del siglo XIII)"

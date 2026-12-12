@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/bisclaretz-ljod-o-barao-lobisomem-que-se-ajoelhou-diante-do-rei-nos-strengleikar.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran lobo gris de ojos inteligentes arrodillado con la cabeza baja ante un rey de manto rojo y corona, en un claro de un bosque de hayas al atardecer, con perros de caza sujetos por cazadores al fondo y, junto a una piedra hueca en una esquina, un montón de ropa de noble doblada."
 fontes:
   - "Robert Cook y Mats Malm (eds. y trads.), Strengleikar: An Old Norse Translation of Twenty-One Old French Lais (Upsala, 2006)"

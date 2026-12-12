@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-14
 imagem: "/estatico/img/materias/nokken-lago.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un lago oscuro al atardecer, con nenúfares y un hombre pálido de cabello verde tocando el violín a la orilla del agua, y un caballo blanco de crin mojada al fondo"
 fontes:
   - "Recopilaciones de folclore noruego y sueco de los siglos XIX y XX sobre el nøkken y el näcken"

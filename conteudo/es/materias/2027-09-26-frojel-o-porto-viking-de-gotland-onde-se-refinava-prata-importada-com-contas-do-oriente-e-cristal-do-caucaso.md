@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/frojel-o-porto-viking-de-gotland-onde-se-refinava-prata-importada-com-contas-do-oriente-e-cristal-do-caucaso.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una ensenada protegida en la costa oeste de una isla del Báltico, con un barco vikingo de vela cuadrada varado en una playa de grava y hombres con túnica y gorro descargando cajas, pieles y sacos; al lado, un taller abierto con una pequeña fragua encendida, balanzas de platillos y un banco con collares de cuentas de ámbar y cornalina, bajo un cielo claro al final de la tarde."
 fontes:
   - "Archaeology (revista del Archaeological Institute of America): «Hoards of the Vikings» (2017)"

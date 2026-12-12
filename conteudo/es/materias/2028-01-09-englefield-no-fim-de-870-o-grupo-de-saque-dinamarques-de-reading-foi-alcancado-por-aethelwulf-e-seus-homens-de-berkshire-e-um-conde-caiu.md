@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/englefield-no-fim-de-870-o-grupo-de-saque-dinamarques-de-reading-foi-alcancado-por-aethelwulf-e-seus-homens-de-berkshire-e-um-conde-caiu.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un camino de tierra en un campo inglés de invierno con árboles desnudos, guerreros daneses de escudos redondos cargando sacos de grano y huyendo de una tropa de ingleses con lanzas y escudos que sale de un bosque, carretas y caballos al lado, al fondo un campamento entre dos ríos y nubes de nieve."
 fontes:
   - "Crónica anglosajona, entradas de los años 870 y 871"

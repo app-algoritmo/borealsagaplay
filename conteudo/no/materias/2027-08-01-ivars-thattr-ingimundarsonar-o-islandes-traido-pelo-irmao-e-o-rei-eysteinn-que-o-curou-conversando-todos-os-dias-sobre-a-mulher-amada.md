@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/ivars-thattr-ingimundarsonar-o-poeta-islandes-triste-e-o-rei-eysteinn-conversando-ao-lado-do-fogo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av to menn som sitter side om side på en trebenk ved et peisbål i et rom i en norsk kongsgård av tre, kongen i rød kappe og enkel krone som lener seg vennlig mot en trist, lyshåret ung islending som holder hendene mellom knærne, med lett snø som faller utenfor vinduet."
 fontes:
   - "Ívars þáttr Ingimundarsonar, i Morkinskinna (1200-tallet)"

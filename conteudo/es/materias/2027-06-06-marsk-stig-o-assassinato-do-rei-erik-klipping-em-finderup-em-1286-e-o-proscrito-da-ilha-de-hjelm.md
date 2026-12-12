@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/marsk-stig-o-assassinato-de-erik-klipping-em-finderup.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración nocturna de un gran granero de madera junto a una pequeña iglesia de piedra, en campo abierto en Jutlandia, con la luz de un farol saliendo por la puerta entornada y, en el camino, figuras encapuchadas con hábitos marrones que caminan en silencio bajo una nieve fina."
 fontes:
   - "Obras de referencia en inglés, artículo «Stig Andersen Hvide»"

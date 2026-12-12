@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/o-poema-runico-noruegues-as-16-runas-do-futhark-novo-e-seus-versos-de-duas-linhas-do-lobo-na-floresta-a-tyr-com-uma-so-mao-e-a-copia-do-manuscrito-que-queimou-em-copenhague-em-1728.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en rekke med seksten grå stående steiner på en snødekt mark i skumringen, hver med en innrisset rune og en liten tegning ved siden av, blant dem en ulv, et reinsdyr, et sverd, en barlind og en foss, og en skald i ullkappe som ser på dem med en lykt."
 fontes:
   - "Engelsk utgave av runiske og heroiske dikt fra 1915, med det norske diktet og innledningen"

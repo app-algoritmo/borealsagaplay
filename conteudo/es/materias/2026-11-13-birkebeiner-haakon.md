@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-13
 imagem: "/estatico/img/materias/birkebeiner-haakon.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos esquiadores medievales con ropa de piel que atraviesan una montaña nevada en plena ventisca, uno de ellos con un bebé envuelto en pieles"
 fontes:
   - "Sturla Þórðarson, *Hákonar saga Hákonarsonar* (década de 1260)"

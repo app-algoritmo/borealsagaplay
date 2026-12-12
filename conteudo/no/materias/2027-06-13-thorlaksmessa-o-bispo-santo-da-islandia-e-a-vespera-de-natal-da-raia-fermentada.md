@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/thorlaksmessa-o-bispo-santo-da-islandia-e-a-vespera-do-natal-da-raia-fermentada.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et islandsk vinterbord med kokt skate, poteter, rugbrød med smør og et glass akevitt, ved siden av et vindu med snø og et tent lys, i et trekjøkken lyst opp av varme lamper."
 fontes:
   - "Engelskspråklig Oppslagsverk om artikkelen «Thorlak Thorhallsson»"

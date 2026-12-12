@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/o-banquete-de-sangue-de-roskilde-9-de-agosto-de-1157-o-rei-sweyn-convida-os-dois-co-reis-knud-v-morre-e-valdemar-foge-para-a-jutlandia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración del interior de un gran salón de madera en Roskilde a la luz de las antorchas, con una larga mesa puesta con copas, pan y fuentes y hombres de túnicas coloridas de pie, algunos volcando bancos; en la puerta lateral, un joven de capa roja huye hacia la noche, mientras al fondo del salón el rey de barba castaña levanta una mano."
 fontes:
   - "Obras de referencia sobre «Sweyn III of Denmark» (banquete de Roskilde, Grathe Hede, muerte de Sweyn)"

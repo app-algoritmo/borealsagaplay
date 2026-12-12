@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-21
 imagem: "/estatico/img/materias/harald-gille-nove-relhas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un salón de piedra a la luz de antorchas con nueve rejas de arado al rojo dispuestas en el suelo en fila, un hombre descalzo de túnica clara avanzando entre ellas y dos obispos con mitra observando junto a un rey sentado."
 fontes:
   - "Snorri Sturluson, Heimskringla (sagas de Magnus el Descalzo y de Harald Gille)"

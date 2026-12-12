@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/gettlinge-o-campo-de-sepulturas-de-oland-com-navios-de-pedra-de-granito-montes-da-idade-do-bronze-e-tumulos-da-era-viking-na-crista-de-solo-fundo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en lav, smal rygg av åpent land på en svensk øy, med steinskip dannet av store grå granittblokker reist på høykant, med høyere baug og hekk, mellom runde gresskledde hauger; i bakgrunnen en flat kalksteinsslette og lenger bort havet under klar sommerhimmel."
 fontes:
   - "Oppslag «Gettlinge», oppslagsverk"

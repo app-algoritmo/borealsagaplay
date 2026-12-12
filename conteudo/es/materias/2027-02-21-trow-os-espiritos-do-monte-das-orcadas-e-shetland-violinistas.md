@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-21
 imagem: "/estatico/img/materias/trow-monte-violino.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un montículo cubierto de hierba bajo la luna, con una puerta abierta en el flanco iluminada por una luz dorada, de donde salen pequeñas figuras bailando en corro al son de un violín tocado por un hombre sentado en la hierba; al fondo, un círculo de piedras erguidas."
 fontes:
   - "Obras de referencia sobre «Trow (folklore)» (descripción, trows de colina y de mar, etimología, Haltadans, 1529)"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-27
 imagem: "/estatico/img/materias/spillings-tesouro-gotland.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una isla báltica de campos llanos y muros de piedra bajos al amanecer, donde dos arqueólogos de abrigos oscuros y guantes se arrodillan sobre un suelo de tablas levantado, dejando a la vista dos cubos llenos de monedas plateadas y brazaletes de plata enrollados; al lado, un caballete con una balanza y una linterna, y al fondo una granja de piedra y madera."
 fontes:
   - "Obras de referencia sobre «Spillings Hoard» (descubrimiento, peso, monedas, brazaletes, datación, contexto de la granja)"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/a-pedra-de-sparlosa-o-monolito-da-vastergotland-com-runas-de-nomes-reais-um-navio-um-cavaleiro-e-um-leopardo-estranho-as-terras-suecas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una losa alta de piedra clara en una iglesia rural sueca de paredes encaladas, con runas rayadas arriba y cuatro caras con figuras talladas: un barco de proa en creciente con dos aves, un jinete que caza un ciervo junto a un felino moteado, un búho y un ganso que lucha con una serpiente; luz de vela y sombras en la pared."
 fontes:
   - "Entrada «Sparlösa Runestone» (Vg 119), obra de referencia"

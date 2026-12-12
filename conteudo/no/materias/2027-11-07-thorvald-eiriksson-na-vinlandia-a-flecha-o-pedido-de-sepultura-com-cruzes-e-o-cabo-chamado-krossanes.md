@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/thorvald-eiriksson-na-vinlandia-a-flecha-o-pedido-de-sepultura-com-cruzes-e-o-cabo-chamado-krossanes.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et steinete nes ved havet, med et enkelt trekors plantet i gresset øverst og et skip med bredt skrog og firkantet seil forankret i viken nedenfor; i forgrunnen bærer flere menn i kapper og ullhuer en kamerat på en båre av tøy og årer, under en klar himmel på sen ettermiddag."
 fontes:
   - "Grønlendingenes saga, i oversettelse av Keneva Kunz, utgitt i The Sagas of Icelanders (Penguin, 2000) og tilgjengelig gjennom prosjektet Canadian Mysteries"

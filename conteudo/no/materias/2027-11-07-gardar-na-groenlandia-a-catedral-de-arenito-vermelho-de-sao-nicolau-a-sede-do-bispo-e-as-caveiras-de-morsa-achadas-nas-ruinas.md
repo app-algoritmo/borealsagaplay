@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/gardar-na-groenlandia-a-catedral-de-arenito-vermelho-de-sao-nicolau-a-sede-do-bispo-e-as-caveiras-de-morsa-achadas-nas-ruinas.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av ruinene av en kirke av blokker av rød sandstein, i form av et kors, på en grønn plen ved en grønlandsk fjord, med hvite isfjell i vannet bak og snødekte fjell; i forgrunnen sauer som beiter mellom veltede steiner og en kvinnelig arkeolog i frakk som skriver i en notatbok, under lyseblå sommerhimmel."
 fontes:
   - "Atlas Obscura, siden om ruinene av katedralen i Garðar, i Igaliku"

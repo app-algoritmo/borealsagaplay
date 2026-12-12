@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-21
 imagem: "/estatico/img/materias/ratatoskr-esquilo-yggdrasil.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um grande freixo com raízes enormes e, no tronco, um pequeno esquilo de dentes longos correndo para cima; no alto da copa, uma águia de olhar atento com um gavião entre os olhos e, entre as raízes, a sombra de um dragão."
 fontes:
   - "Obras de referência sobre \"Ratatoskr\" (Grímnismál, Gylfaginning cap. 16, etimologia, interpretações de Simek, Davidson, Lindow e outros)"

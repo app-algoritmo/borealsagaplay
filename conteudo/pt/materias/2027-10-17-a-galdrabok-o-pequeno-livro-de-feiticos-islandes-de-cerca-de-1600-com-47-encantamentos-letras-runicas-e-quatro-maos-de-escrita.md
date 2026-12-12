@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/a-galdrabok-o-pequeno-livro-de-feiticos-islandes-de-cerca-de-1600-com-47-encantamentos-letras-runicas-e-quatro-maos-de-escrita.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma mesa de madeira escura à luz de uma vela, com um livro pequeno de pele aberto mostrando letras rúnicas e símbolos desenhados à tinta, um pedaço de pergaminho com um sinal em forma de estrela de hastes e um tinteiro com pena de ave; ao fundo, uma janela baixa com neve do lado de fora."
 fontes:
   - "Wikipédia em inglês: «Galdrabók»"

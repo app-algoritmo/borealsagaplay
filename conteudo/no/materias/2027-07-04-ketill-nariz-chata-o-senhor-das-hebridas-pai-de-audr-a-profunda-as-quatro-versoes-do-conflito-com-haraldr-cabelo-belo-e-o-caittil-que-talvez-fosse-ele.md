@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/ketill-nariz-chata-o-rei-das-ilhas-hebridas-pai-de-aud-a-profunda-e-a-fuga-de-harald.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en norrøn høvding med flat nese og rød ullkappe som står på en strand på Hebridene, med et langskip fortøyd, sauer på bakken bak og grått hav under en himmel med fort drivende skyer."
 fontes:
   - "Landnámabók, Laxdæla saga, Eyrbyggja saga og Orkneyinga saga (Island, 1100- og 1200-tallet), som forteller ulike versjoner av Ketills liv"

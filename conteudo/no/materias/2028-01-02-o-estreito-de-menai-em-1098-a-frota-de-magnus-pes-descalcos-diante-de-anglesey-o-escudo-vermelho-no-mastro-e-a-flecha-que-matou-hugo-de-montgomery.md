@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/o-estreito-de-menai-em-1098-a-frota-de-magnus-pes-descalcos-diante-de-anglesey-o-escudo-vermelho-no-mastro-e-a-flecha-que-matou-hugo-de-montgomery.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et sund med grønt vann mellom en lav øy og en fjellrik kyst, seks langskip med utskårne stavner og et rødt skjold i masta på det første, norske krigere med buer og runde skjold ved relingen, normanniske riddere i ringbrynje på rad på stranda med dråpeformede skjold, piler som krysser lufta og lave skyer."
 fontes:
   - "Referansetekst om slaget i Menaisundet, 1098"

@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-20
 imagem: "/estatico/img/materias/huginn-muninn-corvos.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en énøyd gud i blå kappe og bredbremmet hatt, sittende på en høy trone i skumringen, med to svarte ravner på skuldrene, én som hvisker i hvert øre; i bakgrunnen en vid verden av marker, skoger og hav sett ovenfra, og en tredje fugl som flyr langt borte over et fjell."
 fontes:
   - "Oppslagsverk om «Huginn and Muninn» (primærkilder, navnenes betydning, arkeologiske funn og moderne tolkninger)"

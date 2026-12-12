@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/sherston-em-1016-edmundo-costela-de-ferro-na-linha-de-frente-contra-o-exercito-de-cnut-dois-dias-de-luta-nas-colinas-de-wiltshire-e-nenhum-vencedor-completo.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de colinas verdes de Wiltshire no início do verão, uma longa linha de infantaria saxã com escudos redondos e lanças avançando em bloco, um rei de manto vermelho e elmo na primeira fileira, guerreiros dinamarqueses de machados e escudos pintados vindo do outro lado do vale, bandeiras no vento e um céu azul com nuvens baixas."
 fontes:
   - "Crônica Anglo-Saxônica, entrada do ano de 1016"

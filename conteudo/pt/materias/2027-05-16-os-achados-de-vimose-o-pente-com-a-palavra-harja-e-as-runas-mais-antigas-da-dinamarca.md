@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/pente-de-vimose-harja-runas-mais-antigas.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um pente de osso de dentes finos com runas gravadas na haste, ao lado de uma fivela de bronze, uma peça de ponta de bainha e uma ponta de lança, dispostos sobre um pano escuro numa mesa de arqueólogo, com uma lupa ao lado."
 fontes:
   - "Obras de referência em inglês, artigo \"Vimose inscriptions\" (lista de objetos, datas e leituras)"

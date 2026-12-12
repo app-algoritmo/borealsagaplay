@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/dumbarton-870-o-cerco-de-quatro-meses-a-rocha-do-reino-de-alt-clut.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en høy klippe med to topper ved en bred elv, med en festning på toppen, vikingskip fortøyd ved bredden med skjold langs sidene og et teltleir ved foten av klippen, under en blek vinterhimmel."
 fontes:
   - "Annals of Ulster, innførsel om beleiringen av Alt Clut og flåten på 200 skip som vender tilbake til Dublin (870–871)"

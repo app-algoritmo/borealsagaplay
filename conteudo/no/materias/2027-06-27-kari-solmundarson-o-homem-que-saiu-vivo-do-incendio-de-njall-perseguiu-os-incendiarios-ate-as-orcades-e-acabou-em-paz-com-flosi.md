@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/kari-solmundarson-o-unico-que-saiu-vivo-do-incendio-de-njall-e-a-paz-com-flosi.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en lyshåret kriger i en svidd kappe som løper langs en trebjelke over et brennende torvtak, med mørk røyk rundt seg og en kveldshimmel over en islandsk slette bak seg."
 fontes:
   - "Njåls saga (*Brennu-Njáls saga*), islandsk saga skrevet mellom 1270 og 1290"

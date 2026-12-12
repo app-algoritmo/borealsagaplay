@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/ragnarsdrapa-o-escudo-de-bragi.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et rundt treskjold delt i fire deler, hver med en malt scene, ved siden av en gråskjegget skald som står foran en høvding på et høgsete, i en tømret hall med gulaktig lys."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Ragnarsdrápa»"

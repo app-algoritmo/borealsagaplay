@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-17
 imagem: "/estatico/img/materias/lanse-aux-meadows-sitio-nordico.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una costa baja y verde del norte del Atlántico, en un día de viento, con los restos de edificios de turba de esquinas redondeadas en la hierba, junto a zanjas de excavación con tablones y cubos; arqueólogos con impermeables trabajan de rodillas y, al fondo, un mar gris con icebergs lejanos."
 fontes:
   - "Obras de referencia sobre «L'Anse aux Meadows» (descubrimiento, excavaciones de los Ingstad y de Parks Canada, edificios, forja, datación, nueces de butternut, Unesco, Vinland)"

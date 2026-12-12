@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/hildisvini-o-javali-de-freyja.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma deusa de cabelos longos e capa vermelha cavalgando um grande javali de cerdas douradas por uma estrada de pedras entre rochedos, rumo à entrada de uma caverna, onde espera uma mulher velha de manto escuro."
 fontes:
   - "Hyndluljóð, poema conservado na Flateyjarbók (século XIV) e incluído em edições da Edda poética"

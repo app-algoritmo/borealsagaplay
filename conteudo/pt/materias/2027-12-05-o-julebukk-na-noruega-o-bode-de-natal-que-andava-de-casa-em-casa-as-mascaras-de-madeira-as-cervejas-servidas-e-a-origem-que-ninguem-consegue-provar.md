@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/o-julebukk-na-noruega-o-bode-de-natal-que-andava-de-casa-em-casa-as-mascaras-de-madeira-as-cervejas-servidas-e-a-origem-que-ninguem-consegue-provar.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma noite de inverno numa aldeia norueguesa, com neve, casas de madeira vermelhas com janelas acesas, um grupo de pessoas disfarçadas à porta de uma casa, uma delas segurando uma grande cabeça de bode de madeira com a boca aberta, outra com o rosto enegrecido e roupas rasgadas, uma terceira de saia com um chapéu alto, e um anfitrião sorrindo com uma travessa de mingau."
 fontes:
   - "Store norske leksikon, artigo \"julebukk\""

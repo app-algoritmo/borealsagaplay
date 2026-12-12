@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/steilneset-o-memorial-de-vardo-para-as-91-pessoas-queimadas-como-bruxas-em-finnmark-no-seculo-xvii-o-corredor-de-madeira-com-91-janelas-e-a-cadeira-em-chamas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un largo pasillo de madera clara sobre pilotes junto a un mar frío al atardecer, con una hilera de pequeñas ventanas encendidas a lo largo de la pared; al lado, un cubo de cristal oscuro donde se ve una silla de metal con llamas que salen del asiento, rodeada de espejos; en el cielo, nubes bajas y una franja de luz."
 fontes:
   - "Wikipedia en inglés: «Steilneset Memorial»"

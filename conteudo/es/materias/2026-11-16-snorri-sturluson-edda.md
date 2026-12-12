@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-16
 imagem: "/estatico/img/materias/snorri-sturluson.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre de barba oscura sentado a una mesa de madera en un salón islandés, escribiendo en un pergamino a la luz de una vela, con libros y una bañera de piedra caliente al fondo"
 fontes:
   - "Edda en prosa (Gylfaginning, Skáldskaparmál y Háttatal), atribuida a Snorri Sturluson"

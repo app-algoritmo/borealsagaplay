@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-21
 imagem: "/estatico/img/materias/fridtjof-ellide.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un barco de guerra vikingo de proa alta luchando contra olas gigantescas bajo un cielo negro cruzado por relámpagos, con un joven de pie al timón y remeros encorvados sobre los remos y, en las nubes de arriba, dos siluetas femeninas de cabellos sueltos"
 fontes:
   - "Autor desconocido, *Friðþjófs saga ins frœkna* (saga islandesa, siglo XIV)"

@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-19
 imagem: "/estatico/img/materias/stallo-gigante.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una figura enorme de cota de malla oxidada y barba blanca encorvada bajo una tienda de cuero en un paisaje de tundra al atardecer, con nieve, renos a lo lejos, una pequeña figura lista de ropa de colores sentada junto al fuego y una olla humeante"
 fontes:
   - "Just Qvigstad, *Lappiske eventyr og sagn* (recopilación de cuentos sami, publicada entre 1927 y 1929)"

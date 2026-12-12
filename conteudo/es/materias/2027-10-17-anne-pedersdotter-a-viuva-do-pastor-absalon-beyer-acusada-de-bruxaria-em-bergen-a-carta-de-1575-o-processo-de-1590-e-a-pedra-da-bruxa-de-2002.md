@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/anne-pedersdotter-a-viuva-do-pastor-absalon-beyer-acusada-de-bruxaria-em-bergen-a-carta-de-1575-o-processo-de-1590-e-a-pedra-da-bruxa-de-2002.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un callejón de Bergen en el siglo XVI, con casas de madera de fachada estrecha junto al puerto, y una mujer de vestido oscuro y toca blanca de pie ante una mesa con un pergamino con varios sellos de cera; al fondo, una colina verde bajo nubes bajas y, a lo lejos, una gran piedra en lo alto de un parque."
 fontes:
   - "Wikipedia en inglés: «Anne Pedersdotter»"

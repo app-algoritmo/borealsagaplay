@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-28
 imagem: "/estatico/img/materias/doze-patos-selvagens.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una joven sentada en un páramo lleno de cardos en flor, recogiendo el vello con las manos, en silencio; al fondo, doce patos salvajes cruzan el cielo frío al atardecer y una cabaña de madera asoma entre los árboles."
 fontes:
   - "Peter Christen Asbjørnsen y Jørgen Moe, cuentos populares noruegos, traducción de George Webbe Dasent, «Popular Tales from the Norse» (Project Gutenberg, n.º 8933): «The Twelve Wild Ducks»"

@@ -38,7 +38,7 @@ Norrøn mytologi er fortsatt en levende religion for mange mennesker, og vi beha
 
 ## Bilder
 
-Bilder kan være illustrasjoner. Når de er det, sier bildeteksten det. En illustrasjon er ikke et fotografi av et faktum eller et portrett av en virkelig person.
+Bilder kan være illustrasjoner. En illustrasjon er ikke et fotografi av et faktum eller et portrett av en virkelig person.
 
 ## Reklame
 

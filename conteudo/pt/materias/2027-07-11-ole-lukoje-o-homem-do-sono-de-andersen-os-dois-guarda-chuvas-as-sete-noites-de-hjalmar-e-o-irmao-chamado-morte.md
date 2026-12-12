@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/ole-lukoje-o-homem-do-sono-de-andersen-os-dois-guarda-chuvas-as-sete-noites-de-hjalmar-e-o-irmao-chamado-morte.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um velho pequeno e sorridente de casaco de seda bordado, andando de meias na ponta dos pés pelo quarto de um menino adormecido, com um grande guarda-chuva aberto cheio de figuras coloridas sobre a cama, vasos de flores na janela e uma lua branca no céu da noite."
 fontes:
   - "Hans Christian Andersen, \"Ole Lukøje\", em Eventyr, fortalte for Børn. Ny Samling. Tredie Hefte, 1841"

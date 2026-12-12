@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-20
 imagem: "/estatico/img/materias/ardnamurchan-barco-escocia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una bahía aislada del oeste de Escocia con arena clara y colinas verdes bajo un cielo nublado, donde arqueólogos con chalecos oscuros excavan una gran fosa en forma de barco; en el fondo de la fosa, remaches de hierro en fila, una espada y un escudo redondo parcialmente expuestos, y un pequeño montón de piedras antiguas de un túmulo al lado."
 fontes:
   - "Live Science, «Viking VIP: Grave Belonging to 'Warrior of High Status' Uncovered» (Laura Geggel, 8 de febrero de 2017)"

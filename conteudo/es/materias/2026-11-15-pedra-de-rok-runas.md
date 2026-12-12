@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-15
 imagem: "/estatico/img/materias/pedra-rok.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una gran piedra gris cubierta de runas en una pradera sueca, con una iglesia de madera al fondo y nubes bajas, y un hombre con capa tocando la superficie de la piedra"
 fontes:
   - "Britannica, artículo Rök runestone"

@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/gunnhild-a-mae-dos-reis.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma rainha viking de cabelo escuro e capa de pele, em pé diante de um salão de madeira à beira de um fiorde, com três jovens guerreiros atrás dela e uma cabeça de cavalo num poste ao lado, sob nuvens baixas."
 fontes:
   - "Obras de referência em inglês, artigo \"Gunnhild, Mother of Kings\", com as passagens sobre a Heimskringla, a saga de Egill, a Historia Norwegiae, a saga dos Laxdalenses, a Jómsvíkinga saga e a mulher de Haraldskær"

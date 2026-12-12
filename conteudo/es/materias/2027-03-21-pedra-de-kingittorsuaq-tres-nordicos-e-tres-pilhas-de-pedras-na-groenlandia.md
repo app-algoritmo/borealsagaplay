@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-21
 imagem: "/estatico/img/materias/kingittorsuaq-as-tres-vardar.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una isla rocosa y desnuda del Ártico, con tres montones de piedras formando un triángulo en lo alto de un monte, una losa con runas en el centro, y al fondo un mar de hielo bajo la luz de un sol bajo; tres cazadores de pieles suben por la ladera."
 fontes:
   - "Inscripción rúnica de Kingittorsuaq (Museo Nacional de Dinamarca)"

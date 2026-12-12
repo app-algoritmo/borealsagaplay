@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/marsk-stig-o-assassinato-de-erik-klipping-em-finderup.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Nattlig illustrasjon av en stor trelåve ved siden av en liten steinkirke, på åpent land på Jylland, med lyset fra en lykt som siver ut gjennom den halvåpne døren og, på veien, hettekledde skikkelser i brune kutter som går stille under lett snø."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Stig Andersen Hvide»"

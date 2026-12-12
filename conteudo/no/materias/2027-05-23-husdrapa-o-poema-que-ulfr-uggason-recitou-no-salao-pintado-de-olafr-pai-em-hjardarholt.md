@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/husdrapa-o-salao-de-hjardarholt.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av innsiden av en stor tømret hall i ildskjær, med malte paneler på veggene og i taket som viser en brennende båt, en gud i en liten båt med en slange og to skikkelser som strides om et smykke, mens en skald står og framfører for gjestene."
 fontes:
   - "Engelsk Oppslagsverk om artiklene «Húsdrápa» og «Úlfr Uggason»"

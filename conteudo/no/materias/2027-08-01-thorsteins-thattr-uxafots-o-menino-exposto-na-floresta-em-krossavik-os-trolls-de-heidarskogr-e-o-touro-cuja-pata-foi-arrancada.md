@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/thorsteins-thattr-uxafots-o-menino-exposto-em-krossavik-e-a-luta-contra-os-trolls-de-heidarskogr.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en sterk ung norrøn kriger med øks i hånden midt i en lysning i en tett, snødekt skog, mot en langhåret trollkvinne og et stort troll i mørk rustning, med et halvt nedgravd steinhus i bakgrunnen, en isete bekk og kaldt lys mellom furuene."
 fontes:
   - "Þorsteins þáttr uxafóts, bevart i Flateyjarbók, i Óláfs saga Tryggvasonar en mesta (norrøn tekst tilgjengelig på heimskringla.no)"

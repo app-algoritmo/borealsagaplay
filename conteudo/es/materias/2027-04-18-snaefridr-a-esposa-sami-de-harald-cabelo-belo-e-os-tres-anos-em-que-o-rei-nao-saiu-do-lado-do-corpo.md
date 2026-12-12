@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-18
 imagem: "/estatico/img/materias/snaefridr-e-o-rei-harald.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un rey de largos cabellos rubios sentado junto a una cama de pieles donde reposa una joven de rostro sereno, en una cabaña de madera a la luz de las velas, mientras un anciano de barba blanca lo llama desde la puerta."
 fontes:
   - "Obras de referencia en inglés, artículo «Snæfríthr Svásadottir»"

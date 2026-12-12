@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/ramund-o-jovem-na-balada-dinamarquesa-o-heroi-que-recusa-as-roupas-da-rainha-a-espada-red-dimling-os-sete-gigantes-derrotados-e-o-desafio-ao-imperador.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et landskap med fjell og granskog i skumringen med en ung lyshåret kriger i grønn kappe som holder et rødt sverd, sju enorme kjemper av stein og skinn som ligger veltet over dalen og en keiser med gylden krone i det fjerne, foran et telt."
 fontes:
   - "Oppslagstekst om balladen Ramund hin Unge, fra den danske balladetradisjonen"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/oddrun-o-lamento-da-irma-de-atli.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer con capa azul oscuro sobre un caballo gris, galopando por un camino nevado hacia un gran salón de madera con luz en las ventanas a lo lejos, bajo un cielo de atardecer, con huellas de cascos en la nieve a su espalda."
 fontes:
   - "Oddrúnargrátr, en la Edda poética (Codex Regius), en la traducción inglesa de Henry Adams Bellows, con la nota introductoria del traductor"

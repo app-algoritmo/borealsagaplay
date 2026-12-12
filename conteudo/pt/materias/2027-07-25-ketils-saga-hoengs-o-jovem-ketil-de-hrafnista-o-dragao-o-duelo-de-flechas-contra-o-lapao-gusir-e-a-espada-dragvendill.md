@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/ketils-saga-haengs-o-jovem-ketil-de-hrafnista-o-dragao-o-duelo-de-flechas-contra-gusir-e-a-espada-dragvendill.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um jovem guerreiro nórdico grande e forte de pé na proa de um pequeno barco num fiorde norueguês ao entardecer, segurando um machado largo, com uma serpente alada partida ao meio na margem, montanhas nevadas ao fundo e uma baleia escura emergindo na água."
 fontes:
   - "Ketils saga hœngs, saga lendária islandesa (fornaldarsaga), em Guðni Jónsson e Bjarni Vilhjálmsson (eds.), Fornaldarsögur Norðurlanda (Reykjavík, 1943–1944)"

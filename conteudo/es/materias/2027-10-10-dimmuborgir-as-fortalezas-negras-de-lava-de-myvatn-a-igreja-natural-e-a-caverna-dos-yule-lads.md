@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/dimmuborgir-as-fortalezas-negras-de-lava-de-myvatn-a-igreja-natural-e-a-caverna-dos-yule-lads.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un campo de formaciones oscuras de lava con columnas altas, arcos y cuevas sobre suelo color ceniza, junto a un gran lago azul en el norte de Islandia; en el centro, una cueva alta abierta por los dos extremos, con techo abovedado como una iglesia gótica; un pequeño grupo de visitantes camina por un sendero marcado entre las rocas."
 fontes:
   - "Guide to Iceland (blog de Regina): texto sobre Dimmuborgir, las formaciones de lava, la Iglesia, el sendero y los Yule Lads"

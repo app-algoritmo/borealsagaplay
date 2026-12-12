@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/o-voo-do-dirigivel-norge-em-1926-amundsen-ellsworth-e-nobile-saem-de-svalbard-passam-sobre-o-polo-norte-e-pousam-no-alasca-tres-dias-depois.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um dirigível longo e prateado voando baixo sobre um mar de gelo irregular, com uma cabine pequena embaixo e hélices nos lados, e algumas pessoas olhando por janelas pequenas, com três bandeiras de cores diferentes caindo no ar em direção ao gelo, sob um céu de nuvens claras e sol baixo."
 fontes:
   - "Wikipédia, verbete «Norge (airship)»"

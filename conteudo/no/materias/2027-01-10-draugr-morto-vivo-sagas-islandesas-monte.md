@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-10
 imagem: "/estatico/img/materias/draugr-morto-vivo-monte.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en gresskledd gravhaug en vinternatt på Island, med et blekt blåaktig skjær som kommer ut av jorda og, foran, en høy oppsvulmet skikkelse, skiferfarget i huden og med revne klær, som kryper ut av en åpning i steinene; langt borte en torvgård med ett opplyst vindu og snødekte fjell under stjernehimmel."
 fontes:
   - "Oppslagsverk om «Draugr» (Grettis saga, Laxdæla saga, Eyrbyggja saga, Hrómundar saga Gripssonar, Harðar saga; trekk, Glámr, måter å uskadeliggjøre, gravhauger)"

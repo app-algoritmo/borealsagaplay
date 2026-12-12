@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/lundehund-o-cao-noruegues-de-seis-dedos-que-entrava-nas-tocas-dos-papagaios-do-mar-e-quase-desapareceu.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um penhasco gramado sobre o mar nas ilhas Lofoten, na Noruega, com um pequeno cão marrom de orelhas dobradas e manchas brancas entrando de cabeça numa toca estreita entre as pedras, as patas dianteiras abertas para os lados; ao fundo, um pescador de gorro de lã o espera, e papagaios-do-mar de bico colorido voam sobre as ondas, sob céu de fim de tarde."
 fontes:
   - "American Kennel Club: «Norwegian Lundehund: history behind the breed»"

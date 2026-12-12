@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-07
 imagem: "/estatico/img/materias/droplaugarsona-saga-irmaos.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av to unge brødre i kapper og med spyd som står ved kanten av en lang, smal innsjø på Øst-Island, med lave fjell bak seg; ved siden av dem ser en eldre kvinne med skaut mot horisonten fra en torvgård."
 fontes:
   - "Oppslagsverk om «Droplaugarsona saga» (handling, datering, forholdet til Fljótsdæla saga)"

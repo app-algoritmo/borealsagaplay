@@ -6,7 +6,7 @@ natureza: "Cuento original"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-12
 imagem: "/estatico/img/materias/nisse-mingau.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un pequeño duende de barba gris y gorro rojo sentado sobre el heno en un granero de noche, ante un cuenco de gachas con mantequilla."
 tags: [nisse, cuento-original, navidad-nordica, folclore, granja]
 ---

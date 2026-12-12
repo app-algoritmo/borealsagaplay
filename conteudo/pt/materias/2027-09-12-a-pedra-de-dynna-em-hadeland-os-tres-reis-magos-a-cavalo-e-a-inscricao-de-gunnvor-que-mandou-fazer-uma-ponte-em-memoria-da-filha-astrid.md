@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/a-pedra-de-dynna-em-hadeland-os-tres-reis-magos-a-cavalo-e-a-inscricao-de-gunnvor-que-mandou-fazer-uma-ponte-em-memoria-da-filha-astrid.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma pedra rúnica alta de arenito rosado erguida junto a um caminho em Hadeland, com três cavaleiros esculpidos sob uma estrela e linhas de runas em torno da borda; em primeiro plano, uma mulher de manto azul e lenço branco, de pé diante da pedra, ao lado de uma pequena ponte de madeira sobre um riacho; ao fundo, campos, uma fazenda e um lago sob um céu claro de fim de tarde."
 fontes:
   - "Store norske leksikon, verbete «Dynnasteinen» (Dynna, Gran, Hadeland, N 68)"

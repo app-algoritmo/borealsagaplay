@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/as-palavras-nordicas-dentro-do-ingles-egg-knife-window-husband-e-o-dificil-trabalho-de-provar-de-onde-veio-cada.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mesa de madera en una antigua casa inglesa con tarjetas escritas a mano esparcidas encima, cada una con una palabra como «egg», «knife» y «window», e hilos de lana roja que unen algunas de ellas a un pequeño barco vikingo de juguete; al fondo, una ventana estrecha con vista a un campo y una mujer con velo escribiendo en un pergamino a la luz de una vela."
 fontes:
   - "Artículo académico de la Universidad de Cardiff sobre cómo identificar y fechar préstamos nórdicos en el inglés antiguo (repositorio ORCA)"

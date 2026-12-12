@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/hakarl-o-tubarao-da-groenlandia-fermentado-da-islandia-venenoso-quando-fresco-e-a-pergunta-de-quanto-dele-vem-mesmo-dos-vikings.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et trehus på kysten av Island, med biter av lyst haikjøtt som henger på lekter i havvinden; på bakken ligger en grunn grop dekket av steiner og grus, og to menn i tykk ull skjærer kuber av kjøtt på et brett, ved siden av et lite glass klar drikk, mens snøen faller utenfor."
 fontes:
   - "Gastro Obscura (Atlas Obscura): «Hákarl»"

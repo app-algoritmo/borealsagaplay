@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/ringmere-1010-o-exercito-dinamarques-de-thorkell-o-alto-contra-ulfcytel-na-charneca-da-anglia-oriental-a-fuga-de-cabeca-de-egua-e-os-homens-de-cambridgeshire-que-resistiram.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un brezal bajo de Anglia Oriental en un día de mayo, con brezo y lagunas poco profundas; en el centro, un grupo compacto de hombres con escudos redondos, de Cambridgeshire, mantiene la línea contra guerreros daneses con yelmo, mientras a la izquierda un jinete de capa azul huye al galope, de espaldas, abandonando al resto del ejército inglés; el humo de una aldea en llamas se eleva a lo lejos."
 fontes:
   - "Anglo-Saxon Chronicle, años 1010 y 1011 (traducción inglesa)"

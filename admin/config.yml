@@ -36,7 +36,7 @@ collections:
         widget: select
         options: ["História documentada", "Saga ou fonte medieval", "Mito ou lenda", "Conto original"]
         hint: "Mito e lenda nunca são apresentados como fato. Conto original é ficção declarada."
-      - { name: autor, label: "Editor responsável", widget: string, default: "Paulo Fernando de Barros", hint: "Nome próprio. O texto é narrado por IA; aqui vai quem responde pela publicação." }
+      - { name: autor, label: "Editor responsável", widget: string, default: "Paulo Fernando de Barros", hint: "Nome próprio de quem responde pela publicação." }
       - { name: data, label: "Data de publicação", widget: datetime, format: "YYYY-MM-DD", time_format: false }
       - { name: imagem, label: "Imagem", widget: string, required: false, hint: "Caminho gerado por `publicar.py imagem`." }
       - { name: imagem_credito, label: "Crédito da imagem", widget: string, required: false, hint: "Ex.: Ilustração gerada por IA." }

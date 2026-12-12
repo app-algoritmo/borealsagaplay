@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/thorsteins-saga-vikingssonar-a-espada-angrvadill-o-duelo-contra-harekr-a-batalha-no-gelo-e-o-gigante-otunfaxi.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en frossen sjø i skumringen med to grupper norrøne krigere i ringbrynje som møtes på isen, en fremmed i mørk kappe som løfter en skinnpose der det blåser en iskald vind, et skinnende sverd i hånden til en lyshåret ung kriger i forgrunnen og snødekte fjell bak."
 fontes:
   - "Þorsteins saga Víkingssonar, islandsk sagnasaga (fornaldarsaga), norrøn tekst med oversettelse i Rasmus B. Anderson og Jón Bjarnason, Viking Tales of the North (1877)"

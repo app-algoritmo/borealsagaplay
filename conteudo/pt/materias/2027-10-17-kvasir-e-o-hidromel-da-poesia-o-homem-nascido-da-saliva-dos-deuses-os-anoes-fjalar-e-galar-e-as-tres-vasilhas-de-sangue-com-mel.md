@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/kvasir-e-o-hidromel-da-poesia-o-homem-nascido-da-saliva-dos-deuses-os-anoes-fjalar-e-galar-e-as-tres-vasilhas-de-sangue-com-mel.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma caverna de pedra à luz de tochas, com duas figuras baixas de barba, anões de capuz, em volta de três vasilhas, um caldeirão e dois cubos de madeira, com um líquido dourado; ao fundo, na sombra, a silhueta de um homem alto e sábio caído no chão, coberto com um manto; um fio de luz mel escorre das vasilhas."
 fontes:
   - "Wikipédia em inglês: «Kvasir»"

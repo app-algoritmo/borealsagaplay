@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/skald-helga-saga-o-poeta-rumo-a-groenlandia.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um barco de madeira de proa alta entrando num fiorde da Groenlândia coberto de neve, com uma fazenda de turfa ao longe e, na proa, um homem de capa e capuz de pé, com um rolo de pergaminho na mão, sob um céu pálido de inverno."
 fontes:
   - "Obras de referência em inglês, artigo \"Skáld-Helga saga\""

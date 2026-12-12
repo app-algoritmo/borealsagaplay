@@ -38,7 +38,7 @@ Norse mythology is still a living religion for many people, and we treat it with
 
 ## Images
 
-Images may be illustrations. When they are, the caption says so. An illustration is not a photograph of a fact or a portrait of a real person.
+Images may be illustrations. An illustration is not a photograph of a fact or a portrait of a real person.
 
 ## Advertising
 

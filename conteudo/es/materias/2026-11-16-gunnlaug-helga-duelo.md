@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-16
 imagem: "/estatico/img/materias/gunnlaug-helga.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos guerreros de escudos redondos que duelan en un claro rocoso bajo un cielo gris, mientras una joven de manto azul observa a lo lejos, sosteniendo una tela oscura"
 fontes:
   - "Gunnlaugs saga ormstungu (Saga de Gunnlaug Lengua de Serpiente), del siglo XIII, autoría desconocida"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-14
 imagem: "/estatico/img/materias/stiklestad-olavo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un rey con manto y corona, apoyado en una gran piedra y rodeado de guerreros con escudos y lanzas en un campo de batalla, bajo un cielo en el que el sol está casi totalmente cubierto y la luz es rojiza"
 fontes:
   - "Snorri Sturluson, *Heimskringla*, la saga del rey Olaf el Santo (hacia 1230)"

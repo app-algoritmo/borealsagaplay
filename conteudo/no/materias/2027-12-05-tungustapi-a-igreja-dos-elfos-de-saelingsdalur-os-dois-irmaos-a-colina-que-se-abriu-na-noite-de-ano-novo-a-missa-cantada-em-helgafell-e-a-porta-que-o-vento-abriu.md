@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/tungustapi-a-igreja-dos-elfos-de-saelingsdalur-os-dois-irmaos-a-colina-que-se-abriu-na-noite-de-ano-novo-a-missa-cantada-em-helgafell-e-a-porta-que-o-vento-abriu.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en islandsk dal om vinteren, med snø og en isolert, avrundet haug i midten, en åpning i haugen som viser en liten tømret kirke opplyst innenfra, skikkelser av alver i lyse klær som synger med lys, en torvgård ved foten av haugen og en ung mann i mørk kappe i døra, sett bakfra, som ser inn."
 fontes:
   - "Jón Árnason, Íslenzkar þjóðsögur og æfintýri, samling fra 1800-tallet, i versjonen gjenfortalt av Regína Hrönn Ragnarsdóttir"

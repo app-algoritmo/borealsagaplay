@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/hildigunn-o-manto-manchado.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en høy kvinne med mørkt oppsatt hår og blå kjole som står i en trehall med tepper på veggene og kaster en stor rød kappe med mørke flekker over skuldrene til en mann som sitter i et høysete og løfter armene for å verne seg, mens det brenner på peisen bak."
 fontes:
   - "The Story of Burnt Njal, engelsk oversettelse av George Webbe Dasent (1861), i utgaven til Sacred Texts, kapittel 94 og 115"

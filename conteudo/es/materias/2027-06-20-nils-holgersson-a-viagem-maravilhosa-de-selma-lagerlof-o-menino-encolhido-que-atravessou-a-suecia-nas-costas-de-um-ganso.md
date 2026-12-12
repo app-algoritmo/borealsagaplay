@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/nils-holgersson-o-menino-encolhido-que-atravessou-a-suecia-nas-costas-de-um-ganso.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un niño diminuto con ropa campesina y gorro blanco montado en un gran ganso blanco en vuelo sobre una colcha de campos, lagos y bosques de Suecia, con una bandada de gansos salvajes delante."
 fontes:
   - "Obras de referencia en inglés, artículo «The Wonderful Adventures of Nils»"

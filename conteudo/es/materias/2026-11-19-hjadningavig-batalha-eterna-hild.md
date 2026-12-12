@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-19
 imagem: "/estatico/img/materias/hild-hjadningar.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de guerreros luchando en una playa a la luz de la luna, con una mujer de manto oscuro de pie entre los cuerpos caídos, que se levantan en silencio, mientras el mar plateado bate contra acantilados bajos y la niebla cubre la isla"
 fontes:
   - "Snorri Sturluson, *Edda en prosa* (*Skáldskaparmál*, hacia 1220, citando la *Ragnarsdrápa* de Bragi Boddason)"

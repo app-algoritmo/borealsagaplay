@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/vapnfirdinga-saga-a-luta-no-campo-de-feno.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um campo de feno ao lado de uma fazenda islandesa, onde dois grupos de homens se enfrentam com lanças e escudos entre os montes de feno cortado, enquanto uma mulher de lenço branco, à distância, observa com as mãos no peito, sob um céu nublado."
 fontes:
   - "Obras de referência em inglês, artigo \"Vápnfirðinga saga\""

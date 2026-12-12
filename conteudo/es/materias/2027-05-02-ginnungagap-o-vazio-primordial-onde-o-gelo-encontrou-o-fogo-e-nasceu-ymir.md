@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/ginnungagap-o-vazio-primordial.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un inmenso abismo oscuro entre dos tierras: de un lado paredes de hielo y bruma azulada, del otro chispas y brasas rojas que vuelan por el aire, y en el medio gotas que se juntan con la forma de un gigante dormido."
 fontes:
   - "Obras de referencia en inglés, artículo «Ginnungagap», con los pasajes de la Völuspá y la Gylfaginning, la etimología y las identificaciones geográficas tardías"

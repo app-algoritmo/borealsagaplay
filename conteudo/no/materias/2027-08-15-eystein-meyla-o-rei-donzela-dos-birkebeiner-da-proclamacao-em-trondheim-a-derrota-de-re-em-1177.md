@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/o-pretendente-eystein-meyla-cercado-por-guerreiros-birkebeiner-na-batalha-de-re-em-vestfold-no-inverno-de-1177.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ung konge i grønn kappe og med rundt skjold midt på en snødekt slette i Vestfold, omringet av krigere i bjørkenever-luer; i det fjerne gårder og granskog; i forgrunnen står piler i snøen."
 fontes:
   - "Fagrskinna, Heimskringla og Sverres saga"

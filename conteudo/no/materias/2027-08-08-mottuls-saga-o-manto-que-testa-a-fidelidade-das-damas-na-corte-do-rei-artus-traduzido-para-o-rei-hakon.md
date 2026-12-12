@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/mottuls-saga-o-manto-que-testa-a-fidelidade-das-damas-na-corte-do-rei-artus.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor middelaldersk steinsal med kong Artús med krone og grått skjegg på tronen og, i midten, en dame i grønn kjole som prøver en kappe av gyllen silke som vrir seg skjevt rundt kroppen hennes, mens andre damer og riddere ser på i stillhet og en ung budbringer ligger på kne ved kappen."
 fontes:
   - "Marianne E. Kalinke og P. M. Mitchell, Bibliography of Old Norse-Icelandic Romances (Cornell University Press, 1985)"

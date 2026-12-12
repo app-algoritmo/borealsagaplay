@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-14
 imagem: "/estatico/img/materias/alfheim-elfos-luz-e-sombra.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración dividida en dos: arriba, un claro luminoso con figuras esbeltas de cabellos dorados ante un salón de luz; abajo, bajo raíces y piedra, figuras oscuras y encorvadas junto a una fragua de brasa débil."
 fontes:
   - "Snorri Sturluson, Edda en prosa (Gylfaginning)"

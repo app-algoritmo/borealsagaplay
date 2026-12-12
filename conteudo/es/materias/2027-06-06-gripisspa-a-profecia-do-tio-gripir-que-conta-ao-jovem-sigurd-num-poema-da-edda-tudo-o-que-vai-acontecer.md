@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/gripisspa-o-tio-que-prediz-o-destino-de-sigurd.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración del interior de un salón de madera, donde un anciano de barba blanca y manto gris, sentado en un banco alto, habla con un joven guerrero rubio de pie ante él, mientras un hogar bajo ilumina una espada en el cinto del muchacho y, en la pared, un tejido bordado muestra un dragón."
 fontes:
   - "Obras de referencia en inglés, artículo «Grípisspá»"

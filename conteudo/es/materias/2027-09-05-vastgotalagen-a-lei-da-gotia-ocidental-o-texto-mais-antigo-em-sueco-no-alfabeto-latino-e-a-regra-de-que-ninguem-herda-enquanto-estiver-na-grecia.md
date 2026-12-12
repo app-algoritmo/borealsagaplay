@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/vastgotalagen-a-lei-da-gotia-ocidental-o-texto-mais-antigo-em-sueco-no-alfabeto-latino-e-a-regra-de-que-ninguem-herda-enquanto-estiver-na-grecia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un scriptorium de piedra en Västergötland a finales del siglo XIII, con un monje de capucha marrón inclinado sobre un pupitre inclinado, copiando con pluma una ley en pergamino, un tintero de cuerno, una vela y otros rollos apilados; por la ventana estrecha entra la luz del invierno sobre campos de nieve."
 fontes:
   - "Obras de referencia sobre «Västgötalagen» (fechas, versiones Äldre y Yngre, manuscritos, Eskil Magnusson, estructura, regla sobre «Grecia», ediciones)"

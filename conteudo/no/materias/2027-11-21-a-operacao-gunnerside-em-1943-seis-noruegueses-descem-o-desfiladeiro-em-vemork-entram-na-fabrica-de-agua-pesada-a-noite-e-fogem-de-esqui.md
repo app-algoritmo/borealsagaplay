@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/a-operacao-gunnerside-em-1943-seis-noruegueses-descem-o-desfiladeiro-em-vemork-entram-na-fabrica-de-agua-pesada-a-noite-e-fogem-de-esqui.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en gruppe på seks menn kledd i hvitt, med ski på ryggen og sekker, som går ned en snødekt skråning om natten mot en steinfabrikk med skorsteiner og svake lys, med en mørk kløft i bakgrunnen og en bro, med en vakt i kappe som går langt unna og en liten lykt på bakken."
 fontes:
   - "Wikipedia, oppslaget «Operation Gunnerside»"

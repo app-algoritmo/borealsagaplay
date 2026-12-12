@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-29
 imagem: "/estatico/img/materias/sweyn-1013.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una flota de barcos de proa alta remontando un río ancho entre campos verdes al amanecer, con un rey de barba dividida en dos puntas de pie en el primer barco y, en las orillas, campesinos y soldados que observan desde lejos, bajo un cielo gris"
 fontes:
   - "*Crónica anglosajona*, anales de 1013 (trad. Michael Swanton, Phoenix, 2000)"

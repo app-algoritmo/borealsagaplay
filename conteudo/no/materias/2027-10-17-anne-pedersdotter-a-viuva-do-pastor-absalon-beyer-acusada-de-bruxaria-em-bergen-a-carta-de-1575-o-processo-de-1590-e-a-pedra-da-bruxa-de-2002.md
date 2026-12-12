@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/anne-pedersdotter-a-viuva-do-pastor-absalon-beyer-acusada-de-bruxaria-em-bergen-a-carta-de-1575-o-processo-de-1590-e-a-pedra-da-bruxa-de-2002.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en bergensk smug på 1500-tallet, med smalfasadede trehus ved havnen, og en kvinne i mørk kjole og hvit hette stående foran et bord med et pergament med flere vokssegl; i bakgrunnen en grønn høyde under lave skyer og i det fjerne en stor stein på toppen av en park."
 fontes:
   - "Wikipedia på engelsk: «Anne Pedersdotter»"

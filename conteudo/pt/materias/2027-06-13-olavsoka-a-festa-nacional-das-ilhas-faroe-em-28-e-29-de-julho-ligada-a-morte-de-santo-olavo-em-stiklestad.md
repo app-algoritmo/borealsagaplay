@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/olavsoka-a-festa-nacional-faroesa-da-vigilia-de-olavo.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma regata em Tórshavn, com barcos de madeira estreitos e coloridos cheios de remadores, casas de telhado de turfa no cais, multidão de roupas tradicionais azuis e vermelhas e bandeiras faroesas ao sol de verão."
 fontes:
   - "Obras de referência em inglês, artigo \"Ólavsøka\""

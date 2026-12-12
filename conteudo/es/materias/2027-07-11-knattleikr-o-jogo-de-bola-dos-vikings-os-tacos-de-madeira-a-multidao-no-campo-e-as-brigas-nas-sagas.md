@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/knattleikr-o-jogo-de-bola-dos-vikings-os-tacos-de-madeira-a-multidao-no-campo-e-as-brigas-nas-sagas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos grupos de hombres con túnicas en un campo verde, corriendo tras una pelota de cuero con bates de madera, con espectadores sentados en la ladera detrás de ellos, tiendas de tela al fondo y un cielo claro de verano."
 fontes:
   - "Sagas de los islandeses que describen partidos de knattleikr, entre ellas la Egils saga"

@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/o-construtor-da-muralha-de-asgard-o-cavalo-svadilfari-que-carregava-pedras-o-pagamento-impossivel-loki-transformado-em-egua-o-nascimento-de-sleipnir-e-o-martelo-de-thorr.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma muralha de pedra enorme em construção ao redor de um salão sobre uma colina, com um grande cavalo cinzento puxando uma carga de blocos de pedra sob a neve, um homem robusto de capa ao lado, um sol e uma lua pálidos no céu e deuses em armaduras observando de uma torre."
 fontes:
   - "Texto de referência sobre o construtor e a muralha de Asgard, baseado na Gylfaginning (capítulo 42), da Edda em prosa de Snorri Sturluson"

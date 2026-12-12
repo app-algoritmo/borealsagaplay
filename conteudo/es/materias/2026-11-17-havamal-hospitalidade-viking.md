@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-17
 imagem: "/estatico/img/materias/havamal-hospitalidade.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran salón de madera por dentro, con una chimenea central encendida, bancos largos, un viajero de capa mojada recibido en la puerta y una anfitriona ofreciendo un cuerno de bebida"
 fontes:
   - "*Hávamál*, en la Edda poética (manuscrito Codex Regius, hacia 1270)"

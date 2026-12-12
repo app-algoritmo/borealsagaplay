@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-20
 imagem: "/estatico/img/materias/dorestad-porto-reno.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un puerto fluvial del siglo IX con largos muelles de madera, almacenes rectangulares y barcos de carga amarrados a lo largo del Rin; mercaderes con mantos de colores negociando barriles, pieles y tejidos, y, al fondo, una hilera de barcos vikingos de proa alta que se acercan por el agua al amanecer."
 fontes:
   - "Frisia Coast Trail, «The Batwing Doors of Dorestad. A Two-Way Gateway of Trade and Power» (comercio, acuñación, incursiones, arqueología y declive)"

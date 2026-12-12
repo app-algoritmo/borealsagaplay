@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/a-batalha-do-dyle-em-891-o-rei-arnulfo-manda-os-cavaleiros-descerem-dos-cavalos-contra-o-acampamento-viking-entre-o-pantano-e-o-rio-perto-de-lovaina.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una llanura de Bélgica a principios de otoño, con un río de orillas bajas a la derecha y un pantano de juncos a la izquierda; entre los dos, un campamento rodeado de una empalizada de madera y tierra, y delante una línea cerrada de guerreros francos con escudos y lanzas, que acaban de desmontar; jinetes guardan la retaguardia a lo lejos, y una bandera vikinga cae en el barro."
 fontes:
   - "Annales Fuldenses (crónica franca oriental, relato de las campañas de Arnulfo en 891)"

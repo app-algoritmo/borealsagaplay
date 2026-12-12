@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-31
 imagem: "/estatico/img/materias/pedra-de-kensington-minnesota.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una gran losa de piedra gris cubierta de runas, apoyada en un campo de pradera de Minnesota al atardecer, en medio del campo; un granjero con sombrero de ala ancha y una pala al lado observa la piedra, mientras, al fondo, un estudioso con gafas examina las runas con una lupa."
 fontes:
   - "Obras de referencia sobre «Kensington Runestone» (descubrimiento de 1898, Olof Ohman, inscripción, exámenes de 1899 y 1910, Holand, Smithsonian en 1948, Moltke, Wahlgren, Blegen, Wolter, consenso, museo de Alexandria)"

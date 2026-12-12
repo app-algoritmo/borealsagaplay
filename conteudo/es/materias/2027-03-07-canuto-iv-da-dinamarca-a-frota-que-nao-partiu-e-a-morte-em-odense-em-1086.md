@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-07
 imagem: "/estatico/img/materias/canuto-iv-odense.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una ensenada con muchos barcos de madera de proa de dragón fondeados en filas bajo un cielo gris, y en la orilla una iglesia de madera con el altar iluminado por velas, donde un rey de manto rojo se arrodilla ante hombres armados que entran por la puerta."
 fontes:
   - "Entrada «Canute IV of Denmark», obra de referencia"

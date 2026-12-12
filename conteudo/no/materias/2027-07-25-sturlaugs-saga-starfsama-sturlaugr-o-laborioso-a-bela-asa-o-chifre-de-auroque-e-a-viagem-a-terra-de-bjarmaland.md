@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/sturlaugs-saga-starfsama-sturlaugr-o-laborioso-a-bela-asa-o-chifre-de-auroque-e-a-viagem-a-bjarmaland.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en flåte av norrøne skip med dragehoder som seiler nordover mellom isfjell under lav sol, med en lyshåret kriger i blå kappe i baugen på det første skipet med et enormt bøyd villoksehorn i hånden, roere på rekke som drar åreblad i takt og en steinete kyst med et tretempel i det fjerne."
 fontes:
   - "Sturlaugs saga starfsama, islandsk sagnasaga (fornaldarsaga), trykt utgave fra 1600-tallet og i Guðni Jónsson og Bjarni Vilhjálmsson (red.), Fornaldarsögur Norðurlanda (Reykjavík, 1943–1944)"

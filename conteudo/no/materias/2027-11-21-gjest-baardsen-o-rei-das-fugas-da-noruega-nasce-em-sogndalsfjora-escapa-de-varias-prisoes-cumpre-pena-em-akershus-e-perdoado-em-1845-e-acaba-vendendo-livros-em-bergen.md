@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/gjest-baardsen-o-rei-das-fugas-da-noruega-nasce-em-sogndalsfjora-escapa-de-varias-prisoes-cumpre-pena-em-akershus-e-perdoado-em-1845-e-acaba-vendendo-livros-em-bergen.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en mann i lang frakk og hatt, med en bunt bøker og visark under armen, som går forsiktig langs en brosteinsgate i en havneby av trehus i skumringen, med en uniformert vakt som går langt unna med en lykt og et festningstårn i bakgrunnen."
 fontes:
   - "Store norske leksikon, oppslaget «Gjest Baardsen»"

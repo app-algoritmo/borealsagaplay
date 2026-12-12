@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/os-lurs-de-brudevaelte-as-seis-trompas-de-bronze-achadas-numa-turfeira-da-dinamarca-em-1797-tocadas-em-pares-ha-quase-tres-mil-anos.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av to lange S-formede bronsehorn med dekorerte skiver i endene, som hviler side om side på den mørke torva i en nordisk myr ved daggry, med lav tåke, siv, en stille vanndam og silhuetten av to menn i ullkapper som holder hornene med munnstykket mot leppene."
 fontes:
   - "Beretninger om funnet i 1797 og kataloger fra Nationalmuseet i København"

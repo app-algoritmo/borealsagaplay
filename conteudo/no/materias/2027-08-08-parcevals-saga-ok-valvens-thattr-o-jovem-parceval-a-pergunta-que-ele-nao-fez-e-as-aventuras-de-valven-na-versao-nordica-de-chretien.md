@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/parcevals-saga-ok-valvens-thattr-o-jovem-parceval-e-a-pergunta-que-nao-fez-no-castelo-do-rei-ferido.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ung lyshåret ridder i enkel rustning som står foran døren til en borg i skumringen og ser på en rekke mennesker som krysser en opplyst sal bak, med en blødende lanse og en jomfru med et gyllent fat, mens han, taus, holder i tømmene på hesten."
 fontes:
   - "Marianne E. Kalinke og P. M. Mitchell, Bibliography of Old Norse-Icelandic Romances (Cornell University Press, 1985)"

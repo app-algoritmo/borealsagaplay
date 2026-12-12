@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/asbyrgi-e-a-pegada-de-sleipnir-o-desfiladeiro-em-ferradura-do-norte-da-islandia-e-a-lenda-do-cavalo-de-oito-patas-de-odin.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor hesteskoformet forsenkning omkranset av klipper av lys stein med bjørk og furu på bunnen, en bergøy i midten og en liten dam med stille vann; på himmelen silhuetten av en grå åttebeint hest som tråkker på skyene, med en rytter i kappe og bredbremmet hatt."
 fontes:
   - "Vatnajökull nasjonalpark: side om Ásbyrgi"

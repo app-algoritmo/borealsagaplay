@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/nydam-o-barco-do-pantano.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una turbera oscura al amanecer, con un largo barco de roble de casco de tablas solapadas emergiendo del barro, rodeado de hombres con sombreros y abrigos del siglo XIX con palas, y al fondo una casita blanca y un cielo gris."
 fontes:
   - "Obras de referencia en inglés, artículo «Nydam Mose», con las excavaciones de 1859 a 1863 y desde 1989, la datación y la ubicación actual del barco"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/skoggangr-o-banimento-total-da-islandia-viking-o-homem-da-floresta-e-a-diferenca-para-os-tres-anos-de-exilio.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et landskap av lava og lave bjørketrær i det indre av Island i skumringen, med en mann i ullkappe og lue som går alene med en stav, langt fra torvhusene som ses små i bakgrunnen; foran ham en stein med et lite utbrent bål, og en svart ravn på en tørr gren, under grå himmel og fjell i det fjerne."
 fontes:
   - "Norse Mythology for Smart People: «Outlawry in the Viking Age»"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/a-pedra-de-tune-em-sarpsborg-a-pedra-runica-de-granito-vermelho-com-a-mais-longa-inscricao-em-runas-antigas-wiw-wodurid-e-uma-face-b-que-ninguem-le-do-mesmo-jeito.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una piedra alta de granito rojizo, con líneas de runas rayadas en las dos caras anchas, puesta en medio de un pequeño montículo bajo de piedras en un campo verde junto a una iglesia de madera; en primer plano, un hombre con capa y sombrero del siglo XVII, con pluma y papel, dibuja la piedra, bajo un cielo claro y nubes veloces."
 fontes:
   - "Store norske leksikon, entrada «Tunesteinen»"

@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/hrimgerdr-a-giganta-que-falou-demais-ate-o-sol-nascer-a-conversa-com-atli-e-a-pedra-na-beira-do-fiorde.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en enorm jotunkvinne med gråaktig hud, floket hår og pelskappe, stående på en steinete fjordstrand, med de første rosa solstrålene som skjærer gjennom himmelen bak henne og en rekke vikingskip til ankers bak, og en liten sjømann som står i en baug."
 fontes:
   - "Helgakviða Hjörvarðssonar, i Den poetiske Edda"

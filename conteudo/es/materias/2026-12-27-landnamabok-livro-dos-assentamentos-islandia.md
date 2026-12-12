@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-27
 imagem: "/estatico/img/materias/landnamabok-assentamentos-islandia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un escriba islandés medieval, de capucha marrón, sentado en un escritorio de madera iluminado por una lámpara de grasa, escribiendo en una gran hoja de pergamino que lleva un mapa esbozado de una isla con la costa llena de nombres; al fondo, una ventana da a un paisaje de montañas, fiordos y una granja de turba."
 fontes:
   - "Obras de referencia sobre «Landnámabók» (estructura, datación, versiones, fiabilidad)"

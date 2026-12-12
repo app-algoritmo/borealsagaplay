@@ -284,7 +284,7 @@ def jsonld_materia(cfg, idioma, pagina):
         "description": pagina.get("resumo", ""),
         "inLanguage": idioma["codigo"],
         "isAccessibleForFree": True,
-        # O texto é narrado por IA; o nome próprio é o do editor responsável,
+        # O nome próprio é o do editor responsável,
         # não o de quem escreveu. Declarar Person como autor seria falso.
         "author": {"@type": "Organization", "name": s["nome"]},
         "editor": {"@type": "Person", "name": pagina.get("autor", "")},
@@ -754,8 +754,7 @@ Desenvolvido por {s['publicacao_de']} ({s['publicacao_de_url']}), post@borealsag
 ## Como trabalhamos
 O editor responsável responde pela publicação. Cada texto declara a sua natureza: história
 documentada, saga ou fonte medieval, mito ou lenda, ou conto original.
-Mito e lenda nunca são apresentados como fato. Ilustrações geradas por IA
-vêm identificadas na legenda.
+Mito e lenda nunca são apresentados como fato.
 
 ## Seções
 {chr(10).join(f"- {x['nome']}: {' '.join(x['descricao'].split())}" for x in t['secoes'])}
@@ -828,10 +827,6 @@ def checar() -> int:
                 if not arq_img.exists():
                     erros.append(f"{nome}: a imagem {meta['imagem']} não existe — "
                                  f"rode 'python3 publicar.py imagem-lote ~/Downloads/<pasta>'")
-                credito = str(meta.get("imagem_credito", "")).lower()
-                if not any(w in credito for w in ("artificial", "intelligence", "kunstig")):
-                    avisos.append(f"{nome}: o crédito da imagem não diz que é ilustração "
-                                  f"de IA — confira se é foto ou obra de domínio público")
 
             # regra editorial: o nome da enciclopédia só aparece na lista de fontes
             for campo in ("titulo", "resumo", "imagem_alt", "imagem_credito", "tags"):

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-21
 imagem: "/estatico/img/materias/mammen-camara-funeraria.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una cámara funeraria de madera dentro de un montículo, con un ataúd largo sobre almohadones, un manto bordado doblado, dos hachas sobre la tapa, una gran vela de cera encendida al lado y cubos de madera junto a la pared."
 fontes:
   - "Nationalmuseet (natmus.dk), página sobre la tumba de Mammen (hallazgo, dendrocronología, objetos, Harald Diente Azul)"

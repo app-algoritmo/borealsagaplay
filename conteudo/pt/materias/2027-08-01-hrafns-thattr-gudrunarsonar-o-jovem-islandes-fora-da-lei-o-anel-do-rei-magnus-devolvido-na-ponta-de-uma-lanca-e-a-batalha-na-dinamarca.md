@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/hrafns-thattr-gudrunarsonar-o-fora-da-lei-islandes-na-floresta-e-o-anel-do-rei-magnus-na-ponta-da-lanca.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um jovem guerreiro nórdico de capa verde na orla de uma floresta de pinheiros ao anoitecer, deixando um anel de ouro na ponta de uma lança fincada na neve, com ao fundo um rei de manto vermelho e cabelo claro caçando a cavalo com cães, e na margem do fiorde uma frota de navios de proa alta com velas listradas."
 fontes:
   - "Hrafns þáttr Guðrúnarsonar, texto em nórdico antigo disponível em heimskringla.no"

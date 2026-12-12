@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/nordnes-em-1181-sverre-e-os-birkebeiner-quase-perdem-no-mar-de-bergen-o-rei-magnus-escorrega-no-conves-e-o-ataque-desanda.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um fiorde norueguês diante de uma cidade portuária de madeira, dois navios de guerra de proa alta lado a lado com escudos pendurados nos bordos e guerreiros de lanças e machados lutando no convés, um rei de manto vermelho escorregando e caindo, outros navios ao redor com remadores parados, montanhas ao fundo e um céu cinzento."
 fontes:
   - "Claus Krag, artigo sobre a batalha de Nordnes em Store norske leksikon"

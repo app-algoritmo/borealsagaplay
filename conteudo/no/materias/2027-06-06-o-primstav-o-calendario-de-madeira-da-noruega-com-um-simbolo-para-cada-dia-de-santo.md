@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/primstav-o-calendario-de-madeira-da-noruega.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av det indre av en norsk tregård, med en bonde i linskjorte som sitter nær ildstedet og studerer en lang trestav med innrisset hakk og små symboler i lyset fra bålet, mens det på bordet ligger en kniv og en bolle med grøt."
 fontes:
   - "Store norske leksikon, artikkelen «primstav»"

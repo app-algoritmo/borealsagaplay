@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/stenkil-o-rei-sueco-entre-uppsala-e-sigtuna-a-hervarar-saga-adao-de-bremen-o-bispado-o-templo-e-a-guerra-civil-que-veio-depois-dele.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en konge med grått skjegg og blå kappe som sitter på en tre-benk mellom to bygninger: til venstre et stort tempel med gulltak blant høye trær; til høyre en nyreist trekirke med kors; foran ham står en geistlig og en væpnet mann, én på hver side."
 fontes:
   - "Engelsk Wikipedia: «Stenkil»"

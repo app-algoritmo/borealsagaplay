@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-14
 imagem: "/estatico/img/materias/dovrefjell-trolls-e-urso.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una cabaña rústica en la montaña en la noche de Navidad, con una mesa puesta y trolls de narices largas y colas variadas sentados alrededor; un troll pequeño tiende una salchicha en un tenedor a un gran oso blanco que levanta la cabeza bajo la cocina."
 fontes:
   - "Peter Christen Asbjørnsen y Jørgen Moe, Norske Folkeeventyr (1852), traducción inglesa de George Webbe Dasent, Popular Tales from the Norse (1859)"

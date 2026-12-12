@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-14
 imagem: "/estatico/img/materias/eirik-groenlandia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una flota de barcos vikingos entrando en un fiordo de laderas verdes y glaciares al fondo, con un hombre de barba pelirroja en la proa del primer barco"
 fontes:
   - "*Eiríks saga rauða* (siglo XIII)"

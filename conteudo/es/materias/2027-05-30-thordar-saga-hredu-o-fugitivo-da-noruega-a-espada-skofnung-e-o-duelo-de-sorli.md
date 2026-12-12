@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/thordar-saga-hredu-skofnung-e-o-duelo-de-sorli.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un duelo al aire libre en una pradera de Islandia, en el que dos hombres se enfrentan con escudos redondos y una espada larga de hoja clara, mientras un círculo de hombres con capas observa en silencio alrededor, bajo un cielo pálido."
 fontes:
   - "Obras de referencia en inglés, artículo «Þórðar saga hreðu»"

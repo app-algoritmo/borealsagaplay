@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/onfim-o-menino-de-novgorod-as-cascas-de-betula-de-1260-com-letras-cavaleiros-e-uma-fera-que-diz-eu-sou-uma-fera.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um menino de túnica de lã e cabelo curto, sentado numa mesa de madeira numa casa de Novgorod, escrevendo com um estilete numa casca de bétula; na casca aparecem letras do alfabeto cirílico, um cavaleiro de lança sobre um cavalo e um homem caído, e ao lado há uma pilha de outras cascas enroladas e uma vela, sob a luz da janela."
 fontes:
   - "Artigo «Onfim wuz here: on the unlikely art of a medieval Russian boy» (Literary Hub), sobre as cascas de bétula nº 199–210"

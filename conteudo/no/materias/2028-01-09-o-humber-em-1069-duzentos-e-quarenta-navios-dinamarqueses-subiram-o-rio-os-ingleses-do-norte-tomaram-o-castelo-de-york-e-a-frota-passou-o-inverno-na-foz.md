@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/o-humber-em-1069-duzentos-e-quarenta-navios-dinamarqueses-subiram-o-rio-os-ingleses-do-norte-tomaram-o-castelo-de-york-e-a-frota-passou-o-inverno-na-foz.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et bredt elveutløp i Nord-England ved daggry, en flåte på titalls langskip med stripete seil som beveger seg opp strømmen, nordengelske og danske krigere med runde skjold som rykker fram sammen langs en bredd mot en jord- og tømmerborg i flammer, røyk som stiger fra byen i bakgrunnen og en vinterhimmel."
 fontes:
   - "Den angelsaksiske krønike, innføringene for årene 1069 og 1070"

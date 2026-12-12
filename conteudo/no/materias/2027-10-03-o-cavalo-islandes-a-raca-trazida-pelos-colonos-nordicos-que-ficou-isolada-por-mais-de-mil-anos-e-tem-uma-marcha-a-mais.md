@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/o-cavalo-islandes-a-raca-trazida-pelos-colonos-nordicos-que-ficou-isolada-por-mais-de-mil-anos-e-tem-uma-marcha-a-mais.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et islandsk landskap med grønne enger og lave fjell, der en flokk kraftige hester med tykk man i ulike farger galopperer; i forgrunnen en rytter i norrøn kappe og tunika på en hest i tølt, med en fot alltid i bakken, og i bakgrunnen et vikingskip på land."
 fontes:
   - "Visit Iceland: «The Icelandic Horse»"

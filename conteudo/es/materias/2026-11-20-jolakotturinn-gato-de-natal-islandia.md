@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-20
 imagem: "/estatico/img/materias/jolakotturinn-gato.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un enorme gato negro de ojos amarillos merodeando por una granja de turba nevada de noche, con una ventana encendida donde una familia viste jerséis de lana nuevos, y un niño sin ropa de pie fuera, bajo una aurora verdosa"
 fontes:
   - "Jón Árnason (ed.), *Íslenzkar þjóðsögur og æfintýri* (1862–1864)"

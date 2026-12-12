@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-07
 imagem: "/estatico/img/materias/helgo-buda-de-bronze.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma mesa de escavação sob uma lona, na margem de um lago calmo de águas escuras, com uma estatueta de bronze do Buda sentado numa flor de lótus em primeiro plano, junto a uma pá de arqueólogo e a uma concha de metal; ao fundo, bosque de bétulas e um barco de madeira."
 fontes:
   - "Verbete \"Helgö\", obra de referência"

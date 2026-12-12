@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/o-tonttu-finlandes-o-espirito-da-casa-que-comia-o-mingau-deixado-na-secadora-de-graos-e-na-sauna-o-homem-de-um-olho-so-do-ditado-sueco-finlandes-e-a-historia-do-criado-que-provou-o-prato-e-fez.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et lite vesen med grått skjegg og rød lue, med bare ett øye, som sitter på en trebenk ved inngangen til en kornrigg av mørke stokker, med en trebolle med grøt foran seg, tynn snø på bakken, lyset fra en badstue i bakgrunnen og en katt som følger med."
 fontes:
   - "Oppslagstekst om tonttuen og tomten i finsk og svensk tradisjon"

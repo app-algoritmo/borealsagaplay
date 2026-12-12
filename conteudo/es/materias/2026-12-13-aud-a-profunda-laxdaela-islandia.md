@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-13
 imagem: "/estatico/img/materias/aud-fazenda-islandia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un fiordo islandés al amanecer, con un barco mercante de casco ancho atracado en una playa de guijarros negros, del que desembarcan hombres y mujeres con equipaje; en primer plano, una mujer alta de manto azul y pelo canoso señala un valle verde entre dos montañas, mientras hombres liberados la observan."
 fontes:
   - "*Landnámabók* (versiones Sturlubók y Hauksbók), capítulos sobre Breiðafjörður"

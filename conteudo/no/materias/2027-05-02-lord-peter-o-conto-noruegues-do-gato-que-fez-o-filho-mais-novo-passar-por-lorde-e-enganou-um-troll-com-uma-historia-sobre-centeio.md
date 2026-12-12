@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/lord-peter-o-gato-e-o-castelo-de-prata.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en grå katt som står på bakbeina med alvorlig uttrykk, ved siden av en ung mann i enkle klær, foran et sølvslott med porter av tinn, sølv og gull, mens kongens vogn kommer langs en vei med flokker av sau og hester."
 fontes:
   - "Peter Christen Asbjørnsen og Jørgen Moe, i George Webbe Dasents engelske oversettelse, «Lord Peter», i Popular Tales from the Norse (Project Gutenberg)"

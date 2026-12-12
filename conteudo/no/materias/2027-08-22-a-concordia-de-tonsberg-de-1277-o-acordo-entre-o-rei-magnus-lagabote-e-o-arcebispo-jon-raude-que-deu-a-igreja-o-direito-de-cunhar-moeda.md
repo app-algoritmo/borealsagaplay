@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/a-concordia-de-tonsberg-de-1277-o-acordo-entre-o-rei-magnus-lagabote-e-o-arcebispo-jon-raude-que-deu-a-igreja-o-direito-de-cunhar-moeda.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en steinsal i en borg ved fjorden i Tønsberg, der en konge i blå kappe og gullkrone og en erkebiskop i brodert kappe og hvit mitra, sittende foran et langt bord, undertegner et pergament med voksesegl, omgitt av biskoper, skrivere og et brett med sølvmynter."
 fontes:
   - "Diplomatarium Norvegicum, tekstene til sættargjerden i 1277 og til de tidligere avtalene"

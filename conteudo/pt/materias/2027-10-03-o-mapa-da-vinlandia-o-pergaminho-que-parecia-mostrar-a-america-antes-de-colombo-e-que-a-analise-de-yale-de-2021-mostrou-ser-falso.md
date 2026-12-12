@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/o-mapa-da-vinlandia-o-pergaminho-que-parecia-mostrar-a-america-antes-de-colombo-e-que-a-analise-de-yale-de-2021-mostrou-ser-falso.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma bancada de laboratório de conservação, com uma folha de pergaminho antigo estendida sob uma luz fria e um microscópio ao lado; a folha traz um mapa rústico com contornos de terras no oceano, e dois cientistas de jaleco examinam uma pequena amostra numa tela, enquanto numa estante ao fundo repousam manuscritos medievais encadernados."
 fontes:
   - "Yale News: «Analysis unlocks secret of the Vinland Map: it’s a fake» (1.º de setembro de 2021)"

@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/thorir-hundr-e-o-recinto-de-jomali-em-bjarmaland-a-expedicao-de-peles-ao-mar-branco-o-monte-de-prata-o-colar-cortado-a-machado-e-a-trombeta-de-casca-de-betula-que-acordou-os-guardas.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en bred elvebredd i nord ved daggry, med en palisade av mørke stokker rundt en liten haug, to langskip av tre trukket opp på bredden, menn i ullkapper som klatrer stille over gjerdet med økser på ryggen og en stor gylden statue synlig mellom stokkene under en blek himmel."
 fontes:
   - "Snorre Sturlason, Heimskringla, Olav den helliges saga (episoden om ferden til Bjarmeland), engelsk oversettelse av Lee M. Hollander"

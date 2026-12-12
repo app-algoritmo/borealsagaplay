@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/a-charneca-de-grathe-em-1157-valdemar-com-menos-da-metade-dos-homens-de-svend-o-surpreende-a-fuga-para-o-pantano-e-o-fim-da-guerra-civil-dos-dinamarqueses.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma charneca aberta da Jutlândia no outono, guerreiros dinamarqueses de escudos e machados avançando de repente por entre arbustos baixos, soldados de um exército maior em desordem e fugindo em direção a um pântano e a um lago, um rei de manto azul largando espada e armadura na lama, abutres no céu e um sol baixo e frio."
 fontes:
   - "Saxo Grammaticus, Gesta Danorum, obra do século XII"

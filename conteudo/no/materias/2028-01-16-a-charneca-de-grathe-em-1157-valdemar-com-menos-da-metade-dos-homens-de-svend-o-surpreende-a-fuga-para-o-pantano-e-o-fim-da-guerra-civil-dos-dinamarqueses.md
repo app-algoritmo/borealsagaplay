@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/a-charneca-de-grathe-em-1157-valdemar-com-menos-da-metade-dos-homens-de-svend-o-surpreende-a-fuga-para-o-pantano-e-o-fim-da-guerra-civil-dos-dinamarqueses.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en åpen jysk hede om høsten, danske krigere med skjold og økser som rykker fram plutselig mellom lave busker, soldater fra en større hær i uorden og på flukt mot en sump og en innsjø, en konge i blå kappe som mister sverd og rustning i gjørma, gribber på himmelen og en lav, kald sol."
 fontes:
   - "Saxo Grammaticus, Gesta Danorum, et verk fra 1100-tallet"

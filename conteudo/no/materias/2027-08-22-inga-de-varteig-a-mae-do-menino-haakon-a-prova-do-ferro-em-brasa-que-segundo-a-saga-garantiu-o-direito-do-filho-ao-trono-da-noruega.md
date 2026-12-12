@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/inga-de-varteig-a-mae-do-menino-haakon-a-prova-do-ferro-em-brasa-que-segundo-a-saga-garantiu-o-direito-do-filho-ao-trono-da-noruega.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en steinhall i en norsk middelalderkirke, der en kvinne i blå kjole og hvitt slør går sakte med hendene strukket fram foran seg, foran biskoper i gullkapper og krigere i ullkapper, mens en gutt på omtrent tretten år står ved siden av henne og ser på."
 fontes:
   - "Sturla Þórðarson, Hákonar saga Hákonarsonar (1264–65), hovedkilden om Inga og sønnen"

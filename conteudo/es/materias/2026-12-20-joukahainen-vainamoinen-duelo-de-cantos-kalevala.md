@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-20
 imagem: "/estatico/img/materias/joukahainen-kalevala-duelo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un paisaje finlandés de lago y bosque de abetos, donde un anciano de barba blanca y larga, de pie, canta con los brazos abiertos, mientras un joven con armadura de cuero se hunde en un páramo fangoso hasta el pecho, con las manos en alto; al fondo, un caballo y un trineo y una joven vestida de blanco que mira desde lejos."
 fontes:
   - "Wikiwand, «Joukahainen» (personaje del *Kalevala*, nombre e interpretaciones)"

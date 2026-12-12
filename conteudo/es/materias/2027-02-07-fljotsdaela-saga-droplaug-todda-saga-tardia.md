@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-07
 imagem: "/estatico/img/materias/fljotsdaela-saga-fljotsdalur.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un valle ancho del este de Islandia, con una granja de turba y un río al fondo; en primer plano, una mujer de rostro severo habla con dos muchachos de capa y, a su lado, una segunda mujer, de vestido más fino, los mira con los brazos cruzados."
 fontes:
   - "Obras de referencia sobre «Fljótsdæla saga» (datación probable en los siglos XVI o XVII, personajes, argumento, relación con la Droplaugarsona saga, temas)"

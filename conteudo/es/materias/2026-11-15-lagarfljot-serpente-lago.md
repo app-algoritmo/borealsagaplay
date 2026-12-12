@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-15
 imagem: "/estatico/img/materias/lagarfljot-serpente.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un largo lago gris islandés con niebla, y un cuerpo de serpiente con varias jorobas emergiendo del agua, mientras una pequeña figura en la orilla observa"
 fontes:
   - "Folclore islandés sobre el Lagarfljótsormur"

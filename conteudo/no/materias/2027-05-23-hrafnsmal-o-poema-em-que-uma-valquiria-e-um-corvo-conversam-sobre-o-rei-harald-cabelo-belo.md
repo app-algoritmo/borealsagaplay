@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/hrafnsmal-a-valquiria-e-o-corvo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en kvinne i mørk kappe og hjelm som sitter på en stein på en høyde ved daggry og snakker med en stor svart ravn på armen hennes, med en fjord og høystavnede skip i det fjerne."
 fontes:
   - "Engelsk Oppslagsverk om artiklene «Hrafnsmál» og «Haustlöng»"

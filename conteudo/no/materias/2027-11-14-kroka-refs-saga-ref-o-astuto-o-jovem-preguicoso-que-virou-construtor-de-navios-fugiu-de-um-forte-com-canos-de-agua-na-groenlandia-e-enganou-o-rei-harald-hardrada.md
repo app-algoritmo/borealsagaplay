@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/kroka-refs-saga-ref-o-astuto-o-jovem-preguicoso-que-virou-construtor-de-navios-fugiu-de-um-forte-com-canos-de-agua-na-groenlandia-e-enganou-o-rei-harald-hardrada.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en festning av stein og torv på en klippekyst på Grønland, med en trebåt som glir ned mot sjøen på runde stokker mens røyk stiger fra murene, og en mann med kort skjegg og hette ved styreåren som ser tilbake, mens et større skip med stripete seil nærmer seg i det fjerne, mellom isblokker og en himmel med lave skyer."
 fontes:
   - "Wikipedia, oppslaget «Króka-Refs saga»"

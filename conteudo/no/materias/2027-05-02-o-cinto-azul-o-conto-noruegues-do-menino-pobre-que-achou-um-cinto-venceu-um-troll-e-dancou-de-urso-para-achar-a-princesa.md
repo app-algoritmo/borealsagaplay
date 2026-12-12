@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/o-cinto-azul-o-menino-e-o-troll.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en tynn gutt i lappede klær med et blått belte om livet som står foran et rødt tømmerhus der et enormt troll sitter på en benk, med en redd gammel tiggerkone ved siden av gutten og, i bakgrunnen, tolv løver i en hage."
 fontes:
   - "Peter Christen Asbjørnsen og Jørgen Moe, i George Webbe Dasents engelske oversettelse, «The Blue Belt», i Popular Tales from the Norse (Project Gutenberg)"

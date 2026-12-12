@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-24
 imagem: "/estatico/img/materias/hiisi-bosque-sagrado-alce.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un bosque de abetos oscuros sobre una colina, con un claro iluminado por una luz azulada; en el centro, un alce extraño de cabeza de madera podrida, cuernos de sauce y patas de varas y juncos, de ojos vacíos; un cazador de piel de lobo retrocede entre los troncos, con el arco en la mano, bajo una luna pálida."
 fontes:
   - "Obras de referencia sobre «Hiisi» (etimología, bosque sagrado en estonio, hipótesis de los cementerios, cantos mágicos, Agricola, Kalevala runos VI a XXVI, diablo cristiano; se apoya en Abercromby, Lönnrot, Tallgren, Koski y Wessman)"

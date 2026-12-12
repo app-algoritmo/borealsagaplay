@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-18
 imagem: "/estatico/img/materias/ivar-exercito.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un jefe vikingo pálido y de mirada fría sentado en una silla de escudos que llevan cuatro guerreros, ante una hilera de tiendas en un campamento junto a un río, con humo de hogueras y caballos al fondo bajo un cielo de invierno"
 fontes:
   - "*Crónica anglosajona* (compilada entre los siglos IX y XII), años de 865 a 878"

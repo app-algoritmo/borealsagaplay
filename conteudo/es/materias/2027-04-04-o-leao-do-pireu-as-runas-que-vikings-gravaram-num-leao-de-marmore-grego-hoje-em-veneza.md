@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-04
 imagem: "/estatico/img/materias/leao-do-pireu-runas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran león de mármol sentado ante un portón de piedra en Venecia, con franjas de runas grabadas en los flancos en forma de lazos, un canal de agua verde al fondo y dos visitantes pequeños mirando de cerca."
 fontes:
   - "«Vikings tagged the great lion in Venice with runes», Science Norway (sciencenorway.no), sobre el estudio de Thorgunn Snædal"

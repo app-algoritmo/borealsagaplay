@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/thorir-hundr-e-o-recinto-de-jomali-em-bjarmaland-a-expedicao-de-peles-ao-mar-branco-o-monte-de-prata-o-colar-cortado-a-machado-e-a-trombeta-de-casca-de-betula-que-acordou-os-guardas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una ancha orilla de río en el norte al amanecer, con una empalizada de troncos oscuros alrededor de un pequeño montículo, dos barcos largos de madera varados en la orilla, hombres con capas de lana trepando la valla en silencio con hachas a la espalda y una gran estatua dorada visible entre los troncos bajo un cielo pálido."
 fontes:
   - "Snorri Sturluson, Heimskringla, Saga de San Olaf (episodio de la expedición a Bjarmaland), traducción inglesa de Lee M. Hollander"

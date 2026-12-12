@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-21
 imagem: "/estatico/img/materias/draupnir-anel-de-odin.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran anillo de oro posado en un banco de forja enana; del anillo gotean, como gotas de metal, ocho anillos más pequeños y, al fondo, dos enanos trabajan junto a la brasa, con el martillo y el fuelle."
 fontes:
   - "Snorri Sturluson, Edda en prosa (Gylfaginning y Skáldskaparmál)"

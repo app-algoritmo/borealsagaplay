@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-15
 imagem: "/estatico/img/materias/althing-thingvellir.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una multitud de jefes islandeses con capas reunida en un valle de lava, ante una roca elevada donde un hombre de pie recita, bajo un cielo claro de verano"
 fontes:
   - "Artículos de enciclopedias y del parque nacional de Þingvellir sobre el Althing"

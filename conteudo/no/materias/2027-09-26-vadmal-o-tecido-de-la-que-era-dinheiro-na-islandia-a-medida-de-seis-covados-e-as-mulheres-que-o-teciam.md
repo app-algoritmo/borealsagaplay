@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/vadmal-o-tecido-de-la-que-era-dinheiro-na-islandia-a-medida-de-seis-covados-e-as-mulheres-que-o-teciam.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av interiøret i et islandsk torvhus med en stor stående vev med steinlodd, der ei kvinne i ullkjole og lue vever et stykke grått tøy i skråvev; ved siden av brer ei annen kvinne en tøyrull utover et bord og måler med en merket trestav, mens en kjøpmann i kappe ser på, i lyset fra en steinlampe."
 fontes:
   - "Michèle Hayeur Smith: «Thorir's bargain: gender, vaðmál and the law», World Archaeology (2014)"

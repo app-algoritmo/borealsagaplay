@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-14
 imagem: "/estatico/img/materias/papar-monges-costa.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una costa islandesa de basalto negro y musgo verde, con una pequeña isla mar adentro, la ruina de una cabaña de piedra baja y tres figuras de manto oscuro y cruz de madera junto a una barca de cuero; en el cielo, nubes bajas y una franja de luz."
 fontes:
   - "Obras de referencia sobre «Papar» (Íslendingabók, Landnámabók, topónimos, otras fuentes)"

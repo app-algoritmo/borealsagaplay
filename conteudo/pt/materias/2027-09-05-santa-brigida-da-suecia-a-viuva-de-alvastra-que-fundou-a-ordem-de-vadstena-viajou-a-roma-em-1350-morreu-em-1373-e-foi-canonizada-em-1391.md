@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/santa-brigida-da-suecia-a-viuva-de-alvastra-que-fundou-a-ordem-de-vadstena-viajou-a-roma-em-1350-morreu-em-1373-e-foi-canonizada-em-1391.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma mulher madura de véu branco e manto cinza escuro sentada numa mesa simples de madeira num quarto de pedra em Roma, com uma pena na mão sobre uma folha de pergaminho, uma vela acesa e uma pequena cruz na parede; pela janela estreita, ao fundo, veem-se telhados e uma cúpula ao entardecer."
 fontes:
   - "Obras de referência sobre \"Brígida da Suécia\" (nascimento, casamento, viagens, Alvastra, ordem de Vadstena, Roma, Jerusalém, morte em 1373, canonização, dúvidas sobre orações atribuídas)"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-20
 imagem: "/estatico/img/materias/ashdown-871-colina.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una ladera nevada de Berkshire al amanecer, con una línea de guerreros vikingos de escudos redondos en lo alto, junto a un pequeño espino torcido, y guerreros sajones subiendo la ladera con escudos y lanzas; un joven de capa roja al frente, gritando, y un segundo grupo a lo lejos, con un hombre entrando en una tienda."
 fontes:
   - "Obras de referencia sobre «Battle of Ashdown» (fecha, jefes, formación, incertidumbres y bibliografía)"

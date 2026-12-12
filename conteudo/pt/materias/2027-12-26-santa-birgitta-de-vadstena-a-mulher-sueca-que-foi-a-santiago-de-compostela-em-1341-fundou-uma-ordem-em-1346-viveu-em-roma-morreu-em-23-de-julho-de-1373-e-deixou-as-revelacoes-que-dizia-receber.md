@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/santa-birgitta-de-vadstena-a-mulher-sueca-que-foi-a-santiago-de-compostela-em-1341-fundou-uma-ordem-em-1346-viveu-em-roma-morreu-em-23-de-julho-de-1373-e-deixou-as-revelacoes-que-dizia-receber.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma mulher sueca de meia-idade com véu branco e manto escuro sentada a uma mesa de madeira numa sala de pedra, escrevendo com uma pena, com uma janela estreita deixando entrar a luz do lago, um mosteiro de tijolo vermelho ao fundo e um peregrino de bordão na porta."
 fontes:
   - "Texto de referência sobre Birgitta Birgersdotter e as Revelações"

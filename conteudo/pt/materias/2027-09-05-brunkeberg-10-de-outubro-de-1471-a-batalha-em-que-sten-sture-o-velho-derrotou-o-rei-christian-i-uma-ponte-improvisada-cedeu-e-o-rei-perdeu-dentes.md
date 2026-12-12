@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/brunkeberg-10-de-outubro-de-1471-a-batalha-em-que-sten-sture-o-velho-derrotou-o-rei-christian-i-uma-ponte-improvisada-cedeu-e-o-rei-perdeu-dentes.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma crista arenosa e arborizada ao norte de uma cidade medieval à beira de um lago, no outono, onde uma longa linha de camponeses suecos com lanças, alguns cavaleiros de armadura e um estandarte azul encaram um acampamento do outro lado de um vale; ao longe, os telhados de Estocolmo e fumaça de fogueiras sob um céu cinzento."
 fontes:
   - "Obras de referência sobre a \"Batalha de Brunkeberg\" (data, local, forças, ponte, baixas, consequências, São Jorge, leituras posteriores)"

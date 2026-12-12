@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/hrutr-e-unnr-na-saga-de-njall-o-feitico-da-rainha-gunnhildr-o-divorcio-no-althing-e-o-dote-que-a-moca-quis-de-volta.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av ei lyshåret jente i blå kjole som står foran en stor flat stein på et åpent felt og taler for menn i ullkapper samlet i en halvsirkel, med torvbuer i bakgrunnen, lave fjell, lette skyer og en høy rødskjegget mann ved siden av henne med korslagte armer."
 fontes:
   - "Njáls saga, kapittel 1 til 8, første del"

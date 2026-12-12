@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/glima-a-luta-islandesa-de-cinto-e-calca-o-passo-no-sentido-horario-e-o-cinto-de-grettir.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av to brytere i lyse skjorter og brede belter i livet som står bøyd mot hverandre på en grønn eng, med hendene i belte og bukse og tilskuere i mørk ull rundt, under en himmel med lave skyer."
 fontes:
   - "Regler og historie for glíma, ifølge Islands glímaforbund (Glímusamband Íslands)"

@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/gutasaga-a-ilha-que-afundava-de-dia-e-o-fogo-de-thielvar.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en steinete kalksteinsøy som stiger opp av et morgenhav, med en mann i kappe som tenner et lite bål på stranda, tre slanger tegnet på en pergamentrull ved føttene hans og et langskip som seiler bort ved horisonten."
 fontes:
   - "*Gutasaga*, saga fra 1200-tallet om Gotland, i håndskriftet Codex Holm. B 64 (ca. 1350), Sveriges nasjonalbibliotek, sammen med *Gutalag*"

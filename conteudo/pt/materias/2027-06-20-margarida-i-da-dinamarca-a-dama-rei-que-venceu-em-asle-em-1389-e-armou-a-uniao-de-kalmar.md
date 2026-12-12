@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/margarida-i-a-rainha-que-uniu-tres-reinos-nordicos-em-kalmar.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma rainha medieval de manto azul e coroa de ouro diante de um mapa de pergaminho com a Dinamarca, a Noruega e a Suécia, com três pequenas coroas sobre a mesa, um castelo de pedra pela janela e um jovem de coroa ao lado dela."
 fontes:
   - "Obras de referência em inglês, artigo \"Margaret I of Denmark\""

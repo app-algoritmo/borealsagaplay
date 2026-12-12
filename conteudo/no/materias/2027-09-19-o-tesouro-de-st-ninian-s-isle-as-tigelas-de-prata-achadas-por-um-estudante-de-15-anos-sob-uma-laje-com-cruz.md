@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/o-tesouro-de-st-ninian-s-isle-as-tigelas-de-prata-achadas-por-um-estudante-de-15-anos-sob-uma-laje-com-cruz.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en arkeologisk utgraving ved ruinene av en liten middelalderkirke på en kystøy på Shetland, med en gutt på omtrent femten år i skjorte og lerretsbukser som knesitter i et hull under en steinhelle med et inngravert kors; i det mørke hulrommet glimter stablede sølvboller snudd opp ned, og en professor med hatt ser på ved siden av, under klar himmel og blått hav."
 fontes:
   - "National Museums Scotland: «St Ninian's Isle Treasure»"

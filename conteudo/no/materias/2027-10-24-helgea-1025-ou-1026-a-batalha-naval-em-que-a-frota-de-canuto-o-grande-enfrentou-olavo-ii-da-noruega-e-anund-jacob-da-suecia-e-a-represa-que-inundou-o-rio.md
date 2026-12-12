@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/helgea-1025-ou-1026-a-batalha-naval-em-que-a-frota-de-canuto-o-grande-enfrentou-olavo-ii-da-noruega-e-anund-jacob-da-suecia-e-a-represa-que-inundou-o-rio.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en smal elv med mørkt vann mellom torvbredder, med en stor demning av tømmer og torv som brister og vannet som styrter ned over en rekke skip med høy bue og skjold langs relingen; i bakgrunnen flere skip som venter utenfor elvemunningen, under en grå himmel."
 fontes:
   - "Engelsk Wikipedia: «Battle of Helgeå»"

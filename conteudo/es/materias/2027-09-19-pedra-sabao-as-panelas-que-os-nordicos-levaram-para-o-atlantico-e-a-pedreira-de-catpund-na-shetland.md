@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/pedra-sabao-as-panelas-que-os-nordicos-levaram-para-o-atlantico-e-a-pedreira-de-catpund-na-shetland.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una cantera junto a un arroyo en las islas Shetland, con un hombre de túnica de lana y gorro tallando con un cincel una vasija redonda aún unida a la roca gris; a su lado, vasijas terminadas apiladas y otras solo desbastadas, bajo un cielo despejado y colinas verdes sin árboles."
 fontes:
   - "Obras de referencia sobre la cantera de Catpund (Dunrossness, Shetland): marcas de vasijas, excavaciones de 1988, material, datación"

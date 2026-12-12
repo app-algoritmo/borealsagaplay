@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/a-charneca-de-luneburg-em-880-os-saxoes-do-rei-luis-o-jovem-contra-o-grande-exercito-dos-nordicos-a-retirada-ate-o-rio-e-os-nobres-que-nao-voltaram.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en frossen hei i Nord-Tyskland om vinteren, saksere med runde skjold og spyd som trekker seg tilbake i uorden mot en mørk elv, dansker med økser og ringbrynjer som rykker fram bak dem, en adelsmann i blå kappe som faller i vannet, tørr lyng og rim på bakken og en hvit, kald himmel."
 fontes:
   - "Fuldaannalene, innføringen for året 880"

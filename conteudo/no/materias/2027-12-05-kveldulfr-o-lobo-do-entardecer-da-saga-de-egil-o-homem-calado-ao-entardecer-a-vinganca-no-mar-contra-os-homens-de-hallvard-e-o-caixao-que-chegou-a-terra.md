@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/kveldulfr-o-lobo-do-entardecer-da-saga-de-egil-o-homem-calado-ao-entardecer-a-vinganca-no-mar-contra-os-homens-de-hallvard-e-o-caixao-que-chegou-a-terra.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et tømret vikingskip på et kaldt hav i skumringen, med stripete råseil, en høy, eldre mann med grått skjegg som står i baugen i mørk kappe og ser mot horisonten, fargede skjold langs rekka, rolige bølger, en liten trekiste som flyter i det fjerne og kysten av Island med blålige fjell og snø i bakgrunnen."
 fontes:
   - "Egils saga Skallagrímssonar, engelsk oversettelse fra nettstedet Sagadb, kapittel 1 og 19 til 28"

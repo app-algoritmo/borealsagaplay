@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/a-igreja-de-madeira-de-heddal-a-maior-stavkirke-da-noruega-o-troll-que-a-construiu-em-tres-dias-e-o-ano-que-ninguem-sabe.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma grande igreja de madeira escura de vários telhados escalonados e torre pontuda, sobre uma base de pedra, num vale verde da Noruega; na entrada, uma porta de madeira entalhada, e ao lado um pequeno grupo de aldeões olha para o telhado; ao fundo, a silhueta de um troll robusto de pé entre as árvores."
 fontes:
   - "Wikipédia em inglês: «Heddal Stave Church» (datação, tamanho, restaurações, lenda)"

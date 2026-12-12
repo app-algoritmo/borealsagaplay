@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-24
 imagem: "/estatico/img/materias/freydis-eiriksdottir-vinlandia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer nórdica de cabello oscuro al viento, de manto azul y hacha en la mano, de pie en una playa de guijarros de Vinlandia al amanecer, junto a un barco de casco ancho varado; al fondo, casas bajas de turba y un bosque denso; el cielo en tonos de gris y naranja, y una niebla fina sobre el agua."
 fontes:
   - "Obras de referencia sobre «Freydís Eiríksdóttir» (Saga de los groenlandeses, capítulo 8; Saga de Erico el Rojo; expedición de Karlsefni; Helgi y Finnbogi; ataque de los skrælingar; se apoya en Sephton, Kunz, Jesch, Karlsson, Magnusson y Pálsson)"

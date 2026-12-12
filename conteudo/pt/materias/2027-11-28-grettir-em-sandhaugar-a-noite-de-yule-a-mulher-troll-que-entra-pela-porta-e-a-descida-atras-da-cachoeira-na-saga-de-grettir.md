@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/grettir-em-sandhaugar-a-noite-de-yule-a-mulher-troll-que-entra-pela-porta-e-a-descida-atras-da-cachoeira-na-saga-de-grettir.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um homem muito grande de capa escura e barba castanha de pé no meio de uma sala comprida de madeira, à noite, com uma lâmpada pequena acesa e a porta de entrada rachada, enquanto uma figura enorme de mulher de cabelos desgrenhados, com uma gamela na mão, avança para dentro; lá fora, neve, um rio com gelo e um rochedo alto."
 fontes:
   - "Grettis saga Ásmundarsonar, capítulos 64 a 66"

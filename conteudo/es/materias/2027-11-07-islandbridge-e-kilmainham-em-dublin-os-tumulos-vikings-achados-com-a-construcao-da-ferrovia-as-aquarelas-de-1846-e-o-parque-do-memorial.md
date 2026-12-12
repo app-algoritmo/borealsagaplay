@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/islandbridge-e-kilmainham-em-dublin-os-tumulos-vikings-achados-com-a-construcao-da-ferrovia-as-aquarelas-de-1846-e-o-parque-do-memorial.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una orilla de río con un campo de hierba y una zanja abierta, donde trabajadores del siglo XIX con abrigos y sombreros cavan grava junto a una línea de ferrocarril en construcción; en primer plano, un señor de levita pinta una acuarela de una espada antigua y un broche oval sobre una mesa plegable, bajo un cielo nublado."
 fontes:
   - "Programa de conmemoración de Dublín, página sobre las tumbas vikingas de Islandbridge y Kilmainham, de la Oficina de Obras Públicas de Irlanda"

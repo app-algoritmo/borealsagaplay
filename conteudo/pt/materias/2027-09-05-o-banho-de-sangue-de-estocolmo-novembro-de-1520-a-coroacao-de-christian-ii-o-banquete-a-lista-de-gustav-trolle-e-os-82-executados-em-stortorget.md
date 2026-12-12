@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/o-banho-de-sangue-de-estocolmo-novembro-de-1520-a-coroacao-de-christian-ii-o-banquete-a-lista-de-gustav-trolle-e-os-82-executados-em-stortorget.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma grande praça de pedra cercada por casas estreitas de empena em Estocolmo, numa tarde fria de novembro, com uma multidão silenciosa de burgueses e mulheres de capas escuras reunida diante de soldados em fileira, um conselheiro de manto negro lendo um pergaminho de uma plataforma de madeira e, ao fundo, a torre de uma igreja sob nuvens carregadas."
 fontes:
   - "Obras de referência sobre o \"Banho de Sangue de Estocolmo\" (coroação, banquete, prisões, acusação de heresia, execuções de 8 a 10 de novembro, números, consequências)"

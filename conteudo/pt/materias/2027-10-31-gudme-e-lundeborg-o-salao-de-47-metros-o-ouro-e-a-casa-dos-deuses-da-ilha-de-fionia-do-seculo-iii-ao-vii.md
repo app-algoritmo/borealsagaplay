@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/gudme-e-lundeborg-o-salao-de-47-metros-o-ouro-e-a-casa-dos-deuses-da-ilha-de-fionia-do-seculo-iii-ao-vii.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um grande salão de tábuas e postes de madeira numa planície coberta de grama na ilha de Fiônia, com uma entrada larga no meio e fumaça saindo do telhado; ao redor, dezenas de fazendas menores e, ao fundo, uma praia com barcos de comércio puxados à areia; no primeiro plano, um pequeno rosto de prata e anéis de ouro sobre um pano."
 fontes:
   - "Museu Nacional da Dinamarca, páginas «Gudme – gold, gods and people» e «Gudme – the prince's hall» (natmus.dk)"

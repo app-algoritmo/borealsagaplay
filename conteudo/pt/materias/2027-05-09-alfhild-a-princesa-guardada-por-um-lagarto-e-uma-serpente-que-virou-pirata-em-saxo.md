@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/alfhild-a-princesa-pirata.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um navio longo de proa alta e vela listrada navegando num mar cinzento perto de uma costa de rochedos, com mulheres de elmo simples e escudos redondos ao longo da amurada, e uma delas, de frente, tirando o elmo e deixando o cabelo comprido cair, enquanto um segundo navio se aproxima."
 fontes:
   - "Saxo Grammaticus, Gesta Danorum, livro VII, passagem sobre Alfhild e Alf"

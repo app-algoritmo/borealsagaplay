@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/a-mina-de-cobre-de-falun-em-1288-o-bispo-de-vasteras-e-a-fatia-de-um-oitavo-o-primeiro-documento-da-stora-kopparberg-e-o-desabamento-da-vespera-de-sao-joao-de-1687.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un enorme cráter abierto en una colina de piedra rojiza en el centro de Suecia, con escaleras de madera, cabrestantes y cubos que bajan por las paredes, mineros con gorro y delantal de cuero que llevan mineral en carretillas y, al borde del pozo, un obispo de capa morada con un pergamino enrollado que habla con un hombre de barba pelirroja; humo de hornos a lo lejos."
 fontes:
   - "Obras de referencia sobre «Falun Mine» (comienzo de la minería, documento de 1288, producción, derrumbe de 1687, Patrimonio Mundial de la UNESCO, fin en 1992)"

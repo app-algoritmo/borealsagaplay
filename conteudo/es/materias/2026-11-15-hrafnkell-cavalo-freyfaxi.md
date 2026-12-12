@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-15
 imagem: "/estatico/img/materias/hrafnkell-freyfaxi.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un caballo castaño de crines claras en un valle islandés, con un joven pastor intentando montarlo y un jefe con capa roja observando de lejos con una lanza"
 fontes:
   - "Hrafnkels saga Freysgoða (Saga de Hrafnkell, sacerdote de Freyr)"

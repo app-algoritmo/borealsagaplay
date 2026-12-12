@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/tordenskjold-o-almirante-de-trondheim-que-venceu-em-dynekilen-em-1716-e-morreu-num-duelo.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de duas fragatas e navios menores de madeira entrando num estreito fiorde rochoso, com canhões disparando contra navios de carga de velas claras ancorados junto à costa, fumaça no ar e, no convés de proa, um jovem oficial de casaca azul apontando para a frente."
 fontes:
   - "Obras de referência em inglês, artigo \"Peter Wessel Tordenskjold\""

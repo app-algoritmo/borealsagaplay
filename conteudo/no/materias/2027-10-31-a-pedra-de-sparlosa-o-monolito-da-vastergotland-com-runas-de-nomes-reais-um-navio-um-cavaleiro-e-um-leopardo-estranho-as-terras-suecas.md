@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/a-pedra-de-sparlosa-o-monolito-da-vastergotland-com-runas-de-nomes-reais-um-navio-um-cavaleiro-e-um-leopardo-estranho-as-terras-suecas.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en høy plate av lys stein i en svensk landsbykirke med hvitkalkede vegger, med runer risset øverst og fire sider med utskårne figurer: en båt med halvmåneformet baug og to fugler, en rytter som jakter på en hjort ved siden av en flekkete katt, en ugle og en gås som kjemper med en slange; stearinlys og skygger på veggen."
 fontes:
   - "Oppslag «Sparlösa Runestone» (Vg 119), oppslagsverk"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/edmund-o-rei-de-east-anglia-e-as-moedas-que-o-lembraram-depois-de-morto.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en angelsaksisk konge med lyst skjegg, i blå tunika og kappe, bundet til en eik i en vinterlig lysning, med vikingkrigere med runde skjold i bakgrunnen og en grå ulv som sitter på avstand mellom stammene, under en blek himmel."
 fontes:
   - "Anglo-Saxon Chronicle, innførsel for 870 om kong Edmunds nederlag og død"

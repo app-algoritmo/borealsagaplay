@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-27
 imagem: "/estatico/img/materias/beaivi-sol-sami.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un paisaje ártico de nieve azulada a finales del invierno, con un sol bajo y dorado que sale sobre una colina y un tambor sámi de cuero, pintado con un círculo solar, apoyado en un abedul; en primer plano, una mujer sámi de gorro azul y manto bordado cuelga un anillo de hojas de una rama, y un reno blanco con un lazo blanco en la oreja observa de cerca."
 fontes:
   - "Obras de referencia sobre «Beaivi» (nombre, tambores, Beaivi-nieida, ofrendas, reno blanco, fuentes)"

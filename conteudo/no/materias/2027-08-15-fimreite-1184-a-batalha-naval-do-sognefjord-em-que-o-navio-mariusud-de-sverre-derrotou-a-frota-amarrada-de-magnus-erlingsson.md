@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/a-batalha-naval-de-fimreite-no-sognefjord-em-1184-com-o-grande-navio-mariusud-de-sverre-diante-da-frota-amarrada-de-magnus-erlingsson.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et stort krigsskip av tre med mange årebenker, lagt på tvers i trangen mellom to fjellvegger i en fjord, foran en masse mindre skip som er bundet sammen; krigere på dekk, piler i luften, mørkt vann og klar junihimmel."
 fontes:
   - "Helle, Knut, «Sverre Sigurdsson» og «Magnus 5 Erlingsson», Norsk biografisk leksikon"

@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/vladimir-o-grande-o-principe-de-kiev-que-voltou-com-varegues-e-escolheu-a-fe.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um príncipe medieval de capa vermelha e barba loura numa colina sobre o rio Dniepre, com guerreiros nórdicos de cota de malha ao lado, uma cidade de igrejas de cúpulas douradas ao fundo e um velho ídolo de madeira caído no chão."
 fontes:
   - "Obras de referência em inglês, artigo \"Vladimir the Great\""

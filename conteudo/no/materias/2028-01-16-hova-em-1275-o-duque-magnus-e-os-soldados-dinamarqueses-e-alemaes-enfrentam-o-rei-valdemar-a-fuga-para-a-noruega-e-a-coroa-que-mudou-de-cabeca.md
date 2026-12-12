@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/hova-em-1275-o-duque-magnus-e-os-soldados-dinamarqueses-e-alemaes-enfrentam-o-rei-valdemar-a-fuga-para-a-noruega-e-a-coroa-que-mudou-de-cabeca.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en åpen mark i Sverige tidlig på sommeren, to grupper av krigere i ringbrynjer, hjelmer, spyd og malte skjold som står mot hverandre på en åpen mark, en hertug i grønn kappe foran, tøybannere i vinden, granskog i bakgrunnen og en blå himmel med lave skyer."
 fontes:
   - "Moderne studier av Sveriges historie på 1200-tallet"

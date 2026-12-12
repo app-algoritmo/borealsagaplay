@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-14
 imagem: "/estatico/img/materias/ukko-deus-do-trovao.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre muy viejo, de barba larga y manto azul oscuro, sentado en una nube de tormenta y alzando un martillo; debajo de él, campos de cebada bajo la lluvia y, al borde de un bosque, personas que llevan una vasija de madera."
 fontes:
   - "Mikael Agricola, prefacio de Dauidin Psaltari (1551)"

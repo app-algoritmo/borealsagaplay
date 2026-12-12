@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/olavsoka-a-festa-nacional-faroesa-da-vigilia-de-olavo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en kapproing i Tórshavn, med smale fargerike trebåter fulle av roere, torvtakshus på kaia, en folkemengde i tradisjonelle blå og røde klær og færøyske flagg i sommersolen."
 fontes:
   - "Engelskspråklig Oppslagsverk om artikkelen «Ólavsøka»"

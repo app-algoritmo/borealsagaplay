@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-28
 imagem: "/estatico/img/materias/recitador-da-lei-rocha.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre de barba gris y capa roja, de pie sobre una piedra elevada en un campo abierto, hablando con los brazos abiertos a una asamblea de personas sentadas en la hierba en semicírculo, bajo un cielo claro con montañas al fondo."
 fontes:
   - "Obras de referencia sobre «Lawspeaker» (cargo, Islandia, Suecia, Noruega, Finlandia, listas, fuentes citadas, dudas de los historiadores)"

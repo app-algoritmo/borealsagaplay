@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/norwich-e-thetford-em-1004-svein-barba-bifurcada-queimou-a-cidade-ulfcytel-o-enfrentou-com-os-homens-da-anglia-oriental-e-a-fome-de-1005-o-mandou-de-volta-a-dinamarca.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en østanglisk trehusby i flammer i bakgrunnen, engelske bønder med spyd og runde skjold som rykker fram over en sumpslette mot danske krigere som løper mot skipene sine, langskip ved en elvebredd, mørk røyk som stiger og en grå himmel."
 fontes:
   - "Den angelsaksiske krønike, innføringene for årene 1003, 1004 og 1005"

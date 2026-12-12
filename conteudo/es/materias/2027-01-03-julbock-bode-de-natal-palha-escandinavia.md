@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-03
 imagem: "/estatico/img/materias/julbock-bode-palha-natal.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran macho cabrío de paja atado con cintas rojas en una plaza cubierta de nieve en una noche de diciembre, con casas de madera iluminadas y niños con gorro que lo miran; a su lado, una gavilla de trigo seco atada y un grupo de jóvenes enmascarados con cuernos llamando a la puerta de una casa."
 fontes:
   - "Obras de referencia sobre «Yule goat» (origen, teoría de Thor, gavilla de la cosecha, figura del siglo XI, macho cabrío que pedía regalos, macho cabrío que daba regalos, cabrón de paja, Gävle)"

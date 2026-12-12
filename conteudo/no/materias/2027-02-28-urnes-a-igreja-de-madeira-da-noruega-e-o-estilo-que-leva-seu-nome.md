@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-28
 imagem: "/estatico/img/materias/urnes-portal-norte-entalhado.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en mørk tømmerkirke med flere overlappende spontak, ved en fjord under klar himmel, med, i forgrunnen, en utskåret treplanke med fine linjer, med dyr og slanger flettet sammen i et mønster av elegante kurver."
 fontes:
   - "Oppslagsverk om \"Urnes Stave Church\" (sted, datering, tidligere kirker, gjenbrukte deler, urnesstil, tolkninger av portalen, UNESCO)"

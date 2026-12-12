@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-29
 imagem: "/estatico/img/materias/peer-gynt-dovre.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran salón de piedra dentro de una montaña, iluminado por antorchas verdes, con un muchacho de chaleco y sombrero de fieltro corriendo entre trols de nariz larga y orejas puntiagudas, y al fondo un rey trol de corona de piedra sentado en un trono de roca"
 fontes:
   - "Peter Christen Asbjørnsen, *Norske Huldre-Eventyr og Folkesagn* (1845 a 1848)"

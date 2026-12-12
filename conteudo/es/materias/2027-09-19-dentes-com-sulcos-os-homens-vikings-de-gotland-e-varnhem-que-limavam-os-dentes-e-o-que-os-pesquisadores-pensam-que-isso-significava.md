@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/dentes-com-sulcos-os-homens-vikings-de-gotland-e-varnhem-que-limavam-os-dentes-e-o-que-os-pesquisadores-pensam-que-isso-significava.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración en primer plano de un hombre vikingo sonriente, de barba corta y trenzas, con los dientes superiores marcados por finos surcos horizontales; al fondo, en un cementerio de ladera de la isla de Gotland, investigadores arrodillados examinan un cráneo sobre un paño claro, con una lupa y un cuaderno al lado, bajo un cielo nublado y prados verdes."
 fontes:
   - "Artículo «Vikings and their filed teeth» (Medievalists.net, 5 de enero de 2020), sobre el estudio de Caroline Arcini (2005) y su libro de 2018"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/uniao-de-kalmar-a-coroa-de-tres-reinos-em-1397.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en kroningsseremoni i en steinkirke, med en ung mann i rød kappe som knelende foran et alter og, ved siden av ham, en dronning med slør og gullkrone, omgitt av adelsmenn fra tre riker med bannere i ulike farger."
 fontes:
   - "Engelskspråklig Oppslagsverk om artikkelen «Kalmar Union»"

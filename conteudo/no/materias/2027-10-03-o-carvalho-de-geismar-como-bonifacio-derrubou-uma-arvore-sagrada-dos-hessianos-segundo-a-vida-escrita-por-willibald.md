@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/o-carvalho-de-geismar-como-bonifacio-derrubou-uma-arvore-sagrada-dos-hessianos-segundo-a-vida-escrita-por-willibald.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en glenne i en germansk høstskog, med en enorm eik som nettopp er knekt i fire store stykker på bakken; en misjonær i mørk drakt med øks i hånden står ved siden av, mens en gruppe menn i ullkjortler og pelsverk, før rasende, ser stille på, og i bakgrunnen skimtes begynnelsen på et lite trekapell."
 fontes:
   - "Willibald, «Bonifatius' liv» (oversettelse av James Harvey Robinson, 1904, Fordham)"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/hofstadir-perto-do-lago-myvatn-o-grande-salao-de-banquetes-do-norte-da-islandia-as-caveiras-de-gado-e-a-duvida-entre-templo-e-fazenda-de-chefe.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en lang, stor hall av torv og tre, med gresskledd tak, på en islandsk slette med en innsjø med rolig vann og fjell bak; langs takbjelkene rader av skaller fra storfe, sauer og geiter, og foran døren en liten flokk menn og kvinner i ull og kapper, med fakler i skumringen."
 fontes:
   - "Oppslaget «Hofstaðir», arkeologileksikon, som oppsummerer utgravningene i 1908, 1960-årene og 1992 til 2002"

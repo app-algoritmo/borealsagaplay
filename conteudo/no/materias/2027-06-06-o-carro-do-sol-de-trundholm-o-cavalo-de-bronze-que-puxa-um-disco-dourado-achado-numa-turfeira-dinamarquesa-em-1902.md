@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/trundholm-o-carro-do-sol-de-bronze-achado-na-dinamarca.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en dansk torvmyr ved daggry, med lav tåke, med en liten bronsehest med hevet hode på fire hjul med tynne eiker i midten, som drar en stor rund skive hvis forgylte side reflekterer lyset fra den stigende sola."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Trundholm sun chariot»"

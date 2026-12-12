@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/eir-a-medica-dos-deuses.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una joven con manto verde y el pelo recogido, sentada en una colina cubierta de hierbas, con una pequeña cesta de raíces y hojas a su lado, mientras otras muchachas de manto claro la observan de lejos bajo un cielo de atardecer."
 fontes:
   - "Obras de referencia en inglés, artículo «Eir», con los pasajes del Fjölsvinnsmál, la Gylfaginning (cap. 35), el Skáldskaparmál (cap. 75) y la poesía escáldica"

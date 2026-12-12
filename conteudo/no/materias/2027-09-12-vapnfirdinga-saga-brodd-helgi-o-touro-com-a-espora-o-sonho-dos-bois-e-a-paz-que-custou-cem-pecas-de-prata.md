@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/vapnfirdinga-saga-brodd-helgi-o-touro-com-a-espora-o-sonho-dos-bois-e-a-paz-que-custou-cem-pecas-de-prata.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en fjorddal på Øst-Island sent på sommeren, med en høyseng i forgrunnen der to grupper væpnede menn ser stumt på hverandre; i bakgrunnen følger en høvding i rød kappe og flat steinbrynje med blikket fra en høyde, og en såret okse med en spore festet i hodet går mellom høyballene."
 fontes:
   - "Vápnfirðinga saga (islandsk saga fra 1200-tallet; engelsk oversettelse av John Tucker)"

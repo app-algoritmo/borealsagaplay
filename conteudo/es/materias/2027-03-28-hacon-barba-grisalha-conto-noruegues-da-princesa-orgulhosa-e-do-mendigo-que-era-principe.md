@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-28
 imagem: "/estatico/img/materias/hacon-barba-grisalha-mendigo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un príncipe disfrazado de mendigo, con barba de musgo y manto de piel, ofreciendo una rueca dorada a una princesa en la ventana de un castillo de madera; al fondo, una cabaña de troncos cerca del bosque."
 fontes:
   - "Peter Christen Asbjørnsen y Jørgen Moe, cuentos populares noruegos, traducción de George Webbe Dasent, «Popular Tales from the Norse» (Project Gutenberg n.º 8933): «Hacon Grizzlebeard»"

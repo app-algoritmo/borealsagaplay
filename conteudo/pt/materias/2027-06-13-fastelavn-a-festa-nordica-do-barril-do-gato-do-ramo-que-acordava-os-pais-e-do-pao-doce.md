@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/fastelavn-a-festa-nordica-do-barril-com-o-gato-pintado.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de crianças fantasiadas de gato, de bruxa e de cavaleiro num pátio dinamarquês de inverno, batendo com um bastão num barril de madeira pintado com um gato, do qual caem doces e laranjas, com pães doces numa mesa e um ramo enfeitado de penas."
 fontes:
   - "Obras de referência em inglês, artigo \"Fastelavn\""

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-14
 imagem: "/estatico/img/materias/mapa-de-vinland-yale.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mesa de laboratorio de conservación con un mapa en pergamino amarillento sobre papel secante, que muestra el contorno estilizado de islas y una gran masa de tierra al oeste, junto a un espectrómetro de sobremesa y una lupa; al fondo, estanterías con libros antiguos y una ventana de invierno."
 fontes:
   - "medievalists.net (2021), noticia sobre los análisis del Mapa de Vinland en Yale (historia, tinta, inscripción en el reverso, conclusión)"

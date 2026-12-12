@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/hreidars-thattr-heimska-o-islandes-na-corte-de-magnus.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un salón de madera de un rey, con mesas largas y copas de hidromiel, donde un joven de mirada soñadora y ropa sencilla sonríe sentado junto a un rey con corona dorada, mientras, del otro lado, un segundo rey de mirada dura y cortesanos con capas oscuras los observan."
 fontes:
   - "Obras de referencia en inglés, artículo «Hreiðars þáttr»"

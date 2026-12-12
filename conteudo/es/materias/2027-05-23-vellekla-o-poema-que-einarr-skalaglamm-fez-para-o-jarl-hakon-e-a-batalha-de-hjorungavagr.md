@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/vellekla-o-poema-para-o-jarl-hakon.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una flota de barcos de proa alta con velas rayadas en aguas estrechas entre islas rocosas de una costa noruega, bajo un cielo cargado, con un poeta con capa sentado en la proa de un barco, sosteniendo una copa de oro."
 fontes:
   - "Obras de referencia en inglés, artículos «Vellekla» y «Battle of Hjörungavágr»"

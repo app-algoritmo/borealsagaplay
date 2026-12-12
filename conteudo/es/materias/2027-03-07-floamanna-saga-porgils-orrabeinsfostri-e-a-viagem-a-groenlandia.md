@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-07
 imagem: "/estatico/img/materias/floamanna-saga-groenlandia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre de barba oscura y capa de lana, de pie en una playa cubierta de nieve junto a un barco varado, con un bebé envuelto en pieles en los brazos; al fondo, bloques de hielo, montañas blancas y un cielo de nubes bajas, con una pequeña hoguera encendida a la izquierda."
 fontes:
   - "Entrada «Flóamanna saga», obra de referencia"

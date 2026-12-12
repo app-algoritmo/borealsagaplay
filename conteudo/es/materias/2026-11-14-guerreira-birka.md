@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-14
 imagem: "/estatico/img/materias/birka-guerreira.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una cámara funeraria de madera con un esqueleto envuelto en seda, armas, flechas, dos caballos y piezas de un juego de tablero, bajo la luz de una lámpara"
 fontes:
   - "Charlotte Hedenstierna-Jonson y otros, 'A female Viking warrior confirmed by genomics', *American Journal of Physical Anthropology*, 2017"

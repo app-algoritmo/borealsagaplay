@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/norn-a-lingua-nordica-das-orcades-e-das-shetland-que-durou-seculos-depois-dos-vikings-e-cujo-ultimo-falante-e-discutido.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una isla escocesa de hierba escasa y viento fuerte, con una casa de piedra baja y techo de paja; dentro, junto al hogar, un anciano de lana gruesa cuenta una historia a un joven que escribe en un cuaderno, mientras por la ventana se ven ovejas y un barco de pesca de proa alta en el mar gris."
 fontes:
   - "Michael Barnes, «The Study of Norn» (2010, Universidad de Aberdeen)"

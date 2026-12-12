@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/a-cruzada-norueguesa-de-sigurd-jorsalafari-sessenta-navios-saindo-da-noruega-em-1107-o-castelo-de-sintra-o-combate-diante-de-lisboa-a-caverna-de-formentera-e-o-caminho-ate-jerusalem.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en flåte av langskip med stripete seil som seiler langs en kyst med lyse klipper under en blå himmel, med menn med hevede skjold på dekkene, en steinborg på en høyde og galeier i det fjerne, mens en liten strand med hvit sand viser seg foran."
 fontes:
   - "Oppslagstekst om det norske korstoget, med rutene og episodene fra Heimskringla"

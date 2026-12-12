@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/shortshanks-e-as-tres-bruxas.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um garoto esfarrapado na proa de um pequeno navio de madeira, diante de três bruxas velhas e corcundas de um olho só em pé na praia, com uma espada, um navio em miniatura e um barril de malte aos pés delas, sob um céu de fim de tarde."
 fontes:
   - "Asbjørnsen e Moe, \"Shortshanks\", em Popular Tales from the Norse, tradução de George Webbe Dasent, conto XX, Projeto Gutenberg nº 8933"

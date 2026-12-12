@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/torsaker-1675-o-maior-julgamento-de-bruxas-da-suecia-os-71-executados-num-so-dia-o-testemunho-das-criancas-e-a-pedra-de-memoria-de-1975.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma colina baixa sueca em tons de cinza e verde, sob um céu nublado de outono, com uma grande pedra de memória de granito de pé no alto e, ao pé dela, um pequeno ramo de flores; ao fundo, uma igreja vermelha de madeira entre pinheiros e um caminho de terra que sobe do vale."
 fontes:
   - "Wikipédia em inglês: «Torsåker witch trials»"

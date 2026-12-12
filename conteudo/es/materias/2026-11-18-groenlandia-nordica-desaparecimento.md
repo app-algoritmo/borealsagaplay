@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-18
 imagem: "/estatico/img/materias/groenlandia-hvalsey.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de las ruinas de piedra de una iglesia medieval sin techo a orillas de un fiordo verde de Groenlandia, con icebergs al fondo, ovejas pastando entre las piedras y un cielo claro de final de verano"
 fontes:
   - "*Grænlendinga saga* y *Eiríks saga rauða* (siglo XIII), sobre la fundación de la colonia"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-28
 imagem: "/estatico/img/materias/sao-bricio-oxford.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración sobria de una iglesia de piedra del año 1000, con la puerta ennegrecida por el humo, vista desde fuera al anochecer, con un pergamino abierto en primer plano sobre una mesa de madera, que muestra una carta con sello de cera y líneas de escritura en latín antiguo, junto a una vela apagada."
 fontes:
   - "Obras de referencia sobre «St Brice's Day massacre» (fecha, orden, Crónica Anglosajona, carta de 1004, hallazgos de Oxford y de Dorset, debate)"

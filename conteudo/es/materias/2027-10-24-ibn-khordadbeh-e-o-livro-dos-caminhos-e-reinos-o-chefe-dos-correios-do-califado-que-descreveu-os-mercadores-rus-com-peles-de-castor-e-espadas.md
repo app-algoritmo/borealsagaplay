@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/ibn-khordadbeh-e-o-livro-dos-caminhos-e-reinos-o-chefe-dos-correios-do-califado-que-descreveu-os-mercadores-rus-com-peles-de-castor-e-espadas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un mercado junto a un río ancho, con mercaderes de pelo claro y capa de lana apilando pieles oscuras, cajas y espadas junto a camellos; en primer plano, un escriba con turbante con un rollo y un mapa abierto sobre una mesa baja; al fondo, barcos de casco poco profundo y las cúpulas de una ciudad."
 fontes:
   - "Wikipedia en inglés: «Ibn Khordadbeh»"

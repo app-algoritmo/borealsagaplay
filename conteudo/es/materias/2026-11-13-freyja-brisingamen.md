@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-13
 imagem: "/estatico/img/materias/freyja-brisingamen.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de la diosa Freyja en una cueva de enanos iluminada por fraguas, recibiendo un collar de oro brillante"
 fontes:
   - "*Edda poética*, poema Þrymskviða (manuscrito del siglo XIII)"

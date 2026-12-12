@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-18
 imagem: "/estatico/img/materias/up-helly-aa.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una larga procesión nocturna de hombres con antorchas encendidas y disfraces nórdicos, con escudos y hachas, atravesando una calle de piedra de una pequeña ciudad portuaria, mientras en el centro un barco de madera con cabeza de dragón espera para ser quemado"
 fontes:
   - "Estudios históricos sobre el festival Up Helly Aa en Lerwick, en las islas Shetland"

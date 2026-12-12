@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/odin-e-a-filha-de-billingr-o-poema-havamal-conta-como-o-deus-ficou-esperando-sob-o-sol-voltou-a-noite-e-achou-o-salao-cheio-de-tochas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran salón de madera nórdico de noche, con antorchas encendidas a lo largo de las paredes y hombres armados de pie alrededor, un hombre alto de capa azul oscura y sombrero ancho parado en la puerta con una expresión de sorpresa, y al fondo una cama baja con una perra gris atada al pie."
 fontes:
   - "Hávamál, estrofas 96 a 102, en la Edda poética"

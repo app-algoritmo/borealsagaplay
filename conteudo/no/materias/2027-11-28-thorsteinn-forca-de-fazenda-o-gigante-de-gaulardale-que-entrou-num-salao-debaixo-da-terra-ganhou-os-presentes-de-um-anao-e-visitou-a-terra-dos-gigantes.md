@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/thorsteinn-forca-de-fazenda-o-gigante-de-gaulardale-que-entrou-num-salao-debaixo-da-terra-ganhou-os-presentes-de-um-anao-e-visitou-a-terra-dos-gigantes.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en enorm mann i grønn kappe som står foran en stor steinhall midt i tåke og mørk skog, med en liten gråskjegget dverg som gir ham en hvit skjorte, en sølvring og en svart stein, med en ørn som sitter på en stein ved siden av, og i bakgrunnen skyggene av jotner som går på ei kald slette."
 fontes:
   - "Þorsteins þáttr bæjarmagns, islandsk kort fortelling bevart i middelalderhåndskrifter"

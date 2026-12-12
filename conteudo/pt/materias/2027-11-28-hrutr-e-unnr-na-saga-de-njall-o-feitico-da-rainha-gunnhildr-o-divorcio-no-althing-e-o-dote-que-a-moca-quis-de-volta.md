@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/hrutr-e-unnr-na-saga-de-njall-o-feitico-da-rainha-gunnhildr-o-divorcio-no-althing-e-o-dote-que-a-moca-quis-de-volta.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma moça de cabelos claros e vestido azul de pé diante de uma grande pedra plana sobre um campo aberto, falando diante de homens de capa de lã reunidos em semicírculo, com tendas de turfa ao fundo, montanhas baixas, nuvens leves e um homem alto de barba ruiva ao lado, de braços cruzados."
 fontes:
   - "Njáls saga, capítulos 1 a 8, primeira parte"

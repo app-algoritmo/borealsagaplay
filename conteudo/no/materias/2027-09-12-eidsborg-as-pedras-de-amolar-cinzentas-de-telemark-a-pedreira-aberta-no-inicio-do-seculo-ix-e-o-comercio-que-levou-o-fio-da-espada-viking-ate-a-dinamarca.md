@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/eidsborg-as-pedras-de-amolar-cinzentas-de-telemark-a-pedreira-aberta-no-inicio-do-seculo-ix-e-o-comercio-que-levou-o-fio-da-espada-viking-ate-a-dinamarca.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en fjellside i Telemark om sommeren, med et steinbrudd åpnet i den grå bergarten og menn i ulltunikaer som kutter lange, tynne flis av steinen med jernkiler; ved siden av bærer muldyr og vogner bunter med bryner nedover; i forgrunnen kvesser en smed et sverd på en avlang grå stein, og i bakgrunnen ligger en smal innsjø med en lang båt."
 fontes:
   - "Forskningsprosjektet «Eidsborg Rock» (Kulturhistorisk museum, Universitetet i Oslo, og Vest-Telemark museum, prosjekt 2023 til 2027)"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-13
 imagem: "/estatico/img/materias/guarda-varegue.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de guerreros vikingos con cotas de malla arrastrando un barco sobre troncos en una orilla verde, con las cúpulas doradas de Constantinopla brillando en el horizonte"
 fontes:
   - "Constantino VII Porfirogéneta, *De Administrando Imperio* (hacia 950)"

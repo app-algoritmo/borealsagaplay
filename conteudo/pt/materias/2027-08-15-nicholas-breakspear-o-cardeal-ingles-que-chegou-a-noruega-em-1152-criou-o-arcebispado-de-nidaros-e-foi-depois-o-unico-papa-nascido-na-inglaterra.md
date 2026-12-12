@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/o-cardeal-nicholas-breakspear-chegando-a-noruega-em-1152-com-denarios-de-sao-pedro-e-a-criacao-do-arcebispado-de-nidaros.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um cardeal de manto vermelho desembarcando num cais de madeira em Nidaros, com um bolsa de moedas de prata na mão; ao fundo, soldados noruegueses de armadura observam surpresos, e uma igreja de pedra em construção se ergue sobre a colina."
 fontes:
   - "obras de referência (inglês), verbete \"Pope Adrian IV\", com as fontes citadas, entre elas Duggan e Beck"

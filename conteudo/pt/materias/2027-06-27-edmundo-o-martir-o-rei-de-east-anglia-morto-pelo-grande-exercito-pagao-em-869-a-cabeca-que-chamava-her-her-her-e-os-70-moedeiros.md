@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/edmund-o-rei-de-east-anglia-e-as-moedas-que-o-lembraram-depois-de-morto.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um rei anglo-saxão de barba clara, de túnica azul e manto, amarrado a um carvalho em uma clareira de inverno, com guerreiros vikings de escudos redondos ao fundo e um lobo cinzento sentado a distância entre os troncos, sob um céu pálido."
 fontes:
   - "Anglo-Saxon Chronicle, entrada de 870 sobre a derrota e a morte do rei Edmundo"

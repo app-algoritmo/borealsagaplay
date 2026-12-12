@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/a-igreja-de-madeira-de-heddal-a-maior-stavkirke-da-noruega-o-troll-que-a-construiu-em-tres-dias-e-o-ano-que-ninguem-sabe.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor mørk trekirke med flere trappede tak og et spiss tårn, på en grunnmur av stein, i en grønn norsk dal; ved inngangen en utskåret tredør, og ved siden av ser en liten gruppe bygdefolk opp mot taket; i bakgrunnen silhuetten av et kraftig troll som står mellom trærne."
 fontes:
   - "Engelsk Wikipedia: «Heddal Stave Church» (datering, størrelse, restaureringer, sagn)"

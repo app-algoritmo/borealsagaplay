@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/pedra-sabao-as-panelas-que-os-nordicos-levaram-para-o-atlantico-e-a-pedreira-de-catpund-na-shetland.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma pedreira à beira de um riacho nas ilhas Shetland, com um homem de túnica de lã e gorro talhando com um cinzel uma vasilha redonda ainda presa à rocha cinzenta; ao lado, vasilhas prontas empilhadas e outras apenas desbastadas, sob um céu claro e colinas verdes sem árvores."
 fontes:
   - "Obras de referência sobre a pedreira de Catpund (Dunrossness, Shetland): marcas de vasilhas, escavações de 1988, material, datação"

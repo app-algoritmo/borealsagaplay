@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/latrabjarg-e-o-resgate-de-1947-o-paredao-de-440-metros-nos-fiordes-do-oeste-da-islandia-e-a-tripulacao-da-traineira-dhoon.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um penhasco altíssimo e escuro sobre um mar revolto, coberto de neve e gelo, no noroeste da Islândia; no alto, fazendeiros com cordas grossas amarradas na cintura descem a face de rocha; embaixo, entre as ondas, um pequeno navio de pesca encalhado entre pedras e marinheiros agarrados a um cabo; no fundo, aves marinhas e uma noite de neve."
 fontes:
   - "Wikipédia em inglês: «Látrabjarg» (medidas, aves)"

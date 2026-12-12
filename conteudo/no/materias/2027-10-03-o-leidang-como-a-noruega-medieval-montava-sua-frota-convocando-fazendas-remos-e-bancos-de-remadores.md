@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/o-leidang-como-a-noruega-medieval-montava-sua-frota-convocando-fazendas-remos-e-bancos-de-remadores.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en norsk kyst i daggry, med et varslingsbål tent på en haug og bønder med økser og skjold som kommer ned stier til stranden; der lastes et langt krigsskip med høy stavn med proviant av menn i enkle kjortler, og rekker av tomme tofter venter på mannskapet."
 fontes:
   - "Oppslagsverk om leidangen (leiðangr) og skipreidene"

@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/caca-de-aves-nos-penhascos-das-faroe-os-homens-descidos-por-corda-as-redes-de-puffins-e-a-partilha-do-que-se-pega.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um penhasco vertical nas Ilhas Faroe sobre um mar agitado, com um homem de gorro de lã pendurado numa longa corda de cânhamo, segurando uma rede de cabo longo para pegar aves de peito branco que voam à altura dele; no topo, um grupo de homens segura a corda e, mais abaixo, sobre uma saliência de grama, puffins de bico colorido e ovos num ninho, sob nuvens baixas."
 fontes:
   - "Artigo científico sobre a caça de aves nas Faroe (Fróðskaparrit), com técnicas, espécies, partilha de caça e registros legais de 1741 a 1873"

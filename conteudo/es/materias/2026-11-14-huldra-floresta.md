@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-14
 imagem: "/estatico/img/materias/huldra-floresta.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer de cabello largo y vestido largo, de espaldas, en un bosque de abetos al atardecer, con la punta de una cola de vaca asomando bajo el borde del vestido"
 fontes:
   - "Peter Christen Asbjørnsen, colecciones de cuentos y leyendas sobre los huldrefolk (década de 1840)"

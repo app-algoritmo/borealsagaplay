@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-17
 imagem: "/estatico/img/materias/galloway-hoard-tesouro-escocia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un campo verde de pasto en Escocia con un hombre agachado junto a un detector de metales, sacando de la tierra un pesado brazalete de plata; al lado, una pequeña zanja profunda muestra un vaso de plata cincelado envuelto en tela, con una tapa, y, al fondo, colinas bajas y nubes de lluvia sobre una iglesia de piedra."
 fontes:
   - "Obras de referencia sobre «Galloway Hoard» (hallazgo en 2014, contenido, vaso de Asia Occidental, adquisición en 2017, preguntas abiertas)"

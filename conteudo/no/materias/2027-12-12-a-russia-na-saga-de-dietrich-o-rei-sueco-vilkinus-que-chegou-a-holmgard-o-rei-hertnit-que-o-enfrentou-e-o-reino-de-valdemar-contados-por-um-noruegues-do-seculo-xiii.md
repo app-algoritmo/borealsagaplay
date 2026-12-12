@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/a-russia-na-saga-de-dietrich-o-rei-sueco-vilkinus-que-chegou-a-holmgard-o-rei-hertnit-que-o-enfrentou-e-o-reino-de-valdemar-contados-por-um-noruegues-do-seculo-xiii.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en trebygd by ved en innsjøbredd ved daggry, med lave tårn av tømmer og en kai full av langskip med høy stavn, krigere i ullkapper som går ned fra et skip under et blått banner og en stor torvtekt hall på toppen av en høyde, med tåke over vannet."
 fontes:
   - "Þiðreks saga af Bern, oppsummering av kapittel 21 til 38 om Vilkinus, Hertnit, Osantrix og arvingene deres"

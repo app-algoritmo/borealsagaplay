@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/a-sjora-ou-havsra-a-dona-do-mar-na-tradicao-sueca-as-focas-que-lhe-pertenciam-a-carta-do-paroco-broman-e-o-que-se-oferecia-a-ela.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en kyst med steinete holmer i Østersjøen i skumringen, med en kvinne med svært langt hår og blek hud som sitter på en klippe ved vannkanten og gløder svakt, en liten robåt med to fiskere i det fjerne, noen nysgjerrige seler i vannet og rolige bølger under en blå og gyllen himmel."
 fontes:
   - "Oppslagsverk på engelsk, artikkel «Havsrå», med Olof Bromans brev fra 1707 og beretningene fra Hälsingland og Bohuslän"

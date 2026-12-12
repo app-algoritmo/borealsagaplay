@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/a-carta-das-ovelhas-de-1298-o-documento-mais-antigo-das-ilhas-faroe.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un pergamino abierto sobre una mesa de madera en una casa de turba de las Islas Feroe, con ovejas de orejas marcadas junto a la ventana, una pluma y una balanza, a la luz de una lámpara de aceite."
 fontes:
   - "Obras de referencia en inglés, artículo «Sheep Letter»"

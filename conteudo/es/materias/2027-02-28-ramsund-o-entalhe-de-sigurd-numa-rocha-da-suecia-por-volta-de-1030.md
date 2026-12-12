@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-28
 imagem: "/estatico/img/materias/ramsund-entalhe-de-sigurd.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una gran roca lisa y gris en un bosque de abedules, con una banda de serpiente grabada en curva y, dentro de ella, escenas grabadas: un hombre junto a una hoguera con el dedo en la boca, pájaros sobre él, un caballo cargado y un cuerpo caído junto a una cabeza y herramientas de herrero."
 fontes:
   - "Obras de referencia sobre «Sigurd stones» (visión general, grabado de Ramsund, piedra de Gök, piedra de Drävle, otras piedras e imágenes)"

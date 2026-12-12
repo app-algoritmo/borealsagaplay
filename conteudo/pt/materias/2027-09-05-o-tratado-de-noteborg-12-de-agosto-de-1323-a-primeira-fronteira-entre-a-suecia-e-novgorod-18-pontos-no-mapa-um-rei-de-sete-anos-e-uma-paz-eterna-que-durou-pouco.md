@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/o-tratado-de-noteborg-12-de-agosto-de-1323-a-primeira-fronteira-entre-a-suecia-e-novgorod-18-pontos-no-mapa-um-rei-de-sete-anos-e-uma-paz-eterna-que-durou-pouco.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma pequena fortaleza de pedra numa ilha rochosa de um rio largo, no fim do verão, onde, numa mesa de madeira ao ar livre, representantes suecos e russos de capas pesadas assinam e selam dois pergaminhos lado a lado; atrás deles, um estandarte azul liso e outro vermelho, e barcos de remo esperam na margem."
 fontes:
   - "Obras de referência sobre o \"Tratado de Nöteborg\" (data, partes, 18 pontos da fronteira, duração, versões em três línguas, debates sobre o norte da linha)"

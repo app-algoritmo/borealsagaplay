@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/sigurd-slembe-o-diacono-pretendente-que-matou-harald-gille-dormindo-em-1136-fugindo-pela-floresta-noruega-ate-holmengra.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração noturna de um homem de capuz, com roupa escura de diácono sob a capa, correndo por uma floresta de pinheiros noruegueses com uma tocha apagada na mão; atrás dele, ao longe, luzes de soldados com lanças, e um fiorde prateado sob a lua."
 fontes:
   - "Snorri Sturluson, Heimskringla; Fagrskinna e Morkinskinna, que usam a saga perdida Hryggjarstykki, de Eiríkr Oddsson"

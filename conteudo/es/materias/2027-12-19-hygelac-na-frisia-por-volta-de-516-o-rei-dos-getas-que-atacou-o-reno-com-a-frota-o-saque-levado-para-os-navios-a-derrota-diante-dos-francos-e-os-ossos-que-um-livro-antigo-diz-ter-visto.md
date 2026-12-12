@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/hygelac-na-frisia-por-volta-de-516-o-rei-dos-getas-que-atacou-o-reno-com-a-frota-o-saque-levado-para-os-navios-a-derrota-diante-dos-francos-e-os-ossos-que-um-livro-antigo-diz-ter-visto.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un río ancho de orillas bajas con drakkars de proa alta varados en la orilla, hombres cargando sacos y fardos en las cubiertas, soldados francos con escudos redondos llegando por un campo al fondo y una isla plana con enormes huesos blancos en la arena."
 fontes:
   - "Texto de referencia sobre Hygelac, con los pasajes de Gregorio de Tours, del Liber Historiae Francorum y del Liber Monstrorum"

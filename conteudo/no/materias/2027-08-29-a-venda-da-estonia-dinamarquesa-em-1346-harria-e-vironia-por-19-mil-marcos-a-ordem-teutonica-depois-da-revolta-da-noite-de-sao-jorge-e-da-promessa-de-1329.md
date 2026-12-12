@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/a-venda-da-estonia-dinamarquesa-em-1346-harria-e-vironia-por-19-mil-marcos-a-ordem-teutonica-depois-da-revolta-da-noite-de-sao-jorge-e-da-promessa-de-1329.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en klippeknaus over en østersjøby sent på ettermiddagen, med en liten steinborg på toppen og en kirke med spisst tårn ved siden av; på borggården overleverer en sendebud i blå kappe et forseglet pergament til en ridder i hvit kappe med svart kors, mens skip med stripete seil losser tønner i havnen nedenfor."
 fontes:
   - "Oppslagsverk om «Danish Estonia» (salget i 1346, opprøret i 1343, Reval, bispedømmet i 1240, lübsk rett i 1248)"

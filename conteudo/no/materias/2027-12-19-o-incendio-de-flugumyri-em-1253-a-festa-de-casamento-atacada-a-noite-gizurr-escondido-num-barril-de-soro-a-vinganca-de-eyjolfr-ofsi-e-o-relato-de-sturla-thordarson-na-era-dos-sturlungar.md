@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/o-incendio-de-flugumyri-em-1253-a-festa-de-casamento-atacada-a-noite-gizurr-escondido-num-barril-de-soro-a-vinganca-de-eyjolfr-ofsi-e-o-relato-de-sturla-thordarson-na-era-dos-sturlungar.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor islandsk gård av torv og tre om natta, med taket i flammer, menn i mørke kapper med fakler på den snødekte tunet, kvinner og gjester som kommer ut døra og et stort åpent trekar i et hjørne med en mann skjult i det."
 fontes:
   - "Oppslagstekst om brannen på Flugumýri, basert på Íslendinga saga"

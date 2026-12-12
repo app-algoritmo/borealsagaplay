@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/geri-e-freki-os-dois-lobos-de-odin-que-comem-a-comida-da-mesa-do-deus.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de dois lobos grandes, um cinza e um marrom, sentados aos pés de um trono de madeira num salão com fogo, com um prato de carne diante deles e, ao lado do trono, uma taça de vinho na mão de uma figura de capa e chapéu de aba larga."
 fontes:
   - "*Grímnismál*, estrofe 19, na Edda poética (Codex Regius, cerca de 1270)"

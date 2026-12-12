@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-29
 imagem: "/estatico/img/materias/kullervo-rebanho.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un muchacho de cabello oscuro y ropa rústica parado en un claro del bosque finlandés al anochecer, con un pequeño cuerno en las manos, mientras lobos y osos de pelaje grisáceo salen de entre los árboles como un rebaño, bajo un cielo morado"
 fontes:
   - "Elias Lönnrot, *Kalevala* (1849), trad. Keith Bosley (Oxford University Press, 1989), runos 31 a 36"

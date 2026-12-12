@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/ole-lukoje-o-homem-do-sono-de-andersen-os-dois-guarda-chuvas-as-sete-noites-de-hjalmar-e-o-irmao-chamado-morte.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en liten smilende gammel mann i en brodert silkefrakk, som sniker seg på tå i sokkene gjennom rommet til en sovende gutt, med en stor åpen paraply full av fargerike bilder over sengen, blomsterpotter i vinduet og en hvit måne på nattehimmelen."
 fontes:
   - "Hans Christian Andersen, «Ole Lukøje», i Eventyr, fortalte for Børn. Ny Samling. Tredie Hefte, 1841"

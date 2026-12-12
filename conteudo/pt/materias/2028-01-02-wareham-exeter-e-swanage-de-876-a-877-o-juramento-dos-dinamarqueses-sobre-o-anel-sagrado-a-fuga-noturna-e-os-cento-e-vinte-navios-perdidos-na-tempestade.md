@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/wareham-exeter-e-swanage-de-876-a-877-o-juramento-dos-dinamarqueses-sobre-o-anel-sagrado-a-fuga-noturna-e-os-cento-e-vinte-navios-perdidos-na-tempestade.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma costa de falésias brancas no sul da Inglaterra em tempestade, com ondas altas quebrando contra rochas, vários navios vikings de proa entalhada virando e se partindo ao fundo, um grupo de guerreiros dinamarqueses de escudos redondos olhando da praia e nuvens negras baixas sobre o mar."
 fontes:
   - "Texto de referência sobre Alfredo, o Grande, e as campanhas de 876 a 878"

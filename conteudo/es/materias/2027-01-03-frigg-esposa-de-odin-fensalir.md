@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-03
 imagem: "/estatico/img/materias/frigg-esposa-odin-fensalir.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una diosa nórdica madura, de manto azul y toca blanca, sentada en un salón de madera a la luz de una chimenea, con una rueca al lado y una caja de fresno en el regazo de una criada arrodillada; al fondo, por la ventana, una rama de muérdago sobre la nieve y, en un banco alto, una figura de un solo ojo que observa el mundo."
 fontes:
   - "Obras de referencia sobre «Frigg» (nombres, viernes, Origo Gentis Langobardorum, Pablo el Diácono, Merseburgo, Edda poética, Edda prosaica, Ynglinga saga, Völsunga saga, criadas, Frigg y Freyja)"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/pente-de-vimose-harja-runas-mais-antigas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un peine de hueso de dientes finos con runas grabadas en el lomo, junto a una hebilla de bronce, una pieza de contera de vaina y una punta de lanza, dispuestos sobre un paño oscuro en la mesa de un arqueólogo, con una lupa al lado."
 fontes:
   - "Obras de referencia en inglés, artículo «Vimose inscriptions» (lista de objetos, fechas y lecturas)"

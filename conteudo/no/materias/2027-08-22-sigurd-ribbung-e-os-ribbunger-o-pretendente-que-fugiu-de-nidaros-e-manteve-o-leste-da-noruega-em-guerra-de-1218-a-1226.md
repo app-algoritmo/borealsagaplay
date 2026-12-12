@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/sigurd-ribbung-e-os-ribbunger-o-pretendente-que-fugiu-de-nidaros-e-manteve-o-leste-da-noruega-em-guerra-de-1218-a-1226.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en snødekt furuskog på Østlandet ved daggry, der en ung mann i mørkegrønn kappe og en gruppe menn i skinnbrynjer går på rekke langs en sti med buer på ryggen, mens røyken fra en gård og en grå fjord skimtes i det fjerne."
 fontes:
   - "Sturla Þórðarson, Hákonar saga Hákonarsonar (1264–65), hovedkilden om Sigurd Ribbung"

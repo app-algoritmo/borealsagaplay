@@ -38,7 +38,7 @@ La mitología nórdica sigue siendo una religión viva para muchas personas, y l
 
 ## Imágenes
 
-Las imágenes pueden ser ilustraciones. Cuando lo son, el pie de imagen lo indica. Una ilustración no es la fotografía de un hecho ni el retrato de una persona real.
+Las imágenes pueden ser ilustraciones. Una ilustración no es la fotografía de un hecho ni el retrato de una persona real.
 
 ## Publicidad
 

@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/karlamagnus-saga-os-dez-ramos-da-saga-de-carlos-magno-compilada-na-noruega.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor konge med hvitt skjegg og gullkrone som sitter på en steintrone, med et sverd i hånden og tolv riddere i ulike rustninger på rad foran seg, i en steinsal med ti spyd i forskjellige farger lent mot bakveggen, glassmalerier høyt oppe og en norrøn skriver i et hjørne som skriver i en kodeks."
 fontes:
   - "Constance B. Hieatt (overs.), Karlamagnús saga: The Saga of Charlemagne and His Heroes (Pontifical Institute of Mediaeval Studies, Toronto, 1975–1980)"

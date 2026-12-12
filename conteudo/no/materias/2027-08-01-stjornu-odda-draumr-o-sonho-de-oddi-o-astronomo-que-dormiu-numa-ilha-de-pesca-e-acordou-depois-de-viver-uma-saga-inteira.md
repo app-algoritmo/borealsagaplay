@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/stjornu-odda-draumr-o-astronomo-oddi-dormindo-em-flatey-e-o-sonho-do-rei-geirvidr.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en norrøn mann i middelalder som sover under et ly av stein og torv på en liten fiskeøy på Island, før daggry, med en himmel full av stjerner, og over ham, i en drømmesky, en ung konge i rød kappe på en haug med en skald ved siden av, og høystavnede skip på havet bak."
 fontes:
   - "Stjörnu-Odda draumr, i Þórhallur Vilmundarson og Bjarni Vilhjálmsson (utg.), Harðar saga, Íslenzk fornrit XIII (Reykjavík, 1991)"

@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/svartebok-o-livro-negro-noruegues-de-feiticos-vinjeboka-sob-o-piso-da-igreja-e-o-mago-cyprianus.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um livrinho de capa escura e páginas amareladas aberto sobre uma tábua de madeira, com símbolos e uma espada desenhada à tinta, uma vela ao lado, a viga de uma igreja de madeira ao fundo e sombra espessa nos cantos."
 fontes:
   - "Verbete \"svartebok\" da Store norske leksikon sobre os livros de feitiços noruegueses, Vinjeboka e Cyprianus"

@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/a-segunda-expedicao-do-fram-em-1898-1902-otto-sverdrup-passa-quatro-invernos-no-artico-canadense-mapeia-ilhas-que-ninguem-tinha-visto-e-volta-com-o-navio-e-a-tripulacao-quase-inteiros.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um navio de casco largo e três mastros preso numa baía de gelo, com tendas e pilhas de caixas e toras de madeira na praia, homens de roupas pesadas empilhando toras ao lado do casco, trenós com cães ao fundo e montanhas de gelo e rocha escura sob um céu claro de inverno."
 fontes:
   - "Wikipédia, verbete «Otto Sverdrup»"

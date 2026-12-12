@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-21
 imagem: "/estatico/img/materias/jolasveinar-treze-rapazes.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una ventana islandesa de invierno con un zapato en el alféizar; fuera, una fila de trece hombrecillos con gorro y chaqueta de lana, cada uno con un objeto robado, como una salchicha, una vela y un cuenco, bajo un cielo de nieve."
 fontes:
   - "Jóhannes úr Kötlum, Jólin koma (1932)"

@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/hallgerdr-langbrok-cabelo-longo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en høy kvinne med så langt hår at det dekker skuldrer og rygg, som står foran en tredør med armene i kors, mens en mann i lett rustning ser på henne fra den andre siden av en svakt opplyst hall."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Hallgerðr Höskuldsdóttir», med Landnámabók og Njåls saga"

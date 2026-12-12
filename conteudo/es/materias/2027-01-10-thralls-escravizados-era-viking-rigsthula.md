@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-10
 imagem: "/estatico/img/materias/thralls-escravizados-era-viking.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una granja nórdica a primera hora de la mañana, con una casa larga de turba y madera, donde una mujer ordeña una vaca en un corral y un hombre de túnica sencilla conduce un pequeño rebaño de ovejas por la ladera húmeda; a lo lejos, un hombre de capa azul observa desde la puerta de la casa, y hay nubes bajas sobre un fiordo."
 fontes:
   - "Obras de referencia sobre «Thrall» (definición y orden social según la Rígsþula, orígenes, trabajo, liberación, leysingi, fin de la esclavitud)"

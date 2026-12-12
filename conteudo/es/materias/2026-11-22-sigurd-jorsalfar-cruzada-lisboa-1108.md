@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-22
 imagem: "/estatico/img/materias/sigurd-cruzada.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una flota de drakares de velas rayadas pasando ante una costa rocosa y soleada con una ciudad fortificada en la colina, mientras un joven rey de manto rojo y corona sencilla observa desde la proa del primer barco, con la cabeza de dragón dorada al frente"
 fontes:
   - "Snorri Sturluson, *Heimskringla*, *Sigurðar saga Jórsalafara* (hacia 1230)"

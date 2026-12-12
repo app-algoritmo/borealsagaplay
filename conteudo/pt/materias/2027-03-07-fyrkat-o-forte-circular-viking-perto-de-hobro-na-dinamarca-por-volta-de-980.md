@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-07
 imagem: "/estatico/img/materias/fyrkat-forte-circular.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Vista aérea de um forte circular de terra e madeira cercado de campos verdes, com duas estradas de tábuas em cruz dividindo o círculo em quatro partes, cada uma com quatro casas compridas dispostas em quadrado; ao fundo, um fiorde calmo ao entardecer."
 fontes:
   - "Verbete \"Fyrkat\", obra de referência"

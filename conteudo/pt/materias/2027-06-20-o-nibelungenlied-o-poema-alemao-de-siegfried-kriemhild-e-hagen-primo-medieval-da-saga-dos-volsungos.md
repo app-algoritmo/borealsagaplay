@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/o-nibelungenlied-siegfried-kriemhild-e-o-tesouro-dos-nibelungos.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um herói de capa curta junto a um rio largo ao entardecer, com uma rainha de vestido vermelho chorando ao lado, um guerreiro de elmo sombrio observando atrás de uma árvore e um baú de ouro meio afundado na margem."
 fontes:
   - "Obras de referência em inglês, artigo \"Nibelungenlied\""

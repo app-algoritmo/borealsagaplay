@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/o-voo-de-tryggve-gran-sobre-o-mar-do-norte-em-1914-um-monoplano-fragil-sai-da-escocia-voa-por-horas-sem-terra-a-vista-e-pousa-num-campo-perto-de-stavanger.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et lite monoplan med vinger av stoff og trerammer som flyr over et grått og urolig hav, med en flyger i hjelm og briller i den åpne cockpiten, lave skyer foran, en tynn stripe grønn og steinete kyst som dukker opp langt unna og et lite skip sett nedenfra."
 fontes:
   - "Wikipedia, oppslaget «Tryggve Gran»"

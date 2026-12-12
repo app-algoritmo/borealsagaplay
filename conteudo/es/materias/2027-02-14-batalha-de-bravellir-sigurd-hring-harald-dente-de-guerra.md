@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-14
 imagem: "/estatico/img/materias/batalha-de-bravellir-exercitos.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una vasta llanura bajo un cielo tormentoso, con dos grandes ejércitos de lanzas y escudos redondos encontrándose, un viejo rey en un carro con una espada en cada mano y, al fondo, una bahía con un gran número de barcos largos; una figura de sombrero ancho observa desde una colina."
 fontes:
   - "Obras de referencia sobre «Battle of Brávellir» (relatos de Saxo, Sögubrot y Hervarar saga, cifras, lugar, historicidad)"

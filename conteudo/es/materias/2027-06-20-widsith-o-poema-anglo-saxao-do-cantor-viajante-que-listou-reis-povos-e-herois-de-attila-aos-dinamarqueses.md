@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/widsith-o-poema-do-cantor-viajante-do-exeter-book.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un cantor anglosajón con capa verde y un arpa, ante un rey sentado en un gran salón de madera, con un anillo de oro en el brazo extendido y un mapa antiguo dibujado a tinta en la pared del fondo."
 fontes:
   - "Obras de referencia en inglés, artículo «Widsith»"

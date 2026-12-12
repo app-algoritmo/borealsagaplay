@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/a-muralha-de-valdemar-na-danevirke-o-muro-de-cerca-de-7-metros-que-valdemar-i-ergueu-sobre-o-velho-aterro-e-os-30-quilometros-de-defesa-que-a-dinamarca-guardou-por-seculos.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una larga muralla de ladrillos rojos y piedras sobre un gran terraplén de tierra cubierto de hierba, que cruza una llanura verde al atardecer, con contrafuertes regulares y una base de grandes bloques de granito; en primer plano, dos albañiles de delantales de cuero asientan ladrillos con ayuda de un andamio de madera, y al fondo, un río sinuoso y un cielo dorado."
 fontes:
   - "Obras de referencia sobre «Danevirke» (fases de construcción, dendrocronología, dimensiones, Muralla de Valdemar, Unesco, 1864)"

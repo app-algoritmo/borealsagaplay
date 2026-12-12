@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-21
 imagem: "/estatico/img/materias/aurora-boreal.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un cielo nocturno de invierno con cortinas ondulantes de luz verde y violeta sobre un paisaje nevado, con un pequeño zorro claro corriendo en lo alto de una colina y levantando chispas con la cola, una tienda sami a lo lejos y personas de pie en silencio mirando hacia arriba"
 fontes:
   - "Autor desconocido, *Konungs skuggsjá* (*El Espejo del Rey*, Noruega, hacia 1250; traducción inglesa de Laurence M. Larson, 1917)"

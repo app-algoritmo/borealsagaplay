@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/jarrow-794-o-segundo-ataque-viking-a-um-mosteiro-ingles-que-terminou-em-navios-destruidos-e-invasores-mortos.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma foz de rio na costa da Nortúmbria ao entardecer, com um mosteiro de pedra de torre baixa na margem e monges correndo em direção a um barco; no rio, navios vikings de proa esculpida inclinados por uma tempestade, com ondas altas e remos quebrados, enquanto guerreiros lutam na lama da margem."
 fontes:
   - "Crônica Anglo-Saxônica, anos 793, 794 e 795 (edição de Whitelock e tradução do Projeto Avalon)"

@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-13
 imagem: "/estatico/img/materias/aino-lago-kalevala.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en jente i lys kjole og lyse fletter som gråter, sittende på en stein ved kanten av en nordisk innsjø i skumringen, med bjerketrær i bakgrunnen; i vannet hopper en liten sølvfarget fisk nær en gammel grånet mann som sitter i en båt med en fiskestang i hånden."
 fontes:
   - "Elias Lönnrot, *Kalevala* (1835, gammel utgave; 1849, endelig utgave), Runo 4"

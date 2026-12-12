@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/a-arvore-guardia-da-fazenda-o-vardtrad-do-patio-sueco-o-espirito-que-vivia-nela-o-leite-derramado-na-quinta-a-noite-o-carvalho-de-mil-anos-de-mollestad-e-o-sobrenome-que-veio-de-uma-tilia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un patio de granja de madera roja al atardecer, con un tilo enorme de copa redonda en el centro, un cuenco de leche y una jarra de cerveza dejados al pie del tronco, una mujer con pañuelo blanco y delantal arrodillada al lado y una tenue luz de lámpara en la ventana de la casa del fondo."
 fontes:
   - "Caroline Brattberg, tesis de la Universidad de Lund (2025) sobre vårdträd en Småland, Skåne y Blekinge, con 77 relatos del archivo de folclore de Lund (1914 a 1957)"

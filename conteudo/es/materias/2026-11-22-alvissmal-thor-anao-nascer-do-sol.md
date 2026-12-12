@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-22
 imagem: "/estatico/img/materias/alvissmal-anao.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un salón de piedra, de noche, con un dios enorme de barba pelirroja y martillo en la cintura sentado a la mesa, ante un enano pálido de manto oscuro que gesticula; por la puerta abierta entran los primeros rayos dorados del amanecer"
 fontes:
   - "*Alvíssmál*, en la *Edda poética* (Codex Regius, h. 1270)"

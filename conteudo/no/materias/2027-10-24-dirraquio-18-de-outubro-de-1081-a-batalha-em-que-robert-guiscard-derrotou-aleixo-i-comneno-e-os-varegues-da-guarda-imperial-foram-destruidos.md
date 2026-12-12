@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/dirraquio-18-de-outubro-de-1081-a-batalha-em-que-robert-guiscard-derrotou-aleixo-i-comneno-e-os-varegues-da-guarda-imperial-foram-destruidos.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en høstslette foran en befestet by ved havet, med to store rekker av soldater som møtes; på den ene siden normanniske riddere i ringbrynje med senkede lanser, på den andre menn med økser med langt skaft og runde skjold foran keiserens linje; i bakgrunnen skip i bukten og en liten kirke."
 fontes:
   - "Engelsk Wikipedia: «Battle of Dyrrhachium (1081)»"

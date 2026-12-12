@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-21
 imagem: "/estatico/img/materias/seidr-volva-roca-ritual.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer de manto azul oscuro sentada en una plataforma elevada dentro de un salón, sosteniendo un bastón con la punta en forma de cesto y adornado de metal, mientras jóvenes mujeres cantan alrededor y la luz de una hoguera tiembla en las paredes de madera."
 fontes:
   - "norse-mythology.org, «Seiðr» (la palabra, la práctica, Eiríks saga rauða, Freyja, Odín, argr, Neil Price)"

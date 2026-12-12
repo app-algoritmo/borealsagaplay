@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/as-baladas-de-marsk-stig-e-os-piratas-de-hjelm-o-marechal-dinamarques-fora-da-lei-a-ilha-fortificada-no-kattegat-as-duas-versoes-da-balada-e-o-que-as-escavacoes-sugerem.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma pequena ilha fortificada e rochosa no mar cinzento ao amanhecer, com uma torre de pedra e uma paliçada de madeira, navios de guerra de vela quadrada ancorados em volta, homens de capacete carregando barris para um barco e uma nuvem de tempestade se aproximando."
 fontes:
   - "Texto de referência sobre Marsk Stig e as baladas que levam seu nome"

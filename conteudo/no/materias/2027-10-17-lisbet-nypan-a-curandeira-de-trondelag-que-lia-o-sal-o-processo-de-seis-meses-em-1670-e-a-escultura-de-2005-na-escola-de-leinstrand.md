@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/lisbet-nypan-a-curandeira-de-trondelag-que-lia-o-sal-o-processo-de-seis-meses-em-1670-e-a-escultura-de-2005-na-escola-de-leinstrand.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et norsk tømmerkjøkken på en gård, med en kvinne i hvitt skaut stående foran et trebord med en liten skål salt og en lukket bønnebok; ved siden av henne en gråskjegget mann med hatten i hånden; gjennom vinduet en grønn eng og fjerne åser."
 fontes:
   - "Wikipedia på engelsk: «Lisbeth Nypan»"

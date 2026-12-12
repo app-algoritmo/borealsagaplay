@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-18
 imagem: "/estatico/img/materias/halldor-snorrason-e-o-rei-harald.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um grande salão norueguês à noite, onde um islandês de capa simples aponta uma espada ao pescoço de um rei na cama, enquanto uma rainha, com um anel na mão, o observa de pé ao lado."
 fontes:
   - "Obras de referência em inglês, artigo \"The Tale of Halldor Snorrason II\" (Halldórs þáttr Snorrasonar inn síðari), conservado na Morkinskinna"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/torrfisk-o-bacalhau-seco-das-lofoten-os-barcos-ate-bergen-e-o-naufrago-italiano-que-o-comeu-em-rost.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una playa en las islas Lofoten, en Noruega, con grandes armazones de troncos de abedul llenos de bacalaos abiertos en canal secándose al viento; hombres con gorro y abrigos de lana cuelgan pescado, una embarcación de pesca de vela cuadrada está en el agua al fondo, y montañas empinadas y nevadas rodean la bahía bajo un cielo despejado."
 fontes:
   - "Obras de referencia noruegas sobre «tørrfisk» (producción, secado, comercio, historia)"

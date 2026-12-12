@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-14
 imagem: "/estatico/img/materias/grogaldr-nove-feiticos.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un joven ante un túmulo funerario cubierto de nieve al anochecer; del túmulo se alza la figura pálida de una mujer que canta, con nueve pequeños símbolos de luz flotando a su alrededor, y al fondo un sendero sube por la montaña."
 fontes:
   - "Grógaldr, estrofas 6 a 14, Edda poética (traducción de Lee M. Hollander, 1962)"

@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/o-haltija-na-tradicao-finlandesa-o-guardiao-da-terra-da-casa-e-da-agua-e-as-oferendas-de-pao-agua-moedas-e-carvao-antes-de-construir-num-lugar-novo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en skogstomt i Finland tidlig på høsten, med en liten tømmerhytte som ennå er under bygging, en brødskål og en vannkanne på en lav stein, noen mynter og litt kull ved siden av, en stor innsjø i bakgrunnen og en liten, gjennomsiktig skikkelse med rød lue nesten skjult mellom trærne."
 fontes:
   - "Oppslagsverk på engelsk, artikkel «Haltija», med kategoriene og offergavene til jordas haltija"

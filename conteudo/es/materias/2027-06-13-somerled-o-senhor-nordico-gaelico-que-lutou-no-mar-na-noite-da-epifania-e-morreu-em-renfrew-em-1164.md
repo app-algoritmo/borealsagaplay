@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/somerled-o-senhor-nordico-gaelico-da-batalha-naval-de-1156.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una batalla naval nocturna entre dos grupos de barcos con proa de cabeza de dragón, en un mar oscuro iluminado por antorchas, con un guerrero con yelmo y escudo redondo en la proa del barco delantero y montañas escocesas al fondo."
 fontes:
   - "Obras de referencia en inglés, artículo «Somerled»"

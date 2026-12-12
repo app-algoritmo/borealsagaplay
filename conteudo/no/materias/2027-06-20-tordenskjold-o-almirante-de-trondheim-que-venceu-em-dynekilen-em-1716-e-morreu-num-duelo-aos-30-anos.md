@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/tordenskjold-o-almirante-de-trondheim-que-venceu-em-dynekilen-em-1716-e-morreu-num-duelo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av to fregatter og mindre treskip som seiler inn i en trang, steinete fjord, med kanoner som skyter mot lasteskip med lyse seil som ligger for anker ved kysten, røyk i luften og en ung offiser i blå frakk på baugen som peker framover."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Peter Wessel Tordenskjold»"

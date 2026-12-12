@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-04
 imagem: "/estatico/img/materias/ilmarinen-noiva-de-ouro.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un herrero con delantal de cuero ante una fragua encendida, mirando una estatua de una joven de cabello dorado y cabeza de plata acostada en un lecho de pieles, en un taller oscuro lleno de brasas, con fuelles de cuero al lado."
 fontes:
   - "Elias Lönnrot, Kalevala (edición de 1849), runa 37, traducción inglesa de John Martin Crawford (1888, Standard Ebooks)"

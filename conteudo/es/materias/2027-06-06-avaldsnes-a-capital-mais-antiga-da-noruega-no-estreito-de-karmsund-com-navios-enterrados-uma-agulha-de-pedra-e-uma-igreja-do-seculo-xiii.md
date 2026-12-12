@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/avaldsnes-a-sede-de-harald-cabelo-belo-no-estreito-de-karmsund.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un estrecho de mar gris azulado visto desde una colina, con una pequeña iglesia medieval de piedra y una aguja de piedra alta e inclinada junto a ella, mientras un barco largo de vela cuadrada pasa por el canal y, en primer plano, un gran montículo de tierra cubierto de hierba."
 fontes:
   - "Obras de referencia en inglés, artículo «Avaldsnes»"

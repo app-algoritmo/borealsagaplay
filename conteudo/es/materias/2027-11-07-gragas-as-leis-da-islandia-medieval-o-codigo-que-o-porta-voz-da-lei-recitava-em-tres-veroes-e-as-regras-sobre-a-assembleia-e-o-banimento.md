@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/gragas-as-leis-da-islandia-medieval-o-codigo-que-o-porta-voz-da-lei-recitava-em-tres-veroes-e-as-regras-sobre-a-assembleia-e-o-banimento.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una gran llanura de lava y hierba con un acantilado bajo al fondo, donde un hombre con capa de lana y barba, de pie sobre una roca elevada, recita ante una multitud de hombres y mujeres sentados en el suelo y de pie alrededor, entre tiendas de turba y piedra; un pergamino abierto aparece en primer plano sobre una piedra, bajo un cielo de verano con nubes claras."
 fontes:
   - "Laws of Early Iceland: Grágás, traducción de Andrew Dennis, Peter Foote y Richard Perkins (University of Manitoba Press, 1980), disponible en el proyecto Canadian Mysteries"

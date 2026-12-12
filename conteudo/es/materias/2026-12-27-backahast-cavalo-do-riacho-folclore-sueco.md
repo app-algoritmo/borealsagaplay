@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-27
 imagem: "/estatico/img/materias/backahast-cavalo-riacho.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un arroyo de bosque sueco cubierto de niebla al amanecer, con un caballo blanco majestuoso parado en la orilla, la crin mojada y los ojos claros; a su lado, un niño de blusa roja le tiende la mano, y en el agua, detrás, se reflejan ramas y una silueta oscura que parece un hombre con un violín."
 fontes:
   - "Obras de referencia sobre «Neck (water spirit)» (nombres, bäckahäst, Noruega e islas Feroe, creencias cristianas, incertidumbres)"

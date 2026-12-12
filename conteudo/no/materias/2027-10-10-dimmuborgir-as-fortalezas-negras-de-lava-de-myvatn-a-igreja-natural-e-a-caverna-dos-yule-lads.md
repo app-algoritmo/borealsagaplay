@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/dimmuborgir-as-fortalezas-negras-de-lava-de-myvatn-a-igreja-natural-e-a-caverna-dos-yule-lads.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et felt med mørke lavaformasjoner med høye søyler, buer og huler på askefarget grunn, ved siden av en stor blå innsjø i Nord-Island; i midten en høy hule åpen i begge ender, med hvelvet tak som i en gotisk kirke; en liten gruppe besøkende går på en merket sti mellom steinene."
 fontes:
   - "Guide to Iceland (Reginas blogg): tekst om Dimmuborgir, lavaformasjonene, Kirkjan, stien og de islandske julenissene"

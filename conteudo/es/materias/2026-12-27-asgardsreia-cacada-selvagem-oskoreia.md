@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-27
 imagem: "/estatico/img/materias/asgardsreia-cacada-selvagem.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una noche de invierno sobre un valle noruego con una tormenta de nieve, donde una horda de jinetes de capas ondeantes cruza el cielo en caballos pálidos, con enormes perros corriendo delante y una mujer de largos cabellos al frente de la partida; abajo, una granja con las ventanas encendidas y un campesino de pie en la puerta, mirando hacia lo alto."
 fontes:
   - "Obras de referencia sobre «Wild Hunt» (formas escandinavas, primeras atestaciones, tesis de Grimm, debate académico)"

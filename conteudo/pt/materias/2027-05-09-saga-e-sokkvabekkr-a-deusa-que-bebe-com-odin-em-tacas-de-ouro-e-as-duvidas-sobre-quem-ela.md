@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/saga-sokkvabekkr-taca-de-ouro.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma mulher de manto claro e de um homem de capuz azul, sentados lado a lado num banco à beira de águas frias e escuras, cada um com uma taça de ouro na mão, sob um céu de fim de tarde com ondas batendo nas pedras ao redor."
 fontes:
   - "Obras de referência em inglês, artigo \"Sága and Sökkvabekkr\", com as passagens de Grímnismál, Gylfaginning e Skáldskaparmál e os estudos de Simek, Lindow, Grundy, Näsström e Grimm"

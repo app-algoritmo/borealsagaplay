@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/karlamagnus-saga-os-dez-ramos-da-saga-de-carlos-magno-compilada-na-noruega.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um grande rei de barba branca e coroa de ouro sentado num trono de pedra, com uma espada na mão e doze cavaleiros de armaduras diferentes em fila diante dele, num salão de pedra com dez lanças de cores distintas encostadas na parede de fundo, vitrais ao alto e um escriba nórdico a um canto escrevendo num códice."
 fontes:
   - "Constance B. Hieatt (trad.), Karlamagnús saga: The Saga of Charlemagne and His Heroes (Pontifical Institute of Mediaeval Studies, Toronto, 1975–1980)"

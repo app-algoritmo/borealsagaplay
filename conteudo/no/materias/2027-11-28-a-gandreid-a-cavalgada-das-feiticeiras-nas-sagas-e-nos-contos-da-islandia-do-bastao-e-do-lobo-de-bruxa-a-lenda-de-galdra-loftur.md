@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/a-gandreid-a-cavalgada-das-feiticeiras-nas-sagas-e-nos-contos-da-islandia-do-bastao-e-do-lobo-de-bruxa-a-lenda-de-galdra-loftur.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en mørkkledd skikkelse som flyr over et snøfelt om natten, ridende på en lang stav, med hårtjafser i vinden, en full måne bak, en liten torvgård nedenfor med et tent vindu, og to grå ulver som løper ved siden av, med lyse øyne og røykaktig ånde."
 fontes:
   - "Cleasby og Vigfusson, Icelandic-English Dictionary, oppslaget gand-reið"

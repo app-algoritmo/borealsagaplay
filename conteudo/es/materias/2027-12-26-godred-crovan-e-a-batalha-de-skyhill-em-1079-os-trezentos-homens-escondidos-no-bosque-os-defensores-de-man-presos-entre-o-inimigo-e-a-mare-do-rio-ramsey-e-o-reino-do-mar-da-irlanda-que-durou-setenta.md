@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/godred-crovan-e-a-batalha-de-skyhill-em-1079-os-trezentos-homens-escondidos-no-bosque-os-defensores-de-man-presos-entre-o-inimigo-e-a-mare-do-rio-ramsey-e-o-reino-do-mar-da-irlanda-que-durou-setenta.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una colina boscosa junto a un puerto pesquero de noche, con un barco vikingo de proa tallada varado en la playa, una línea de guerreros de escudos redondos escondidos entre los árboles, el estrecho río del puerto lleno por la marea y una luna baja sobre las aguas del mar de Irlanda."
 fontes:
   - "Texto de referencia sobre Godred Crovan, rey de Man y de las Islas"

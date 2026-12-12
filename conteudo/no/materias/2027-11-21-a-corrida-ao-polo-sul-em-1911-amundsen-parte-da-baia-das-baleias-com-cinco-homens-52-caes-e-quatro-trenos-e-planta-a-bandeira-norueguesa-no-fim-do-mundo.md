@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/a-corrida-ao-polo-sul-em-1911-amundsen-parte-da-baia-das-baleias-com-cinco-homens-52-caes-e-quatro-trenos-e-planta-a-bandeira-norueguesa-no-fim-do-mundo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av fem menn i pels- og ullklær og fire sleder trukket av mange hunder som løper over en hvit, flat slette, med lav sol til høyre, fjerne fjell og et lite telt langt unna, med et rødt, hvitt og blått tøyflagg på en trestang i snøen."
 fontes:
   - "Wikipedia, oppslaget «Amundsen's South Pole expedition»"

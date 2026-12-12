@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-28
 imagem: "/estatico/img/materias/ribe-craneo-com-runas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un fragmento de hueso de cráneo con un pequeño agujero, cubierto de runas talladas, apoyado sobre una mesa de madera en un puesto de mercado; al fondo, mercaderes y balanzas de pesar plata bajo un cielo pálido."
 fontes:
   - "Fragmento de cráneo de Ribe, hallado en una excavación en Ribe, Dinamarca, en 1973 y datado hacia 725"

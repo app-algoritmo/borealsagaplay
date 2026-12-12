@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/o-haltija-na-tradicao-finlandesa-o-guardiao-da-terra-da-casa-e-da-agua-e-as-oferendas-de-pao-agua-moedas-e-carvao-antes-de-construir-num-lugar-novo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un terreno de bosque en Finlandia a comienzos del otoño, con una pequeña cabaña de troncos todavía en construcción, un cuenco de pan y una jarra de agua sobre una piedra baja, unas monedas y carbón al lado, un gran lago al fondo y una pequeña figura translúcida de capucha roja casi escondida entre los árboles."
 fontes:
   - "Obras de referencia en inglés, artículo «Haltija», con las categorías y las ofrendas al haltija de la tierra"

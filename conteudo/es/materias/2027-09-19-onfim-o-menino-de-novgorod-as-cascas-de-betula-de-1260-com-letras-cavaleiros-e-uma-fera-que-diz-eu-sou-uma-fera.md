@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/onfim-o-menino-de-novgorod-as-cascas-de-betula-de-1260-com-letras-cavaleiros-e-uma-fera-que-diz-eu-sou-uma-fera.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un niño con túnica de lana y pelo corto, sentado a una mesa de madera en una casa de Nóvgorod, escribiendo con un estilete en un trozo de corteza de abedul; en la corteza aparecen letras del alfabeto cirílico, un jinete con lanza sobre un caballo y un hombre caído, y a su lado hay un montón de otras cortezas enrolladas y una vela, a la luz de la ventana."
 fontes:
   - "Artículo «Onfim wuz here: on the unlikely art of a medieval Russian boy» (Literary Hub), sobre las cortezas de abedul n.º 199–210"

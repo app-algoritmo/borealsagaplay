@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/elveskud-a-balada-dos-elfos-o-cavaleiro-que-cavalgava-para-o-proprio-casamento-a-danca-na-clareira-a-recusa-que-custou-a-vida-e-o-caminho-dos-versos-dinamarqueses-ate-o-rei-dos-elfos-de-goethe.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un claro de bosque al amanecer con niebla baja, un caballero de capa azul y botas de cuero sobre un caballo gris, un corro de mujeres con vestidos claros y cabello largo bailando sobre la hierba, una de ellas tendiendo la mano al caballero y grandes árboles oscuros alrededor."
 fontes:
   - "Entrada de referencia sobre Elveskud, con la síntesis del catálogo The Types of the Scandinavian Medieval Ballad y las versiones por país"

@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/thorlaksmessa-o-bispo-santo-da-islandia-e-a-vespera-do-natal-da-raia-fermentada.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma mesa islandesa de inverno com raia cozida, batatas, pão de centeio com manteiga e um copo de aguardente, ao lado de uma janela com neve e uma vela acesa, numa cozinha de madeira iluminada por lâmpadas quentes."
 fontes:
   - "Obras de referência em inglês, artigo \"Thorlak Thorhallsson\""

@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/glenmama-em-999-os-nordicos-de-dublin-e-os-leinsterenses-contra-brian-boru-a-debandada-pelos-vaus-do-liffey-e-a-cidade-saqueada-na-virada-do-ano.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um vale irlandês de inverno com colinas baixas e pasto gelado, guerreiros nórdicos de escudos redondos e irlandeses de túnicas e capas em fuga por um vau raso de rio, lanças e machados no ar, um forte de terra no alto de uma colina e a fumaça de uma cidade de madeira ao longe sob um céu cinzento."
 fontes:
   - "Anais do Ulster, entrada do ano de 999"

@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/gull-thoris-saga-thorir-o-chefe-que-trouxe-ouro-dos-dragoes-numa-caverna-do-norte-a-briga-com-os-vizinhos-por-causa-do-tesouro-e-o-boato-de-que-ele-virou-dragao.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um chefe nórdico de barba escura e capa de lã, com um machado numa mão e uma tocha na outra, entrando numa caverna de rocha negra no meio de montanhas nevadas, enquanto no fundo escuro brilha um monte de moedas e anéis de ouro e uma grande serpente com asas curtas ergue a cabeça, sob um céu de aurora esverdeada visto pela abertura da gruta."
 fontes:
   - "Wikipédia, verbete «Gull-Þóris saga»"

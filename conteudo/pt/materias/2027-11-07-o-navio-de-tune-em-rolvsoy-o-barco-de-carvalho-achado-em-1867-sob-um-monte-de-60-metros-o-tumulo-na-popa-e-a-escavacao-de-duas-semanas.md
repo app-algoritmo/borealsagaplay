@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/o-navio-de-tune-em-rolvsoy-o-barco-de-carvalho-achado-em-1867-sob-um-monte-de-60-metros-o-tumulo-na-popa-e-a-escavacao-de-duas-semanas.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um grande monte de terra coberto de grama num campo norueguês, com uma escavação aberta no topo deixando ver a proa e as tábuas de carvalho de um navio comprido enterrado em argila; no primeiro plano, homens do século XIX de casacos e chapéus, com pás e carrinhos de mão, e um senhor de barba anotando num caderno, sob céu nublado de outono."
 fontes:
   - "Store norske leksikon, verbete «Tuneskipet»"

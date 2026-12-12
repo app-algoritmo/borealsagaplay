@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-21
 imagem: "/estatico/img/materias/kroka-ref-fortaleza-navio.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre de capa corta ante una fortaleza de piedras y troncos en una colina junto al mar, con un barco de proa alta anclado en la bahía y una bandera al viento en lo alto del muro, bajo un cielo de nubes bajas."
 fontes:
   - "Obras de referencia sobre «Króka-Refs saga» (argumento, datación, manuscritos, rímur)"

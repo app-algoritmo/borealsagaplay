@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/danca-de-roda-das-ilhas-faroe-onde-a-balada-se-canta-de-mao-dada.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ring av menn og kvinner som holder hverandre i hendene i en trehall, med tente lamper på veggene, kledd i tradisjonelle ulldrakter, med føttene som markerer takten og en forsanger foran som leder ringen, en vinternatt."
 fontes:
   - "Hammershaimb, Færøsk Anthologi (1891), med de færøyske balladene"

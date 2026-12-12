@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/pedra-de-eggja-a-inscricao-mais-longa-do-futhark-antigo.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma laje de pedra cinzenta gravada com fileiras de runas e o desenho simples de um cavalo, apoiada de lado num campo arado ao entardecer, com um arado de madeira abandonado e uma montanha ao fundo, sem pessoas."
 fontes:
   - "Obras de referência em inglês, artigo \"Eggja stone\" (descoberta, datação, leituras de Krause e Jankuhn, 1966, e de Ottar Grønvik, 1985)"

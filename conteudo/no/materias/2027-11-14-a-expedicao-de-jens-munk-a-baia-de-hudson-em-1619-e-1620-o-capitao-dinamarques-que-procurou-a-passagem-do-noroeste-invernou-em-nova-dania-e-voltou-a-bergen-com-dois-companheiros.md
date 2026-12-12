@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/a-expedicao-de-jens-munk-a-baia-de-hudson-em-1619-e-1620-o-capitao-dinamarques-que-procurou-a-passagem-do-noroeste-invernou-em-nova-dania-e-voltou-a-bergen-com-dois-companheiros.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av to trebygde skip med nedtatte seil, en fregatt og en liten seilbåt, fastfrosset i et hav av hvit og blålig is nær en lav kyst med mørke graner og snø, med menn i tunge kåper og pelsluer som går på isen ved siden av skrogene og drar en slede med ved, under en blek vinterhimmel og en lav sol."
 fontes:
   - "Wikipedia, oppslaget «Jens Munk»"

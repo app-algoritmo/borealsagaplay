@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/eikthyrnir-o-cervo-do-valhalla-as-gotas-dos-chifres-que-caem-em-hvergelmir-e-os-rios-do-mundo.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um grande cervo de pelo escuro com chifres enormes em pé no telhado de um salão de madeira de telhado dourado, mordendo os ramos de uma árvore, com gotas brilhantes caindo dos chifres para uma fonte escura entre raízes, sob um céu azul-escuro."
 fontes:
   - "Grímnismál, na Edda Poética"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/woodstown-na-irlanda-o-acampamento-viking-as-margens-do-rio-suir-com-mais-de-600-marcas-no-solo-e-cerca-de-4-000-objetos-entre-830-e-940.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en grønn åker ved en bred elv i Irland, med mørke grøfter som tegner en stor inngjerding i jorda, små trebygde verksteder inne i den, vektlodd og sølvbiter på en klut og en robåt trukket opp på bredden; i bakgrunnen myke åser under en overskyet himmel."
 fontes:
   - "National Monuments Service, Irland, opplysninger om stedet Woodstown, Co. Waterford"

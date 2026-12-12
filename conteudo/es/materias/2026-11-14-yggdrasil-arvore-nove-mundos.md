@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-14
 imagem: "/estatico/img/materias/yggdrasil-arvore.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un fresno colosal con raíces profundas y ramas que suben hasta las estrellas, con un águila en la cima, una ardilla en el tronco y una serpiente entre las raíces"
 fontes:
   - "*Völuspá*, poema de la *Edda poética* (manuscrito Codex Regius, hacia 1270)"

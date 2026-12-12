@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/a-estatueta-de-eyrarland-o-pequeno-homem-de-bronze-sentado-o-martelo-em-forma-de-cruz-e-a-duvida-se-e-thor-ou-uma-peca-de-jogo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en museumsmontre i mykt lys som viser en liten bronsefigur av en skjegget mann som sitter på en stol og holder med begge hender en hammer med kort skaft og et hode formet som et kors; i den uskarpe bakgrunnen ses silhuetten av en snødekt fjord på et gammelt fotografi og en håndskrevet museumsetikett."
 fontes:
   - "Islands nasjonalmuseum (Þjóðminjasafn): utstillingen «Making of a Nation»"

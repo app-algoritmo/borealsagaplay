@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/ketill-nariz-chata-o-rei-das-ilhas-hebridas-pai-de-aud-a-profunda-e-a-fuga-de-harald.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um chefe nórdico de nariz achatado e capa de lã vermelha de pé numa praia das Hébridas, com um longo navio atracado, ovelhas na colina atrás e o mar cinzento sob um céu de nuvens rápidas."
 fontes:
   - "Landnámabók, Laxdæla saga, Eyrbyggja saga e Orkneyinga saga (Islândia, séculos XII e XIII), que contam versões diferentes da vida de Ketill"

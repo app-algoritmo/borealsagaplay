@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/melkorka-a-princesa-irlandesa-vendida-como-escrava-muda-o-anel-de-ouro-e-o-filho.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma mulher de manto escuro e cabelo trançado, sentada sozinha à porta de uma casa de turfa na Islândia, com um menino pequeno ao lado, uma colina verde ao fundo e um anel de ouro brilhando na mão dela."
 fontes:
   - "Laxdæla saga (Islândia, século XIII), capítulos sobre a compra de Melkorka e a viagem de Ólafr à Irlanda"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/a-saga-das-mortes-na-charneca-o-cordeiro-que-custou-a-vida-de-viga-styrr-a-tregua-de-snorri-godi-no-meio-da-luta-e-bardi-que-acabou-entre-os-varegues-na-russia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un páramo islandés abierto al atardecer, con grupos de hombres de capas de lana y escudos redondos mirándose a distancia sobre suelo de musgo y piedras sueltas, un jinete que viene de lejos con una lanza en alto como señal de tregua, montañas azuladas detrás y un cielo bajo de ceniza y oro."
 fontes:
   - "Heiðarvíga saga, texto islandés en la base de datos de sagas Sagadb, con el resumen de Jón Ólafsson de Grunnavík para la parte perdida"

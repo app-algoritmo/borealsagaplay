@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/as-cores-dos-vikings-garanca-pastel-dos-tintureiros-musgo-de-clava-e-o-corante-amarelo-que-ninguem-identificou.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en fargergård ved et vikinghus, med kobbergryter over små bål, en kvinne i hvitt hodeplagg som dypper ullgarn i en rød buljong med en trestav, og nøster som allerede er farget røde, blå, brune og gule, hengende på en snor; ved siden av ligger bunter av tørkede planter og en bøtte, og et torvhus i bakgrunnen under klar himmel."
 fontes:
   - "Artikkelen «Blue Ribbon» (Vassar), syntese av vitenskapelige studier av vikingtidens fargestoffer (800–1066) i Nord-Europa"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/alfhild-a-princesa-pirata.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un drakkar de proa alta y vela a rayas navegando en un mar gris cerca de una costa de roquedales, con mujeres con cascos sencillos y escudos redondos a lo largo de la borda, y una de ellas, de frente, quitándose el casco y dejando caer el cabello largo, mientras se acerca un segundo barco."
 fontes:
   - "Saxo Grammaticus, Gesta Danorum, libro VII, pasaje sobre Alfhild y Alf"

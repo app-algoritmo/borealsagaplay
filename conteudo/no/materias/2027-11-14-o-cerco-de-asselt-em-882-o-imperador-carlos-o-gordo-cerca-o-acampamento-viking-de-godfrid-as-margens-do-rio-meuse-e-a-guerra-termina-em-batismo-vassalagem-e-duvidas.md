@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/o-cerco-de-asselt-em-882-o-imperador-carlos-o-gordo-cerca-o-acampamento-viking-de-godfrid-as-margens-do-rio-meuse-e-a-guerra-termina-em-batismo-vassalagem-e-duvidas.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor vikingleir omgitt av en palisade av tømmerstokker og telt av duk, ved bredden av en bred elv, med mange soldater i lett rustning og fargede skjold i formasjon på en slette foran, ulike bannere og hester imellom, og røyk fra leirbål som stiger under en himmel med lave skyer, med en blek sensommertone."
 fontes:
   - "Wikipedia, oppslaget «Siege of Asselt»"

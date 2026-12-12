@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-21
 imagem: "/estatico/img/materias/osborn-flauta-e-lebres.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un muchacho con camisa de lana sentado en una colina, tocando una flauta de madera y rodeado de decenas de liebres que se reúnen a su alrededor; a lo lejos, el castillo del rey y una princesa observando desde la torre."
 fontes:
   - "Peter Christen Asbjørnsen, Tales from the Fjeld, traducción de George Webbe Dasent, cuento «Osborn's Pipe» (Proyecto Gutenberg, ebook 36385)"

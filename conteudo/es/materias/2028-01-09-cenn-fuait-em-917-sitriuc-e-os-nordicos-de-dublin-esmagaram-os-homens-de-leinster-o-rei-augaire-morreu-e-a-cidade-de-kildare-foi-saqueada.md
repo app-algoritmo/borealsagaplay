@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/cenn-fuait-em-917-sitriuc-e-os-nordicos-de-dublin-esmagaram-os-homens-de-leinster-o-rei-augaire-morreu-e-a-cidade-de-kildare-foi-saqueada.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una llanura verde y húmeda en Irlanda con un campamento nórdico rodeado por una empalizada de madera, guerreros nórdicos de escudos redondos saliendo por la puerta contra una tropa irlandesa en desorden, lanzas y hachas, un río y una costa al fondo, drakkars en el agua y nubes pesadas."
 fontes:
   - "Anales del Ulster, entradas de los años 916 y 917"

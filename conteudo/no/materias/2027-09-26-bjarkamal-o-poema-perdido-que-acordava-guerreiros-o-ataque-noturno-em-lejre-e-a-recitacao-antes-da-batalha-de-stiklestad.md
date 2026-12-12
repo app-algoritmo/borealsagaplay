@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/bjarkamal-o-poema-perdido-que-acordava-guerreiros-o-ataque-noturno-em-lejre-e-a-recitacao-antes-da-batalha-de-stiklestad.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor brennende tresal om natten i det gamle Danmark, med en ung kriger i ringbrynje og sverd i døra som roper på kameratene, ved siden av en diger mann i bjørneskinn som har falt på kne i magisk søvn, mens skygger av angripere med spyd nærmer seg over gårdsplassen og en skikkelse i kappe og bredbremmet hatt, med bare ett øye, ser på fra en høyde."
 fontes:
   - "Sacred-Texts (Legends & Sagas, Island): side om «Old Biarkamól», med Axel Olriks rekonstruksjon, «The Heroic Legends of Denmark» (engelsk oversettelse fra 1916)"

@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/a-batalha-de-runzival-o-oitavo-ramo-da-karlamagnus-saga-e-a-morte-de-roland.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ridder i rustning og blå kappe, såret og på kne i et steinete fjellpass, som blåser i et stort elfenbenshorn, med et knekt sverd på bakken ved siden av og, langt unna, saracenske ryttere med turban som kommer ned liene i solnedgangen, og en støvsky som viser hæren til en konge som kommer til unnsetning."
 fontes:
   - "Constance B. Hieatt (overs.), Karlamagnús saga: The Saga of Charlemagne and His Heroes, bd. 3 (Pontifical Institute of Mediaeval Studies, Toronto, 1980)"

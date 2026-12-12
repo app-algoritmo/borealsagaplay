@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-03
 imagem: "/estatico/img/materias/ahkka-deusas-sami-parto.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una tienda sami de turba, una goahti, en una noche de invierno con un fuego en el centro, una mujer de parto tumbada sobre pieles de reno y una partera a su lado; tres figuras femeninas translúcidas flotan alrededor, una junto al fuego, otra con un pequeño arco y la tercera junto a la puerta, y fuera, renos y nieve bajo una aurora boreal."
 fontes:
   - "Obras de referencia sobre «Máttaráhkká» (nombre, hijas, Ganander 1789, Virgen María, Krohn)"

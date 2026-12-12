@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/sigurd-o-poderoso-e-mael-brigte-do-dente-saliente-o-duelo-de-quarenta-contra-quarenta-no-norte-da-escocia-e-a-morte-causada-por-um-dente.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma charneca escocesa batida pelo vento, com um chefe nórdico de capa e escudo redondo à frente de um grupo de guerreiros em cavalos pequenos, um grupo menor de escoceses em frente, um montículo de terra e pedras ao fundo sob um céu pálido."
 fontes:
   - "Saga dos Orcádios (Orkneyinga saga), capítulos sobre Sigurd Eysteinsson"

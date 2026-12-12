@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/basing-em-871-aethelred-e-alfredo-perdem-para-o-exercito-viking-duas-semanas-depois-da-vitoria-em-ashdown-e-a-guerra-de-wessex-segue-sem-pausa.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en kongsgård i Sør-England midt på vinteren, en stor trehall med stråtak mellom frosne marker, saksere med runde skjold og spyd som trekker seg tilbake langs grusveien foran vikingkrigere med økser, to brødre i blå kapper og hjelmer foran troppen, røyk i lufta og en grå himmel."
 fontes:
   - "Den angelsaksiske krøniken, innføringen for året 871"

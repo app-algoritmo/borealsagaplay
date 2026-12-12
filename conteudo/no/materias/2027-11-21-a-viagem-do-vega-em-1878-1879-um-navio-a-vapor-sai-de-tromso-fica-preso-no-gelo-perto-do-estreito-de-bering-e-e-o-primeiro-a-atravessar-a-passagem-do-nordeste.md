@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/a-viagem-do-vega-em-1878-1879-um-navio-a-vapor-sai-de-tromso-fica-preso-no-gelo-perto-do-estreito-de-bering-e-e-o-primeiro-a-atravessar-a-passagem-do-nordeste.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et dampskip med mørkt skrog, tre master og en tynn skorstein, fast i et hav av flat hvit is ved foten av en lav, snødekt kyst, med noen telt og skinnhytter på stranden, mennesker i tunge klær som snakker nær en slede trukket av hunder og et svakt grønt nordlys på himmelen."
 fontes:
   - "Wikipedia, oppslaget «Vega expedition»"

@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/oddrun-o-lamento-da-irma-de-atli.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en kvinne i mørkeblå kappe på en grå hest som galopperer langs en snødekt vei mot en stor trehall med lys i vinduene i det fjerne, under en himmel sent på ettermiddagen, med hovspor i snøen bak seg."
 fontes:
   - "Oddrúnargrátr, i den eldre Edda (Codex Regius), i engelsk oversettelse av Henry Adams Bellows, med oversetterens innledende note"

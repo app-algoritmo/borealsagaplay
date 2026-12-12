@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/a-sauna-finlandesa-e-o-loyly-o-vapor-que-antes-era-chamado-de-espirito-o-banho-que-servia-para-dar-a-luz-curar-os-doentes-e-preparar-os-mortos-a-sauna-de-fumaca-sem-chamine-e-a-tradicao-reconhecida.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma pequena sauna de toras escuras à beira de um lago finlandês ao entardecer, com fumaça saindo pelas frestas da cabana, uma mulher de cabelos presos derramando uma concha de água sobre um monte de pedras quentes dentro dela, feixes de ramos de bétula pendurados na parede e neve fina nas margens do lago."
 fontes:
   - "Texto de referência sobre a cultura da sauna na Finlândia, da lista da Unesco"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/trolltunga-a-lingua-do-troll-de-rocha-a-700-metros-sobre-o-lago-na-noruega-e-a-trilha-de-27-quilometros-ate-a-ponta.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en vannrett skive av grå stein som stikker ut fra en fjellvegg over en lang blågrønn innsjø i bunnen av en norsk dal; ytterst på steinen ser en liten skikkelse av en turgåer med ryggsekk ut i tomrommet; på himmelen lave skyer, og i det fjerne en sti merket med varder mellom nakne steiner."
 fontes:
   - "Engelsk Wikipedia: «Trolltunga» (høyde, dannelse, popularitet, sikkerhet)"

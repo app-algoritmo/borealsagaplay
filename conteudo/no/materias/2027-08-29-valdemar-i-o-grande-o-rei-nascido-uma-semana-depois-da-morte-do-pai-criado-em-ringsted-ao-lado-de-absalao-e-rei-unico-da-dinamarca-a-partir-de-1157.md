@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/valdemar-i-o-grande-o-rei-nascido-uma-semana-depois-da-morte-do-pai-criado-em-ringsted-ao-lado-de-absalao-e-rei-unico-da-dinamarca-a-partir-de-1157.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av gårdsplassen på en stor herregård på Sjælland om sommeren, med et langt trehus og en liten steinkirke i bakgrunnen; i forgrunnen øver tre gutter i ulltunikaer fekting med tresverd under blikket til en mann med grått skjegg, og den største av dem, lyshåret, løfter tresverdet i en seiersgest."
 fontes:
   - "Oppslagsverk om «Valdemar I of Denmark» (fødsel, oppvekst i Ringsted, felles styre, 1157, Absalon, felttog mot venderne, død i 1182)"

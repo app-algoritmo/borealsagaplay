@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-15
 imagem: "/estatico/img/materias/thor-utgard.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un dios barbudo y fuerte que levanta una pata de un enorme gato gris en un salón de gigantes, observado por una vieja al fondo y por gigantes que ríen, con un enorme cuerno para beber al lado"
 fontes:
   - "Gylfaginning, capítulo 44 (Edda en prosa, de Snorri Sturluson)"

@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-22
 imagem: "/estatico/img/materias/lemminkainen-rio.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un río oscuro y ancho bajo un cielo sin estrellas, donde una mujer anciana de pañuelo y vestido sencillo, de pie en la orilla, arrastra con un enorme rastrillo de hierro las aguas, sacando pedazos de un cuerpo, mientras un cisne negro flota a lo lejos y una abeja dorada vuela hacia lo alto"
 fontes:
   - "Elias Lönnrot, *Kalevala* (edición de 1849, cantos 14 y 15), trad. Keith Bosley (Oxford World's Classics, 1989)"

@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-24
 imagem: "/estatico/img/materias/hoenir-deus-aesir-refem.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un dios alto y de piernas largas, de manto verde musgo, parado a la orilla de un lago poco profundo al amanecer; siete cisnes blancos se posan en el agua a su alrededor y, al fondo, un chico de camisa de lana los observa desde la orilla; niebla fina sobre los juncos y un cielo pálido en tonos de rosa."
 fontes:
   - "Obras de referencia sobre «Hœnir» (Völuspá, Prose Edda, Ynglinga saga, Haustlöng, Reginsmál, balada Lokka táttur, etimología e hipótesis de la cigüeña; se apoya en MacCulloch, Hopkins y Rydberg)"

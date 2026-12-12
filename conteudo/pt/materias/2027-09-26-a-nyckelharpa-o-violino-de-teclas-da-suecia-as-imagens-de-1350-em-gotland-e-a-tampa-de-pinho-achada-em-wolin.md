@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/a-nyckelharpa-o-violino-de-teclas-da-suecia-as-imagens-de-1350-em-gotland-e-a-tampa-de-pinho-achada-em-wolin.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um músico de casaco de lã e chapéu sentado num banco de madeira numa casa de campo sueca, tocando uma nyckelharpa apoiada no peito com a mão direita puxando o arco e a esquerda apertando fileiras de teclas de madeira; ao fundo, uma janela com neve, uma vela acesa numa mesa e dois ouvintes de xale batendo o pé no chão de tábuas."
 fontes:
   - "Per Ulf Allmo: «The history of the nyckelharpa» (texto publicado em nyckelharpa.eu)"

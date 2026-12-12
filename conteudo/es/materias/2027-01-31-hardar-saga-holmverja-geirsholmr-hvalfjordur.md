@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-31
 imagem: "/estatico/img/materias/hardar-saga-holmverja-ilhota.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un pequeño islote rocoso en un fiordo islandés bajo un cielo gris, con un grupo de hombres armados de capas oscuras alrededor de una hoguera entre piedras y una casa de turba; en el agua, una mujer y dos niños nadan hacia la orilla, mientras en tierra firme unos granjeros observan, escondidos tras una valla de piedra."
 fontes:
   - "Obras de referencia sobre «Harðar saga ok Hólmverja» (manuscritos, ambientación, argumento, Geirshólmr, Hvalfjörður, Hǫrðr Grímkelsson, Helga Haraldsdóttir, Torfi, Kjartan Kǫtluson)"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/cynwit-em-878-a-fortaleza-de-devon-que-os-vikings-quiseram-tomar-pela-sede-a-saida-ao-amanhecer-os-oitocentos-e-quarenta-mortos-e-o-estandarte-do-corvo-capturado.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en grønn høyde over havet i Devon ved soloppgang, med en festning av jord og en trepalisade, engelske krigere i ringbrynje som kommer ut av porten mot vikingkrigere med runde skjold, et svart banner med en ravn som har falt i gresset og skip med utskårne stavner langt borte på vannet."
 fontes:
   - "Referansetekst om slaget ved Cynwit, 878"

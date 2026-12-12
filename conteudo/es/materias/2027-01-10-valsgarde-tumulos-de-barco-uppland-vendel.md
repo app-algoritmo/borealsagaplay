@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-10
 imagem: "/estatico/img/materias/valsgarde-tumulos-barco-uppsala.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un campo de excavación arqueológica en Suecia, en un día de cielo claro, con zanjas rectangulares en suelo marrón y, en una de ellas, el contorno oscuro de un gran barco de madera con filas de remaches de hierro; arqueólogos de ropa sencilla miden y dibujan con cuadernos, y al fondo hay un bosque de abedules y una iglesia de piedra lejana."
 fontes:
   - "Universidad de Uppsala, página «Valsgärde» del Museo Gustavianum (localización, campañas de excavación, tipos de túmulos, hallazgos y proyecto Vikingafenomenet)"

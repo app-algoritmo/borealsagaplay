@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/nabrok-as-calcas-de-pele-de-morto-do-folclore-islandes-o-pacto-entre-amigos-a-moeda-roubada-de-uma-viuva-e-o-museu-de-holmavik.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en museumsmonter med et par bleke, sydde skinnbukser som henger på en knagg, med en sølvmynt som glinser inni; ved siden av et kort med gammeldags tekst og et lite magisk tegn tegnet på et ark; i bakgrunnen treveggene i et museumsrom lyst opp av en svak lampe."
 fontes:
   - "Engelsk Wikipedia: «Nábrók»"

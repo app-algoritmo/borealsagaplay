@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/geirmund-pele-escura-o-filho-de-rei-da-noruega-que-a-saga-chama-de-o-mais-nobre-dos-colonos-da-islandia-e-que-chegou-com-oitenta-libertos.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran barco de madera de proa alta varado en una playa de piedras negras del oeste de Islandia, con hombres descargando baúles, sacos y animales, un jefe alto de piel oscura y capa roja parado en la arena mirando una ladera verde, y al fondo un fiordo con montañas bajas y una granja de turba."
 fontes:
   - "Landnámabók, versiones Sturlubók y Hauksbók, sobre Geirmundr heljarskinn"

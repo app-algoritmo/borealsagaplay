@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-20
 imagem: "/estatico/img/materias/rognvald-kirkwall-catedral.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una catedral de arenisca roja y amarilla que se levanta en una pequeña ciudad portuaria de las Órcadas, con andamios de madera, canteros y carros de piedra; en primer plano, un noble de manto oscuro y pelo claro que observa la obra con un pergamino en la mano, y al fondo el mar gris con barcos de vela."
 fontes:
   - "Obras de referencia sobre «Rögnvald Kali Kolsson» (vida, Órcadas, catedral, peregrinación y muerte)"

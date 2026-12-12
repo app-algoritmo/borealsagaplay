@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/thorgils-saga-ok-haflida-a-briga-entre-haflidi-e-thorgils-o-casamento-de-reykjaholar-em-1119-e-a-saga-contada-a-mesa.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av innsiden av en islandsk hall av torv og tre under et bryllup, med gjester på benker langs veggene, en middelaldrende mann som står og forteller en historie med løftet hånd, tente fakler, begre på lave bord og barn som lytter ved ilden."
 fontes:
   - "Þorgils saga ok Hafliða, en del av Sturlunga saga (islandsk tekst fra begynnelsen av 1200-tallet)"

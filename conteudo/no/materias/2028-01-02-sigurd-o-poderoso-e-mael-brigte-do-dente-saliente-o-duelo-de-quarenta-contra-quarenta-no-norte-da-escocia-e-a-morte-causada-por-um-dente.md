@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/sigurd-o-poderoso-e-mael-brigte-do-dente-saliente-o-duelo-de-quarenta-contra-quarenta-no-norte-da-escocia-e-a-morte-causada-por-um-dente.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en vindpisket skotsk hei, med en nordisk høvding i kappe og med rundt skjold foran en gruppe krigere på små hester, en mindre gruppe skotter foran dem, en haug av jord og stein i bakgrunnen under en blek himmel."
 fontes:
   - "Orknøyingenes saga, kapitlene om Sigurd Eysteinsson"

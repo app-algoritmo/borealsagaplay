@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/hrafnagaldr-odins-o-poema-do-canto-do-corvo-que-parece-edda-e-e-do-seculo-xvii.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor ravn på en gren av et enormt tre over en åpen pergamentrull med stiliserte runer, en gud i kappe med drikkehorn langt unna på en ås og en skumringshimmel."
 fontes:
   - "*Hrafnagaldr Óðins* (også *Forspjallsljóð*), dikt i papirhåndskrifter fra 1600- til 1800-tallet; kritisk utgave av Annette Lassen (2011), med engelsk oversettelse av Anthony Faulkes"

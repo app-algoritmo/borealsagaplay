@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-16
 imagem: "/estatico/img/materias/hedeby-porto.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un puerto vikingo al amanecer, con barcos de carga amarrados a un muelle de madera, cajas y barriles apilados, casas de techo de paja y una muralla semicircular al fondo"
 fontes:
   - "Museo Vikingo de Haithabu (Wikinger Museum Haithabu), Schleswig"

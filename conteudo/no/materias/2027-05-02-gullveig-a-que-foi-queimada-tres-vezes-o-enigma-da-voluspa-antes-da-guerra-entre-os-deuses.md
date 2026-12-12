@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/gullveig-queimada-tres-vezes.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor mørk trehall opplyst av et bål, med spyd rettet mot en gullhåret kvinne i midten, omgitt av tause krigerskikkelser, og i bakgrunnen en åpen dør mot en stjerneklar natt."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Gullveig», med passasjene fra Völuspá og forskernes hypoteser"

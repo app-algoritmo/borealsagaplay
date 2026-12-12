@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/glaumbaer-no-skagafjordur-a-fazenda-de-turfa-onde-as-sagas-poem-karlsefni-gudridur-e-o-filho-snorri-nascido-na-vinlandia.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en islandsk gård med torvhus, med steinvegger, gresskledde tak og trefronter, forbundet med en gang, i en grønn dal med fjell bak; i forgrunnen en liten trekirke, en kvinne og en gutt som går på en grusvei og en båt med firkantet seil i det fjerne på en rolig fjord."
 fontes:
   - "Grønlendingenes saga og Eirik den raudes saga, i referanseoversettelse og -utgave"

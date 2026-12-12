@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-13
 imagem: "/estatico/img/materias/saemundur-escola-negra.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un pasillo oscuro de piedra de una escuela subterránea, con libros de tapa negra apilados y una inscripción sobre la puerta, donde un joven sacerdote de capa grande huye con la luz de una vela, mientras una sombra larga y una mano negra se extienden tras él; al fondo, una foca emerge de las olas bajo un cielo gris."
 fontes:
   - "obras de referencia (en inglés), «Sæmundr fróði Sigfússon», con las fuentes citadas (Stephen Flowers, *Icelandic Magic*; Stephen Mitchell, *Witchcraft and Magic in the Nordic Middle Ages*; Jón Hnefill Aðalsteinsson, «Sæmundr Fróði: a medieval master of magic», 1994)"

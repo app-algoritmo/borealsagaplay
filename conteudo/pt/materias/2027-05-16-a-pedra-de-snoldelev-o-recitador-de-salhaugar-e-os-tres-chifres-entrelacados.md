@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/pedra-de-snoldelev-os-tres-chifres.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma pedra rúnica cinzenta, mais alta que uma pessoa, em pé num campo verde da Dinamarca, com colunas de runas e, perto do topo, três chifres de beber entrelaçados em triângulo, sob um céu claro de fim de tarde."
 fontes:
   - "Obras de referência em inglês, artigo \"Snoldelev Stone\" (descoberta, inscrição, tradução, símbolo dos chifres)"

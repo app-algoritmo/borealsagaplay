@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/valdemar-i-o-grande-o-rei-nascido-uma-semana-depois-da-morte-do-pai-criado-em-ringsted-ao-lado-de-absalao-e-rei-unico-da-dinamarca-a-partir-de-1157.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración del patio de una gran propiedad señorial en Selandia, en verano, con una casa larga de madera y una pequeña iglesia de piedra al fondo; en primer plano, tres niños de túnicas de lana practican esgrima con espadas de madera bajo la mirada de un hombre de barba gris, y el mayor de ellos, de pelo claro, levanta la espada de madera en un gesto de victoria."
 fontes:
   - "Obras de referencia sobre «Valdemar I of Denmark» (nacimiento, crianza en Ringsted, corregencia, 1157, Absalón, campañas contra los vendos, muerte en 1182)"

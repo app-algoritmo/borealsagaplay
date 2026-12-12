@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/sveinn-estridsson-rei-da-dinamarca-de-1047-a-1076-adao-de-bremen-as-dioceses-de-cerca-de-1060-os-filhos-que-viraram-reis-e-a-data-discutida-da-morte.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um rei de barba ruiva e coroa simples sentado numa cadeira de madeira entalhada num salão, com um bispo de mitra ao lado e um escriba com pergaminho; ao fundo, uma janela estreita mostrando uma igreja de pedra em construção e navios na enseada."
 fontes:
   - "Wikipédia em inglês: «Sweyn II of Denmark»"

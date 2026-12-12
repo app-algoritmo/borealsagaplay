@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/a-tapecaria-de-bayeux-68-metros-de-la-bordada-sobre-linho-que-contam-a-conquista-da-inglaterra-em-1066-e-o-que-nao-sabemos-sobre-quem-a-fez.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et broderirom fra 1000-tallet, med flere kvinner med slør som sitter rundt en lang, lys stripe lin og broderer med farget ull scener av skip med drakestavner, ryttere og et slag; ved siden av ser en geistlig i rike klær på tegningen, og gjennom vinduet skimtes tårnet på en katedral."
 fontes:
   - "British Museum: «Everything you need to know about the Bayeux Tapestry»"

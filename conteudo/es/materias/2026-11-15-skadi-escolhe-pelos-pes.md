@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-15
 imagem: "/estatico/img/materias/skadi-pes.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer alta con armadura y esquís, sobre la nieve, ante una fila de dioses escondidos tras una cortina de piel, de la que solo asoman los pies descalzos, y uno de ellos bañado de espuma del mar"
 fontes:
   - "Gylfaginning, capítulo 23 (Edda en prosa, de Snorri Sturluson)"

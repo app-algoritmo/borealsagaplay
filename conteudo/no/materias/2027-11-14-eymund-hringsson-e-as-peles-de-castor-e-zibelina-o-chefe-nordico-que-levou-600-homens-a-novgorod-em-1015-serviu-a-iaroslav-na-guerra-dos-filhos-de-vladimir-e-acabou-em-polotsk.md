@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/eymund-hringsson-e-as-peles-de-castor-e-zibelina-o-chefe-nordico-que-levou-600-homens-a-novgorod-em-1015-serviu-a-iaroslav-na-guerra-dos-filhos-de-vladimir-e-acabou-em-polotsk.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor tresal i et marked i Novgorod på 1000-tallet, hvor en nordisk høvding med rødt skjegg og ullkappe legger en bunke mørke, glinsende pelser av bever og sobel på et bord foran en fyrste i blå kappe med et litt stivt ben; i bakgrunnen venter dusinvis av krigere i kapper og runde hjelmer ved brede båter fortøyd i elven."
 fontes:
   - "Wikipedia, oppslaget «Eymundar þáttr hrings»"

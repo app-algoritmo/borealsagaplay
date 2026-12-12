@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/caldeirao-de-gundestrup-prata-na-turfeira.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor sølvkjel med relieffplater med hornede figurer og hjul, demontert og med platene stablet inne i bunnen, i en mørk torvmyr ved daggry, med to treskuffer lent i nærheten og lav tåke, uten mennesker."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Gundestrup cauldron» (funn, datering, motiver, debatt om opphav)"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-28
 imagem: "/estatico/img/materias/gnezdovo-tumulos-e-inscricao.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un río ancho rodeado de campos verdes, con una pequeña ciudad fortificada de madera en la orilla y, al fondo, hileras de montículos redondos de tierra cubiertos de hierba; en primer plano, mercaderes de capas sencillas cargan fardos de pieles y un ánfora de barro con letras rayadas."
 fontes:
   - "Obras de referencia sobre «Gnezdovo» (lugar, tamaño, fechas, túmulos, presencia varega, inscripción, comercio, investigación, debate)"

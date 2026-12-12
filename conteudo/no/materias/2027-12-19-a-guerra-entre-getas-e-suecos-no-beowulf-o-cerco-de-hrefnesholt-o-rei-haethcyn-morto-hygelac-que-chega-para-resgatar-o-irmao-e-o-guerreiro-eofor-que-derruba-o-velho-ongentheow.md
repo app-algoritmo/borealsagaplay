@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/a-guerra-entre-getas-e-suecos-no-beowulf-o-cerco-de-hrefnesholt-o-rei-haethcyn-morto-hygelac-que-chega-para-resgatar-o-irmao-e-o-guerreiro-eofor-que-derruba-o-velho-ongentheow.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en mørk skogkledd høyde i skumringen med en gammel hvitskjegget konge med skjold og hjelm, omringet av krigere med runde skjold som rykker opp skråningen, fanebannere i vinden og en øks som løftes høyt."
 fontes:
   - "Oppslagstekst om diktet Beowulf og krigen mellom geatene og svearne"

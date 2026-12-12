@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/o-liber-census-daniae-o-livro-de-terras-e-rendas-do-rei-valdemar-ii-que-registra-por-escrito-pela-primeira-vez-muitos-lugares-da-dinamarca-e-da-estonia.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et steinrom i det kongelige kanselli, med smale vinduer og lys sent på ettermiddagen, der en skriver i brun tunika og tonsur kopierer med en fjærpenn på et stort åpent pergament på et skråstilt skrivebord; ved siden av ligger rullet og hefter i stabler, et skissert kart over en oppskåret kyst og en liten vekt for å veie sølv."
 fontes:
   - "Oppslagsverk om «Liber Census Daniae» (dokumentets art, Valdemar IIs regjeringstid, dekket område, håndskrifter, betydning)"

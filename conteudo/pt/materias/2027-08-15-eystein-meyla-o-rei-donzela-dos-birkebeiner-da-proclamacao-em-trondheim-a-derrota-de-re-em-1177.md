@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/o-pretendente-eystein-meyla-cercado-por-guerreiros-birkebeiner-na-batalha-de-re-em-vestfold-no-inverno-de-1177.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um jovem rei de capa verde e escudo redondo no meio de uma planície nevada de Vestfold, cercado por guerreiros de gorros de casca de bétula; ao longe, fazendas e uma floresta de abetos; no primeiro plano, flechas cravadas na neve."
 fontes:
   - "Fagrskinna, Heimskringla e Sverris saga"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-14
 imagem: "/estatico/img/materias/tisso-lago-de-tyr.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un lago en calma al amanecer, con un largo salón de madera de paredes blancas en la orilla; en primer plano, unas manos colocan una espada y una joya en el agua, y sobre una mesa de piedra reposan pequeños martillos de plata y colgantes de mujeres con un cuerno de beber."
 fontes:
   - "Museo Nacional de Dinamarca (Nationalmuseet), «Sacrifices to the Norse god Tyr»"

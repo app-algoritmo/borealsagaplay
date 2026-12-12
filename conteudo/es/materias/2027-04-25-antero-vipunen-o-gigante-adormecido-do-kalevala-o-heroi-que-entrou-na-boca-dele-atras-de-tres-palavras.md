@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/antero-vipunen-o-gigante-adormecido.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gigante inmenso tendido en el bosque, con árboles que crecen sobre sus hombros, su frente y su barba, y un anciano de barba blanca y zapatos de hierro que sostiene un bastón ante la boca abierta del gigante, al anochecer."
 fontes:
   - "Elias Lönnrot, Kalevala, runos 16 y 17 («Wainamoinen's Boat-building» y «Wainamoinen finds the Lost Word»), en la traducción inglesa de John Martin Crawford (1888), Proyecto Gutenberg n.º 5184"

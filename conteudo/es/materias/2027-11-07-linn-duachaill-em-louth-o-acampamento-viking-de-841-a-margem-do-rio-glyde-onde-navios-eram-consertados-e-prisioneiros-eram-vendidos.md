@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/linn-duachaill-em-louth-o-acampamento-viking-de-841-a-margem-do-rio-glyde-onde-navios-eram-consertados-e-prisioneiros-eram-vendidos.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una orilla de río tranquila en una llanura irlandesa, con varios barcos vikingos largos varados en el barro, hombres con capas de lana que martillean tablones y encienden hogueras en un campamento junto al agua; al fondo, colinas verdes y una bahía lejana, bajo un cielo de nubes grises."
 fontes:
   - "The Irish Times, reportaje sobre el sitio vikingo de Linn Duachaill, en el condado de Louth, con declaraciones de Ned Kelly, del Museo Nacional, y de Brian Walsh, del museo del condado"

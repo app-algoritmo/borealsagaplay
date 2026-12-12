@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/hakonshallen-o-grande-salao-de-pedra-que-o-rei-haakon-iv-mandou-construir-em-bergen-de-1247-a-1261-e-a-explosao-de-1944-que-destruiu-seu-interior.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um grande salão medieval de pedra cinzenta, de telhado alto e empenas escalonadas, junto ao porto de Bergen sob o céu claro do fim do verão, com montanhas ao fundo, casas de madeira ao lado e pessoas de capas coloridas entrando pela grande escadaria da entrada."
 fontes:
   - "Store norske leksikon, verbete \"Håkonshallen\" (construção entre 1247 e 1261, primeira festa registrada em setembro de 1261, restaurações e explosão de 1944)"

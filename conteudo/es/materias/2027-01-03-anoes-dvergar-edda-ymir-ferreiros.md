@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-03
 imagem: "/estatico/img/materias/anoes-dvergar-forja-ymir.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una fragua subterránea en una cueva de roca oscura, con dos enanos de barba larga, uno sujetando unas tenazas y el otro soplando el fuelle, ante un martillo de mango corto aún incandescente sobre el yunque; a un lado, un jabalí de pelo dorado y un anillo de oro, y en la entrada de la cueva, los primeros rayos de sol tocando una estatua de piedra."
 fontes:
   - "Obras de referencia sobre «Dwarf (folklore)» (etimología, origen, Dvergatal, Andvari, Alvíssmál, Sindri y Brokkr, hijos de Ívaldi, Gleipnir, sol y piedra, literatura alemana, enfermedades y encantamientos)"

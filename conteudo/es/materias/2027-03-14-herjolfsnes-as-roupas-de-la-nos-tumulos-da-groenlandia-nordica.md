@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-14
 imagem: "/estatico/img/materias/herjolfsnes-roupas-de-la.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un cementerio a la orilla de un fiordo de piedra y hielo, con una excavación abierta donde reposan prendas de lana roja y gris: una capucha de punta larga, un sombrero redondo y un vestido doblado; al fondo, ruinas de una pequeña iglesia de piedra."
 fontes:
   - "Poul Nørlund, Buried Norsemen at Herjolfsnes (1924)"

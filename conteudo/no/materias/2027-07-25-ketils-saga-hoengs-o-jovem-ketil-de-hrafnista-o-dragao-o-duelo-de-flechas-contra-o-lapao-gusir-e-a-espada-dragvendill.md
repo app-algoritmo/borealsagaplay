@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/ketils-saga-haengs-o-jovem-ketil-de-hrafnista-o-dragao-o-duelo-de-flechas-contra-gusir-e-a-espada-dragvendill.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ung, stor og sterk norrøn kriger som står i baugen på en liten båt i en norsk fjord i skumringen, med en bred øks i hånden, en vinget slange hugget i to på stranden, snødekte fjell bak og en mørk hval som stiger opp i vannet."
 fontes:
   - "Ketils saga hœngs, islandsk sagnasaga (fornaldarsaga), i Guðni Jónsson og Bjarni Vilhjálmsson (red.), Fornaldarsögur Norðurlanda (Reykjavík, 1943–1944)"

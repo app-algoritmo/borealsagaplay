@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-06
 imagem: "/estatico/img/materias/cuerdale-tesouro.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un dique de tierra a orillas de un río en un día nublado del siglo XIX, con obreros de chaleco y sombrero de fieltro abriendo un cofre de plomo lleno de monedas y barras de plata relucientes; al fondo, un hombre con levita observa con la mano en la boca."
 fontes:
   - "British Museum, *The Cuerdale Hoard* (catálogo y ficha de la colección)"

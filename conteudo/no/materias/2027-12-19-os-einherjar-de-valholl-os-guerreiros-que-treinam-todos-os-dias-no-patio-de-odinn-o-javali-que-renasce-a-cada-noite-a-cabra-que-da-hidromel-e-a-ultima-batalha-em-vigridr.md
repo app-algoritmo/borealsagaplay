@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/os-einherjar-de-valholl-os-guerreiros-que-treinam-todos-os-dias-no-patio-de-odinn-o-javali-que-renasce-a-cada-noite-a-cabra-que-da-hidromel-e-a-ultima-batalha-em-vigridr.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor norrøn hall med tak av gylne skjold over et tun under åpen himmel, med krigere i hjelmer og med sverd som trener i par, valkyrier med spyd til hest på himmelen, en geit med lange horn på et tak og en stor stekt galt på et langbord."
 fontes:
   - "Oppslagstekst om einherjene, basert på diktene Vafþrúðnismál og Grímnismál"

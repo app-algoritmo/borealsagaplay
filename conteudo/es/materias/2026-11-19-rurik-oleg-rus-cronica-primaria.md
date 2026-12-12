@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-19
 imagem: "/estatico/img/materias/rurik-ladoga.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran barco de madera de proa tallada remontando un río tranquilo entre bosques oscuros, con hombres con yelmo y escudos redondos en las bordas y un poblado de casas de madera sobre un otero en la orilla, bajo un cielo pálido de mañana"
 fontes:
   - "*Crónica de los años pasados* (*Povest' vremennykh let*, o *Crónica Primaria*, compilada en Kiev hacia 1113)"

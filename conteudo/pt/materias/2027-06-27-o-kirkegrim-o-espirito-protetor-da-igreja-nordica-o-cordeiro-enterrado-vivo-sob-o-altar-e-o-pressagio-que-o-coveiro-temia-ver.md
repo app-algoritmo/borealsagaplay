@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/kirkegrim-o-cordeiro-enterrado-sob-o-altar-que-vigia-a-igreja-de-noite.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma pequena igreja nórdica de madeira de torre estreita à noite, com um cordeiro branco de olhos claros parado entre as lápides cobertas de neve, e um coveiro de gorro e lanterna recuando assustado ao fundo, sob um céu estrelado."
 fontes:
   - "Henderson, Notes on the Folk-Lore of the Northern Counties of England and the Borders (1879), e Thorpe, Northern Mythology (1851)"

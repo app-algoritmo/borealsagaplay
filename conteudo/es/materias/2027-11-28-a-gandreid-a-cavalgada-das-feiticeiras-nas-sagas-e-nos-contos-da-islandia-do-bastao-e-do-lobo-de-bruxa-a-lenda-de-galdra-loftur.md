@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/a-gandreid-a-cavalgada-das-feiticeiras-nas-sagas-e-nos-contos-da-islandia-do-bastao-e-do-lobo-de-bruxa-a-lenda-de-galdra-loftur.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una figura de capa oscura volando sobre un campo de nieve de noche, montada en un bastón largo, con mechones de cabello al viento, una luna llena detrás, una pequeña granja de turba abajo con una ventana encendida, y dos lobos grises corriendo al lado, con los ojos claros y el aliento en humo."
 fontes:
   - "Cleasby y Vigfusson, Icelandic-English Dictionary, entrada gand-reið"

@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/tilberi-a-criatura-que-rouba-leite-na-islandia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración nocturna de un establo de turba en Islandia, donde una criatura pálida y larga, hecha de lana gris y con un hueso dentro, estira el cuerpo para alcanzar la ubre de una vaca, mientras una ventana de lechería brilla al fondo, con una mujer con pañuelo observando."
 fontes:
   - "Obras de referencia en inglés, artículo «Tilberi»"

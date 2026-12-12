@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/o-limerick-viking-da-ilha-do-rei-e-a-batalha-de-sulcoit-brian-boru-e-mathgamain-contra-os-nordicos-numa-emboscada-na-floresta.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en elveøy i Irland på 900-tallet, med trehus og palisade i en nordisk bosetning ved bredden av en bred elv, fortøyde båter med høy stavn og, i bakgrunnen, en skog der irske krigere gjemmer seg mellom trærne."
 fontes:
   - "Annals of Inisfallen og Annals of Ulster, oppføringer om Sulcoit og Limerick"

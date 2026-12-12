@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/eljudnir-o-salao-de-hel-no-niflheim-o-prato-fome-a-faca-penuria-e-a-criada-de-passo-lento.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um grande salão de pedra escura e gelo sob uma nevasca, com uma porta aberta cujo degrau é um fosso negro, uma cama de madeira com cortinas de seda cinzenta ao fundo e uma figura alta e meio pálida de pé à porta."
 fontes:
   - "Gylfaginning, de Snorri Sturluson (Islândia, cerca de 1220), capítulo sobre Hel e sua casa"

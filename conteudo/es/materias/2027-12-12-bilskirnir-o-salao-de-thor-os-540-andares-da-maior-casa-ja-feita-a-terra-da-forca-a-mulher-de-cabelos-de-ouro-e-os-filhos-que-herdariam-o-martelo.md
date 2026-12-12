@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/bilskirnir-o-salao-de-thor-os-540-andares-da-maior-casa-ja-feita-a-terra-da-forca-a-mulher-de-cabelos-de-ouro-e-os-filhos-que-herdariam-o-martelo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un enorme salón de madera oscura de muchos pisos, con un tejado alto en capas cubierto de escamas de madera, bajo un cielo de tormenta con relámpagos entre las nubes, un carro tirado por dos machos cabríos parado ante la gran puerta y una mujer de cabellos dorados en la entrada mirando al horizonte."
 fontes:
   - "Edda poética, Grímnismál, estrofas 23 y 24, en la traducción de Bellows"

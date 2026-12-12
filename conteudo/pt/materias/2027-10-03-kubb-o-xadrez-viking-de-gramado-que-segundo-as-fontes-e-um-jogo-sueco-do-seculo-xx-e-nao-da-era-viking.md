@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/kubb-o-xadrez-viking-de-gramado-que-segundo-as-fontes-e-um-jogo-sueco-do-seculo-xx-e-nao-da-era-viking.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um gramado verde ao entardecer, com dois grupos de pessoas em lados opostos de um campo retangular; entre eles, blocos de madeira de pé em fileira e, no centro, um bloco maior com uma coroa entalhada, o rei, enquanto uma jogadora lança um bastão de madeira girando no ar, e ao fundo se vê uma pequena casa de pedra de Gotland."
 fontes:
   - "Life in Norway: «Kubb: Play Chess Like a Viking»"

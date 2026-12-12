@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/hemings-thattr-o-arqueiro-heming-o-rei-haroldo-hardrada-a-noz-na-cabeca-do-irmao-e-o-hermiterio-de-canterbury.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um salão de madeira norueguês num dia de festa, com um jovem arqueiro de cabelo louro ao centro, de arco erguido, mirando uma noz sobre a cabeça de um rapaz que espera de olhos fechados; ao lado, um rei alto de manto vermelho e barba loura, de braços cruzados, rodeado de cortesãos, e do lado de fora a encosta nevada de uma montanha."
 fontes:
   - "«The Story of Heming», tradução inglesa de Vigfússon e Powell (1894), publicada em sacred-texts.com"

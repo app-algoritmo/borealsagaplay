@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/gna-a-mensageira-de-frigg-e-o-cavalo-hofvarpnir-que-corre-pelo-ar-e-sobre-o-mar.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma mulher de manto leve cavalgando um cavalo cinzento pelo ar, sobre um mar escuro com ondas brancas, com nuvens baixas abertas à passagem, uma luz pálida na costa distante e algumas figuras pequenas olhando para cima."
 fontes:
   - "Gylfaginning, de Snorri Sturluson (Islândia, cerca de 1220), capítulo da lista das deusas"

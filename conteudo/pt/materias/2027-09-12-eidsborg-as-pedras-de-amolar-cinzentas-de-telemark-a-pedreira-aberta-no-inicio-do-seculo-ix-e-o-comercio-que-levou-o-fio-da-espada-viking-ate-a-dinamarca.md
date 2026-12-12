@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/eidsborg-as-pedras-de-amolar-cinzentas-de-telemark-a-pedreira-aberta-no-inicio-do-seculo-ix-e-o-comercio-que-levou-o-fio-da-espada-viking-ate-a-dinamarca.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma encosta de montanha em Telemark, no verão, com uma pedreira aberta na rocha cinzenta e homens de túnica de lã cortando lascas longas e finas da pedra com cunhas de ferro; ao lado, mulas e carroças carregam fardos de pedras de amolar para a descida; em primeiro plano, um ferreiro afia uma espada numa pedra cinzenta alongada, e ao fundo se vê um lago estreito com um barco comprido."
 fontes:
   - "Instituto de Pesquisa «Eidsborg Rock» (Museu de História Cultural da Universidade de Oslo e Museu de Telemark Ocidental, projeto de 2023 a 2027)"

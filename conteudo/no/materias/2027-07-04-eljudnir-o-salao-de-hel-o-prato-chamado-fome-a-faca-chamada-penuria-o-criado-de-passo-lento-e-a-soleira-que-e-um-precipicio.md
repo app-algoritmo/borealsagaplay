@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/eljudnir-o-salao-de-hel-no-niflheim-o-prato-fome-a-faca-penuria-e-a-criada-de-passo-lento.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor hall av mørk stein og is i snøstorm, med en åpen dør der trinnet er en svart grop, en tresseng med grå silkegardiner innerst og en høy, halvblek skikkelse som står i døråpningen."
 fontes:
   - "Gylfaginning av Snorre Sturluson (Island, omkring 1220), kapitlet om Hel og boligen hennes"

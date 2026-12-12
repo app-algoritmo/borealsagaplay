@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/os-birkarlar-da-laponia-sueca-os-poucos-homens-que-do-seculo-xiv-ao-xvii-subiam-os-rios-torne-lulea-e-pitea-para-comerciar-com-os-sami-e-cobrar-seus-impostos-ate-gustav-vasa-tirar-esse-direito-em-1553.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um rio largo do norte da Suécia no início do verão, com um barco de remos carregado de fardos e três homens de gorros de lã numa margem de bétulas, um acampamento sami com uma tenda cônica de lona e renas ao fundo, e uma luz clara de noite branca."
 fontes:
   - "Texto de referência sobre os birkarlar e a Lappmarken sueca, com base em estudo de Samu Sarviaho, de 2020"

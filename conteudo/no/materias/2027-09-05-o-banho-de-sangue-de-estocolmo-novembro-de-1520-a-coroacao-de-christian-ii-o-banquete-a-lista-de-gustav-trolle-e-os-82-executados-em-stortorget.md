@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/o-banho-de-sangue-de-estocolmo-novembro-de-1520-a-coroacao-de-christian-ii-o-banquete-a-lista-de-gustav-trolle-e-os-82-executados-em-stortorget.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et stort torg av stein omgitt av smale gavlhus i Stockholm, en kald novemberettermiddag, med en taus folkemengde av borgere og kvinner i mørke kapper samlet foran soldater på rekke, en rådmann i svart kappe som leser fra et pergament på en trebuhne og, i bakgrunnen, et kirketårn under tunge skyer."
 fontes:
   - "Oppslagsverk om «Stockholm Bloodbath» (kroning, gjestebud, arrestasjoner, anklage om kjetteri, henrettelser 8. til 10. november, tall, følger)"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-18
 imagem: "/estatico/img/materias/cnut-mare.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un rey de barba rubia y corona sencilla sentado en un trono de madera en la playa, con la mano en alto ante las olas que llegan, con cortesanos de capas oscuras observando de pie y barcos de proa de dragón a lo lejos bajo un cielo gris"
 fontes:
   - "*Crónica anglosajona* (compilada entre los siglos IX y XII), años de 1013 a 1035"

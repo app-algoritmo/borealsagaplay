@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/gjest-baardsen-o-rei-das-fugas-da-noruega-nasce-em-sogndalsfjora-escapa-de-varias-prisoes-cumpre-pena-em-akershus-e-perdoado-em-1845-e-acaba-vendendo-livros-em-bergen.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre con abrigo largo y sombrero, con un paquete de libros y hojas de canciones bajo el brazo, caminando con cuidado por una calle empedrada de una ciudad portuaria de casas de madera al anochecer, con un guardia uniformado caminando a lo lejos con un farol y una torre de fortaleza al fondo."
 fontes:
   - "Store norske leksikon, entrada «Gjest Baardsen»"

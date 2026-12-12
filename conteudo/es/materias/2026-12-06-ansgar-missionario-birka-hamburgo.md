@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-06
 imagem: "/estatico/img/materias/ansgar-birka.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un monje de hábito marrón, de rostro delgado y con un cayado, caminando por un muelle de madera en Birka, con barcos de comerciantes al fondo y una pequeña cruz de madera en una colina; unos habitantes de túnicas de colores lo observan con curiosidad."
 fontes:
   - "Rimberto, *Vita Anskarii* (hacia 870), trad. inglesa de Charles H. Robinson, *Anskar, the Apostle of the North* (1921)"

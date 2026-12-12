@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/sviatoslav-i-de-kiev-o-principe-que-destruiu-a-capital-dos-cazares-lutou-contra-bizancio-no-danubio-e-morreu-nas-corredeiras-do-dnieper-em-972.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un príncipe de cabeza casi rapada, con un largo mechón al costado, bigote poblado y un gran pendiente de oro, vestido de blanco, sentado en un tocón junto a una hoguera en la estepa, con una silla de montar como almohada; alrededor, guerreros durmiendo sobre mantas de caballo; al fondo, barcos de casco poco profundo arrastrados en la orilla de un río ancho."
 fontes:
   - "Wikipedia en inglés: «Sviatoslav I of Kiev»"

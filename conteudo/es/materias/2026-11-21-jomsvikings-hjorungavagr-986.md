@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-21
 imagem: "/estatico/img/materias/jomsborg-986.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una gran fortaleza de madera a orillas del mar Báltico, con murallas de troncos y navíos de guerra de proa alta anclados en un puerto, guerreros con casco reunidos en un patio y, al fondo, un cielo de nubes bajas y amenazadoras"
 fontes:
   - "Autor desconocido, *Jómsvíkinga saga* (saga islandesa, manuscritos de los siglos XIII y XIV)"

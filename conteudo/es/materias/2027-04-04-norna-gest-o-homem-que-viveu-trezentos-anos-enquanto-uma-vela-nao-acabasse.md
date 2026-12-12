@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-04
 imagem: "/estatico/img/materias/norna-gest-vela-da-vida.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un anciano de barba larga y manto oscuro sentado ante un rey en un salón de madera, sosteniendo una vela corta encendida, mientras sombras de guerreros y de una espada se proyectan en la pared del fondo."
 fontes:
   - "Norna-Gests þáttr, parte de la «Mayor saga de Olaf Tryggvason» en el manuscrito Flateyjarbók (finales del siglo XIV)"

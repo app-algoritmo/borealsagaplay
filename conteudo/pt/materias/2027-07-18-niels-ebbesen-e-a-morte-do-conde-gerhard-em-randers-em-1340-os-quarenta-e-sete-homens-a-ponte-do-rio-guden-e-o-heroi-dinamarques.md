@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/niels-ebbesen-e-a-morte-do-conde-gerhard-em-randers-em-1340-os-quarenta-e-sete-homens-a-ponte-do-rio-guden-e-o-heroi-dinamarques.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma pequena tropa de homens armados com cotas de malha e capas correndo à noite por uma rua de pedra de uma cidade medieval dinamarquesa, com casas de enxaimel, tochas acesas, uma ponte de madeira sobre um rio escuro ao fundo e um líder de espada erguida à frente."
 fontes:
   - "Lex.dk (Den Store Danske), verbete «Niels Ebbesen»"

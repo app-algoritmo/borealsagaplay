@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-24
 imagem: "/estatico/img/materias/kormaks-saga-poeta-islandia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un poeta islandés de barba corta, con manto gris, de pie en una playa de guijarros oscuros junto a un fiordo, mirando una casa de turba donde una joven de vestido azul está en la puerta; detrás de él, el barco que lo trajo demasiado tarde; cielo gris de final de tarde, olas bajas y gaviotas."
 fontes:
   - "Obras de referencia sobre «Kormáks saga» (argumento, lausavísur, autoría, datación, manuscrito Möðruvallabók; se apoya en Íslenzk fornrit VIII, Hollander, Viðar Hreinsson, Collingwood y Stefánsson, Poole y Wilson)"

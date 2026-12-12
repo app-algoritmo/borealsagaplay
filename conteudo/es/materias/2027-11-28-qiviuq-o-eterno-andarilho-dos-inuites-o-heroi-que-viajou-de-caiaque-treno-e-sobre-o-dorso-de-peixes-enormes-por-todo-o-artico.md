@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/qiviuq-o-eterno-andarilho-dos-inuites-o-heroi-que-viajou-de-caiaque-treno-e-sobre-o-dorso-de-peixes-enormes-por-todo-o-artico.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre con abrigo de piel de caribú de pie en un kayak de piel, remando sobre un mar oscuro y calmo entre bloques de hielo, con un arpón corto atado al lado, un oso blanco a lo lejos sobre el hielo, una aurora verde en el cielo y, detrás, la silueta de una costa rocosa con una isla de piedra."
 fontes:
   - "Franz Boas, The Folk-lore of the Eskimo, Journal of American Folklore, 1904"

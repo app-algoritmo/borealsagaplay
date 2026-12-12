@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/gullinbursti-o-javali-de-ouro-de-freyr.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um grande javali de cerdas e crina douradas e brilhantes correndo sobre as ondas de um mar escuro sob nuvens baixas, deixando um rastro de luz dourada, com a costa e um carro de madeira vazio ao fundo."
 fontes:
   - "Snorri Sturluson, Edda em prosa, Skáldskaparmál, capítulo 44 (cerca de 1220)"

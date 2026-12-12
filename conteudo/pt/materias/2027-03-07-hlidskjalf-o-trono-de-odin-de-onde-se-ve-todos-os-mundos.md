@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-07
 imagem: "/estatico/img/materias/hlidskjalf-trono-de-odin.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um trono de madeira escura e muito alto, num salão com telhado de prata, onde um deus de barba grisalha e capa azul olha por uma abertura para uma paisagem imensa de montanhas, mares e nuvens; dois corvos pousam nos braços do trono."
 fontes:
   - "Verbete \"Hlidskjalf\", obras de referência (Grímnismál, Skírnismál, Gylfaginning)"

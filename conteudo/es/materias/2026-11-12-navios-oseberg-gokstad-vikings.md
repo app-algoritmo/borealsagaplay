@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-12
 imagem: "/estatico/img/materias/navios-oseberg.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un barco vikingo ricamente tallado, con proa en forma de cabeza de dragón, dentro de una excavación bajo un túmulo funerario."
 fontes:
   - "Museo de los Barcos Vikingos, Museo de Historia Cultural de la Universidad de Oslo, información sobre los barcos de Oseberg, Gokstad y Tune"

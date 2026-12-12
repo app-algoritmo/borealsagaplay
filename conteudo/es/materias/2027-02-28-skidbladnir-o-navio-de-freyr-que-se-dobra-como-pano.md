@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-28
 imagem: "/estatico/img/materias/skidbladnir-navio-que-dobra.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un barco de madera clara con vela blanca bien desplegada, flotando sobre nubes al atardecer, con guerreros y dioses a bordo; a su lado, en primer plano, el mismo barco plegado como un paño y guardado en la mano de una figura de capa verde."
 fontes:
   - "Obras de referencia sobre «Skíðblaðnir» (nombre, Grímnismál, Gylfaginning, Skáldskaparmál, Ynglinga saga, dueños y fabricantes)"

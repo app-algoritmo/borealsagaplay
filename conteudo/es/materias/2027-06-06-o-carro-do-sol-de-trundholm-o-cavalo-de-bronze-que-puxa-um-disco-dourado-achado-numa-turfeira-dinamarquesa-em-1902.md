@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/trundholm-o-carro-do-sol-de-bronze-achado-na-dinamarca.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una turbera danesa al amanecer, con niebla baja, en cuyo centro hay un pequeño caballo de bronce con la cabeza erguida sobre cuatro ruedas de radios finos, tirando de un gran disco redondo cuya cara dorada refleja la luz del sol naciente."
 fontes:
   - "Obras de referencia en inglés, artículo «Trundholm sun chariot»"

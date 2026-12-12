@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/waterford-a-cidade-viking-mais-antiga-da-irlanda-a-torre-de-reginald-e-o-casamento-de-strongbow-em-1170.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et lavt, rundt tårn i grå stein ved bredden av en bred elv, med vikingskip med buet forstavn fortøyd ved kaia, trehus med stråtak i bakgrunnen og en klar himmel sent på ettermiddagen."
 fontes:
   - "Annals of the Four Masters og andre irske annaler, innføringer om vikingenes ankomst til elva Suir"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/brunkeberg-10-de-outubro-de-1471-a-batalha-em-que-sten-sture-o-velho-derrotou-o-rei-christian-i-uma-ponte-improvisada-cedeu-e-o-rei-perdeu-dentes.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en sandet, skogkledd ås nord for en middelalderby ved en innsjø, om høsten, hvor en lang rekke svenske bønder med spyd, noen riddere i rustning og et blått banner står ansikt til ansikt med en leir på den andre siden av en dal; i det fjerne takene i Stockholm og røyk fra bål under grå himmel."
 fontes:
   - "Oppslagsverk om «Battle of Brunkeberg» (dato, sted, styrker, bro, tap, følger, Sankt Jørgen, senere tolkninger)"

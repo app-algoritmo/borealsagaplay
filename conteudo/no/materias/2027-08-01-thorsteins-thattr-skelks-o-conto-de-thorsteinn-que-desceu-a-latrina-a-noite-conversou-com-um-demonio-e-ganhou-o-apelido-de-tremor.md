@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/thorsteins-thattr-skelks-o-demonio-da-latrina-e-o-grito-de-starkadr-na-corte-de-olaf-tryggvason.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ung norrøn kriger som står om natten foran den lave døren til et trehus med do på en konges store gård, med en mørk, mager skapning med glødende øyne foran seg, selv har han kapper surret rundt hodet, en svak lampe på bakken og i bakgrunnen et lite klokketårn av tre under en stjernehimmel."
 fontes:
   - "Þorsteins þáttr skelks, i Flateyjarbók, i Óláfs saga Tryggvasonar en mesta (1300-tallet)"

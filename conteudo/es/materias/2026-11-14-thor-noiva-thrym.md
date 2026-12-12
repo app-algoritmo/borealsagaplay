@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-14
 imagem: "/estatico/img/materias/thor-noiva.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un dios barbudo y enorme, con velo y vestido de novia y un collar dorado, sentado a la mesa de un salón de gigantes, ante una fuente con salmones y un buey asado, mientras un gigante lo mira con desconfianza"
 fontes:
   - "Þrymskviða (Canto de Thrym), en la Edda poética, manuscrito Codex Regius (hacia 1270)"

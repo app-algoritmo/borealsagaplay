@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/strengleikar-os-vinte-e-um-lais-de-marie-de-france-em-nordico-antigo-para-o-rei-hakon.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um clérigo medieval de hábito escuro sentado diante de um pergaminho aberto numa sala de pedra da corte norueguesa, ao lado de um menestrel que toca uma harpa pequena, com um rei de barba grisalha e manto vermelho ouvindo de pé, sob uma janela alta que mostra montanhas e um fiorde."
 fontes:
   - "Robert Cook e Mats Malm (eds. e trads.), Strengleikar: An Old Norse Translation of Twenty-One Old French Lais (Uppsala, 2006)"

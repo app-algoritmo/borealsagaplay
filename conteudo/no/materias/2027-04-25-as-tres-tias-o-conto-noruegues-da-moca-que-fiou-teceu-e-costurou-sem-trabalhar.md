@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/as-tres-tias-da-fiandeira.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av tre rare gamle koner rundt ei ung kvinne i et slottsrom, en med veldig lang nese ved rokken, en med pukkelrygg ved vevstolen og den tredje med store røde øyne som syr en skjorte, med lin spredt utover gulvet og levende lys."
 fontes:
   - "Asbjørnsen og Moe, «The Three Aunts», i Popular Tales from the Norse, oversatt av George Webbe Dasent, Project Gutenberg nr. 8933"

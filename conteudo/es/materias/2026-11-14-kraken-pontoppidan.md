@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-14
 imagem: "/estatico/img/materias/kraken-mar.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un pequeño barco de pesca sobre un mar en calma, rodeado de peces plateados, mientras enormes tentáculos oscuros empiezan a emerger del agua junto al casco"
 fontes:
   - "Erik Pontoppidan, *Det første Forsøg paa Norges naturlige Historie* (1752–1753)"

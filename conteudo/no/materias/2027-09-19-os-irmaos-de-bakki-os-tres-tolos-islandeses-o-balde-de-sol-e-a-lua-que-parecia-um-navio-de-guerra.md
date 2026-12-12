@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/os-irmaos-de-bakki-os-tres-tolos-islandeses-o-balde-de-sol-e-a-lua-que-parecia-um-navio-de-guerra.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et torvhus uten vinduer i Nord-Island i skumringen, med tre brødre i luer og ullfrakker foran døra; den ene bærer en tretønne full av gyllent lys, og en annen peker skremt på en enorm fullmåne over fjellene, mens en brun hest venter ved siden av."
 fontes:
   - "Engelske gjenfortellinger av fortellingen «Bakkabræður», utgitt i 2011 (bloggen «Reading in Reykjavík») og i 2017 (avisa «Post-Journal»)"

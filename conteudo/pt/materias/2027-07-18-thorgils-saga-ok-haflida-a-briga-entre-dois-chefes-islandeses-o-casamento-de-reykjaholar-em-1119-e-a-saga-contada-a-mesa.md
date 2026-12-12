@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/thorgils-saga-ok-haflida-a-briga-entre-haflidi-e-thorgils-o-casamento-de-reykjaholar-em-1119-e-a-saga-contada-a-mesa.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração do interior de um salão islandês de turfa e madeira durante um casamento, com convidados sentados em bancos ao longo das paredes, um homem de meia-idade de pé contando uma história com a mão levantada, tochas acesas, taças em mesas baixas e crianças escutando perto do fogo."
 fontes:
   - "Þorgils saga ok Hafliða, parte da Sturlunga saga (texto islandês do início do século XIII)"

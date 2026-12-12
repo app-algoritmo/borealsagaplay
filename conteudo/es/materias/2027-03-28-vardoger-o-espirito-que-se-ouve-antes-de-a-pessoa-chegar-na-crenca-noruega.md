@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-28
 imagem: "/estatico/img/materias/vardoger-passos-na-escada.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una casa de madera de noche, con una mujer parada ante la puerta de entrada escuchando, mientras una figura pálida y transparente de un hombre sube los escalones; al fondo, en el camino, el hombre de verdad aún camina con un farol."
 fontes:
   - "Anne-Sofie Schjøtner Skaar, «vardøger», Store norske leksikon (snl.no), actualizado el 8 de junio de 2026"

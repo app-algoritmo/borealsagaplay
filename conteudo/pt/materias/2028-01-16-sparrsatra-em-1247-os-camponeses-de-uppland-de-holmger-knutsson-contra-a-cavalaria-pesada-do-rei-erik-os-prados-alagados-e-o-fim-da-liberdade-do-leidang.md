@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/sparrsatra-em-1247-os-camponeses-de-uppland-de-holmger-knutsson-contra-a-cavalaria-pesada-do-rei-erik-os-prados-alagados-e-o-fim-da-liberdade-do-leidang.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de prados baixos e alagados ao lado de uma pequena igreja de pedra na Suécia, cavaleiros de cota de malha, elmos e lanças pesadas avançando contra camponeses a pé com foices, machados e escudos de madeira, cavalos atolados na lama, um comandante de manto cinza à frente dos camponeses, bosques de bétulas ao fundo e um céu nublado."
 fontes:
   - "Anais de Sigtuna, entrada do ano de 1247"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/aethelingadene-em-1001-os-homens-de-hampshire-se-juntam-contra-os-dinamarqueses-oitenta-e-um-ingleses-caem-e-o-exercito-recua-ate-winchester.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un valle de colinas bajas y bosques del sur de Inglaterra en pleno verano, una tropa de campesinos y nobles ingleses con escudos redondos y lanzas frente a guerreros daneses con hachas, caballos y carretas al fondo, un oficial de manto verde reuniendo a los hombres, el camino a la ciudad amurallada a lo lejos y un cielo claro."
 fontes:
   - "Crónica anglosajona, entrada del año 1001, traducción al inglés moderno"

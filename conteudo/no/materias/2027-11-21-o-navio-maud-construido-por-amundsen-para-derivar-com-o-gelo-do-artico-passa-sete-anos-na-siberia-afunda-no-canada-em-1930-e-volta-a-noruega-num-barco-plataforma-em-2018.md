@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/o-navio-maud-construido-por-amundsen-para-derivar-com-o-gelo-do-artico-passa-sete-anos-na-siberia-afunda-no-canada-em-1930-e-volta-a-noruega-num-barco-plataforma-em-2018.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et skip med kort, svært rundt skrog av mørkt tre og to master, fast i et flatt isfelt ved foten av en lav kyst, med et observasjonstårn av tre på dekk, instrumentkasser på isen, noen mennesker i tunge klær som måler noe og en skumringshimmel i blått og rosa."
 fontes:
   - "Wikipedia, oppslaget «Maud (ship)»"

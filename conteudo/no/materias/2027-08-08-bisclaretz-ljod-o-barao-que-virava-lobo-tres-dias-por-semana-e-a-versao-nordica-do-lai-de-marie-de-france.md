@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/bisclaretz-ljod-o-barao-lobisomem-que-se-ajoelhou-diante-do-rei-nos-strengleikar.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor grå ulv med kloke øyne som kneler med bøyd hode foran en konge i rød kappe og krone, i en bøkeskog ved skumring, med jakthunder holdt tilbake av jegere i bakgrunnen og, ved en hul stein i hjørnet, en haug med sammenbrettede adelsklær."
 fontes:
   - "Robert Cook og Mats Malm (utg. og overs.), Strengleikar: An Old Norse Translation of Twenty-One Old French Lais (Uppsala, 2006)"

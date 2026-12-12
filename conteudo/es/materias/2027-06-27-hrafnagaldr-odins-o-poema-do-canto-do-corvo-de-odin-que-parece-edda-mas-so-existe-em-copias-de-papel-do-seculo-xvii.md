@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/hrafnagaldr-odins-o-poema-do-canto-do-corvo-que-parece-edda-e-e-do-seculo-xvii.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran cuervo posado en una rama de un árbol enorme sobre un rollo de pergamino abierto con runas estilizadas, un dios con capa y un cuerno de beber a lo lejos en una colina y un cielo de crepúsculo."
 fontes:
   - "*Hrafnagaldr Óðins* (también *Forspjallsljóð*), poema en manuscritos de papel de los siglos XVII a XIX; edición crítica de Annette Lassen (2011), con traducción inglesa de Anthony Faulkes"

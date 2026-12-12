@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/as-pedras-de-mora-o-prado-perto-de-uppsala-onde-os-suecos-elegeram-reis-de-1275-a-1457-a-pedra-do-rei-e-os-cinco-reis-afogados-que-so-snorri-conta.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un prado húmedo y llano cerca de Uppsala, a comienzos del verano, con una multitud de hombres de capas de lana sentados y de pie en semicírculo, y en el centro una gran piedra plana rodeada de piedras menores erguidas; sobre la piedra, un hombre de túnica roja alza la mano, mientras un anciano de barba blanca, el recitador de la ley, habla ante él; a lo lejos, una torre de iglesia."
 fontes:
   - "Obras de referencia sobre las «Stones of Mora» (lugar, Thing, elecciones, piedras, destrucción, escudo de Knivsta)"

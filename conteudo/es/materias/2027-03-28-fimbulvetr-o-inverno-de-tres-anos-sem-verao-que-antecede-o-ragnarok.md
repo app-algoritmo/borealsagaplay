@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-28
 imagem: "/estatico/img/materias/fimbulvetr-inverno-sem-verao.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una granja de madera casi sepultada por la nieve que llega de todos lados, bajo un cielo oscuro donde el sol aparece pálido y débil; una familia observa desde la puerta, y al fondo un árbol enorme resiste al viento."
 fontes:
   - "Snorri Sturluson, Edda en prosa (Gylfaginning, capítulo 51)"

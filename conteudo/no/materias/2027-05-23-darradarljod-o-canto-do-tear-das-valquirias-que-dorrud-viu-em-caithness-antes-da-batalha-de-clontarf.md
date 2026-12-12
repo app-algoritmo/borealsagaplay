@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/darradarljod-o-tear-das-valquirias.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en steinhytte om natten, sett utenfra, der tolv kvinner i mørke kapper veiver ved en stor stående vev, med lange tråder og runde steinvekter som henger, mens en mann i kappe, ute i mørket, ser på dem."
 fontes:
   - "Njáls saga, kapittel 157, som bevarer diktet Darraðarljóð (islandsk saga fra 1200-tallet)"

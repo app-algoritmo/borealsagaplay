@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/floabardagi-25-de-junho-de-1244-a-batalha-naval-em-que-thordur-kakali-enfrentou-kolbeinn-ungi-em-barcos-carregados-de-pedras-na-baia-de-hunafloi.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av dusinvis av åpne trebåter fulle av menn i ullkapper som nærmer seg hverandre på et rolig grått hav i en stor islandsk bukt, med lave snødekte fjell bak; i en av båtene løfter menn hodestore steiner over skuldrene, klare til å kaste dem i nabobåten, under en klar himmel tidlig på sommeren."
 fontes:
   - "Wikipedia, oppslaget «Battle of the Gulf» (Flóabardagi)"

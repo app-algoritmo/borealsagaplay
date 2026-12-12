@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-27
 imagem: "/estatico/img/materias/ullr-esquis-arco-teixo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un valle de tejos bajo la nieve al atardecer, donde un dios de barba corta, de pie sobre esquís largos y estrechos, sostiene un gran arco de tejo; a su lado, un escudo redondo apoyado en el hielo como si fuera un barco y, a lo lejos, un salón de madera con la luz encendida y una hilera de huellas en la nieve."
 fontes:
   - "Obras de referencia sobre «Ullr» (etimología, atestaciones, topónimos, teorías)"

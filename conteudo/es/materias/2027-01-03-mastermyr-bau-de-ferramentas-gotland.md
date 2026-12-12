@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-03
 imagem: "/estatico/img/materias/mastermyr-bau-ferramentas-gotland.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un baúl de roble abierto en el fondo de un campo húmedo de Gotland en octubre de 1936, con una cadena de eslabones en forma de ocho alrededor, martillos, tenazas, un yunque pequeño, sierras, cinceles, limas, candados y una balanza de hierro a la vista; al lado, un agricultor con gorra sujeta el arado, y al fondo una casa de piedra encalada y un cielo gris."
 fontes:
   - "Obras de referencia sobre «Mästermyr chest» (descubrimiento en 1936, baúl, cadenas, calderos, herramientas, datación, probable dueño, hipótesis de depósito)"

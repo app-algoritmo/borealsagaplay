@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/liutprando-de-cremona-o-bispo-lombardo-que-foi-duas-vezes-a-constantinopla-e-escreveu-a-relatio-o-relato-mais-vivo-e-hostil-da-corte-bizantina-em-968.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en bysantinsk audiensesal av marmor og gyldne mosaikker, med en biskop med kort skjegg og enkel mitra, stående foran en stor trone, med et forseglet brev i hånden; ved siden av hoffmenn i purpursilke og to vakter; på et bord, hauger med mørkerødt tøy."
 fontes:
   - "Engelsk Wikipedia: «Liutprand of Cremona»"

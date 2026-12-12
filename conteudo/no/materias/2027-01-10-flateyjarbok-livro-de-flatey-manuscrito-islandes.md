@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-10
 imagem: "/estatico/img/materias/flateyjarbok-livro-flatey-manuscrito.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et islandsk skrivekammer av torv og tre, i lampelys, der to prester i mørke drakter arbeider foroverbøyd over store pergamentblad: den ene skriver med fjærpenn, den andre tegner en farget forsiringsbokstav; bunker av blad som tørker, blekkhorn og, gjennom det smale vinduet, det grå havet rundt en øy."
 fontes:
   - "Oppslagsverk om «Flateyjarbók» (bestilling, skrivere, datering, innhold, veien til København og tilbakeføring i 1971)"

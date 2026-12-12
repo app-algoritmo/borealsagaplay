@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/a-batalha-de-runzival-o-oitavo-ramo-da-karlamagnus-saga-e-a-morte-de-roland.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um cavaleiro de armadura e capa azul, ferido e ajoelhado num desfiladeiro rochoso, soprando um grande chifre de marfim, com uma espada quebrada no chão ao lado e, ao longe, cavaleiros sarracenos de turbante descendo as encostas ao pôr do sol, e uma coluna de poeira indicando o exército de um rei que vem ao socorro."
 fontes:
   - "Constance B. Hieatt (trad.), Karlamagnús saga: The Saga of Charlemagne and His Heroes, vol. 3 (Pontifical Institute of Mediaeval Studies, Toronto, 1980)"

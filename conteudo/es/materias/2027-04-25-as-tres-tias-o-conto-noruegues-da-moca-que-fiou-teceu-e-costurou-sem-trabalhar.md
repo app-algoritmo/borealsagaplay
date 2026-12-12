@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/as-tres-tias-da-fiandeira.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de tres viejas de aspecto extraño alrededor de una joven en una sala de palacio, una de nariz muy larga junto a la rueca, otra de espalda encorvada junto al telar y la tercera de grandes ojos rojos cosiendo una camisa, con lino esparcido por el suelo y luz de vela."
 fontes:
   - "Asbjørnsen y Moe, «The Three Aunts», en Popular Tales from the Norse, traducción de George Webbe Dasent, Proyecto Gutenberg n.º 8933"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/benfleet-em-894-o-acampamento-de-haesten-tomado-enquanto-o-chefe-estava-fora-os-navios-queimados-e-a-mulher-e-os-filhos-devolvidos-por-alfredo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en befestet vikingleir ved en tidevannsbekk, med en tregjerde-palisade, telt og skip strandet i gjørma, saksiske og londonske krigere som kommer inn gjennom porten med hevede skjold, tente bål, røyk som stiger fra brente skrog og baller av tøy og redskaper stablet i gården."
 fontes:
   - "Den angelsaksiske krøniken, innføringene for årene 893 og 894"

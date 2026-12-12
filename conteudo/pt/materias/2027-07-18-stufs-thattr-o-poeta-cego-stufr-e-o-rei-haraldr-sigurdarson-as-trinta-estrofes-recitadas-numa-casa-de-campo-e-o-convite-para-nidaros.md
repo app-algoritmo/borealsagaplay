@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/stufs-thattr-o-poeta-cego-stufr-e-o-rei-haraldr-sigurdarson-as-trinta-estrofes-recitadas-numa-casa-de-campo-e-o-convite-para-nidaros.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração do interior de uma casa de fazenda norueguesa medieval à noite, com uma lareira acesa, um homem cego de barba curta sentado e recitando com a mão erguida, um rei de capa vermelha e barba ouvindo de pé, camponeses espantados ao redor e vigas de madeira escura."
 fontes:
   - "Morkinskinna, capítulo sobre Stúfr enn blindi (obra composta por volta de 1220; manuscrito GKS 1009 fol., cerca de 1275)"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-07
 imagem: "/estatico/img/materias/fjolsvinnsmal-svipdagr-castelo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un joven viajero de capa oscura ante el portón cerrado de un castillo en lo alto de una montaña nevada; junto al portón, un vigía de barba larga lo observa desde un muro de piedra, y al fondo, en una ventana iluminada, aparece la silueta de una mujer."
 fontes:
   - "Obras de referencia sobre «Fjölsvinnsmál» (Svipdagsmál, Gróagaldr, manuscritos del siglo XVII, Hyndluljóð, balada Ungen Sveidal, Svend Grundtvig, Sophus Bugge)"

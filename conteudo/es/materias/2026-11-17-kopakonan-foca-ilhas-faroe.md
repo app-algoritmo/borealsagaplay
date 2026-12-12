@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-17
 imagem: "/estatico/img/materias/kopakonan-foca.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer de cabellos largos y oscuros en la playa de una bahía feroesa al crepúsculo, con una piel gris de foca en los brazos, con acantilados verdes detrás y varias cabezas de focas asomando en el agua"
 fontes:
   - "Recopilaciones de folclore de las islas Feroe, de los siglos XIX y XX"

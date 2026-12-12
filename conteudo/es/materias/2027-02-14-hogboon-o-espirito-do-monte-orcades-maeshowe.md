@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-14
 imagem: "/estatico/img/materias/hogboon-monte-maeshowe.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un montículo de hierba redondeado en un paisaje abierto y ventoso de las Orcadas, con una pequeña entrada de piedra baja y un pasillo oscuro, bajo un cielo de tormenta; al lado, un agricultor con gorra mirando el montículo y, al fondo, una vaca echada en el césped y un cercado de piedras."
 fontes:
   - "Digit Scotland, «Think twice before excavating a mound» (Nela Scholma-Mason) (el hogboon, el nombre, relatos de Sanday y Rousay, Maeshowe)"

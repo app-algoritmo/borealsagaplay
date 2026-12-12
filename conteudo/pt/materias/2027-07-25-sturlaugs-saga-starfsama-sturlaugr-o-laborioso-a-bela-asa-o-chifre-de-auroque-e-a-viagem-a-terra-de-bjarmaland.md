@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/sturlaugs-saga-starfsama-sturlaugr-o-laborioso-a-bela-asa-o-chifre-de-auroque-e-a-viagem-a-bjarmaland.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma frota de navios nórdicos de proa de dragão navegando para o norte entre icebergs sob o sol baixo, com um guerreiro louro de capa azul na proa do primeiro navio segurando um enorme chifre curvo de touro selvagem, remadores em fila batendo os remos juntos e uma costa rochosa com um templo de madeira ao longe."
 fontes:
   - "Sturlaugs saga starfsama, saga lendária islandesa (fornaldarsaga), edição impressa do século XVII e em Guðni Jónsson e Bjarni Vilhjálmsson (eds.), Fornaldarsögur Norðurlanda (Reykjavík, 1943–1944)"

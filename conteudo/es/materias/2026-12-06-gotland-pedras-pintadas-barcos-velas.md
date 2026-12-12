@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-06
 imagem: "/estatico/img/materias/gotland-pedra.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una isla de campos abiertos junto al mar, con una laja de piedra caliza en forma de seta clavada en la hierba; la cara de la piedra muestra un barco de gran vela cuadrada, jinetes y filas de figuras pintadas en rojo, azul y amarillo, mientras dos personas de túnicas sencillas observan las imágenes."
 fontes:
   - "Gotlands Museum, *Gotlandic Picture Stones* (base de datos y texto iconográfico)"

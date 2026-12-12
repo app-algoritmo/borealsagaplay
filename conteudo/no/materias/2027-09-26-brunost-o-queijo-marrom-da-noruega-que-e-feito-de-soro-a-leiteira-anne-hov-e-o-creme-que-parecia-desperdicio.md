@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/brunost-o-queijo-marrom-da-noruega-que-e-feito-de-soro-a-leiteira-anne-hov-e-o-creme-que-parecia-desperdicio.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av interiøret i en liten sommerseter i Norge, med en 17 år gammel jente i forkle og hodetørkle som rører med en trespade i en stor kobberkjele over bålet, full av en gyllen væske som mørkner; ved siden av ligger brune ostebiter og en trebrett, mens man gjennom den åpne døra ser en grønn dal med fjell i bakgrunnen."
 fontes:
   - "TINE: «Brunostens historie»"

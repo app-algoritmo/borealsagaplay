@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/svantevit-em-arkona-o-idolo-de-quatro-cabecas-o-chifre-de-vinho-que-previa-a-colheita-e-o-templo-destruido-pelos-dinamarqueses-em-junho-de-1168.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av Kapp Arkona på øya Rügen ved skumring, med hvite klipper over Østersjøen og et stort tempel i tre med rødt tak omgitt av en høy jordvoll; inne på gårdsplassen holder en stor firehodet trestatue et horn, og en prest i lys tunika løfter et beger foran den, mens en hvit hest venter ved siden av."
 fontes:
   - "Oppslagsverk om «Svetovit» (Saxos beskrivelse av idolet, ritualer, kilder, ødeleggelsen i juni 1168, faglig usikkerhet)"

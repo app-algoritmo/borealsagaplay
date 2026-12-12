@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/o-haltija-na-tradicao-finlandesa-o-guardiao-da-terra-da-casa-e-da-agua-e-as-oferendas-de-pao-agua-moedas-e-carvao-antes-de-construir-num-lugar-novo.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um terreno de floresta na Finlândia no começo do outono, com uma pequena cabana de toras de madeira ainda em construção, uma tigela de pão e uma jarra de água sobre uma pedra baixa, algumas moedas e carvão ao lado, um grande lago ao fundo e uma figura pequena e translúcida de capuz vermelho quase escondida entre as árvores."
 fontes:
   - "Obras de referência em inglês, artigo \"Haltija\", com as categorias e as oferendas ao haltija da terra"

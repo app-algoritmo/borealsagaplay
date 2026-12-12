@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/hildisvini-o-javali-de-freyja.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una diosa de cabello largo y capa roja cabalgando un gran jabalí de cerdas doradas por un camino pedregoso entre peñascos, hacia la entrada de una cueva, donde espera una anciana de manto oscuro."
 fontes:
   - "Hyndluljóð, poema conservado en la Flateyjarbók (siglo XIV) e incluido en ediciones de la Edda poética"

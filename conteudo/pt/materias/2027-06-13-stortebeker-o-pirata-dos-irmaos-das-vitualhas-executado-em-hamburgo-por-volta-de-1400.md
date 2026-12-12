@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/stortebeker-o-pirata-do-baltico-e-do-mar-do-norte-executado-em-hamburgo.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um navio de guerra de madeira, com velas largas e castelo na popa, abordando outro navio num mar cinzento do Norte, com homens de gibão e espadas de lâmina curta no convés, sem sangue, sob nuvens pesadas ao amanhecer."
 fontes:
   - "Obras de referência em inglês, artigo \"Klaus Störtebeker\""

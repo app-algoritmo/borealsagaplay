@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/o-cofre-de-franks-o-cofre-de-osso-de-baleia-com-weland-e-runas.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et lite skrin av lyst hvalbein på et tre bord, med sidene skåret med scener av en fanget smed, tre konger med gaver og to tvillinger som ammes av en ulvinne, og runebånd gravert rundt."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Franks Casket»"

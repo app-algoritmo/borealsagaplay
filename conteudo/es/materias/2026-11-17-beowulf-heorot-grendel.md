@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-17
 imagem: "/estatico/img/materias/beowulf-grendel.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran salón nórdico de madera de noche, con un guerrero rubio de torso desnudo sujetando firme el brazo de una criatura enorme y sombría que intenta huir por la puerta, mientras guerreros observan desde lejos"
 fontes:
   - "*Beowulf*, poema en inglés antiguo (manuscrito de hacia el año 1000; fecha de composición discutida)"

@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-10
 imagem: "/estatico/img/materias/jotnar-gigantes-parentes-deuses.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma paisagem montanhosa de gelo e rocha sob céu cinzento, onde duas figuras enormes de pedra e neve conversam diante de uma mesa de pedra, enquanto, bem menores, três figuras de capas vermelhas e douradas as observam de uma encosta; neblina sobe do vale e há runas riscadas numa rocha em primeiro plano."
 fontes:
   - "Obras de referência sobre \"List of jötnar in Norse mythology\" (definição, parentescos e fontes: Hávamál, Gylfaginning, Skáldskaparmál, Skírnismál, Lokasenna, Þrymskviða)"

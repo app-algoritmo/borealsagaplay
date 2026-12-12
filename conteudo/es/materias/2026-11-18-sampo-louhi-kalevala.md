@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-18
 imagem: "/estatico/img/materias/sampo-louhi.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer alta de manto oscuro y corona de hielo ante una montaña rocosa, con un gran molino de tapa de colores brillando en una cueva, y al fondo un barco de héroes cruzando el mar bajo un cielo de aurora"
 fontes:
   - "Elias Lönnrot, *Kalevala* (primera edición en 1835, edición ampliada en 1849)"

@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/a-saga-de-yngvar-o-viajante-os-trinta-navios-que-foram-ao-leste-o-anel-tirado-das-serpentes-o-dragao-voador-jakulus-e-o-que-a-saga-mistura-com-a-historia-de-1041.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et langskip av tre med rødt seil som seiler nedover en bred elv i skumringen, med krigere i ullkapper på dekket som ser på en stor vinget drage med mørke skjell som flyr over bredden, et gullskjær på vannet og mørk skog på begge sider under en oransje himmel."
 fontes:
   - "Yngvars saga víðförla, islandsk saga, bevart i håndskrifter fra 1400-tallet og i oversettelse av et tapt original"

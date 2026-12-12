@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-07
 imagem: "/estatico/img/materias/ponte-de-ravning-enge.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un largo puente de madera de roble que cruza un valle húmedo y llano, con decenas de pilares en fila regular; sobre él, dos carretas con caballos se cruzan, y a lo lejos, en una colina, se ve el contorno de dos grandes montículos de tierra y una iglesia pequeña."
 fontes:
   - "Obras de referencia sobre «Ravning Bridge» (medidas, datación por radiocarbono y dendrocronología, atribución a Harald Diente Azul, excavaciones, finalidad)"

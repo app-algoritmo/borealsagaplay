@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/o-voo-de-tryggve-gran-sobre-o-mar-do-norte-em-1914-um-monoplano-fragil-sai-da-escocia-voa-por-horas-sem-terra-a-vista-e-pousa-num-campo-perto-de-stavanger.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um monoplano pequeno de asas de tecido e armação de madeira voando sobre um mar cinzento e agitado, com um aviador de capacete e óculos na cabine aberta, nuvens baixas à frente, um fio de costa verde e rochosa surgindo ao longe e um navio pequeno visto lá embaixo."
 fontes:
   - "Wikipédia, verbete «Tryggve Gran»"

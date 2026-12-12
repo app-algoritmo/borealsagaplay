@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-04
 imagem: "/estatico/img/materias/princesa-que-ninguem-calava.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un muchacho de ropa gastada ante una princesa con corona junto a una gran chimenea, con un cuervo muerto, una rama de sauce, un trozo de platillo roto, dos cuernos de cabra, una cuña y una suela de zapato esparcidos sobre una mesa de madera."
 fontes:
   - "Peter Christen Asbjørnsen y Jørgen Moe, «Prinsessen som ingen kunne målbinde» (Norske Folkeeventyr)"

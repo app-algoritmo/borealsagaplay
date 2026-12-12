@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-14
 imagem: "/estatico/img/materias/starkad-sorteio-de-odin.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un guerrero nórdico robusto y ya anciano al borde de un bosque de abetos, con una lanza en la mano, y de un hombre de sombrero ancho y capa azul oscuro que lo observa desde detrás de un árbol; en el suelo, una tira de madera con signos rayados y, a lo lejos, un barco de casco claro en una bahía."
 fontes:
   - "Obras de referencia sobre «Starkad» (los dos Starkad, Odín y Thor, Vikar, Saxo, otras fuentes)"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/os-vikings-tinham-tatuagens-o-que-ibn-fadlan-viu-entre-os-rus-e-por-que-a-resposta-continua-em-aberto.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un campamento a orillas de un gran río en el siglo X, con un viajero árabe de turbante y manto sentado escribiendo en un pergamino; ante él, hombres altos y rubios con el torso desnudo muestran en brazos y pecho dibujos verde oscuro de árboles y figuras, mientras al fondo se ven barcos de madera varados en la orilla."
 fontes:
   - "IFLScience: artículo sobre los tatuajes entre los vikingos"

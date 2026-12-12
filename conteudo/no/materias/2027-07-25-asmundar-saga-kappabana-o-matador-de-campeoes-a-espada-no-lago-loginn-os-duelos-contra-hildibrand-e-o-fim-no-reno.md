@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/asmundar-saga-kappabana-o-matador-de-campeoes-a-espada-no-lago-loginn-hildibrand-e-o-duelo-no-reno.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av to norrøne krigere i ringbrynje som duellerer på bredden av en bred elv ved daggry, den ene med hjelm og rundt skjold som løfter sverdet, den andre eldre, med grått skjegg og et sverd knekt ved hjaltet, en mann i kappe som ser på på avstand og tåke over vannet."
 fontes:
   - "Ásmundar saga kappabana, islandsk sagnasaga (fornaldarsaga), håndskrift Stockholm, Holm perg. 7 4to (første halvdel av 1300-tallet)"

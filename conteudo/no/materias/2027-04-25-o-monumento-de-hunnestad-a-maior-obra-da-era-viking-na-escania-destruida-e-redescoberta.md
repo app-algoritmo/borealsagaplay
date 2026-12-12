@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/o-monumento-de-hunnestad.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en gressvoll i Sør-Sverige med flere høye runesteiner og bildesteiner i en ring, en som viser en kvinne på en kjempeulv med to slanger i hendene, en annen en mann i lang kappe og spiss hjelm med en øks på skulderen, ved daggry."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Hunnestad Monument», med avsnittene om Ole Worm, ødeleggelsen, steinene DR 282–286 og gjenfunnet i 2020"

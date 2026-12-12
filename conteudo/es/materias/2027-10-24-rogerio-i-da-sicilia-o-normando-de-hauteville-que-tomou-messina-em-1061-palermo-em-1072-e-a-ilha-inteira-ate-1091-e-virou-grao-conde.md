@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/rogerio-i-da-sicilia-o-normando-de-hauteville-que-tomou-messina-em-1061-palermo-em-1072-e-a-ilha-inteira-ate-1091-e-virou-grao-conde.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una ciudad amurallada de piedra clara junto al mar, con palmeras y cúpulas, tomada al amanecer; un caballero normando de cota de malla y yelmo de nariz entra a pie por la puerta abierta, junto a soldados con turbante y un monje de hábito oscuro con un pergamino; al fondo, barcos en el puerto y un volcán con humo."
 fontes:
   - "Wikipedia en inglés: «Roger I of Sicily»"

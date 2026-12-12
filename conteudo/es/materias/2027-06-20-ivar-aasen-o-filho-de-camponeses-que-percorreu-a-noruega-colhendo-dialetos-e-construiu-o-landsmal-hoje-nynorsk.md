@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/ivar-aasen-o-filho-de-camponeses-que-percorreu-a-noruega-colhendo-dialetos-e-criou-o-landsmal.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre con abrigo oscuro y sombrero, con una bolsa al hombro, sentado en una piedra ante un valle noruego con fiordo y granjas, escribiendo en un cuaderno, con otros cuadernos y un ramo de flores del campo a su lado."
 fontes:
   - "Obras de referencia en inglés, artículo «Ivar Aasen»"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/sveinn-estridsson-rei-da-dinamarca-de-1047-a-1076-adao-de-bremen-as-dioceses-de-cerca-de-1060-os-filhos-que-viraram-reis-e-a-data-discutida-da-morte.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en konge med rødt skjegg og en enkel krone som sitter på en utskåret trestol i en hall, med en biskop med mitra ved siden av seg og en skriver med pergament; i bakgrunnen et smalt vindu som viser en steinkirke under bygging og skip i viken."
 fontes:
   - "Engelsk Wikipedia: «Sweyn II of Denmark»"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/londres-em-994-olaf-tryggvason-e-svein-chegaram-com-noventa-e-quatro-navios-tentaram-queimar-a-cidade-e-voltaram-com-prejuizo-para-saquear-o-sul-da-inglaterra.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una ciudad amurallada de madera y piedra a orillas del río Támesis al amanecer, decenas de drakkars nórdicos que suben por el río hacia una ciudad, defensores con escudos y lanzas en la orilla, antorchas apagadas en el agua, humo fino y un cielo claro de septiembre."
 fontes:
   - "Crónica anglosajona, entrada del año 994"

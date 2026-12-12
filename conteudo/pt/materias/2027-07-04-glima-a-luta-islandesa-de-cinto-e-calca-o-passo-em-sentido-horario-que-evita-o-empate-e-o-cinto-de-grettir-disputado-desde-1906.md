@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/glima-a-luta-islandesa-de-cinto-e-calca-o-passo-no-sentido-horario-e-o-cinto-de-grettir.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de dois lutadores de camisa clara e cinto largo na cintura, em pé e curvados um diante do outro numa campina verde, com as mãos presas no cinto e na calça e uma plateia de pessoas de lã escura ao redor, sob um céu de nuvens baixas."
 fontes:
   - "Regras e história da glíma, conforme a Associação de Glíma da Islândia (Glímusamband Íslands)"

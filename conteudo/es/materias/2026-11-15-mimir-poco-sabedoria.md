@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-15
 imagem: "/estatico/img/materias/mimir-poco.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un pozo de agua oscura bajo la enorme raíz de un árbol, con un dios con capucha y un solo ojo inclinado sobre el borde, y en el agua el reflejo de una cabeza de barba blanca con los ojos cerrados"
 fontes:
   - "Völuspá, estrofas 28 y 46 (Edda poética)"

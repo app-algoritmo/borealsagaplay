@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/qiviuq-o-eterno-andarilho-dos-inuites-o-heroi-que-viajou-de-caiaque-treno-e-sobre-o-dorso-de-peixes-enormes-por-todo-o-artico.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um homem de casaco de pele de caribu em pé num caiaque de pele, remando sobre um mar escuro e calmo entre blocos de gelo, com um arpão curto preso ao lado, um urso branco ao longe sobre o gelo, uma aurora verde no céu e, atrás, a silhueta de uma costa rochosa com uma ilha de pedra."
 fontes:
   - "Franz Boas, The Folk-lore of the Eskimo, Journal of American Folklore, 1904"

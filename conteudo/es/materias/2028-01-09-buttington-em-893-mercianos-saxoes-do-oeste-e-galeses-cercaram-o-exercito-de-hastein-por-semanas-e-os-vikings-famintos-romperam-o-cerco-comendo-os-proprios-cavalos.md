@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/buttington-em-893-mercianos-saxoes-do-oeste-e-galeses-cercaram-o-exercito-de-hastein-por-semanas-e-os-vikings-famintos-romperam-o-cerco-comendo-os-proprios-cavalos.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un fuerte de tierra y madera en una curva de río en el oeste de Inglaterra, rodeado por hombres con escudos y lanzas en círculo, guerreros nórdicos delgados saliendo por la puerta y caballos atados en medio del patio, verdes colinas de invierno al fondo, el río Severn con drakkars varados en la orilla y un cielo de nubes bajas."
 fontes:
   - "Crónica anglosajona, entrada del año 893 (manuscrito A) y entradas paralelas de los manuscritos B, C y D"

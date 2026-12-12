@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-31
 imagem: "/estatico/img/materias/emma-da-normandia-rainha.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una reina de mediana edad, con velo y manto azul oscuro de borde dorado, de pie en una catedral de piedra con columnas y arcos, con dos reyes de coronas distintas a su lado, uno mayor, de barba blanca, y otro rubio y joven; sobre una mesa, un manuscrito abierto con una miniatura de ella recibiendo un libro."
 fontes:
   - "Obras de referencia sobre «Emma of Normandy» (nacimiento, Ælfgifu, matrimonios con Æthelred y Cnut, hijos, exilio de 1013–14, Encomium Emmae Reginae, Courtenay Compendium, Alfred en 1036, Harthacnut, Eduardo el Confesor, muerte en 1052, leyenda de la prueba del fuego)"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-06
 imagem: "/estatico/img/materias/uppsala-templo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran salón de madera de tejado dorado, junto a un enorme árbol de hojas siempre verdes y un manantial, en una llanura con túmulos al fondo; tres estatuas de dioses, uno con martillo, uno con armadura y uno con símbolo de fertilidad, se sientan en tronos dentro del templo, y una pequeña multitud observa desde lejos."
 fontes:
   - "Adán de Bremen, *Gesta Hammaburgensis ecclesiae pontificum*, libro IV, caps. 26–27 (hacia 1075)"

@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/o-cofre-de-franks-o-cofre-de-osso-de-baleia-com-weland-e-runas.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um pequeno cofre de osso claro de baleia sobre uma mesa de madeira, com as laterais esculpidas em cenas de um ferreiro cativo, de três reis com presentes e de dois gêmeos amamentados por uma loba, e faixas de runas gravadas em volta."
 fontes:
   - "Obras de referência em inglês, artigo \"Franks Casket\""

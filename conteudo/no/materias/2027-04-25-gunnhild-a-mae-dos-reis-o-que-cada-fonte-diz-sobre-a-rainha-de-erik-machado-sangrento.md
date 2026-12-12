@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/gunnhild-a-mae-dos-reis.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en vikingdronning med mørkt hår og pelskappe, stående foran en tømmerhall ved en fjordstrand, med tre unge krigere bak seg og et hestehode på en stolpe ved siden av, under lave skyer."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Gunnhild, Mother of Kings», med avsnittene om Heimskringla, Egils saga, Historia Norwegiae, Laksdøla saga, Jómsvikingesaga og kvinnen fra Haraldskær"

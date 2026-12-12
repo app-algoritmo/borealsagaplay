@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/o-nascimento-de-surtsey-em-1963-um-vulcao-sobe-do-fundo-do-mar-ao-sul-da-islandia-cria-uma-ilha-nova-em-quatro-anos-e-vira-um-laboratorio-sem-gente.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ny mørk øy av vulkansk stein som stiger opp av det dypblå havet, med en søyle av grå røyk og damp som stiger fra et lavt krater og strømmer av skarp rød lava som renner ned til vannet, med en liten fiskebåt langt unna, måker i luften og en himmel med tunge skyer."
 fontes:
   - "Wikipedia, oppslaget «Surtsey»"

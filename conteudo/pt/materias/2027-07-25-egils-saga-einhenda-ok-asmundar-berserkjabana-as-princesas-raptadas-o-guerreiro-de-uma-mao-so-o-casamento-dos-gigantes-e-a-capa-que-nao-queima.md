@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/egils-saga-einhenda-ok-asmundar-berserkjabana-as-princesas-raptadas-o-casamento-dos-gigantes-e-a-capa-que-nao-queima.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma caverna de gigantes em Jötunheimr durante um banquete de casamento, com figuras enormes de pele cinzenta sentadas a mesas de pedra, duas jovens de vestido claro ao centro, dois guerreiros disfarçados de servos carregando jarros, uma mulher gigante de capa escura ao lado e tochas acesas."
 fontes:
   - "Egils saga einhenda ok Ásmundar berserkjabana, saga lendária islandesa (fornaldarsaga), em Guðni Jónsson e Bjarni Vilhjálmsson (eds.), Fornaldarsögur Norðurlanda (Reykjavík, 1943–1944)"

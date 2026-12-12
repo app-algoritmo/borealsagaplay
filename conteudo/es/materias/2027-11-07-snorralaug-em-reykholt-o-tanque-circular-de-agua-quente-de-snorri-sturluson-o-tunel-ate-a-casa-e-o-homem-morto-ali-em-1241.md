@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/snorralaug-em-reykholt-o-tanque-circular-de-agua-quente-de-snorri-sturluson-o-tunel-ate-a-casa-e-o-homem-morto-ali-em-1241.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una poza circular de piedra con agua humeante sobre un césped verde islandés, rodeada por un muro bajo de piedras y una pequeña losa de piedra, con una colina detrás donde hay una puerta de madera que lleva a un túnel; a lo lejos, una iglesia de tejado oscuro y montañas bajas, y en primer plano un visitante con abrigo que mira el vapor."
 fontes:
   - "Guide to Iceland, página sobre la fuente caliente Snorralaug, en Reykholt"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/thyri-danebod-a-muralha-de-jelling.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en kvinne i lang kappe og slør som står på en grønn ås ved siden av en stor stein med innskårne furer og ser mot en lang voll av jord og trepæler som skjærer over en slette helt til horisonten, med arbeidere som stabler torvblokker i det fjerne under åpen himmel."
 fontes:
   - "Engelskspråklig Oppslagsverk om artikkelen «Thyra Danebod», med passasjene fra Saxo Grammaticus, Sven Aggesen, Historia Norwegiæ, Jómsvíkinga saga og innskriften på Jelling 1"

@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/sturla-thordarson-e-a-saga-de-haakon-haakonsson-o-islandes-que-escreveu-a-vida-do-rei-que-submeteu-a-islandia-por-encomenda-do-filho-magnus.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um escrivão islandês de barba grisalha e túnica de lã, sentado a uma mesa de madeira numa sala iluminada por uma lamparina, que escreve com uma pena sobre pergaminho, cercado de folhas de vitela, tinteiros e rolos, enquanto um jovem rei de capa azul, em pé ao lado, observa o trabalho."
 fontes:
   - "Sturla Þórðarson, Hákonar saga Hákonarsonar (1264–65), edição em Íslenzk fornrit 31–32 (2013)"

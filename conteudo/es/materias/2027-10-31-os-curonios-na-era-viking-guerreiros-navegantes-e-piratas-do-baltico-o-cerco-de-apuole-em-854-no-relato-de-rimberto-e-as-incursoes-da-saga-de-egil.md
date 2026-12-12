@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/os-curonios-na-era-viking-guerreiros-navegantes-e-piratas-do-baltico-o-cerco-de-apuole-em-854-no-relato-de-rimberto-e-as-incursoes-da-saga-de-egil.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una fortaleza de madera y tierra sobre una colina baja junto al mar Báltico, con empalizadas, torres y humo de hogueras; en la costa, barcos de proa alta de dos estilos distintos, unos de velas rayadas y otros de remos, y guerreros de escudos redondos y hachas a la orilla del agua al amanecer."
 fontes:
   - "Entrada «Curonians», obra de referencia"

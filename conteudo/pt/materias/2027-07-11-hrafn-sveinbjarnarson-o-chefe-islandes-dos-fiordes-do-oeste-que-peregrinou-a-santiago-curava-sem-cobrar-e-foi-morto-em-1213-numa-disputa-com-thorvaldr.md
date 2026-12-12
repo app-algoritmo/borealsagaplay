@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/hrafn-sveinbjarnarson-o-chefe-islandes-que-curava-sem-cobrar-a-peregrinacao-a-santiago-e-a-morte-em-1213.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um homem de meia-idade, de capa verde-escura e barba curta, ajoelhado junto a um doente numa cama de madeira dentro de uma casa de turfa, aplicando uma bandagem, com ervas e um pequeno livro sobre uma mesa e um fiorde islandês visto pela janela."
 fontes:
   - "Hrafns saga Sveinbjarnarsonar (século XIII), conservada em duas versões e também dentro da Sturlunga saga"

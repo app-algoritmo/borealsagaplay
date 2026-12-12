@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/margarida-i-a-rainha-que-uniu-tres-reinos-nordicos-em-kalmar.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en middelalderdronning i blå kappe og gullkrone foran et pergamentkart over Danmark, Norge og Sverige, med tre små kroner på bordet, et steinslott ute av vinduet og en ung mann med krone ved siden av henne."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Margaret I of Denmark»"

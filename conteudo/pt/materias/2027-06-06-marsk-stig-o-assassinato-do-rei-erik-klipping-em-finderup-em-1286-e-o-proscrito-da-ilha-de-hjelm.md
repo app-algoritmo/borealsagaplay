@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/marsk-stig-o-assassinato-de-erik-klipping-em-finderup.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração noturna de um grande celeiro de madeira ao lado de uma pequena igreja de pedra, em campo aberto na Jutlândia, com a luz de um lampião saindo pela porta entreaberta e, na estrada, vultos encapuzados em hábitos marrons caminhando em silêncio sob a neve fina."
 fontes:
   - "Obras de referência em inglês, artigo \"Stig Andersen Hvide\""

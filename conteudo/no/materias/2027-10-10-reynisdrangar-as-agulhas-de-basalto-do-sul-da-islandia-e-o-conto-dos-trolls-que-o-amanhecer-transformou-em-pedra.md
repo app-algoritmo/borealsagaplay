@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/reynisdrangar-as-agulhas-de-basalto-do-sul-da-islandia-e-o-conto-dos-trolls-que-o-amanhecer-transformou-em-pedra.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av tre høye nåler av mørk stein som reiser seg fra det urolige havet nær en strand med svart sand og et grønt fjell; i forgrunnen silhuetten av to bredryggede troll, halvt i vannet, som drar i et tau festet til et skip med tre master, mens den første solen kommer opp ved horisonten og stein begynner å dekke kroppene deres."
 fontes:
   - "Engelsk Wikipedia: «Reynisdrangar» (beliggenhet, geologi, sagn)"

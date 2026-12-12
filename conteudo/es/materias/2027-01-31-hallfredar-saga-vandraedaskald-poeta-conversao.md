@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-31
 imagem: "/estatico/img/materias/hallfredar-saga-poeta-conversao.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un poeta de barba oscura, de pie en un salón de madera, recitando versos ante un jefe de corona dorada, con clavos de luz de antorcha al fondo; a su lado, un gran barco de proa de dragón anclado en una bahía y una cruz de madera en la orilla, simbolizando el cambio de fe."
 fontes:
   - "Obras de referencia sobre «Hallfreðar saga vandræðaskálds» (Hallfreðr, hacia 965 a hacia 1007, Hákon Sigurðarson, Óláfr Tryggvason, Eiríkr Hákonarson, conversión, lausavísur, manuscritos, Óláfsdrápa Tryggvasonar)"

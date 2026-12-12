@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/patins-de-osso-como-os-vikings-deslizavam-sobre-o-gelo-com-ossos-de-cavalo-amarrados-aos-pes.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un lago helado en Escandinavia al amanecer, con un hombre de túnica de lana y gorro deslizándose con un hueso largo y liso atado a cada bota de cuero, apoyado en un bastón de madera con punta de hierro; al fondo, un niño prueba lo mismo con pasos cortos, y casas de madera con humo asoman en la orilla."
 fontes:
   - "Museo de Historia de Suecia (Statens historiska museer): «Viking age ice skates», con el patín de hueso de Birka"

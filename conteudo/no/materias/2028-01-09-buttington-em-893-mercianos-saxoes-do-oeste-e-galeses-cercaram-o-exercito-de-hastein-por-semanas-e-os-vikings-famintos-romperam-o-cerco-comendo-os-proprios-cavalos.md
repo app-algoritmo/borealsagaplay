@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/buttington-em-893-mercianos-saxoes-do-oeste-e-galeses-cercaram-o-exercito-de-hastein-por-semanas-e-os-vikings-famintos-romperam-o-cerco-comendo-os-proprios-cavalos.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en jord- og tømmerborg i en elvesving i Vest-England, omringet av menn med skjold og spyd i en ring, tynne norrøne krigere som kommer ut av porten og hester bundet midt på tunet, grønne vinteråser i bakgrunnen, elva Severn med langskip på land ved bredden og en himmel med lave skyer."
 fontes:
   - "Den angelsaksiske krønike, innføringen for året 893 (manuskript A) og parallelle innføringer i manuskript B, C og D"

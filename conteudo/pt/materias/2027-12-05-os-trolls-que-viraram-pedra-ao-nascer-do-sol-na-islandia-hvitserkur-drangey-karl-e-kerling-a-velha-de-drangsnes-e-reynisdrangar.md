@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/os-trolls-que-viraram-pedra-ao-nascer-do-sol-na-islandia-hvitserkur-drangey-karl-e-kerling-a-velha-de-drangsnes-e-reynisdrangar.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma costa rochosa da Islândia ao amanhecer, com uma grande rocha escura em forma de animal de pé na beira do mar, duas colunas de pedra mais altas num fiorde ao fundo, uma ilha de paredes íngremes no horizonte, ondas calmas, céu cor de rosa e laranja com os primeiros raios de sol e um pequeno barco de pesca distante."
 fontes:
   - "Gray Line Iceland, texto \"4 Stories of Trolls who turned into Rocks\""

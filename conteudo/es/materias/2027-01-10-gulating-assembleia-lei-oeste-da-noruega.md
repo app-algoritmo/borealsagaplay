@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-10
 imagem: "/estatico/img/materias/gulating-assembleia-oeste-noruega.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una asamblea al aire libre en una bahía del oeste de Noruega, con decenas de hombres de capas de colores reunidos en semicírculo en una pradera junto a un fiordo, tiendas de lona a rayas, un orador de pie sobre una piedra y un hombre escribiendo en un pergamino; barcos de madera varados en la playa, montañas al fondo y cielo claro."
 fontes:
   - "Obras de referencia sobre «Gulating» (lugar, periodo, Hákon el Bueno, Gulatingslova antigua y nueva, Magnus Lagabøte, manuscritos, multa de homicidio)"

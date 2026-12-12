@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/a-cruzada-norueguesa-de-sigurd-jorsalafari-sessenta-navios-saindo-da-noruega-em-1107-o-castelo-de-sintra-o-combate-diante-de-lisboa-a-caverna-de-formentera-e-o-caminho-ate-jerusalem.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una flota de drakkars con velas rayadas costeando una costa de acantilados claros bajo un cielo azul, con hombres de escudos en alto en las cubiertas, un castillo de piedra en lo alto de una colina y galeras a lo lejos, mientras al frente aparece una pequeña playa de arena blanca."
 fontes:
   - "Texto de referencia sobre la Cruzada Noruega, con las rutas y los episodios de la Heimskringla"

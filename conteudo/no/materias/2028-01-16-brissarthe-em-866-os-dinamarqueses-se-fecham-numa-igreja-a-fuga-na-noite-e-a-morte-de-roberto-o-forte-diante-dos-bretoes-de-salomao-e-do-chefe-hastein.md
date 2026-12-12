@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/brissarthe-em-866-os-dinamarqueses-se-fecham-numa-igreja-a-fuga-na-noite-e-a-morte-de-roberto-o-forte-diante-dos-bretoes-de-salomao-e-do-chefe-hastein.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en sommernatt på en mark i Vest-Frankrike, en liten steinkirke omringet av frankiske ryttere og krigere med skjold og spyd, dansker med økser som kommer ut av døra i fakkelskinn, bretonere ved siden av, en leder i mørk kappe som ligger på bakken, elva Loire som glitrer langt unna og en stjerneklar himmel."
 fontes:
   - "Karolingiske annaler fra tiden til Karl den skallede"

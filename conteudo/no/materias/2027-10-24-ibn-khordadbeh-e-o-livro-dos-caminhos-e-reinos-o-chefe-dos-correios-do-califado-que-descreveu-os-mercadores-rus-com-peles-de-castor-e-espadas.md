@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/ibn-khordadbeh-e-o-livro-dos-caminhos-e-reinos-o-chefe-dos-correios-do-califado-que-descreveu-os-mercadores-rus-com-peles-de-castor-e-espadas.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et marked ved en bred elv, med lyshårede kjøpmenn i ullkapper som stabler mørke skinn, kasser og sverd ved siden av kameler; i forgrunnen en skriver med turban med en rull og et kart åpent på et lavt bord; i bakgrunnen grunne båter og kuplene i en by."
 fontes:
   - "Engelsk Wikipedia: «Ibn Khordadbeh»"

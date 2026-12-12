@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/gungnir-a-lanca-de-odin.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una lanza de asta oscura y punta de metal pulida clavada en pie en una colina nevada al amanecer, con runas grabadas en la punta, dos cuervos posados cerca y el contorno de un salón de madera al fondo."
 fontes:
   - "Snorri Sturluson, Edda en prosa, Skáldskaparmál (hacia 1220), sobre los tesoros hechos por los enanos"

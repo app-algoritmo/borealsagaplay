@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/aclea-e-sandwich-em-851-350-navios-no-estuario-do-tamisa-canterbury-e-londres-tomadas-e-a-primeira-batalha-naval-inglesa-contra-os-dinamarqueses.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um estuário largo e cinzento com uma frota enorme de navios de proa entalhada e velas listradas avançando em fila, pequenos navios saxões de casco largo cercando e abordando alguns deles, remos erguidos, cordas lançadas entre os cascos, gaivotas no céu e uma costa baixa de areia ao fundo."
 fontes:
   - "Crônica Anglo-Saxã, entrada do ano de 851"

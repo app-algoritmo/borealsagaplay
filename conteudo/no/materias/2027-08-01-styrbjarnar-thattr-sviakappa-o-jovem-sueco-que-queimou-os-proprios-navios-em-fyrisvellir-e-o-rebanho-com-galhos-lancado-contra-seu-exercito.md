@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/styrbjarnar-thattr-svia-kappa-os-navios-queimados-e-o-rebanho-com-galhos-em-fyrisvellir.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor åpen slette ved daggry, med en enorm flokk av okser og hester med kvistbunter bundet til kroppene som løper i stormløp mot en rekke norrøne krigere med runde skjold, høystavnede skip som brenner i bakgrunnen ved en elvebredd og, i forgrunnen, en høy mann i bredbremmet hatt og mørk kappe som løfter et sivspyd."
 fontes:
   - "Styrbjarnar þáttr Svíakappa, norrøn tekst tilgjengelig på heimskringla.no"

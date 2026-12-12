@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/gunnars-saga-keldugnupsfifls-o-tolo-que-foi-a-noruega.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en høy, keitete ung mann med pjusket hår og enkel tunika, stående på dekket til et tilskip ved siden av broren, med blikket mot en norsk kyst med furuskogkledde fjorder, mens sjømenn rundt ham ser på med moro."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Gunnars saga Keldugnúpsfífls»"

@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-18
 imagem: "/estatico/img/materias/jord-a-terra-mae-de-thor.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma mulher imensa e serena deitada como uma paisagem coberta de relva e flores, com montanhas nos ombros, e um jovem guerreiro de barba ruiva e martelo ao lado, olhando para ela."
 fontes:
   - "Obras de referência em inglês, artigo \"Jörð\", com as passagens da Gylfaginning, do Skáldskaparmál, da Völuspá, da Lokasenna e do Hárbarðsljóð"

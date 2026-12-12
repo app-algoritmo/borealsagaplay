@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/ormurin-langi-a-balada-faroesa-do-navio-de-olaf.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma noite de inverno numa casa de pedra e turfa das Ilhas Faroé, onde um grupo de pessoas de roupas de lã se dá as mãos em círculo e canta, ao redor de uma lareira, enquanto na parede há uma pintura de um grande navio viking com cabeça de serpente."
 fontes:
   - "Obras de referência em inglês, artigo \"Ormurin Langi\""

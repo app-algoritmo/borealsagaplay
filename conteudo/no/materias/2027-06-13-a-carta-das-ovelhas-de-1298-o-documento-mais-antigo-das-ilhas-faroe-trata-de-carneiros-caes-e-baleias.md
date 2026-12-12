@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/a-carta-das-ovelhas-de-1298-o-documento-mais-antigo-das-ilhas-faroe.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et åpent pergament på et trebord i et torvhus på Færøyene, med sauer med merkede ører utenfor vinduet, en fjærpenn og en vekt, i lyset fra en oljelampe."
 fontes:
   - "Engelskspråklig Oppslagsverk om artikkelen «Sheep Letter»"

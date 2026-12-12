@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/brissarthe-em-866-os-dinamarqueses-se-fecham-numa-igreja-a-fuga-na-noite-e-a-morte-de-roberto-o-forte-diante-dos-bretoes-de-salomao-e-do-chefe-hastein.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una noche de verano en un campo del oeste de Francia, una pequeña iglesia de piedra rodeada de jinetes y guerreros francos con escudos y lanzas, daneses con hachas saliendo por la puerta a la luz de antorchas, bretones a su lado, un jefe de manto oscuro caído en el suelo, el río Loira brillando a lo lejos y un cielo estrellado."
 fontes:
   - "Anales carolingios de la época de Carlos el Calvo"

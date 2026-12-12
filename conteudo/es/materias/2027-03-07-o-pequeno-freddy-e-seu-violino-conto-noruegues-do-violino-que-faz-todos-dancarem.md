@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-07
 imagem: "/estatico/img/materias/pequeno-freddy-violino.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un niño flaco con ropa nueva y abrigo de piel, tocando un violín en lo alto de un patíbulo de madera, mientras a su alrededor un alguacil, un juez, soldados y campesinos bailan sin parar, con la ropa rota; al fondo, un abedul y un cielo de invierno."
 fontes:
   - "Cuento «Little Freddy with his Fiddle», de Asbjørnsen y Moe, en traducción inglesa (Tales from the Fjeld, de George Webbe Dasent)"

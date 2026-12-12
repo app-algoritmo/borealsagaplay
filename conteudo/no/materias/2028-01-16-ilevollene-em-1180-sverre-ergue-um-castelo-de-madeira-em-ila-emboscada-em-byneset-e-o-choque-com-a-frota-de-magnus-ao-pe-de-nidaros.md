@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/ilevollene-em-1180-sverre-ergue-um-castelo-de-madeira-em-ila-emboscada-em-byneset-e-o-choque-com-a-frota-de-magnus-ao-pe-de-nidaros.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en slette ved en norsk fjord sent på våren, en treborg med palisade av spisse tømmerstokker, birkebeinerkrigere i never-kapper og runde skjold som kommer ut av porten, krigsskip med høy forstavn og nedfelte seil i bakgrunnen, en liten øy med et kloster, fjell langt unna og en klar himmel."
 fontes:
   - "Claus Krag, artikkel om slaget i Store norske leksikon"

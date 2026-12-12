@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/torrfisk-o-bacalhau-seco-das-lofoten-os-barcos-ate-bergen-e-o-naufrago-italiano-que-o-comeu-em-rost.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma praia nas Lofoten, na Noruega, com grandes armações de madeira de bétula cheias de bacalhaus abertos ao meio secando ao vento; homens de gorro e casacos de lã penduram peixes, uma embarcação de pesca de vela quadrada está na água ao fundo, e montanhas íngremes e nevadas cercam a baía sob um céu claro."
 fontes:
   - "Obras de referência norueguesas sobre «tørrfisk» (produção, secagem, comércio, história)"

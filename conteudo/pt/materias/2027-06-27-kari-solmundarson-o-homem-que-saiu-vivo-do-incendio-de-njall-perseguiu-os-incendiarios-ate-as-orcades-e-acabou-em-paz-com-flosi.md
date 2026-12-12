@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/kari-solmundarson-o-unico-que-saiu-vivo-do-incendio-de-njall-e-a-paz-com-flosi.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um guerreiro de cabelo claro e capa chamuscada correndo ao longo de uma viga de madeira sobre um telhado de turfa em chamas, com fumaça escura ao redor e, ao fundo, um céu de entardecer sobre uma planície islandesa."
 fontes:
   - "Saga de Njáll (*Brennu-Njáls saga*), saga islandesa composta entre 1270 e 1290"

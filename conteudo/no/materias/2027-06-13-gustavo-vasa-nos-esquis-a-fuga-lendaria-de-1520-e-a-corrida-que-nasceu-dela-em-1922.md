@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/gustavo-vasa-nos-esquis-e-a-origem-da-corrida-vasaloppet.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en mann i kappe og ullue som glir på ski gjennom en snødekt svensk skog, fulgt av to raske skiløpere i det fjerne, under en blek vinterhimmel, uten blod og uten våpen i syne."
 fontes:
   - "Engelskspråklig Oppslagsverk om artiklene om Gustav Vasa og Vasaloppet"

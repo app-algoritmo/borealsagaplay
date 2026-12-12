@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-21
 imagem: "/estatico/img/materias/tapio-floresta.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un bosque de pinos denso y sombrío en una niebla azulada, con un hombre de abrigo de lana girando sobre sí mismo en medio de un claro, intentando encontrar el camino, y la silueta de un anciano de barba cubierta de musgo y sombrero de corteza entre los troncos al fondo"
 fontes:
   - "Elias Lönnrot, *Kalevala* (edición de 1849, cantos sobre cacerías y sobre Tapio y Mielikki)"

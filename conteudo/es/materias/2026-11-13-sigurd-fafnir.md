@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-13
 imagem: "/estatico/img/materias/sigurd-fafnir.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un joven héroe nórdico agachado en una fosa en un páramo rocoso, con una espada brillante, mientras un enorme dragón verde se arrastra sobre la fosa en un crepúsculo de tormenta"
 fontes:
   - "*Völsunga saga* (hacia 1270)"

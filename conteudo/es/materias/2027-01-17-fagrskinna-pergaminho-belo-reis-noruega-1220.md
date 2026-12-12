@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-17
 imagem: "/estatico/img/materias/fagrskinna-pergaminho-belo-reis.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mesa de escriba con un pergamino ancho desenrollado, de bordes cuidados, cubierto de líneas de texto y de versos copiados en filas cortas; al lado, un tintero, una pluma y una pequeña pila de otros pergaminos, y al fondo una ventana de piedra que deja entrar luz fría sobre un fiordo de aguas oscuras."
 fontes:
   - "Obras de referencia sobre «Fagrskinna» (fecha, autoría, alcance, fuentes, relación con Morkinskinna, Heimskringla y Ágrip, manuscritos, sentido del nombre)"

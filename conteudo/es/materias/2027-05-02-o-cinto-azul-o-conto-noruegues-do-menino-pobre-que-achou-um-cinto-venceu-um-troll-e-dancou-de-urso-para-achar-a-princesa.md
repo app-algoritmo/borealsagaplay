@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/o-cinto-azul-o-menino-e-o-troll.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un niño flaco de ropa remendada con un cinturón azul en la cintura, de pie ante una casa roja de troncos donde un troll enorme está sentado en un banco, con una vieja mendiga asustada junto al niño y, al fondo, doce leones en un jardín."
 fontes:
   - "Peter Christen Asbjørnsen y Jørgen Moe, en la traducción inglesa de George Webbe Dasent, «The Blue Belt», en Popular Tales from the Norse (Proyecto Gutenberg)"

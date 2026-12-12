@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/o-tratado-de-stralsund-24-de-maio-de-1370-a-paz-em-que-a-liga-hanseatica-venceu-valdemar-atterdag-e-ganhou-o-direito-de-vetar-candidatos-ao-trono-dinamarques.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av det indre av en stor steinsal i et rådhus ved Østersjøen, med gotiske buer og mykt lys fra høye vinduer, der kjøpmenn i mørke kapper og hatter og et sendebud i blå frakk står rundt et langt bord med pergamenter og voksseglene; på veggen et byvåpen, og i bakgrunnen viser vinduet mastene på skip i havnen."
 fontes:
   - "Oppslagsverk om «Treaty of Stralsund (1370)» (dato, parter, forhandlere, klausuler)"

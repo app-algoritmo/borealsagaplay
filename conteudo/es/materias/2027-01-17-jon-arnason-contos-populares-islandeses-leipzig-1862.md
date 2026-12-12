@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-17
 imagem: "/estatico/img/materias/jon-arnason-contos-islandeses.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una sala de biblioteca del siglo XIX en Reikiavik, con estanterías de madera llenas de libros y manuscritos, y, sobre una mesa, pilas de hojas escritas a mano, un tintero y una lámpara de aceite encendida; un hombre de barba corta, de abrigo oscuro, lee una hoja con atención, y por la ventana se ve una calle de casas de madera bajo un cielo claro."
 fontes:
   - "Obras de referencia sobre «Jón Árnason (author)» (vida, bibliotecario, Magnús Grímsson, Konrad Maurer, publicación en 1862 y 1864, Grimm, edición de 1954–61)"

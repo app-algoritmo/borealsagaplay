@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/bornhoved-22-de-julho-de-1227-a-batalha-em-que-dithmarschen-mudou-de-lado-o-rei-valdemar-ii-perdeu-um-olho-e-a-fronteira-dinamarquesa-recuou-do-elba-para-o-eider.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma planície de prados e lagos em Holstein num dia quente de verão, onde duas linhas de cavaleiros de escudos coloridos se chocam num campo pisoteado; no primeiro plano, um grupo de homens com forcados e machados abandona as fileiras dinamarquesas e corre para o outro lado, e ao fundo, um cavaleiro de coroa e um olho coberto por uma faixa é levado para longe por um cavaleiro de cota de malha."
 fontes:
   - "Obras de referência sobre \"Battle of Bornhöved (1227)\" (data, combatentes, desfecho, consequências)"

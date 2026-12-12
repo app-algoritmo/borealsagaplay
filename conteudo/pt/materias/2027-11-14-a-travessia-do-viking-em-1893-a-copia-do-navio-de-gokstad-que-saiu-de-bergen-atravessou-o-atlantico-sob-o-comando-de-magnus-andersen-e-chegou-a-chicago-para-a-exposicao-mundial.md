@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/a-travessia-do-viking-em-1893-a-copia-do-navio-de-gokstad-que-saiu-de-bergen-atravessou-o-atlantico-sob-o-comando-de-magnus-andersen-e-chegou-a-chicago-para-a-exposicao-mundial.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um navio comprido de madeira, no estilo viking, com uma vela quadrada listrada de vermelho e branco, cortando ondas altas e verde-escuras no Atlântico Norte, com uma fileira de escudos redondos presos ao longo do costado, dez remadores de camisa de lã e boné a postos nos remos, e um capitão de barba loura no leme, sob nuvens pesadas e luz fria de manhã."
 fontes:
   - "Wikipédia, verbete «Viking (replica Viking longship)»"

@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/galdra-loftur-o-estudante-de-holar-e-o-livro-vermelho.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración nocturna del interior de una iglesia de turba y madera en Islandia, donde un joven estudiante de capa oscura, a la luz de una sola vela, se inclina sobre una tumba abierta en el suelo y saca un libro de tapas rojas, mientras una larga sombra se proyecta en la pared."
 fontes:
   - "Obras de referencia en inglés, artículo «Loftur Þorsteinsson»"

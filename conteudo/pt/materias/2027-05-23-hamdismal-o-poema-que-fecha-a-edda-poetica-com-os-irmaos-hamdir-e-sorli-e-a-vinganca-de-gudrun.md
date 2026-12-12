@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/hamdismal-os-irmaos-de-gudrun.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de dois guerreiros de cota de malha cavalgando lado a lado por uma montanha coberta de névoa, sob um céu cinzento, com a silhueta de um grande salão de madeira ao longe, e uma mulher de manto escuro observando de uma rocha."
 fontes:
   - "Obras de referência em inglês, artigos \"Hamðismál\" e \"Ermanaric\""

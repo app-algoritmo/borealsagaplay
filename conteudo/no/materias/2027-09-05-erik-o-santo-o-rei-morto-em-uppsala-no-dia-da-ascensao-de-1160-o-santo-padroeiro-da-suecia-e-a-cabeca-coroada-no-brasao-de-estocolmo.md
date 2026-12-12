@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/erik-o-santo-o-rei-morto-em-uppsala-no-dia-da-ascensao-de-1160-o-santo-padroeiro-da-suecia-e-a-cabeca-coroada-no-brasao-de-estocolmo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av det indre av en kirke av tre og stein i Uppsala på 1100-tallet en vårmorgen, med en kortskjegget konge i rød kappe som kneler foran et enkelt alter, et tent lys og en prest med ryggen til; gjennom den åpne døren i bakgrunnen stiger ryttere i mørke kapper av hestene i gården, og en hvit hest venter alene ved porten."
 fontes:
   - "Oppslagsverk om «Eric IX of Sweden» (familie, regjeringstid, legende, død i 1160, relikvier, undersøkelse av beinene, Stockholms byvåpen)"

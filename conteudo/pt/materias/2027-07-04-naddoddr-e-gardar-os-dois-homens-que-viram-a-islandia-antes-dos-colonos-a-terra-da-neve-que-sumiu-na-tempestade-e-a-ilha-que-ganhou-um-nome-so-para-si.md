@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/naddoddr-e-gardar-os-dois-homens-que-viram-a-islandia-antes-dos-colonos-snaeland-e-gardarsholmr.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um barco de proa alta de vela quadrada e listrada num mar cinzento, com uma costa montanhosa coberta de neve à frente, flocos de neve caindo e uma luz fria de manhã sobre a água."
 fontes:
   - "Landnámabók, o Livro dos Assentamentos (Islândia, séculos XII e XIII), versão de Haukr Erlendsson, sobre Naddoddr, Garðarr e Náttfari"

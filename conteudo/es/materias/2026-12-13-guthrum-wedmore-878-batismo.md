@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-13
 imagem: "/estatico/img/materias/guthrum-wedmore-878.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un pequeño río en un valle verde, con un hombre alto de barba rubia, vestido con una túnica blanca, bautizado por un obispo con mitra, ante un rey de capa azul que lo observa de pie, con treinta guerreros con armadura en silencio en la orilla y cabañas de paja al fondo."
 fontes:
   - "*Crónica anglosajona*, entradas de los años 878 y 890"

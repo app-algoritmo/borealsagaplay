@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-13
 imagem: "/estatico/img/materias/sleipnir-muro-asgard.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gigante constructor levantando un enorme muro de piedra junto a un caballo gris que arrastra bloques, en una tormenta de nieve"
 fontes:
   - "Snorri Sturluson, *Edda en prosa*, parte Gylfaginning, capítulo 42 (hacia 1220)"

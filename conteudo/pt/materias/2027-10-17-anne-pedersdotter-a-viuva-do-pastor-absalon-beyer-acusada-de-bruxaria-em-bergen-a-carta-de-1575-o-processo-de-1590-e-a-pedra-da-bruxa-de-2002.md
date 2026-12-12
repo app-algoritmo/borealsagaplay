@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/anne-pedersdotter-a-viuva-do-pastor-absalon-beyer-acusada-de-bruxaria-em-bergen-a-carta-de-1575-o-processo-de-1590-e-a-pedra-da-bruxa-de-2002.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um beco de Bergen no século XVI, com casas de madeira de fachada estreita junto ao porto, e uma mulher de vestido escuro e touca branca de pé diante de uma mesa onde há um pergaminho com vários selos de cera; ao fundo, um morro verde sob nuvens baixas e, à distância, uma pedra grande no alto de um parque."
 fontes:
   - "Wikipédia em inglês: «Anne Pedersdotter»"

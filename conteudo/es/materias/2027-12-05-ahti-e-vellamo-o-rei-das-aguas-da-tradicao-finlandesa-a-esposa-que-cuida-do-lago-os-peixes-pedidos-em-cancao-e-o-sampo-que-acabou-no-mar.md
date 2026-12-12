@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/ahti-e-vellamo-o-rei-das-aguas-da-tradicao-finlandesa-a-esposa-que-cuida-do-lago-os-peixes-pedidos-em-cancao-e-o-sampo-que-acabou-no-mar.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran lago finlandés al amanecer, con neblina baja sobre el agua, un viejo pescador de abrigo de lana en una pequeña canoa de madera lanzando una red, peces plateados saltando alrededor, una figura alta y translúcida de barba larga y pelo color alga que se alza del agua al fondo y un bosque de pinos en la orilla."
 fontes:
   - "Obras de referencia en inglés, artículos «Ahti» y «Vellamo» sobre la mitología finlandesa"

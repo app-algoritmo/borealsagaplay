@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/jordanes-e-a-ilha-de-scandza-a-oficina-dos-povos-e-o-sol-de-quarenta-dias.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en bysantinsk skriver i lang tunika på et kontor, med en pergamentrull og et kart over en stor øy i nord, og i et vindu bak ham et snølandskap med kraftige hester, en lav sol ved horisonten og mørke skinn på bordet."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Jordanes»"

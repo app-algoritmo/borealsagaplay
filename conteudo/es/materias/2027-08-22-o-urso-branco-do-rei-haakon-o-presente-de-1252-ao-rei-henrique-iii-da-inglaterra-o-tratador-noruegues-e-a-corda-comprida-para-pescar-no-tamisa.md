@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/o-urso-branco-do-rei-haakon-o-presente-de-1252-ao-rei-henrique-iii-da-inglaterra-o-tratador-noruegues-e-a-corda-comprida-para-pescar-no-tamisa.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de los muros de piedra clara de la Torre de Londres sobre las orillas del río Támesis al amanecer, donde un oso blanco con bozal, sujeto por una cuerda larga, nada en el agua gris y pesca, mientras un cuidador de capa de lana verde sostiene el extremo de la cuerda en la orilla y los curiosos miran desde el muelle."
 fontes:
   - "órdenes reales inglesas de 1252 y 1253 sobre el oso, citadas en obras modernas (John Stow, Survey of London, 1733; William Smith, 1833)"

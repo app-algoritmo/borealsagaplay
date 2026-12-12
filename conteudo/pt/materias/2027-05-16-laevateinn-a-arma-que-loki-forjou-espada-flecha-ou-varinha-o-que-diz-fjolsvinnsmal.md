@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/laevateinn-a-arma-forjada-por-loki.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma haste fina e escura, entre espada e varinha, deitada sobre um baú de ferro com nove cadeados, num porão de pedra sob uma figura feminina de capa que a vigia, e ao fundo uma janela com um galo dourado num galho."
 fontes:
   - "Edda poética, Fjölsvinnsmál, estrofes 25 a 27 (edição de Bugge)"

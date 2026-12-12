@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-21
 imagem: "/estatico/img/materias/audun-urso-polar-cais.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre de capa sencilla caminando por un muelle cubierto de nieve, tirando con una cadena de un gran oso polar; al fondo, un barco de proa alta y el contorno de montañas blancas bajo un cielo pálido."
 fontes:
   - "Obras de referencia sobre «The Tale of Auðun of the West Fjords» (resumen, manuscritos, fechas, estudiosos citados)"

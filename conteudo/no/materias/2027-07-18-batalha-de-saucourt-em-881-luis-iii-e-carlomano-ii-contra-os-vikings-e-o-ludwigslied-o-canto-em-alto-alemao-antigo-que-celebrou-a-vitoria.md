@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/batalha-de-saucourt-em-881-luis-iii-e-carlomano-ii-contra-os-vikings-e-o-ludwigslied-o-canto-em-alto-alemao-antigo-que-celebrou-a-vitoria.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en slagmark i karolingisk Nord-Frankrike ved daggry, med frankiske ryttere i ringbrynje og bannere som rykker fram mot nordiske krigere med runde skjold, en steinkirke i bakgrunnen, oppjordet mark og rosa himmel."
 fontes:
   - "Annales Fuldenses (Fuldaannalene), oppføringen for året 881"

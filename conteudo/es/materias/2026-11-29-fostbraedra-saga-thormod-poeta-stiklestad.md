@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-29
 imagem: "/estatico/img/materias/thormod-estiklestad.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un campo de batalla al atardecer, con un hombre herido de capa oscura sentado junto a un granero de madera, con una flecha clavada junto al pecho, recitando versos, mientras unos soldados pasan al fondo bajo un sol que se oscurece"
 fontes:
   - "*Fóstbrœðra saga*, en *The Complete Sagas of Icelanders*, vol. II (Leifur Eiríksson, 1997)"

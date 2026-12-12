@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/os-sete-potros-e-o-tronco-de-betula.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un muchacho de ropa sencilla agarrado a la cola de un potro en una carrera por colinas y valles, mientras una vieja con una rueca en la mano grita desde una grieta en una roca, y seis potros más corren delante, junto a un tronco blanco de abedul."
 fontes:
   - "Peter Christen Asbjørnsen y Jørgen Moe, cuento en la traducción inglesa de George Webbe Dasent, «The Seven Foals», en Popular Tales from the Norse (Proyecto Gutenberg)"

@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-21
 imagem: "/estatico/img/materias/lokasenna-aegir.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran salón de madera iluminado por oro reluciente, con dioses sentados alrededor de largas mesas y copas en alto, un hombre de pelo rojizo y sonrisa irónica de pie en el centro señalándolos y, en la puerta, un dios barbudo con un martillo"
 fontes:
   - "Autor desconocido, *Edda poética* (*Lokasenna*, Codex Regius, manuscrito islandés de hacia 1270)"

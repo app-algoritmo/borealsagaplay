@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-16
 imagem: "/estatico/img/materias/trolls-pedra-sol.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de tres trolls grandes, de nariz larga y cabellos de musgo, corriendo por una montaña al amanecer, con los primeros rayos de sol tocando a uno de ellos, cuya pierna ya parece de piedra"
 fontes:
   - "Colecciones de cuentos populares escandinavos del siglo XIX, como Norske Folkeeventyr, de Asbjørnsen y Moe"

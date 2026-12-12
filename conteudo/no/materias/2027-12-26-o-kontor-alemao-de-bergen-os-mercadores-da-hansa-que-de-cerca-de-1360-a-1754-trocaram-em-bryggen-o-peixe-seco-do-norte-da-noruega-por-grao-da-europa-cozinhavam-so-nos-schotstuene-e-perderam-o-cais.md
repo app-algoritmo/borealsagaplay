@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/o-kontor-alemao-de-bergen-os-mercadores-da-hansa-que-de-cerca-de-1360-a-1754-trocaram-em-bryggen-o-peixe-seco-do-norte-da-noruega-por-grao-da-europa-cozinhavam-so-nos-schotstuene-e-perderam-o-cais.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en rekke fargerike trelagerhus vendt mot havnen i Bergen, med sekker og bylter av tørrfisk stablet i flere etasjer, menn i luer og tunge jakker som bærer et bylte opp en smal trapp og et handelsskip fortøyd ved kaia med fjell i bakgrunnen."
 fontes:
   - "Oppslagstekst om Bryggen, bryggen i Bergen, og Hansaforbundets kontor"

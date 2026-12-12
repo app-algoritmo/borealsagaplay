@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/o-arcebispo-eystein-erlendsson-coroando-o-menino-magnus-erlingsson-em-1163-diante-da-igreja-de-nidaros.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en erkebiskop med mitra og gyllen kappe på en trepodium, foran en steinkirke i Nidaros, som setter en liten krone på hodet til en gutt i rød kappe; rundt dem står stormenn og geistlige med bøker, i det klare nordlige lyset."
 fontes:
   - "Passio et miracula beati Olavi, utgave fra 1995 (tilskrevet Eystein)"

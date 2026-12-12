@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/thorrablot-o-banquete-de-meio-de-inverno-na-islandia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran salón islandés iluminado por faroles en una noche de invierno, con largas mesas llenas de bandejas de madera con carnes curadas y panes oscuros, y personas con ropa de lana de pie, cantando con vasos en alto, mientras por la ventana se ve la nieve."
 fontes:
   - "Obras de referencia en inglés, artículo «Þorrablót»"

@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/gestilren-em-1210-a-batalha-em-que-o-rei-sverker-voltou-do-exilio-com-tropas-feitas-na-dinamarca-o-jarl-folke-caiu-ao-lado-dele-e-o-estandarte-do-rei-erik-foi-parar-nas-maos-de-snorri-sturluson.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um campo de pasto no centro da Suécia em julho, com guerreiros de cotas de malha e escudos triangulares se enfrentando entre árvores baixas, um cavaleiro caído, um estandarte azul com uma cruz de ouro levantado por um homem a pé e nuvens baixas no céu."
 fontes:
   - "Texto de referência sobre a batalha de Gestilren, de 1210"

@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/reynisdrangar-as-agulhas-de-basalto-do-sul-da-islandia-e-o-conto-dos-trolls-que-o-amanhecer-transformou-em-pedra.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de três agulhas altas de rocha escura saindo do mar agitado perto de uma praia de areia preta e de uma montanha coberta de verde; em primeiro plano, a silhueta de dois trolls de costas largas, meio dentro d'água, puxando uma corda presa a um navio de três mastros, enquanto o primeiro sol aparece no horizonte e a rocha começa a cobrir seus corpos."
 fontes:
   - "Wikipédia em inglês: «Reynisdrangar» (localização, geologia, lendas)"

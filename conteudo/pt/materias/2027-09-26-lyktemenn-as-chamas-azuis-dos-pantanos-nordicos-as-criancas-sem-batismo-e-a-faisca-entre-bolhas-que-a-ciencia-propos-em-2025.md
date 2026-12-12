@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/lyktemenn-as-chamas-azuis-dos-pantanos-nordicos-as-criancas-sem-batismo-e-a-faisca-entre-bolhas-que-a-ciencia-propos-em-2025.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um pântano nórdico à noite, com água escura, juncos e uma pequena igreja de madeira com cemitério ao fundo, e pequenas chamas azuis e frias flutuando sobre a superfície; um viajante de capa e chapéu, com uma lanterna na mão, para na trilha e olha para as luzes, enquanto algumas delas parecem conduzir para longe do caminho, sob uma lua pálida."
 fontes:
   - "Store norske leksikon: «lyktemenn»"

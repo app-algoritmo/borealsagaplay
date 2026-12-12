@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-22
 imagem: "/estatico/img/materias/ilmatar-criacao.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer de largos cabellos claros flotando de espaldas en un mar calmo e inmenso bajo un cielo gris, con una rodilla levantada sobre el agua donde se posa una pequeña ave de pico oscuro, y desde lo alto caen huevos que se rompen en luz, formando el sol, la luna y las estrellas"
 fontes:
   - "Elias Lönnrot, *Kalevala* (edición de 1849, canto 1), trad. Keith Bosley (Oxford World's Classics, 1989)"

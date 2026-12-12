@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/a-saga-das-mortes-na-charneca-o-cordeiro-que-custou-a-vida-de-viga-styrr-a-tregua-de-snorri-godi-no-meio-da-luta-e-bardi-que-acabou-entre-os-varegues-na-russia.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en åpen islandsk hei i skumringen, med grupper av menn i ullkapper og runde skjold som ser på hverandre på avstand over mose og løse steiner, en rytter som kommer langveisfra med et hevet spyd som tegn på våpenhvile, blålige fjell bak og en lav himmel i aske og gull."
 fontes:
   - "Heiðarvíga saga, islandsk tekst i sagadatabasen Sagadb, med Jón Ólafssons fra Grunnavík sammendrag av den tapte delen"

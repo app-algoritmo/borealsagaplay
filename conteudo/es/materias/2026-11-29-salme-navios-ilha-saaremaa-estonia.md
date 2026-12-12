@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-29
 imagem: "/estatico/img/materias/salme-navios.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una isla báltica bajo un cielo gris, con la excavación de un gran barco de madera en una fosa en el suelo arenoso, arqueólogos con ropa moderna midiendo el casco y, en primer plano, espadas, puntas de lanza y trozos de escudo dispuestos sobre un paño"
 fontes:
   - "T. Douglas Price y otros, \"Isotopes and the origin of the Salme ship burials\", *Antiquity* 90 (2016)"

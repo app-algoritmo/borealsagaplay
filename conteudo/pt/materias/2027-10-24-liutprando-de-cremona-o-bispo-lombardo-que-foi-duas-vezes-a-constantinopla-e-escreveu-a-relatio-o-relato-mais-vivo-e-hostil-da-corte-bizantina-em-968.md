@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/liutprando-de-cremona-o-bispo-lombardo-que-foi-duas-vezes-a-constantinopla-e-escreveu-a-relatio-o-relato-mais-vivo-e-hostil-da-corte-bizantina-em-968.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma sala de audiência bizantina de mármore e mosaicos dourados, com um bispo de barba curta e mitra simples, de pé diante de um grande trono, segurando uma carta lacrada; ao lado, cortesãos em seda púrpura e dois guardas; sobre uma mesa, pilhas de tecido vermelho-escuro."
 fontes:
   - "Wikipédia em inglês: «Liutprand of Cremona»"

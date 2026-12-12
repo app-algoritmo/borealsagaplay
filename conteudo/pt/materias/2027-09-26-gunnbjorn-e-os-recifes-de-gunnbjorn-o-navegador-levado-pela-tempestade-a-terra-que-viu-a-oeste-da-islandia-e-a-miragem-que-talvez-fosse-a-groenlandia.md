@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/gunnbjorn-e-os-recifes-de-gunnbjorn-o-navegador-levado-pela-tempestade-a-terra-que-viu-a-oeste-da-islandia-e-a-miragem-que-talvez-fosse-a-groenlandia.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um navio viking de vela quadrada com a vela rasgada, balançando num mar cinzento e agitado sob nuvens baixas, com tripulantes de capas apontando para uma linha de ilhotas rochosas e uma geleira branca que aparece na névoa a oeste, enquanto o timoneiro, de gorro de lã, segura o leme com as duas mãos e gaivotas voam em volta do mastro."
 fontes:
   - "HeritageDaily: «The Vikings of Greenland» (2021)"

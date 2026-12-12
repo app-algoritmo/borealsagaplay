@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/o-banquete-de-nykoping-dezembro-de-1317-o-rei-birger-prende-os-irmaos-duques-erik-e-valdemar-no-natal-e-a-lenda-das-chaves-jogadas-no-rio.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av salen i et slott av stein i Nyköping en vinternatt, med et langt gjestebudsbord fullt av retter og lys, to adelsmenn i rike kapper som sitter side om side og, ved døren, armbrøstskyttere i mørke vester som kommer stille inn; utenfor, gjennom det høye vinduet, ser man faklene til dusinvis av tjenere som venter i snøen på gårdsplassen."
 fontes:
   - "Oppslagsverk om «Nyköping Banquet» (dato, arrestasjon, fangehull, dødsfall i 1318, følger, Erikskrøniken, legenden om nøklene)"

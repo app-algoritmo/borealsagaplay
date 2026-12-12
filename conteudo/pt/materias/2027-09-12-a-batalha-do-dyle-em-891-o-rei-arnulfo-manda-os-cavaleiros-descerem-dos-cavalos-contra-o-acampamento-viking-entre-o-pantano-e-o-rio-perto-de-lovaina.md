@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/a-batalha-do-dyle-em-891-o-rei-arnulfo-manda-os-cavaleiros-descerem-dos-cavalos-contra-o-acampamento-viking-entre-o-pantano-e-o-rio-perto-de-lovaina.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma planície da Bélgica no início do outono, com um rio de margens baixas à direita e um pântano de juncos à esquerda; entre os dois, um acampamento cercado por uma paliçada de madeira e terra, e diante dele uma linha cerrada de guerreiros francos com escudos e lanças, que acabam de descer dos cavalos; cavaleiros guardam a retaguarda ao longe, e uma bandeira viking tomba na lama."
 fontes:
   - "Annales Fuldenses (crônica franca oriental, relato das campanhas de Arnulfo em 891)"

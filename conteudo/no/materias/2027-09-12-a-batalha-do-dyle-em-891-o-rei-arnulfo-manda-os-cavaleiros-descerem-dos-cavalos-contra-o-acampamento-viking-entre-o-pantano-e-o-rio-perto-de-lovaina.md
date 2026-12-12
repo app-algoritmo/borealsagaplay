@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/a-batalha-do-dyle-em-891-o-rei-arnulfo-manda-os-cavaleiros-descerem-dos-cavalos-contra-o-acampamento-viking-entre-o-pantano-e-o-rio-perto-de-lovaina.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en belgisk slette tidlig på høsten, med en elv med lave bredder til høyre og en sivsump til venstre; mellom dem en leir omgitt av en palisade av tre og jord, og foran den en tett rekke frankiske krigere med skjold og spyd som nettopp har steget av hestene; ryttere vokter baktroppen i det fjerne, og et vikingbanner faller ned i gjørma."
 fontes:
   - "Annales Fuldenses (østfrankisk kronikk, beretning om Arnulfs felttog i 891)"

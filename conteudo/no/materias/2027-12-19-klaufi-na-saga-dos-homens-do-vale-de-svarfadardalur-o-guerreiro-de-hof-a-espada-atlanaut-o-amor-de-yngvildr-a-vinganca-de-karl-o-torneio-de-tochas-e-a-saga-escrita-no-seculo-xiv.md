@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/klaufi-na-saga-dos-homens-do-vale-de-svarfadardalur-o-guerreiro-de-hof-a-espada-atlanaut-o-amor-de-yngvildr-a-vinganca-de-karl-o-torneio-de-tochas-e-a-saga-escrita-no-seculo-xiv.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en trang dal i Nord-Island mellom snødekte fjell, med en torvgård i bakgrunnen, en høy kriger med sverd og skjold i forgrunnen, en kvinne i blå kappe i døra og menn om natta med tente fakler som løper over snøen."
 fontes:
   - "Oppslagstekst om Svarfdæla saga og personene i den"

@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/o-cerco-de-londres-em-1016-o-fosso-que-cnut-cavou-os-navios-arrastados-para-o-oeste-da-ponte-e-a-cidade-que-nao-se-rendeu.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma cidade murada à beira de um rio largo, com uma ponte de madeira e muralhas de pedra, guerreiros dinamarqueses cavando um fosso fundo na margem sul e arrastando navios sobre troncos até o lado oeste da ponte, defensores com escudos sobre as muralhas, tochas, tendas num campo e céu de primavera carregado."
 fontes:
   - "Crônica Anglo-Saxã, entrada do ano de 1016"

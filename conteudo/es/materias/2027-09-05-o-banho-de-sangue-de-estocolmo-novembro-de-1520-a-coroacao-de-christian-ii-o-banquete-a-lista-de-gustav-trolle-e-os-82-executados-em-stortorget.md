@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/o-banho-de-sangue-de-estocolmo-novembro-de-1520-a-coroacao-de-christian-ii-o-banquete-a-lista-de-gustav-trolle-e-os-82-executados-em-stortorget.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una gran plaza de piedra rodeada de casas estrechas de hastial en Estocolmo, en una fría tarde de noviembre, con una multitud silenciosa de burgueses y mujeres de capas oscuras reunida ante soldados en fila, un concejal de manto negro que lee un pergamino desde una plataforma de madera y, al fondo, la torre de una iglesia bajo nubes cargadas."
 fontes:
   - "Obras de referencia sobre el «Stockholm Bloodbath» (coronación, banquete, arrestos, acusación de herejía, ejecuciones del 8 al 10 de noviembre, cifras, consecuencias)"

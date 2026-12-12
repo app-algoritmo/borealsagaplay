@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/sjoorm-a-serpente-do-mar-da-noruega-os-relatos-de-pescadores-a-descricao-de-egede-e-o-bispo-pontoppidan.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en fiskebåt av tre som blir rodd på et mørkt, urolig hav, med bøyde roere, og en lang sjøorm med tynn hals og rygg i svarte buer som reiser seg fra bølgene ved siden av, under et kaldt morgenlys."
 fontes:
   - "Olaus Magnus, Historia om de nordiske folk, 1555"

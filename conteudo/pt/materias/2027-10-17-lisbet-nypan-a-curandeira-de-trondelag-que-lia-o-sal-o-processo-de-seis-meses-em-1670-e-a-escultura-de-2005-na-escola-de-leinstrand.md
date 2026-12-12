@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/lisbet-nypan-a-curandeira-de-trondelag-que-lia-o-sal-o-processo-de-seis-meses-em-1670-e-a-escultura-de-2005-na-escola-de-leinstrand.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma cozinha de fazenda norueguesa de troncos, com uma mulher de lenço branco na cabeça de pé diante de uma mesa de madeira, com um pequeno prato de sal e um livro de orações fechado; ao lado, um homem de barba grisalha e chapéu na mão; pela janela, um campo verde e colinas ao longe."
 fontes:
   - "Wikipédia em inglês: «Lisbeth Nypan»"

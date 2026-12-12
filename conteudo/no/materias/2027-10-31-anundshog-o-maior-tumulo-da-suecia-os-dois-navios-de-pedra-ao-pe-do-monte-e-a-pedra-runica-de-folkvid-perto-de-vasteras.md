@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/anundshog-o-maior-tumulo-da-suecia-os-dois-navios-de-pedra-ao-pe-do-monte-e-a-pedra-runica-de-folkvid-perto-de-vasteras.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor gresskledd jordhaug, rund og lav, på en grønn slette i Sverige under åpen himmel; ved foten to lange rekker av steiner lagt ut som skroget på et skip, med spiss baug og hekk, og ved siden av en rekke høye steiner med en runestein i midten; i det fjerne en furuskog."
 fontes:
   - "Oppslag «Anundshög», oppslagsverk"

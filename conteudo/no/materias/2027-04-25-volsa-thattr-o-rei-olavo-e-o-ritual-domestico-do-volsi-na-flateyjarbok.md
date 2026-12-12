@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/o-volsi-e-o-rei-olavo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av tre reisende i grå kapper av ulik høyde som står foran døra til en tømmergård på et norsk nes i skumringen, med lys fra ildstedet som kommer ut gjennom døra og en hest på beitet ved siden av."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Völsa þáttr», med sammendraget av fortellingen i Flateyjarbók og merknaden om kulten"

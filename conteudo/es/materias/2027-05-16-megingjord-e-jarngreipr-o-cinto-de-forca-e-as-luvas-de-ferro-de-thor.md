@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/megingjord-o-cinto-e-as-luvas-de-thor.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un ancho cinturón de cuero oscuro con hebilla de metal y un par de gruesos guantes de hierro sobre una piedra plana, junto a un martillo de mango corto, en un salón de madera iluminado por brasas, sin personas."
 fontes:
   - "Snorri Sturluson, Edda en prosa, Gylfaginning (hacia 1220), sobre el cinturón y los guantes"

@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/um-escriba-islandes-por-volta-de-1150-escrevendo-a-saga-hryggjarstykki-a-luz-de-uma-lamparina-com-folhas-de-pergaminho-espalhadas.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um escriba de capuz, de perfil, escrevendo à luz de uma lamparina de óleo numa mesa de madeira; sobre a mesa e no chão, folhas de pergaminho, umas inteiras e outras rasgadas; pena, tinteiro e uma arca de madeira ao fundo; luz quente e sombras azuladas."
 fontes:
   - "Heimskringla (Snorri Sturluson), Morkinskinna e Fagrskinna, que citam ou usam a obra"

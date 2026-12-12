@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-21
 imagem: "/estatico/img/materias/ratatoskr-esquilo-yggdrasil.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran fresno con raíces enormes y, en el tronco, una pequeña ardilla de dientes largos corriendo hacia arriba; en lo alto de la copa, un águila de mirada atenta con un halcón entre los ojos y, entre las raíces, la sombra de un dragón."
 fontes:
   - "Obras de referencia sobre «Ratatoskr» (Grímnismál, Gylfaginning cap. 16, etimología, interpretaciones de Simek, Davidson, Lindow y otros)"

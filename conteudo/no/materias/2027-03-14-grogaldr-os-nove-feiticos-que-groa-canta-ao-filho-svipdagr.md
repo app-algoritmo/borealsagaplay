@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-14
 imagem: "/estatico/img/materias/grogaldr-nove-feiticos.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ung mann foran en snødekt gravhaug i skumringen; fra haugen stiger den bleke skikkelsen av en syngende kvinne, med ni små lyssymboler som svever rundt henne, og i bakgrunnen går en sti opp et fjell."
 fontes:
   - "Grógaldr, strofe 6 til 14, Den eldre Edda (oversettelse av Lee M. Hollander, 1962)"

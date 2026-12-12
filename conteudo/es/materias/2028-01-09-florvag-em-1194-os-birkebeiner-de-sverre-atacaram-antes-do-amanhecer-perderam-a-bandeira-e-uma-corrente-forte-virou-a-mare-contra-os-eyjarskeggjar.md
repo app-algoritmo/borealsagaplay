@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/florvag-em-1194-os-birkebeiner-de-sverre-atacaram-antes-do-amanhecer-perderam-a-bandeira-e-uma-corrente-forte-virou-a-mare-contra-os-eyjarskeggjar.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una bahía estrecha de la costa cerca de Bergen al amanecer, decenas de barcos de guerra nórdicos lado a lado, unos más altos que otros, guerreros con escudos y lanzas que luchan de cubierta a cubierta, remos rotos flotando, una fuerte corriente que arrastra barcos hacia el centro de la bahía, humo y niebla de invierno en las colinas."
 fontes:
   - "Saga de Sverre, la fuente principal sobre la batalla, escrita del lado de Sverre"

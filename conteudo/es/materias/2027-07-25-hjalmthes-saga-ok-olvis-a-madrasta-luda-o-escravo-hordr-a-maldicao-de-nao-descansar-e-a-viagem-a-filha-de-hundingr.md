@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/hjalmthes-saga-ok-olvis-a-madrasta-luda-o-escravo-hordr-a-maldicao-de-nao-descansar-e-a-filha-de-hundingr.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una playa pedregosa del norte al atardecer, con un príncipe nórdico de capa azul y un amigo de cota de malla junto a un hombre fuerte y mal vestido de aspecto campesino, una tienda de tela dorada plantada en la arena, un barco de proa alta a la orilla del agua y una cabaña de piedra al fondo."
 fontes:
   - "Hjálmþés saga ok Ölvis, saga legendaria islandesa (fornaldarsaga), en Guðni Jónsson y Bjarni Vilhjálmsson (eds.), Fornaldarsögur Norðurlanda (Reikiavik, 1943–1944)"

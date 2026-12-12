@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/al-tartushi-em-hedeby-o-viajante-de-tortosa-que-visitou-a-cidade-dos-vikings-e-achou-o-canto-deles-pior-que-o-latido-de-caes.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en trebrolagt gate i handelsbyen Hedeby ved Østersjøen, med plankehus og stråtak; en reisende i lys turban og lang tunika, med en pergamentbok i hånden, ser forbauset på en gruppe menn og kvinner med svartomrandede øyne som synger i kor ved døra til et hus, og et dyr henger på en påle ved inngangen."
 fontes:
   - "Teksten «Source material: Al-Tarsushi visits Hedeby» (schoolshistory.org.uk), med avsnittet om Schleswig"

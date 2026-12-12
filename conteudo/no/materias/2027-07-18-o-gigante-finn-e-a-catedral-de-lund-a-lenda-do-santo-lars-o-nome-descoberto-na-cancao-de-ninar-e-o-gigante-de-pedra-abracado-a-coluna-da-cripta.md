@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/o-gigante-finn-e-a-catedral-de-lund-a-lenda-do-santo-lars-o-nome-descoberto-na-cancao-de-ninar-e-o-gigante-de-pedra-abracado-a-coluna-da-cripta.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av krypten i en svensk romansk domkirke, med tykke steinsøyler og lave hvelv, og en steinfigur av en kjempe som omfavner en søyle, mens en kvinne i et hjørne vugger et barn i det svake lyset fra en lampe."
 fontes:
   - "Kulturportal Lund, tekst om legenden om kjempen Finn og domkirken i Lund"

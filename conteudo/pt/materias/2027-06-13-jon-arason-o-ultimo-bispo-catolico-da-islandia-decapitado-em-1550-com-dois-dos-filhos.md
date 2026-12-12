@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/jon-arason-o-ultimo-bispo-catolico-da-islandia-decapitado-em-1550.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um bispo de barba grisalha, de mitra e capa roxa, de pé diante de uma igreja de turfa e madeira no inverno islandês, com dois jovens ao lado e soldados de lanças ao fundo, sob um céu pesado."
 fontes:
   - "Obras de referência em inglês, artigo \"Jón Arason\""

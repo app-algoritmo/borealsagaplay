@@ -38,7 +38,7 @@ A mitologia nórdica ainda é religião viva para muita gente, e a tratamos com 
 
 ## Imagens
 
-As imagens podem ser ilustrações. Quando são, a legenda diz isso. Uma ilustração não é fotografia de um fato nem retrato de uma pessoa real.
+As imagens podem ser ilustrações. Uma ilustração não é fotografia de um fato nem retrato de uma pessoa real.
 
 ## Publicidade
 

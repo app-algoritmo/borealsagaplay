@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-19
 imagem: "/estatico/img/materias/hrungnir-duelo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un dios de barba pelirroja lanzando un martillo contra un gigante de piedra con escudo de roca, en una llanura agrietada bajo nubes negras, con chispas en el aire, un muchacho ágil junto al dios y una gran figura de barro al fondo"
 fontes:
   - "Snorri Sturluson, *Edda en prosa* (*Skáldskaparmál*, hacia 1220)"

@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-06
 imagem: "/estatico/img/materias/louhi-pohjola.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un paisaje de hielo y noche sin luz, con una mujer alta de manto oscuro y cabellos largos ante una montaña con una puerta de piedra entreabierta, por la que se escapa un fino rayo dorado; a lo lejos, dos hombres con antorchas se acercan por la nieve."
 fontes:
   - "Elias Lönnrot, *Kalevala* (edición de 1849), runos 47–49"

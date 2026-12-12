@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-24
 imagem: "/estatico/img/materias/angrboda-giganta-jarnvidr.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una giganta de manto oscuro y cabello largo sentada en el corazón de un bosque de árboles de tronco gris metálico, con hojas que parecen cuchillas; a sus pies, un lobo joven, una serpiente enroscada y una niña de rostro mitad claro, mitad sombrío; luz fría de luna entre los troncos y raíces cubiertas de escarcha."
 fontes:
   - "Obras de referencia sobre «Angrboda» (Völuspá hin skamma, Gylfaginning, Völuspá estrofas 40 y 42, Járnviðr, hijos, significado del nombre, hipótesis de Salus y Taylor)"

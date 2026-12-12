@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-04
 imagem: "/estatico/img/materias/reykjavik-871-salao-de-turfa.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración en corte de un sótano moderno de vidrio y hormigón con un gran salón de turba de la era vikinga conservado en el suelo, hogar de piedras en el centro, bancos de madera y una franja oscura de ceniza en el terreno, con visitantes mirando desde pasarelas."
 fontes:
   - "Obras de referencia en inglés, artículo «The Settlement Exhibition», sobre la excavación de Aðalstræti 16 y la exposición (Museo de la Ciudad de Reikiavik)"

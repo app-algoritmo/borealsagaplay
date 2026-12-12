@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/norwich-e-thetford-em-1004-svein-barba-bifurcada-queimou-a-cidade-ulfcytel-o-enfrentou-com-os-homens-da-anglia-oriental-e-a-fome-de-1005-o-mandou-de-volta-a-dinamarca.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una ciudad de madera de Anglia Oriental en llamas al fondo, campesinos ingleses con lanzas y escudos redondos avanzando por una llanura pantanosa contra guerreros daneses que corren hacia sus barcos, drakkars en la orilla de un río, humo oscuro que sube y un cielo gris."
 fontes:
   - "Crónica anglosajona, entradas de los años 1003, 1004 y 1005"

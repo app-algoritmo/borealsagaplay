@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/antero-vipunen-o-gigante-adormecido.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en enorm kjempe som ligger i skogen, med trær som vokser på skuldrene, pannen og skjegget, og en gammel mann med hvitt skjegg og jernsko som holder en stav foran den åpne munnen hans, i skumringen."
 fontes:
   - "Elias Lönnrot, Kalevala, runo 16 og 17 («Wainamoinen's Boat-building» og «Wainamoinen finds the Lost Word»), i den engelske oversettelsen til John Martin Crawford (1888), Project Gutenberg nr. 5184"

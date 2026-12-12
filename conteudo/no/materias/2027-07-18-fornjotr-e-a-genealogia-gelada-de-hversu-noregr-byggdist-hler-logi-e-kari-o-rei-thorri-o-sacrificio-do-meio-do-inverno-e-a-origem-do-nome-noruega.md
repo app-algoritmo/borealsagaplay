@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/fornjotr-e-a-genealogia-gelada-de-hversu-noregr-byggdist-hler-logi-e-kari-o-rei-thorri-o-sacrificio-do-meio-do-inverno-e-a-origem-do-nome-noruega.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et nordisk landskap med snødekte fjell under nordlys, med en kjempestor skikkelse i en iskappe i bakgrunnen og, foran, tre skikkelser ved et opprørt hav, et bål og en vind som drar med seg snøfnugg, samt treski som står lent mot et tre."
 fontes:
   - "«Hversu Noregr byggðist» («Hvordan Norge ble bygd»), i Flateyjarbók"

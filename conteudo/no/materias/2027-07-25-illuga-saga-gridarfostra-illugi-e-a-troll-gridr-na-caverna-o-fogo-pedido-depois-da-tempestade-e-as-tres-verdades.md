@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/illuga-saga-gridarfostra-illugi-e-a-troll-na-caverna-o-fogo-pedido-na-tempestade-e-as-tres-verdades.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en mørk hule i en klippe ved havet, med et bål i midten, en ung lyshåret norrøn kriger som sitter uten frykt foran en trollkvinne med et markert ansikt og store hender som holder en kniv, en pen ung kvinne i bakgrunnen og en skadet høystevnet båt på vannet i det fjerne under snø."
 fontes:
   - "Illuga saga Gríðarfóstra, islandsk sagnasaga (fornaldarsaga), i Guðni Jónsson og Bjarni Vilhjálmsson (red.), Fornaldarsögur Norðurlanda (Reykjavík, 1943–1944)"

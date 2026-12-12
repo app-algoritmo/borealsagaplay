@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/eirek-o-viajante-e-o-campo-dos-imortais-na-saga-de-eiriks-saga-vidforla.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en middelalderreisende i kappe ved siden av en følgesvenn, foran en steinbro over en mørk elv og en enorm drage med åpen munn, med et solfylt land med honningbekker og et tårn som henger i luften i bakgrunnen, under et gyllent lys."
 fontes:
   - "Eiríks saga víðförla, Tunstalls oversettelse (tekst og noter)"

@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/magnus-eriksson-o-rei-eleito-aos-tres-anos-em-1319-a-compra-da-escania-por-34-mil-marcos-de-prata-o-fim-da-escravidao-em-1335-e-a-morte-no-naufragio-de-1374.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma assembleia ao ar livre num campo úmido da Suécia, em julho, com centenas de homens de capas de lã em círculo ao redor de uma grande pedra plana, sobre a qual um menino pequeno de túnica azul é erguido nos braços de um homem de barba grisalha; ao fundo, tendas, cavalos amarrados e uma bandeira simples agitada pelo vento."
 fontes:
   - "Obras de referência sobre \"Magnus IV da Suécia\" (nascimento em 1316, eleição de 1319, Escânia em 1332, lei de 1335, coroação de 1336, cruzada de 1348, deposição em 1364, morte em 1374, apelido Smek)"

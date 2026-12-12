@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-22
 imagem: "/estatico/img/materias/lindholm-barco-pedra.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una colina de césped y arena bajo un cielo de final de tarde, con decenas de piedras erguidas que forman contornos de barcos, de proa y popa puntiagudas, entre piedras triangulares y ovaladas, y arqueólogos con ropa de lana arrodillados midiendo las piedras, con un fiordo al fondo"
 fontes:
   - "Thorkild Ramskou, *Lindholm Høje Gravpladsen* (Nordiske Fortidsminder, 1976)"

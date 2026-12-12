@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/rastarkalv-em-955-haakon-o-bom-avisado-pelos-fogos-de-sinal-fez-os-filhos-de-eirik-e-os-dinamarqueses-crerem-que-eram-menos-numerosos-e-os-navios-deles-sumiram-da-praia.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en kystøy i Norge med en steinstrand og en gresskledd høyde, en varde med signalbål på toppen, norrøne krigere med runde skjold og kapper som kommer ned fra høyden mot inntrengere som løper mot vannet, tomme langskip som driver langt unna, vindfulle skyer og et grått hav."
 fontes:
   - "Heimskringla, sagaen om Håkon den gode, av Snorre Sturlason"

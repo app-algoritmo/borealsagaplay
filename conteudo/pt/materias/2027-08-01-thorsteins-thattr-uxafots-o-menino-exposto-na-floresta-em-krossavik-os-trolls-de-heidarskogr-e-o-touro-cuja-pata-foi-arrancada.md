@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/thorsteins-thattr-uxafots-o-menino-exposto-em-krossavik-e-a-luta-contra-os-trolls-de-heidarskogr.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um jovem guerreiro nórdico forte de machado em punho no meio de uma clareira de floresta densa coberta de neve, diante de uma troll de longos cabelos e de um troll grande de armadura escura, com uma casa de pedra meio enterrada ao fundo, um riacho gelado e uma luz fria entre os pinheiros."
 fontes:
   - "Þorsteins þáttr uxafóts, preservado na Flateyjarbók, em Óláfs saga Tryggvasonar en mesta (texto em nórdico antigo disponível em heimskringla.no)"

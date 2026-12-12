@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/jarrow-794-o-segundo-ataque-viking-a-um-mosteiro-ingles-que-terminou-em-navios-destruidos-e-invasores-mortos.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en elvemunning på kysten av Northumbria i skumringen, med et steinkloster med lavt tårn på bredden og munker som løper mot en båt; på elven ligger vikingskip med utskårne stavner, krenget av storm, med høye bølger og knekte årer, mens krigere slåss i gjørmen på stranden."
 fontes:
   - "Anglosaksisk krønike, årene 793, 794 og 795 (Whitelocks utgave og oversettelsen fra Avalon-prosjektet)"

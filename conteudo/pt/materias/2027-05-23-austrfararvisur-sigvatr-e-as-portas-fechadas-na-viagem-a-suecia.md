@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/austrfararvisur-sigvatr-e-as-portas-fechadas.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um homem de capa azul e bastão de viagem diante de uma porta de madeira trancada numa fazenda nórdica de telhado de turfa, em uma tarde fria de outono, com floresta de abetos ao fundo e uma mulher à janela estreita lhe fazendo sinal para ir embora."
 fontes:
   - "Obras de referência em inglês, artigo \"Austrfararvísur\""

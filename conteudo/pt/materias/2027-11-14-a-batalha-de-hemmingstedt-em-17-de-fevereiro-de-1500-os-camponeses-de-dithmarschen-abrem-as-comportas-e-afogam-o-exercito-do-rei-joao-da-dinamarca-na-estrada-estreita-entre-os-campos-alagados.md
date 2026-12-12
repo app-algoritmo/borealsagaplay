@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/a-batalha-de-hemmingstedt-em-17-de-fevereiro-de-1500-os-camponeses-de-dithmarschen-abrem-as-comportas-e-afogam-o-exercito-do-rei-joao-da-dinamarca-na-estrada-estreita-entre-os-campos-alagados.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma estrada estreita de terra elevada entre campos alagados e canais cinzentos num dia frio de inverno, com cavaleiros de armadura e soldados de pique atolados na lama e na água à esquerda e à direita, enquanto camponeses de capuz e casaco grosso, com longas varas e picaretas, atravessam os canais com saltos e atacam, sob um céu baixo e escuro, com uma pequena igreja de tijolo ao fundo."
 fontes:
   - "Wikipédia, verbete «Battle of Hemmingstedt»"

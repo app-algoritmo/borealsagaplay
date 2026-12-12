@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/gamli-sattmali-o-pacto-antigo-de-1262-a-1264-em-que-os-chefes-islandeses-juraram-fidelidade-ao-rei-haakon-iv-e-a-islandia-entrou-na-uniao-com-a-noruega.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en islandsk slette av lava og gress under en grå himmel, der høvdinger i mørke ullkapper, stående i en ring foran en stein, strekker høyre hånd over en oppslått bok, overfor en kongelig sendebud i blå kappe, mens et skip med råsegl ligger til ankers i en bukt i det fjerne."
 fontes:
   - "Sturla Þórðarson, Hákonar saga Hákonarsonar (1264–65), om Islands underkastelse"

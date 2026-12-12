@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/caldeirao-de-gundestrup-prata-na-turfeira.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran caldero de plata con placas en relieve de figuras con cuernos y ruedas, desmontado y con las placas apiladas dentro de la base, en una turbera oscura al amanecer, con dos palas de madera apoyadas cerca y niebla baja, sin personas."
 fontes:
   - "Obras de referencia en inglés, artículo «Gundestrup cauldron» (hallazgo, datación, motivos, debate sobre el origen)"

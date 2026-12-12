@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/gunrod-na-galiza-em-968-cem-navios-nordicos-na-costa-de-santiago-o-bispo-sisnando-morto-os-invasores-que-ficaram-tres-anos-e-a-derrota-diante-do-conde-nas-cronicas-espanholas.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma costa verde e rochosa da Galiza ao amanhecer, com muitos navios longos de proa alta encostados na praia, homens de escudos e capacetes descendo para a areia, uma torre de pedra de igreja ao longe sobre uma colina e fumaça subindo de um povoado."
 fontes:
   - "Texto de referência sobre Gunrod (Gundered), baseado na Historia Silense, em Pelágio de Oviedo e na Chronica Naierense, todas derivadas da perdida crônica de Sampiro"

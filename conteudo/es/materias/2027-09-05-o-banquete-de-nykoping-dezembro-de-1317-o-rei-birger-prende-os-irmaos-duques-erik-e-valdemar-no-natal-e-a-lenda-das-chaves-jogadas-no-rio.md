@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/o-banquete-de-nykoping-dezembro-de-1317-o-rei-birger-prende-os-irmaos-duques-erik-e-valdemar-no-natal-e-a-lenda-das-chaves-jogadas-no-rio.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración del salón de un castillo de piedra en Nyköping en una noche de invierno, con una larga mesa de banquete llena de platos y velas, dos nobles de ricas capas sentados uno junto al otro y, en la puerta, ballesteros de jubón oscuro que entran en silencio; fuera, por la ventana alta, se ven las antorchas de decenas de sirvientes que esperan en la nieve del patio."
 fontes:
   - "Obras de referencia sobre el «Nyköping Banquet» (fecha, arresto, mazmorra, muertes en 1318, consecuencias, Crónica de Erik, leyenda de las llaves)"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/hattatal-snorri-e-as-formas-do-verso.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en middelaldrende mann i mørkegrønn tunika som sitter ved et trebord i en islandsk hall og skriver med fjærpenn på et pergament fullt av korte linjer, med sammenrullede pergamenter og en oljelampe ved siden av, og et smalt vindu med kaldt lys."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Háttatal»"

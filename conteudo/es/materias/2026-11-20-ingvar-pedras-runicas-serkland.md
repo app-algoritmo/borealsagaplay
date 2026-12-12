@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-20
 imagem: "/estatico/img/materias/ingvar-pedra.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una gran piedra rúnica gris en un prado sueco al atardecer, cubierta de runas y de una serpiente tallada, con una mujer de pañuelo y vestido azul arrodillada ante ella, y al fondo un fiordo con un barco de guerra que parte"
 fontes:
   - "Autor desconocido, *Yngvars saga víðförla* (saga islandesa, siglo XIII)"

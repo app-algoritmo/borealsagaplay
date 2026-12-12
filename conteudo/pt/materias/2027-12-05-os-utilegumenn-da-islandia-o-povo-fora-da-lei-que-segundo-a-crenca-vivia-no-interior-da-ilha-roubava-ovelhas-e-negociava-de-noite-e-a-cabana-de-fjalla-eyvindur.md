@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/os-utilegumenn-da-islandia-o-povo-fora-da-lei-que-segundo-a-crenca-vivia-no-interior-da-ilha-roubava-ovelhas-e-negociava-de-noite-e-a-cabana-de-fjalla-eyvindur.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma planície de lava escura e musgo sob uma geleira ao fundo, com um homem de capa de lã e capuz agachado diante de uma cabana de pedras baixas coberta de grama, um cavalo magro ao lado, fumaça fina subindo de uma nascente e um céu claro de fim de tarde."
 fontes:
   - "Charles Forbes, Iceland: its volcanoes, geysers and glaciers, 1860, relatos sobre os útilegumenn"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/torrfisk-o-bacalhau-seco-das-lofoten-os-barcos-ate-bergen-e-o-naufrago-italiano-que-o-comeu-em-rost.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en strand i Lofoten, Norge, med store hjeller av bjørkestokker fulle av flekt torsk som tørker i vinden; menn i luer og ullfrakker henger opp fisk, et fiskefartøy med råseil ligger på vannet i bakgrunnen, og bratte, snødekte fjell omgir bukta under klar himmel."
 fontes:
   - "Norske oppslagsverk om «tørrfisk» (produksjon, tørking, handel, historie)"

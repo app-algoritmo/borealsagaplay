@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/hamdismal-os-irmaos-de-gudrun.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av to krigere i ringbrynje som rir side om side over et tåkedekt fjell under en grå himmel, med silhuetten av en stor tømret hall i det fjerne og en kvinne i mørk kappe som ser på fra en stein."
 fontes:
   - "Engelsk Oppslagsverk om artiklene «Hamðismál» og «Ermanaric»"

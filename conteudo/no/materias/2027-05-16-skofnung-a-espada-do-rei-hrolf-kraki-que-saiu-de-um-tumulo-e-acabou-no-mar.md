@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/skofnung-a-espada-do-tumulo-de-hrolf.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et gammelt sverd med lang klinge og enkelt hjalt som hviler på en glatt, mørk stein inne i et gravkammer av jord, lyst opp av en fakkel, med et gammelt skjold lent mot jordveggen og ingen person i sikte."
 fontes:
   - "Laksdøla saga (1200-tallet), kapitler om Eiðr, Þorkell Eyjólfsson og Gellir"

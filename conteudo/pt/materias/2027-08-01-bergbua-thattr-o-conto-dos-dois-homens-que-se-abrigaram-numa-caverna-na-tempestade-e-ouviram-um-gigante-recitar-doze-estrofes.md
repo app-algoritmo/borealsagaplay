@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/bergbua-thattr-o-gigante-hallmundr-na-caverna-de-djupifjordr-e-o-poema-de-doze-estrofes.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de dois homens nórdicos agasalhados sentados sobre pedras junto à boca de uma caverna numa encosta nevada à noite, um deles segurando um cajado com uma cruz marcada, enquanto no fundo escuro da caverna brilham dois grandes clarões redondos como escudos, sob uma nevasca e montanhas de um fiorde islandês."
 fontes:
   - "Bergbúa þáttr, em Guðni Jónsson (ed.), edição de textos islandeses antigos (texto em nórdico antigo disponível em heimskringla.no)"

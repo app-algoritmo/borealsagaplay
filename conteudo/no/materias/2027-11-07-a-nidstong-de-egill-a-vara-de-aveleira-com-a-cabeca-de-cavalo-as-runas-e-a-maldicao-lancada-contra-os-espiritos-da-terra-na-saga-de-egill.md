@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/a-nidstong-de-egill-a-vara-de-aveleira-com-a-cabeca-de-cavalo-as-runas-e-a-maldicao-lancada-contra-os-espiritos-da-terra-na-saga-de-egill.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en odde av mørkt fjell over havet, der en mann i ullkappe og tykt skjegg, sett bakfra, driver en trestav ned i en sprekk i steinen, med et hestehode vendt mot land og runer risset i staven; i bakgrunnen venter et langt skip med firkantet seil i viken, under en himmel tung av skyer i skumringen."
 fontes:
   - "Egils saga Skalla-Grímssonar, tekst på gammelnorsk, kapittel 57, i utgaven som er tilgjengelig på nett"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/a-pedra-de-ledberg-o-homem-de-pe-na-boca-da-fera-a-formula-magica-thistill-mistill-kistill-e-a-duvida-entre-odin-e-fenrir.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una piedra en pie de remate redondeado en un campo de Östergötland al atardecer; en la cara frontal, runas en una banda y una figura tallada en la que el pie de un hombre entra en la boca de un animal de cuatro patas, con debajo un hombre con casco tendido con los brazos abiertos; al fondo, una iglesia de piedra y un cielo de tormenta que se acerca."
 fontes:
   - "Entrada «Ledberg stone» (Ög 181), obra de referencia"

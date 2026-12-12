@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/sherston-em-1016-edmundo-costela-de-ferro-na-linha-de-frente-contra-o-exercito-de-cnut-dois-dias-de-luta-nas-colinas-de-wiltshire-e-nenhum-vencedor-completo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av grønne åser i Wiltshire tidlig på sommeren, en lang rekke saksisk fotfolk med runde skjold og spyd som rykker fram som én blokk, en konge i rød kappe og hjelm i første rekke, danske krigere med økser og malte skjold som kommer fra den andre siden av dalen, bannere i vinden og en blå himmel med lave skyer."
 fontes:
   - "Den angelsaksiske krøniken, innføringen for året 1016"

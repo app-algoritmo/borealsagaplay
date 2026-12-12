@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/a-sjora-ou-havsra-a-dona-do-mar-na-tradicao-sueca-as-focas-que-lhe-pertenciam-a-carta-do-paroco-broman-e-o-que-se-oferecia-a-ela.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una costa de islotes rocosos del mar Báltico al atardecer, con una mujer de pelo larguísimo y piel pálida sentada en una roca al borde del agua, brillando con una luz tenue, un pequeño bote de remos con dos pescadores a lo lejos, unas focas curiosas en el agua y olas tranquilas bajo un cielo azul y dorado."
 fontes:
   - "Obras de referencia en inglés, artículo «Havsrå», con la carta del párroco Olof Broman de 1707 y los relatos de Hälsingland y Bohuslän"

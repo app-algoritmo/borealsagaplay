@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/englefield-no-fim-de-870-o-grupo-de-saque-dinamarques-de-reading-foi-alcancado-por-aethelwulf-e-seus-homens-de-berkshire-e-um-conde-caiu.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en grusvei over en engelsk vinteråker med bare trær, danske krigere med runde skjold som bærer kornsekker og løper fra en engelsk styrke med spyd og skjold som kommer ut av en skog, kjerrer og hester ved siden av, en leir mellom to elver i bakgrunnen og snøskyer."
 fontes:
   - "Den angelsaksiske krønike, innføringene for årene 870 og 871"

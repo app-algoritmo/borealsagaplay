@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/gilitrutt-o-conto-islandes-da-esposa-preguicosa-e-da-troll-que-tecia-la-o-saco-de-la-os-tres-palpites-e-o-nome-descoberto-num-verso.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en islandsk torvgård om vinteren, med en ung kvinne med hodeskaut som holder et nøste ull, en kjempestor trollkvinne med rufsete hår og grå kappe som sitter ved en vev inne i en steinrøys, og mannen som titter fram i lyset fra en liten lampe."
 fontes:
   - "Jón Árnason, Íslenzkar þjóðsögur og æfintýri (1862–1864), eventyret «Gilitrutt»"

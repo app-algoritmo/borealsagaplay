@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/valborg-a-noite-de-30-de-abril-na-suecia-as-fogueiras-acesas-nas-colinas-contra-feras-e-bruxas-o-gado-solto-no-pasto-os-gorros-brancos-de-uppsala-e-lund-e-a-festa-que-a-finlandia-chama-de-vappu.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ås på det svenske landet i vårskumringen med et stort bål tent på toppen, unge mennesker i hvite luer og ullgensere som synger rundt det, kyr sluppet ut på en beitemark i bakgrunnen, en kost lent mot et gjerde og det første grønne lyset i bjørketrærne."
 fontes:
   - "Oppslagstekst om valborgsnatta og vårbålene i Sverige og Finland"

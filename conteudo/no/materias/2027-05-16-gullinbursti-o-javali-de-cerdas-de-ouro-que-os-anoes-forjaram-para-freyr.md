@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/gullinbursti-o-javali-de-ouro-de-freyr.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et stort villsvin med lyse gylne bust og man som løper over bølgene i et mørkt hav under lave skyer og etterlater et spor av gyllent lys, med kysten og en tom trevogn i bakgrunnen."
 fontes:
   - "Snorre Sturluson, Snorres Edda, Skáldskaparmál, kapittel 44 (omkring 1220)"

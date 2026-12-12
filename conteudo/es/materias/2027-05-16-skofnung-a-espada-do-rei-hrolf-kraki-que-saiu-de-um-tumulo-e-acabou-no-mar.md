@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/skofnung-a-espada-do-tumulo-de-hrolf.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una espada antigua de hoja larga y empuñadura sencilla apoyada sobre una piedra lisa y oscura dentro de una cámara funeraria de tierra iluminada por una antorcha, con un escudo viejo apoyado en la pared de tierra y ninguna persona a la vista."
 fontes:
   - "Laxdœla saga (siglo XIII), capítulos sobre Eiðr, Þorkell Eyjólfsson y Gellir"

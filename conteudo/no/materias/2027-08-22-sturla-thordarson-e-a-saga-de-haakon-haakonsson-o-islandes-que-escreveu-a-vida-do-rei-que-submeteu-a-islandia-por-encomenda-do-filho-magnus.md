@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/sturla-thordarson-e-a-saga-de-haakon-haakonsson-o-islandes-que-escreveu-a-vida-do-rei-que-submeteu-a-islandia-por-encomenda-do-filho-magnus.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en islandsk skriver med grått skjegg og ulltunika, sittende ved et trebord i et rom opplyst av en oljelampe, som skriver med en fjærpenn på pergament, omgitt av kalveskinnsark, blekkhus og ruller, mens en ung konge i blå kappe står ved siden av og følger arbeidet."
 fontes:
   - "Sturla Þórðarson, Hákonar saga Hákonarsonar (1264–65), utgave i Íslenzk fornrit 31–32 (2013)"

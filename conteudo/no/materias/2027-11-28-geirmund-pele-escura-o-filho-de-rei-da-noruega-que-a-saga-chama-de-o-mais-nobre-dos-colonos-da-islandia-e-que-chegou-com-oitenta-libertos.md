@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/geirmund-pele-escura-o-filho-de-rei-da-noruega-que-a-saga-chama-de-o-mais-nobre-dos-colonos-da-islandia-e-que-chegou-com-oitenta-libertos.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et stort tresskip med høy stavn trukket opp på en strand med svarte steiner på Vest-Island, med menn som losser kister, sekker og dyr, en høy mørkhudet høvding i rød kappe som står på sanden og ser på en grønn li, og i bakgrunnen en fjord med lave fjell og en torvgård."
 fontes:
   - "Landnámabók, versjonene Sturlubók og Hauksbók, om Geirmundr heljarskinn"

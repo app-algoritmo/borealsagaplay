@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/nisa-9-de-agosto-de-1062-a-batalha-naval-da-noite-inteira-em-que-harald-hardrada-venceu-o-rei-sveinn-estridsson-na-costa-de-halland-e-o-jarl-hakon-ivarsson-salvou-o-rei-sem-saber-quem-era.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos flotas de barcos de proa alta atados lado a lado en dos largas filas, en una bahía de noche, con antorchas y fuegos en las cubiertas reflejados en el agua oscura; en el centro de una de las filas, un barco mayor de proa en forma de dragón; en primer plano, un hombre con yelmo tendiendo la mano a otro que se aferra a un remo en el agua."
 fontes:
   - "Wikipedia en inglés: «Battle of Niså»"

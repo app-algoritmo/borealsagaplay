@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/atlamal-os-remos-de-gunnar-e-hogni.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos mujeres con vestidos largos, una de cabello oscuro y otra rubia, al borde de un fiordo helado al amanecer, despidiéndose de un bote en el que reman dos hombres y tres compañeros, mientras en la orilla un oso polar blanco cruza la nieve a lo lejos."
 fontes:
   - "Obras de referencia en inglés, artículo «Atlamál»"

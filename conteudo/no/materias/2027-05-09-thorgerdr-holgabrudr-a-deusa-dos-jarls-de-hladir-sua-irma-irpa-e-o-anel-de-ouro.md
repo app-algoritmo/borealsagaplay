@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/thorgerdr-holgabrudr-a-deusa-dos-jarls.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et mørkt tempel av tre der man i bakgrunnen ser et utskåret bilde av en sittende kvinne med en stor gullring på armen, og foran henne en mann i kappe som bøyer seg med hevede hender, mens lyset fra et lite bål dirrer på tømmerveggene."
 fontes:
   - "Engelskspråklig Oppslagsverk om artikkelen «Þorgerðr Hölgabrúðr and Irpa», med passasjene fra Skáldskaparmál, Jómsvíkinga saga, Njáls saga, Færeyinga saga, Harðar saga og Þorleifs þáttr jarlsskálds"

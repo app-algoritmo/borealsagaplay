@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/margarida-a-donzela-da-noruega-a-herdeira-do-trono-da-escocia-que-morreu-nas-orcadas-em-setembro-de-1290-a-caminho-da-coroacao-e-a-falsa-margarida-de-1301.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et trefartøy med råsegl på grått hav foran en kyst med lave, grønne åser på Orknøyene, der en sju år gammel jente i blå kappe med pelskant, liggende på dekket under et teppe, blir støttet av en biskop i mørk kappe, mens bekymrede sjøfolk ser på henne."
 fontes:
   - "G. W. S. Barrow, Robert Bruce and the Community of the Realm of Scotland (1965), og «A Kingdom in Crisis: Scotland and the Maid of Norway», Scottish Historical Review 69 (1990)"

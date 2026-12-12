@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/lena-em-1208-camponeses-suecos-de-erik-knutsson-derrotaram-na-neve-o-exercito-de-sverker-e-os-cavaleiros-dinamarqueses-de-ebbe-sunesen.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma planície coberta de neve na Suécia com um lago congelado e floresta de pinheiros ao fundo, camponeses suecos de capas grossas e escudos redondos avançando com lanças contra cavaleiros de cota de malha cujos cavalos afundam na neve alta, um céu pálido de inverno e respiração visível no ar frio."
 fontes:
   - "Flateyjarbók, que registra a morte de Ebbe Sunesen"

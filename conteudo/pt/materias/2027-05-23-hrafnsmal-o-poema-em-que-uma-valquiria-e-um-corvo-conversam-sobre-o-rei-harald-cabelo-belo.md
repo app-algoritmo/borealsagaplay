@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/hrafnsmal-a-valquiria-e-o-corvo.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma mulher de manto escuro e elmo sentada numa rocha no alto de uma colina ao amanhecer, falando com um grande corvo negro pousado no braço dela, com um fiorde e navios de proa alta ao longe."
 fontes:
   - "Obras de referência em inglês, artigos \"Hrafnsmál\" e \"Haustlöng\""

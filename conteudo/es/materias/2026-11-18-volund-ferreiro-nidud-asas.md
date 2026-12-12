@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-18
 imagem: "/estatico/img/materias/volund-ferreiro.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un herrero de largos cabellos oscuros en una pequeña isla rocosa, con una fragua de piedra y herramientas al lado, ajustándose alas de plumas oscuras en los brazos mientras el sol se pone sobre el mar"
 fontes:
   - "Autor desconocido, *Völundarkviða*, en la *Edda poética* (poema conservado en un manuscrito del siglo XIII)"

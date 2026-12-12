@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/as-gravuras-de-tanum-em-bohuslan-cerca-de-600-paineis-de-rocha-da-idade-do-bronze-barcos-com-uma-dezena-de-tripulantes-um-arado-puxado-por-dois-bois-e-a-tinta-vermelha-dos-turistas.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma grande laje de granito cinzento e polido pelo gelo, na encosta de um vale verde de Bohuslän, ao fim da tarde, coberta de figuras gravadas: barcos de proa curvada com uma dezena de pessoas em fila, um homem com um arado puxado por dois bois, um carro de rodas e caçadores com arcos; alguns sulcos aparecem pintados de vermelho vivo, e um grupo de visitantes olha de longe, sem pisar na rocha."
 fontes:
   - "Obras de referência sobre as gravuras rupestres de Tanum (Patrimônio Mundial da UNESCO, 1994): painéis, motivos, datação, história das pesquisas e conservação"

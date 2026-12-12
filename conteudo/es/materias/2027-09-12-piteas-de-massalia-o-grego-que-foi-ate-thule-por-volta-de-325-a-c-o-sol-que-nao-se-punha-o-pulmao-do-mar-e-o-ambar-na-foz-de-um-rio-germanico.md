@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/piteas-de-massalia-o-grego-que-foi-ate-thule-por-volta-de-325-a-c-o-sol-que-nao-se-punha-o-pulmao-do-mar-e-o-ambar-na-foz-de-um-rio-germanico.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un barco griego de casco ancho y vela cuadrada en un mar gris del norte al amanecer de verano, con un sol bajo que casi toca el horizonte sin desaparecer; delante, bloques de hielo flotante y una niebla espesa que mezcla agua y aire, y un hombre con manto en la proa mide la sombra de una varilla fijada en un soporte de madera; en la playa del fondo, granos de ámbar brillan en la espuma."
 fontes:
   - "Estrabón, Geografía (críticas y citas de Piteas)"

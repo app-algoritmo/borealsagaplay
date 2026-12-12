@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/skule-bardsson-o-primeiro-duque-da-noruega-rei-por-um-inverno-e-morto-no-mosteiro-de-elgeseter.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um mosteiro de pedra e madeira pegando fogo à noite junto a um rio, com homens armados de capas escuras em volta, fumaça subindo contra um céu estrelado e a silhueta de um fiorde ao longe."
 fontes:
   - "Heimskringla, Fagrskinna, Morkinskinna e Orkneyinga saga, que cobrem a história política da Noruega dos séculos XII e XIII"

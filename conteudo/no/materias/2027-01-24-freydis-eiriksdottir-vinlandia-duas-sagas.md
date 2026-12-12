@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-24
 imagem: "/estatico/img/materias/freydis-eiriksdottir-vinlandia.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en norrøn kvinne med mørkt hår i vinden, i blå kappe, med øks i hånden, som står på en steinstrand i Vinland ved daggry ved siden av en bredskrogget båt på grunn; i bakgrunnen lave torvhus og tett skog; himmelen i grått og oransje, og en tynn tåke over vannet."
 fontes:
   - "Oppslagsverk om «Freydís Eiríksdóttir» (Grønlendingenes saga, kapittel 8; Eirik Raudes saga; Karlsefnis ekspedisjon; Helgi og Finnbogi; angrepet fra skrælingene; bygger på Sephton, Kunz, Jesch, Karlsson, Magnusson og Pálsson)"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/askold-e-dir-os-primeiros-de-kiev.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en kai ved en bred elv i det tidlige Rus, med trebåter full av krigere skjult under skinn og en mann som står og bærer et barn, mens to høvdinger kommer ned fra høyden for å hilse de antatte kjøpmennene, i skumringen."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Askold and Dir», med sammendraget av Nestorkrøniken, Novgorods første krønike og al-Mas'udi"

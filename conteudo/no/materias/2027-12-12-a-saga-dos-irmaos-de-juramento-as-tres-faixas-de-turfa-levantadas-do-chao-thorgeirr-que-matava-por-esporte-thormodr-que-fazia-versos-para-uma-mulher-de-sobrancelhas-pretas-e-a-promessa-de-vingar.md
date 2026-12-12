@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/a-saga-dos-irmaos-de-juramento-as-tres-faixas-de-turfa-levantadas-do-chao-thorgeirr-que-matava-por-esporte-thormodr-que-fazia-versos-para-uma-mulher-de-sobrancelhas-pretas-e-a-promessa-de-vingar.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av to menn i ullkapper på en grønn nordisk eng, en høy og en lavere, som kryper under en lang torvstripe løftet fra bakken og støttet på et spyd, med en blå fjord og snødekte fjell i bakgrunnen og et bånd av skyer på himmelen."
 fontes:
   - "Fóstbrœðra saga, islandsk saga, i tre gamle håndskrifter: Hauksbók, Möðruvallabók og Flateyjarbók"

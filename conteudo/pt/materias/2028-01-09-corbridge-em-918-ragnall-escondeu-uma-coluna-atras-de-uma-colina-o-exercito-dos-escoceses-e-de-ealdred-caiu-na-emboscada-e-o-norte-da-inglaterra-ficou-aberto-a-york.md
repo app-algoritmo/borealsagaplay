@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/corbridge-em-918-ragnall-escondeu-uma-coluna-atras-de-uma-colina-o-exercito-dos-escoceses-e-de-ealdred-caiu-na-emboscada-e-o-norte-da-inglaterra-ficou-aberto-a-york.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um vale de rio no norte da Inglaterra com uma colina verde ao centro, guerreiros nórdicos de escudos redondos surgindo de trás da colina com lanças e machados, guerreiros de capas e escudos claros virando para recebê-los, o rio Tyne e um vau ao fundo, uma antiga estrada de pedra e um céu de nuvens baixas."
 fontes:
   - "Anais do Ulster, entrada sobre a batalha de Corbridge"

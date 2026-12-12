@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/o-construtor-da-muralha-de-asgard-o-cavalo-svadilfari-que-carregava-pedras-o-pagamento-impossivel-loki-transformado-em-egua-o-nascimento-de-sleipnir-e-o-martelo-de-thorr.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en enorm steinmur under bygging rundt en hall på en høyde, med en stor grå hest som drar en last med steinblokker i snøen, en kraftig mann i kappe ved siden av, en blek sol og måne på himmelen og guder i rustning som ser på fra et tårn."
 fontes:
   - "Oppslagstekst om byggmesteren og muren i Asgard, basert på Gylfaginning (kapittel 42) i Snorre Sturlasons prosa-Edda"

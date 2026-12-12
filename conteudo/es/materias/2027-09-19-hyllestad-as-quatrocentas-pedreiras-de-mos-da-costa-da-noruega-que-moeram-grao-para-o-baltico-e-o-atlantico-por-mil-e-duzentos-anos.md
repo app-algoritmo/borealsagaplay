@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/hyllestad-as-quatrocentas-pedreiras-de-mos-da-costa-da-noruega-que-moeram-grao-para-o-baltico-e-o-atlantico-por-mil-e-duzentos-anos.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una ladera rocosa junto a un fiordo en Noruega, con trabajadores de gorro de lana que tallan con cuñas y grandes martillos enormes discos de piedra aún unidos a la roca; a su lado, muelas terminadas apiladas y rodando hacia un pequeño muelle, donde espera un barco de madera de vela cuadrada, bajo un cielo nublado y montañas de cumbres verdes al fondo."
 fontes:
   - "Obras de referencia sobre las canteras de muelas de Hyllestad (Vestland, Noruega): número, datación, roca, destinos"

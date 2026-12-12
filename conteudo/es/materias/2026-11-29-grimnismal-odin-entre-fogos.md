@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-29
 imagem: "/estatico/img/materias/grimnismal-odin.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un salón de madera de noche, con un hombre de capa azul y capucha sentado en el suelo entre dos hogueras altas, con las manos atadas por delante, y un muchacho arrodillado que le tiende un cuerno para beber, mientras un rey de corona de hierro mira desde lejos"
 fontes:
   - "*Edda poética*, *Grímnismál* (Codex Regius, hacia 1270)"

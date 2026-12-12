@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-28
 imagem: "/estatico/img/materias/hvalsey-igreja-de-pedra.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de las ruinas de una iglesia de piedra gris, de paredes gruesas sin techo, en un prado verde a la orilla de un fiordo con montañas y hielo al fondo; a su lado, una joven de vestido largo y un hombre de capa, de la mano, ante un sacerdote, en escena de boda."
 fontes:
   - "Obras de referencia sobre «Hvalsey Church» (lugar, construcción, materiales, medidas, boda de 1408, leyenda inuit, dudas)"

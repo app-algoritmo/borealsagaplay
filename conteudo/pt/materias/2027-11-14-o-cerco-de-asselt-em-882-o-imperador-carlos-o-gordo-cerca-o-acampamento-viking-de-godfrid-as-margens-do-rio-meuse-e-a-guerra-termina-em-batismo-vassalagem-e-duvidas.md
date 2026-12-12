@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/o-cerco-de-asselt-em-882-o-imperador-carlos-o-gordo-cerca-o-acampamento-viking-de-godfrid-as-margens-do-rio-meuse-e-a-guerra-termina-em-batismo-vassalagem-e-duvidas.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um grande acampamento viking cercado por uma paliçada de toras e barracas de lona, às margens de um rio largo, com muitos soldados de armadura leve e escudos coloridos em formação num campo à frente, bandeiras diferentes e cavalos entre eles, e fumaça de fogueiras subindo sob um céu de nuvens baixas, com um tom pálido de fim de verão."
 fontes:
   - "Wikipédia, verbete «Siege of Asselt»"

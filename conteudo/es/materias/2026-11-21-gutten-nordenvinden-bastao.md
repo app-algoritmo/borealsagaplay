@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-21
 imagem: "/estatico/img/materias/nordenvinden-gutten.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un niño con ropa remendada de pie en una colina azotada por el viento, con los brazos levantados, ante una enorme figura de nube de mejillas llenas soplando una ráfaga, un pequeño saco de harina volando en el aire y, al fondo, una posada de madera con un posadero desconfiado"
 fontes:
   - "Peter Christen Asbjørnsen y Jørgen Moe, *Norske Folkeeventyr* (Christiania, 1843–1844, cuento «Gutten som gik til Nordenvinden»)"

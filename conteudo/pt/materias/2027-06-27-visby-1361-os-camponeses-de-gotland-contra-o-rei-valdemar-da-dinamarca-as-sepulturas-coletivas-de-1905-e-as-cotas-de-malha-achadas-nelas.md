@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/visby-1361-os-camponeses-de-gotland-e-o-rei-valdemar-fora-da-muralha.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma campina diante de uma cidade medieval murada à beira-mar, com camponeses de cota de malha e capuz de malha de pé numa linha, cavaleiros dinamarqueses se aproximando ao longe e céu de verão, sem sangue nem cenas gráficas."
 fontes:
   - "Estudos sobre a batalha de Visby de 27 de julho de 1361 (Korsbetningen) e sobre o rei Valdemar IV da Dinamarca"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-17
 imagem: "/estatico/img/materias/ingolfr-pilares.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un jefe nórdico de barba pelirroja en la proa de un barco de madera, arrojando al mar dos grandes pilares tallados, ante una costa islandesa de montañas negras y vapor que sube del suelo"
 fontes:
   - "Autor desconocido, *Landnámabók*, el Libro de los Asentamientos (siglos XII a XIV, en varias versiones)"

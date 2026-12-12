@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/os-curonios-na-era-viking-guerreiros-navegantes-e-piratas-do-baltico-o-cerco-de-apuole-em-854-no-relato-de-rimberto-e-as-incursoes-da-saga-de-egil.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en festning av tre og jord på en lav høyde ved Østersjøen, med palisader, tårn og røyk fra bål; på kysten høystavnede skip i to ulike stiler, noen med stripete seil og andre rodd, og krigere med runde skjold og økser ved vannkanten ved daggry."
 fontes:
   - "Oppslag «Curonians», oppslagsverk"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/hyllestad-as-quatrocentas-pedreiras-de-mos-da-costa-da-noruega-que-moeram-grao-para-o-baltico-e-o-atlantico-por-mil-e-duzentos-anos.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en fjellskråning ved en fjord i Norge, med arbeidere i ullduker som hugger store steinskiver med kiler og tunge hammere, mens skivene fortsatt sitter fast i fjellet; ved siden av står ferdige kvernsteiner stablet og ruller mot en liten kai, der en trebåt med råseil venter, under overskyet himmel og grønne fjelltopper bak."
 fontes:
   - "Oppslagsverk om kvernsteinsbruddene i Hyllestad (Vestland, Norge): antall, datering, bergart, destinasjoner"

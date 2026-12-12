@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/helgea-1025-ou-1026-a-batalha-naval-em-que-a-frota-de-canuto-o-grande-enfrentou-olavo-ii-da-noruega-e-anund-jacob-da-suecia-e-a-represa-que-inundou-o-rio.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un río estrecho de aguas oscuras entre orillas de turba, con una gran presa de troncos y turba que se rompe y el agua cayendo sobre una fila de barcos de proa alta con escudos en las bordas; al fondo, más barcos esperando fuera de la boca del río, bajo un cielo gris."
 fontes:
   - "Wikipedia en inglés: «Battle of Helgeå»"

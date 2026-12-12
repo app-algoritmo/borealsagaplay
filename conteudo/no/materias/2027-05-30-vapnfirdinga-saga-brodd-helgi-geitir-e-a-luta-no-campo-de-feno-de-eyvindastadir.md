@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/vapnfirdinga-saga-a-luta-no-campo-de-feno.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en høyeng ved en islandsk gård, der to grupper menn står mot hverandre med spyd og skjold mellom hauger av slått høy, mens en kvinne med hvitt skaut i det fjerne ser på med hendene mot brystet, under en skyet himmel."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Vápnfirðinga saga»"

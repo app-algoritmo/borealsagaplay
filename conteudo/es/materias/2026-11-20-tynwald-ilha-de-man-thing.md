@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-20
 imagem: "/estatico/img/materias/tynwald-colina.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una colina artificial de cuatro escalones cubierta de hierba, en una llanura verde de la isla de Man, con una capilla de piedra al fondo y una procesión de personas con ropas oscuras y de colores subiendo a la cima, bajo un cielo azul con nubes"
 fontes:
   - "*Chronicle of Man and the Isles* (crónica medieval, siglo XIII)"

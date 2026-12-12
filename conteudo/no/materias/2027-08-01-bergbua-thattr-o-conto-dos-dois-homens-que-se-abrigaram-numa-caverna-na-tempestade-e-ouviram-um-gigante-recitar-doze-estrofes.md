@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/bergbua-thattr-o-gigante-hallmundr-na-caverna-de-djupifjordr-e-o-poema-de-doze-estrofes.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av to godt påkledde norrøne menn som sitter på steiner ved åpningen til en hule i en snødekt li om natten, den ene med en stav merket med et kors, mens det i hulens mørke bakgrunn lyser to store runde skinn som skjold, under et snøvær og fjell ved en islandsk fjord."
 fontes:
   - "Bergbúa þáttr, i Guðni Jónsson (utg.), utgave av gamle islandske tekster (norrøn tekst tilgjengelig på heimskringla.no)"

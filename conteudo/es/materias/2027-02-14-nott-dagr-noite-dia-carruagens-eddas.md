@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-14
 imagem: "/estatico/img/materias/nott-dagr-carruagens.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos carros cruzando un cielo nórdico: delante, un carro oscuro y plateado tirado por un caballo de espuma blanca, con una figura femenina con capa; detrás, un carro claro y dorado tirado por un caballo de crin radiante, con un joven luminoso; debajo, una tierra cubierta de rocío."
 fontes:
   - "Obras de referencia sobre «Nótt» (familia, caballo Hrímfaxi, fuentes de la Edda)"

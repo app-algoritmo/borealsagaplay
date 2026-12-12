@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/godfred-da-dinamarca-em-810-200-navios-contra-a-frisia-tres-batalhas-vencidas-e-a-gabolice-de-lutar-em-campo-aberto-com-carlos-magno.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma costa baixa e plana com canais, uma frota enorme de navios de proa simples e velas quadradas chegando à praia, guerreiros dinamarqueses de escudos redondos e lanças desembarcando em formação, um muro de terra e madeira ao longe numa planície verde, gaivotas no céu e uma luz clara de verão."
 fontes:
   - "Annales regni Francorum (Anais do Reino dos Francos), entradas dos anos de 804 a 811"

@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-20
 imagem: "/estatico/img/materias/agnete-mar.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer de vestido azul y cabellos sueltos al borde de una playa danesa al atardecer, mirando las olas, con un tritón de piel verdeazulada que emerge del agua hasta la cintura tendiéndole la mano, y una pequeña iglesia con torre al fondo"
 fontes:
   - "Svend Grundtvig (ed.), *Danmarks gamle Folkeviser* (1853 en adelante), balada «Agnete og Havmanden»"

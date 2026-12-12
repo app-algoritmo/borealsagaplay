@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/a-fortaleza-de-akershus-em-oslo-o-castelo-do-rei-haakon-v-mencionado-pela-primeira-vez-em-1300-o-cerco-sueco-de-1308-e-a-cidade-que-se-mudou-em-1624.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en middelalderfestning av grå stein på et nes ved Oslofjorden, med tårn med kjeglespir og murer, under klar blå himmel, mens soldater i ringbrynje og med buer ved foten av høyden forsvarer muren mot en hær som rykker fram gjennom snøen, med blå bannere."
 fontes:
   - "Riksantikvaren, historikk om Akershus festning og Bjørvika i 1624"

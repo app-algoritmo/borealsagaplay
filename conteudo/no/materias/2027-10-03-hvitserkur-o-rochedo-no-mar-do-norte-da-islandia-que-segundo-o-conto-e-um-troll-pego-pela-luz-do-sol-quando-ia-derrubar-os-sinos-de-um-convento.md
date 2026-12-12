@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/hvitserkur-o-rochedo-no-mar-do-norte-da-islandia-que-segundo-o-conto-e-um-troll-pego-pela-luz-do-sol-quando-ia-derrubar-os-sinos-de-um-convento.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en høy, smal stakk av mørk stein med to bein satt i det grunne vannet i en islandsk bukt, dekket av hvite flekker og omgitt av sjøfugl; ved daggry treffer en første solstråle toppen, og på stranden ser en reisende i kappe på avstand på silhuetten, som ligner et krumbøyd troll."
 fontes:
   - "Guide to Iceland: «The Majestic Hvítserkur Sea Stack» (blogg av Regina)"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/jordanes-e-a-ilha-de-scandza-a-oficina-dos-povos-e-o-sol-de-quarenta-dias.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un escriba bizantino con túnica larga en un despacho, con un rollo de pergamino y un mapa de una gran isla en el norte, y al fondo, en una ventana, un paisaje nevado con caballos robustos, un sol bajo en el horizonte y pieles oscuras sobre la mesa."
 fontes:
   - "Obras de referencia en inglés, artículo «Jordanes»"

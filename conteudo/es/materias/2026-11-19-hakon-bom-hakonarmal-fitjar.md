@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-19
 imagem: "/estatico/img/materias/hakon-fitjar.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un rey noruego de yelmo dorado y cota de malla caído al pie de un mástil en una playa de guijarros, con el brazo herido, mientras dos figuras femeninas de armadura brillante y lanza descienden del cielo nublado sobre un mar gris"
 fontes:
   - "Snorri Sturluson, *Heimskringla* (*Hákonar saga góða*, hacia 1230)"

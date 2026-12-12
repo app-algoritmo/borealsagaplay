@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/patins-de-osso-como-os-vikings-deslizavam-sobre-o-gelo-com-ossos-de-cavalo-amarrados-aos-pes.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en islagt innsjø i Skandinavia ved daggry, med en mann i ulltunika og lue som glir av gårde med et langt, glatt bein bundet under hver skinnsko, støttet på en trestav med jernspiss; i bakgrunnen prøver et barn det samme med korte skritt, og tømmerhus med røyk står ved bredden."
 fontes:
   - "Statens historiska museer (Sverige): «Viking age ice skates», med beinskøyta fra Birka"

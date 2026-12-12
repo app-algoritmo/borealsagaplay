@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/as-sete-corredeiras-do-dnieper-e-seus-nomes-nordicos-o-relato-do-imperador-constantino-sobre-como-os-rus-arrastavam-os-barcos-o-carvalho-dos-galos-e-o-vigia-que-ficava-de-olho-nos-pechenegues.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un río ancho de Europa oriental a comienzos del verano, con piedras oscuras que asoman del agua blanca de un rápido, hombres con túnicas de lana llevando a hombros un barco de tronco ahuecado por la orilla, otros cargando fardos a la espalda y un vigía sobre una roca mirando la estepa bajo un cielo claro."
 fontes:
   - "Constantino VII Porfirogéneta, De Administrando Imperio, capítulo 9, traducción inglesa de R. J. H. Jenkins"

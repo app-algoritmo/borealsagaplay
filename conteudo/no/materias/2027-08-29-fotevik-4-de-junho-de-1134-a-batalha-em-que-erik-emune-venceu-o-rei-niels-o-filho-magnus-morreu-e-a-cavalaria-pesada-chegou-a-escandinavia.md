@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/fotevik-4-de-junho-de-1134-a-batalha-em-que-erik-emune-venceu-o-rei-niels-o-filho-magnus-morreu-e-a-cavalaria-pesada-chegou-a-escandinavia.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en rolig bukt i Skåne ved daggry, med en lys sandstrand der en gruppe ryttere i ringbrynje og fargerike skjold rykker i rekke inn i det grunne vannet; lenger bak flere skip med høy baug og stripete seil, og på himmelen lave skyer med en tråd av gyllent lys."
 fontes:
   - "Oppslagsverk om «Battle of Fotevik» (dato, sted, årsaker, utfall, tap)"

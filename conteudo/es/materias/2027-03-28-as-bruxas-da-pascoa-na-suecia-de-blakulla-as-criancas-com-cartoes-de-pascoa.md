@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-28
 imagem: "/estatico/img/materias/bruxas-da-pascoa-criancas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de niños vestidos de brujas de Pascua, con pañuelos en la cabeza, faldas de colores, mejillas pintadas y cestas o cafeteras en las manos, llamando a la puerta de una casa roja de madera sobre la nieve derretida, con una escoba apoyada en la pared."
 fontes:
   - "Nordiska museet, «Easter» (nordiskamuseet.se, sección sobre tradiciones y celebraciones)"

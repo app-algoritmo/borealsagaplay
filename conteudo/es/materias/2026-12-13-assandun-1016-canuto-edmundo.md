@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-13
 imagem: "/estatico/img/materias/assandun-1016-campo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una colina verde bajo un cielo gris, con dos líneas de guerreros con escudos y lanzas en lados opuestos; al frente de uno de los bandos, un rey de pelo rubio y capa roja alza la espada, mientras, en el flanco del otro, un caballero con armadura se aleja con sus hombres."
 fontes:
   - "*Encomium Emmae Reginae* (hacia 1040), relato del ataque de Canuto a Inglaterra"

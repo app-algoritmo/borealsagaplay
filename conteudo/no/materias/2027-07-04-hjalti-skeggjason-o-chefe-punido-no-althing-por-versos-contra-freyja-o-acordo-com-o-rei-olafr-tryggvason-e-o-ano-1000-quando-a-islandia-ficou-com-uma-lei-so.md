@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/hjalti-skeggjason-o-chefe-banido-no-althing-por-um-verso-sobre-freyja-e-a-lei-unica-do-ano-1000.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en islandsk høvding i blå kappe og kort skjegg til hest, i spissen for en væpnet flokk som rir ned en skråning mot en slette med en stor bergsprekk, under en sommerhimmel med lave skyer."
 fontes:
   - "Njáls saga og Kristni saga (Island, 1200-tallet), i episodene om kristningen og Alltinget i år 1000"

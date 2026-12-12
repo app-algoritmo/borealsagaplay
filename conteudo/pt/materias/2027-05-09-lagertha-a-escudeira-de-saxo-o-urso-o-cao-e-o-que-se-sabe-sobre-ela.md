@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/lagertha-a-escudeira-de-saxo.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma mulher de cabelo solto e escudo redondo à frente de uma fileira de guerreiros em ordem de batalha numa praia nublada, com uma linha de navios de proa alta ao fundo e, ao lado dela, um urso e um cão grande deitados e calmos sobre a areia."
 fontes:
   - "Saxo Grammaticus, Gesta Danorum, livro IX (tradução inglesa de Oliver Elton, 1894), passagem sobre Ladgerda"

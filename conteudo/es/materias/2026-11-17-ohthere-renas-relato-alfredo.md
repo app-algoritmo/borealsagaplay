@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-17
 imagem: "/estatico/img/materias/ohthere-renas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un jefe nórdico de barba canosa junto a su barco en una costa ártica, observando un rebaño de renos guiados por un pastor sami de gorro azul, bajo un cielo pálido de final de tarde"
 fontes:
   - "*Orosio en inglés antiguo*, versión asociada al círculo del rey Alfredo el Grande (finales del siglo IX), con los relatos de Ohthere y Wulfstan"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-28
 imagem: "/estatico/img/materias/eketorp-forte-circular.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración vista desde arriba de un fuerte circular de piedra en una llanura plana junto a un lago, con un muro redondo grueso y decenas de pequeñas construcciones de piedra y madera dentro del anillo, una puerta al norte y personas con ropa de lana trabajando en el patio."
 fontes:
   - "Obras de referencia sobre «Eketorp» (lugar, fases, medidas, hallazgos, excavación, teorías de uso, reconstrucción)"

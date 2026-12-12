@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/paris-em-845-120-navios-no-sena-a-peste-no-acampamento-e-as-sete-mil-libras-de-prata-que-fizeram-os-vikings-voltar-para-casa.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av elva Seinen i mars, med en flåte på omkring hundre langskip med utskårne stavner som går opp mot strømmen under en blek himmel, vikingkrigere med runde skjold ved relingen, en by med lave murer og trebygde tårn foran, kirkeklokker, åpne kister fulle av sølvbarrer på en liten øy og røyk fra en leir på bredden."
 fontes:
   - "Annales Bertiniani (Saint-Bertin-annalene), innføringen for året 845"

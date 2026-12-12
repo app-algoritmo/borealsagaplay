@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-31
 imagem: "/estatico/img/materias/hodr-deus-cego-balder-visco.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un dios ciego, con los ojos cubiertos por una venda, con un arco bajo en las manos, en un salón de piedra iluminado por antorchas; al fondo, otros dioses lanzan piedras y dardos contra una figura radiante que no se hiere, y una silueta de Loki susurra al oído del dios ciego, con una ramita de muérdago destacada en primer plano."
 fontes:
   - "Obras de referencia sobre «Höðr» (Edda en prosa, Edda poética, Gesta Danorum de Saxo, Váli, Ragnarök, etimología, Hversu Noregr byggðist)"

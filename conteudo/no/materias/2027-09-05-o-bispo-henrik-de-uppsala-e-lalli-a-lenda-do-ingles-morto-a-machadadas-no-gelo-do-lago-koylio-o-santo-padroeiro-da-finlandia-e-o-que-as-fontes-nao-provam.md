@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/o-bispo-henrik-de-uppsala-e-lalli-a-lenda-do-ingles-morto-a-machadadas-no-gelo-do-lago-koylio-o-santo-padroeiro-da-finlandia-e-o-que-as-fontes-nao-provam.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en islagt innsjø i Finland mot slutten av vinteren, under grå himmel, med en hvitskjegget biskop i enkel mitra som står på isen med bispestav i hånden, overfor en bonde med pelslue som løfter en øks, og på stranden en rekke furutrær og en slede med en hest som står stille; i det fjerne en liten trekirke."
 fontes:
   - "Oppslagsverk om «Henry, Bishop of Uppsala» (legende, Lalli, relikvier, Turku, Finlands skytshelgen, tvil om hans eksistens)"

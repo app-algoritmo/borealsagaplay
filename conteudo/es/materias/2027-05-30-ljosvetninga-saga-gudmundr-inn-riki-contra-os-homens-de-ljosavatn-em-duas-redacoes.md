@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/ljosvetninga-saga-gudmundr-e-os-ljosvetningar.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran salón de madera en un valle del norte de Islandia, donde un jefe con manto azul y un anillo de oro en el brazo discute de pie ante un grupo de hombres armados, mientras un anciano con capucha, en un rincón, parece dormir con la cabeza apoyada en la mano."
 fontes:
   - "Obras de referencia en inglés, artículo «Ljósvetninga saga»"

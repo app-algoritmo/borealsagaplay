@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-03
 imagem: "/estatico/img/materias/disir-disablot-uppsala.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un salón de madera de techo alto en Uppsala, en una noche fría de final de invierno, con mujeres de manto oscuro y otras de manto blanco alrededor de una piedra de sacrificio manchada de rojo, una hoguera y vigas pintadas; fuera, un mercado cubierto de nieve, tiendas y carros, y un caballo oscuro tropezando cerca del salón."
 fontes:
   - "Obras de referencia sobre «Dís» (significado, atestaciones en la Edda poética, encantamiento de Merseburgo, sagas, relación con valquirias, nornas y fylgjur)"

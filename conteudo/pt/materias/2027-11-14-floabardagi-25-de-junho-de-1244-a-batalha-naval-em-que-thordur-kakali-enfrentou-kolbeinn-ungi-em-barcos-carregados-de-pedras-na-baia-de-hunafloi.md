@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/floabardagi-25-de-junho-de-1244-a-batalha-naval-em-que-thordur-kakali-enfrentou-kolbeinn-ungi-em-barcos-carregados-de-pedras-na-baia-de-hunafloi.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de dezenas de barcos de madeira abertos, cheios de homens de capas de lã, aproximando-se uns dos outros num mar cinzento e calmo de uma grande baía islandesa, com montanhas baixas e nevadas ao fundo; num dos barcos, homens levantam pedras do tamanho de uma cabeça acima dos ombros, prontos para atirá-las no barco vizinho, sob céu claro de início de verão."
 fontes:
   - "Wikipédia, verbete «Battle of the Gulf» (Flóabardagi)"

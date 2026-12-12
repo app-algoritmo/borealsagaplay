@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/batalha-noturna-de-oslo-em-3-de-fevereiro-de-1161-o-rei-inge-cercado-por-tochas-e-o-jovem-haakon-ombros-largos-na-neve.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração noturna de um campo nevado diante de Oslo, com tochas queimando em semicírculo e dois grupos de guerreiros que se enfrentam; no centro, um rei corcunda de capa vermelha é cercado, enquanto, de outro lado, um adolescente grande, de ombros largos e escudo amarelo, avança na neve."
 fontes:
   - "Snorri Sturluson, Heimskringla; Fagrskinna; Morkinskinna"

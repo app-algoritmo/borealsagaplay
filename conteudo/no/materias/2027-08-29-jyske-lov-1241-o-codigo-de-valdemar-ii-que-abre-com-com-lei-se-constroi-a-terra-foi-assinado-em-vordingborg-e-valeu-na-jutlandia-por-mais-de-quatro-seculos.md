@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/jyske-lov-1241-o-codigo-de-valdemar-ii-que-abre-com-com-lei-se-constroi-a-terra-foi-assinado-em-vordingborg-e-valeu-na-jutlandia-por-mais-de-quatro-seculos.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor steinhall i et dansk slott, med høye vinduer og klart lys, der en konge med grått skjegg og gullkrone holder opp et stort pergament foran en rekke adelsmenn og biskoper i fargerike kapper; på bordet et blekkhus, gåsefjær og et beger, og på veggen et veggteppe med jaktscener."
 fontes:
   - "Lex.dk, oppslag «Jyske Lov» (1241, Vordingborg, oppbygging, innledning, kanoniske kilder, håndskrifter, oversettelser, gyldig til 1683 og, i Sønderjylland, til 1900)"

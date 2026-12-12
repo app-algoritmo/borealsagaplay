@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/ahti-e-vellamo-o-rei-das-aguas-da-tradicao-finlandesa-a-esposa-que-cuida-do-lago-os-peixes-pedidos-em-cancao-e-o-sampo-que-acabou-no-mar.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor finsk innsjø ved daggry, med lav tåke over vannet, en gammel fisker i ullfrakk i en liten trekano som kaster et garn, sølvskinnende fisk som hopper rundt, en høy, gjennomsiktig skikkelse med langt skjegg og tanglignende hår som reiser seg fra vannet i bakgrunnen og en furuskog på stranda."
 fontes:
   - "Oppslagsverk på engelsk, artiklene «Ahti» og «Vellamo» om finsk mytologi"

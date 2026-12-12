@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/thorsteins-saga-hvita-o-boato-da-morte.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ung, mager mann i hvit kappe som står foran døren til en islandsk torvgård i skumringen, mens en ung kvinne med hvit slør og en mann i rød tunika inne i huset snur seg mot ham i overraskelse, med lyset fra en lampe i ansiktene."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Þorsteins saga hvíta»"

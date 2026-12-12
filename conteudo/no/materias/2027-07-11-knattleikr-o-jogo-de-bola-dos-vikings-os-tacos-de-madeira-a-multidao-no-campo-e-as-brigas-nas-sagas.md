@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/knattleikr-o-jogo-de-bola-dos-vikings-os-tacos-de-madeira-a-multidao-no-campo-e-as-brigas-nas-sagas.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av to grupper menn i tunikaer på en grønn bane som løper etter en lærball med trekøller, med tilskuere som sitter i skråningen bak dem, teltduk i bakgrunnen og en klar sommerhimmel."
 fontes:
   - "Islendingesagaer som beskriver knattleikr-kamper, blant dem Egils saga"

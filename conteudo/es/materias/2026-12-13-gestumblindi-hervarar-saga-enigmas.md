@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-13
 imagem: "/estatico/img/materias/gestumblindi-enigmas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un salón de madera donde un rey de barba castaña, con una espada en la mano, está de pie ante un anciano de capa azul y sombrero de ala ancha, con un ojo cubierto; entre los dos, una mesa con un cuerno de bebida, y un ave rapaz que escapa por la ventana, con la cola cortada."
 fontes:
   - "*Hervarar saga ok Heiðreks*, «Gátur Gestumblinda» (manuscritos R, U y H, este último la *Hauksbók*)"

@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/o-chifre-e-a-flauta-de-ljungby-o-criado-que-cavalgou-ate-a-pedra-dos-trolls-na-noite-de-natal-o-aviso-que-ele-recebeu-e-os-objetos-que-um-marechal-mandou-devolver.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una noche de invierno en el campo del sur de Suecia, con nieve sobre un campo abierto, una gran piedra elevada sobre pilares dorados que brillan, un jinete de capa oscura galopando hacia el puente levadizo de una casa señorial de madera, pequeñas figuras de trols corriendo tras él y estrellas en el cielo."
 fontes:
   - "Herman Hofberg, Swedish Fairy Tales, traducción inglesa de W. H. Myers (Project Gutenberg), cuento del cuerno y la flauta de Ljungby"

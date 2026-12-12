@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/egils-saga-einhenda-ok-asmundar-berserkjabana-as-princesas-raptadas-o-casamento-dos-gigantes-e-a-capa-que-nao-queima.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en jotnehule i Jötunheimr under et bryllupsgilde, med enorme grå skikkelser ved steinbord, to unge kvinner i lyse kjoler i midten, to krigere forkledd som tjenere med mugger, en jotunkvinne i mørk kappe ved siden av og tente fakler."
 fontes:
   - "Egils saga einhenda ok Ásmundar berserkjabana, islandsk sagnasaga (fornaldarsaga), i Guðni Jónsson og Bjarni Vilhjálmsson (red.), Fornaldarsögur Norðurlanda (Reykjavík, 1943–1944)"

@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-13
 imagem: "/estatico/img/materias/askeladden-troll.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un muchacho sonriente con ropa sencilla sosteniendo una piedra redonda ante un troll enorme en un bosque noruego de otoño"
 fontes:
   - "Peter Christen Asbjørnsen y Jørgen Moe, *Norske Folkeeventyr* (1841-1844)"

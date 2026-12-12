@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/tungustapi-a-igreja-dos-elfos-de-saelingsdalur-os-dois-irmaos-a-colina-que-se-abriu-na-noite-de-ano-novo-a-missa-cantada-em-helgafell-e-a-porta-que-o-vento-abriu.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um vale islandês no inverno, com neve e uma colina isolada e arredondada ao centro, uma abertura na colina mostrando uma pequena igreja de madeira iluminada por dentro, vultos de elfos de roupas claras cantando com velas, uma fazenda de turfa ao pé da colina e um jovem de capa escura à porta, de costas, olhando para dentro."
 fontes:
   - "Jón Árnason, Íslenzkar þjóðsögur og æfintýri, coleção do século XIX, na versão recontada por Regína Hrönn Ragnarsdóttir"

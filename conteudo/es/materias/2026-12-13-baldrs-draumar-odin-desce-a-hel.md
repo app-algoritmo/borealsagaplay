@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-13
 imagem: "/estatico/img/materias/baldr-sonhos-hel.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un jinete de capa azul y sombrero ancho, montado en un caballo gris de ocho patas, ante una sepultura abierta en una colina nevada, de la que se alza una mujer pálida de ojos hundidos; al fondo, un perro oscuro de pecho manchado de rojo y un salón con bancos adornados."
 fontes:
   - "*Edda poética*, *Baldrs draumar* (manuscrito AM 748 I 4to)"

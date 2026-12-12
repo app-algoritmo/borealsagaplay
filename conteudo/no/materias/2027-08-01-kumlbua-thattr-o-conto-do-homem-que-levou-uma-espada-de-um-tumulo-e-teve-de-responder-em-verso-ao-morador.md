@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/kumlbua-thattr-o-morador-do-tumulo-que-pede-a-espada-de-volta-num-sonho.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en norrøn mann som sover i en treseng i et torvhus i det svake lyset fra en lampe, mens det foran ham i en drøm viser seg en høy, blek skikkelse, en haugboer med en stor øks med langt skaft, et sverd på bordet og en kvinne som sover ved siden av, og en gresskledd gravhaug sett gjennom et vindu."
 fontes:
   - "Kumlbúa þáttr, i Guðni Jónsson (utg.), Íslendinga sögur, bd. IV: Breiðfirðinga sögur; og i Þórhallur Vilmundarson og Bjarni Vilhjálmsson (utg.), Harðar saga, Íslenzk fornrit XIII (Reykjavík, 1991), s. 451–455"

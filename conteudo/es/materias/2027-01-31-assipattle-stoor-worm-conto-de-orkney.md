@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-31
 imagem: "/estatico/img/materias/assipattle-stoor-worm-orkney.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un joven de pelo revuelto en un pequeño bote, remando hacia la boca de un gusano marino gigantesco y escamoso, mientras sostiene una turba en brasas; al fondo, una costa de acantilados y, en las olas, islotes que parecen dientes de piedra, con una princesa vista de lejos en una torre y un caballo en la orilla."
 fontes:
   - "Obras de referencia sobre «Assipattle and the Stoor Worm» (cuento de Orkney, Walter Traill Dennison, The Scottish Antiquary 1891, recopilación de Douglas, Marwick, Dasent, Hartland, Simpson, argumento, origen de las islas)"

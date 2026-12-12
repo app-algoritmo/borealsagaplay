@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-13
 imagem: "/estatico/img/materias/atli-poco-serpentes.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un pozo de piedra oscura lleno de serpientes enroscadas, en medio de un gran salón de madera, donde un guerrero de barba rubia, con las manos atadas, toca un arpa con los dedos de los pies; al fondo, un rey de pelo negro y una mujer de velo oscuro observan desde lo alto."
 fontes:
   - "*Edda poética*, *Atlakviða* (Codex Regius, hacia 1270)"

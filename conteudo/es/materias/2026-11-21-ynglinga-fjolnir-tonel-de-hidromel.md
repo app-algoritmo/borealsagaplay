@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-21
 imagem: "/estatico/img/materias/ynglinga-fjolnir.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran salón de madera de noche, con un enorme tonel de madera lleno de líquido dorado en el centro, escaleras de madera encima y figuras de comensales a la luz de las antorchas y, al fondo, tres grandes túmulos de tierra bajo un cielo estrellado"
 fontes:
   - "Snorri Sturluson, *Heimskringla* (*Ynglinga saga*, hacia 1230)"

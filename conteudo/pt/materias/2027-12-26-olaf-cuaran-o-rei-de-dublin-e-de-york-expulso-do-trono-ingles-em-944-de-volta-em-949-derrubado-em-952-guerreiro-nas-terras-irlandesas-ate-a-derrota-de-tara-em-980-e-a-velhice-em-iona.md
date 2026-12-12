@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/olaf-cuaran-o-rei-de-dublin-e-de-york-expulso-do-trono-ingles-em-944-de-volta-em-949-derrubado-em-952-guerreiro-nas-terras-irlandesas-ate-a-derrota-de-tara-em-980-e-a-velhice-em-iona.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um navio viking de proa entalhada chegando a um cais de madeira num rio irlandês ao amanhecer, com um rei de barba castanha e manto vermelho em pé na proa, guerreiros de escudos redondos ao redor e, ao fundo, uma cidade de casas de palha e uma torre de pedra."
 fontes:
   - "Texto de referência sobre Amlaíb Cuarán e os reis nórdicos de Dublin e de York"

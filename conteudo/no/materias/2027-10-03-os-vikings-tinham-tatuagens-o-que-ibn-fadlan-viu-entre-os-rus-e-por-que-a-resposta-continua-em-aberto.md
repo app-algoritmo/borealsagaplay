@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/os-vikings-tinham-tatuagens-o-que-ibn-fadlan-viu-entre-os-rus-e-por-que-a-resposta-continua-em-aberto.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en leir ved en stor elv på 900-tallet, med en arabisk reisende i turban og kappe som sitter og skriver på pergament; foran ham viser høye, lyshårede menn med bar overkropp mørkegrønne tegninger av trær og figurer på armer og bryst, mens trebåter trukket opp på land skimtes i bakgrunnen."
 fontes:
   - "IFLScience: artikkel om tatoveringer blant vikingene"

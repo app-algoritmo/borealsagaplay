@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-19
 imagem: "/estatico/img/materias/gisli-foradalei.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre de barba oscura y capa de lana agachado en una cueva poco profunda a la orilla de un fiordo nevado, mirando por una rendija de piedra mientras, a lo lejos, jinetes con lanzas suben una ladera al crepúsculo"
 fontes:
   - "Autor desconocido, *Saga de Gísli Súrsson* (*Gísla saga Súrssonar*, texto islandés del siglo XIII, en dos versiones)"

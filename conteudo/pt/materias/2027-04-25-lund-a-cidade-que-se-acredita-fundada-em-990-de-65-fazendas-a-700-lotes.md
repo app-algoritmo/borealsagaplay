@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/lund-a-cidade-fundada-em-990.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma cidade nova de madeira na planície da Escânia por volta do ano 1000, com ruas de terra, casas em lotes cercados, uma igreja de madeira com torre estreita ao centro e um fosso com paliçada em volta, sob céu claro."
 fontes:
   - "Medieval Histories (medieval.eu), artigo \"The Medieval City of Lund\", com as datas da fundação, das igrejas, da catedral e do crescimento da cidade"

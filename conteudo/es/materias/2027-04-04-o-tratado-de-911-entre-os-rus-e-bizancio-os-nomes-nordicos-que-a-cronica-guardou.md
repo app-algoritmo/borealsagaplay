@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-04
 imagem: "/estatico/img/materias/tratado-de-911-rus-bizancio.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mesa de piedra en un salón de columnas en Constantinopla, con un pergamino abierto y un sello de cera, a un lado dos hombres rubios de capa y barba trenzada, al otro dos funcionarios bizantinos de túnica larga, bajo una lámpara de aceite."
 fontes:
   - "Crónica Primaria (Povest vremennykh let), texto del tratado bajo el año 911"

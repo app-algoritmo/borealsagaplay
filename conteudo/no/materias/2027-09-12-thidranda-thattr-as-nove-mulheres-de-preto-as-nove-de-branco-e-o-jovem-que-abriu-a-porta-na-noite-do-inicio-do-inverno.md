@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/thidranda-thattr-as-nove-mulheres-de-preto-e-as-nove-de-branco-que-vieram-na-vespera-do-inverno-e-o-jovem-que-abriu-a-porta.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en torvgård på Øst-Island en mørk høstnatt, med tredøra på gløtt og en ung mann i blå tunika i åpningen, som ser ut over enga; mot nord rir ni kvinner med svarte kapper og dratte sverd nedover skråningen, og mot sør nærmer ni kvinner i lyse klær seg på hvite hester under månen."
 fontes:
   - "Flateyjarbók, «Þiðranda þáttr ok Þórhalls», innsatt i sagaen om Óláfr Tryggvason (islandsk håndskrift fra slutten av 1300-tallet)"

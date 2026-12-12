@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/asbyrgi-e-a-pegada-de-sleipnir-o-desfiladeiro-em-ferradura-do-norte-da-islandia-e-a-lenda-do-cavalo-de-oito-patas-de-odin.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma grande depressão em forma de ferradura, cercada por paredões de rocha clara com bétulas e pinheiros no fundo, uma ilha de rocha no centro e uma pequena lagoa de água parada; no céu, a silhueta de um cavalo cinzento de oito patas pisando as nuvens, com um cavaleiro de capa e chapéu largo."
 fontes:
   - "Parque Nacional de Vatnajökull: página sobre Ásbyrgi"

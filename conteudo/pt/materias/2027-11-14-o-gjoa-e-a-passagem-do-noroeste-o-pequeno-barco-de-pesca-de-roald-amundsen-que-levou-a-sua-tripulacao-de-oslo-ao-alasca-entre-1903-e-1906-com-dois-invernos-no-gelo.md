@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/o-gjoa-e-a-passagem-do-noroeste-o-pequeno-barco-de-pesca-de-roald-amundsen-que-levou-a-sua-tripulacao-de-oslo-ao-alasca-entre-1903-e-1906-com-dois-invernos-no-gelo.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um pequeno veleiro de madeira de um mastro, de casco escuro, preso num mar de gelo branco e azulado sob uma aurora fria, com seis homens de peles e gorros de lã trabalhando no convés e no gelo ao lado, puxando um trenó com instrumentos, enquanto uma pequena tenda e figuras de pessoas de roupas de peles se aproximam ao longe sobre a neve."
 fontes:
   - "Wikipédia, verbete «Gjøa»"

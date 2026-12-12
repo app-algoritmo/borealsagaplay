@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/hyllestad-as-quatrocentas-pedreiras-de-mos-da-costa-da-noruega-que-moeram-grao-para-o-baltico-e-o-atlantico-por-mil-e-duzentos-anos.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma encosta rochosa à beira de um fiorde na Noruega, com trabalhadores de gorro de lã que talham com cunhas e martelos grandes discos de pedra ainda presos à rocha; ao lado, mós prontas empilhadas e rolando para um pequeno cais, onde um barco de madeira de vela quadrada espera, sob um céu nublado e montanhas de picos verdes ao fundo."
 fontes:
   - "Obras de referência sobre as pedreiras de mós de Hyllestad (Vestland, Noruega): quantidade, datação, rocha, destinos"

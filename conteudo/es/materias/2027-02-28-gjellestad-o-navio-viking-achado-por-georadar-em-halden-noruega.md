@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-28
 imagem: "/estatico/img/materias/gjellestad-navio-no-solo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una llanura verde al amanecer, con un gran montículo de tierra al fondo y, en primer plano, la silueta de un barco vikingo alargado, de casco de tablas superpuestas, dibujada en líneas de luz sobre el suelo, con arqueólogos con chaleco trabajando junto a una trinchera."
 fontes:
   - "NIKU (Instituto Noruego de Investigación del Patrimonio Cultural), «Georadar detects a Viking ship in Norway» (octubre de 2018)"

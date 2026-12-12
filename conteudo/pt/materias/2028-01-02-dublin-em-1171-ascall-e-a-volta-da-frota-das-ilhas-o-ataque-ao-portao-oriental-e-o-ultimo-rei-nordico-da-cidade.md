@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/dublin-em-1171-ascall-e-a-volta-da-frota-das-ilhas-o-ataque-ao-portao-oriental-e-o-ultimo-rei-nordico-da-cidade.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma cidade murada de pedra e madeira à beira de um rio, com um portão oriental fortificado, guerreiros das ilhas com escudos redondos e machados avançando em formação por uma praia de seixos, cavaleiros normandos de cota de malha defendendo o portão, uma frota de navios de proa entalhada ancorada na baía e nuvens carregadas de verão."
 fontes:
   - "Expugnatio Hibernica, de Giraldo de Gales, relato do cerco e da volta de Ascall"

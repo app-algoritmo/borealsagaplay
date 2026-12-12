@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/holmganga-o-duelo-sobre-o-couro.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de dois homens de escudo e espada frente a frente num couro de boi esticado no chão de uma planície, com estacas de aveleira nos cantos e linhas riscadas ao redor, enquanto uma pequena multidão observa em silêncio de um morro."
 fontes:
   - "Obras de referência em inglês, artigo \"Holmgang\", com as regras da Saga de Kormák, a Saga de Egill, o fragmento da lei da Västergötland e a proibição"

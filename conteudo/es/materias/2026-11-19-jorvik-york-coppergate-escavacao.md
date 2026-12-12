@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-19
 imagem: "/estatico/img/materias/jorvik-coppergate.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una calle estrecha de una ciudad vikinga con casas de entramado y techo de paja, un artesano trabajando el cuero en la puerta, otro tallando un peine de hueso, niños y un perro, y un río con barcos al fondo bajo un cielo nublado"
 fontes:
   - "*Crónica anglosajona* (entradas de los años 866 y 867, sobre la toma de York)"

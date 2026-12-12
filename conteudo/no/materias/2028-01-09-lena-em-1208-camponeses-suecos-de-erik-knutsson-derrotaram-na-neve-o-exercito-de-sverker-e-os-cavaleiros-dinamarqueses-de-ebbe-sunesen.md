@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/lena-em-1208-camponeses-suecos-de-erik-knutsson-derrotaram-na-neve-o-exercito-de-sverker-e-os-cavaleiros-dinamarqueses-de-ebbe-sunesen.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en snødekt slette i Sverige med en frossen innsjø og en furuskog i bakgrunnen, svenske bønder i tykke kapper og med runde skjold som rykker fram med spyd mot riddere i ringbrynje hvis hester synker i dyp snø, en blek vinterhimmel og synlig pust i den kalde lufta."
 fontes:
   - "Flateyjarbók, som opptegner Ebbe Sunesens død"

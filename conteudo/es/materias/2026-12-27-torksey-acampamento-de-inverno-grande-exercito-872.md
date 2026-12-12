@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-27
 imagem: "/estatico/img/materias/torksey-acampamento-grande-exercito.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una isla llana junto al río Trent a finales de otoño, con cientos de tiendas de lona y cabañas bajas, grupos de guerreros nórdicos reparando barcos en la orilla, mujeres con husos, un hombre pesando plata en una balanza y un grupo jugando con piezas de plomo sobre un escudo; al fondo, niebla y charcas."
 fontes:
   - "Universidad de Sheffield, vía ScienceDaily (18 de mayo de 2017), sobre el campamento de Torksey (Hadley y Richards, *The Antiquaries Journal*, 2016)"

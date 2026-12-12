@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/hornstrandir-e-a-raposa-do-artico-a-unica-mamifera-terrestre-nativa-da-islandia-e-a-reserva-sem-estradas-onde-ela-e-protegida.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma pequena raposa de pelo cinzento-azulado e orelhas curtas parada numa encosta de grama e rocha sobre um fiorde de águas calmas, com montanhas de topo plano ao fundo e um barco pequeno ancorado ao longe; perto de uma toca, dois filhotes brincam, e uma ave marinha passa no céu claro de verão."
 fontes:
   - "Guide to Iceland: «The Arctic Fox» (população, dieta, caça, Hornstrandir)"

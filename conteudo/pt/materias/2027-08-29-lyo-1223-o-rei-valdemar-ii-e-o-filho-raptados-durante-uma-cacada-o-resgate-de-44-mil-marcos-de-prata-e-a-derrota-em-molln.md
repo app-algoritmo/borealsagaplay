@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/lyo-1223-o-rei-valdemar-ii-e-o-filho-raptados-durante-uma-cacada-o-resgate-de-44-mil-marcos-de-prata-e-a-derrota-em-molln.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma pequena ilha dinamarquesa de bosques baixos e praia de seixos ao amanhecer, onde um grupo de cavaleiros de cota de malha cerca um homem de coroa dourada e um jovem de capa verde desarmados ao lado de um cervo caído; ao fundo, um barco de casco largo atracado na praia e o mar cinzento do Báltico."
 fontes:
   - "Obras de referência sobre \"Valdemar II da Dinamarca\" (rapto em 1223 na ilha de Lyø, exigências, Mölln em 1225, resgate de 44 mil marcos de prata, anulação do juramento pelo papa Honório III)"

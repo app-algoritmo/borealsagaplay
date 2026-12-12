@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/sjoorm-a-serpente-do-mar-da-noruega-os-relatos-de-pescadores-a-descricao-de-egede-e-o-bispo-pontoppidan.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un bote de pesca de madera a remo en un mar oscuro y agitado, con remeros encorvados, y una larga serpiente marina de cuello fino y lomo en arcos negros que se alza de las olas a su lado, bajo una luz fría de amanecer."
 fontes:
   - "Olaus Magnus, Historia de los pueblos del Norte, 1555"

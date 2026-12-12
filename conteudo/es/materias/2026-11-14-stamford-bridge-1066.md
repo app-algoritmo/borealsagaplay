@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-14
 imagem: "/estatico/img/materias/stamford-ponte.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un guerrero nórdico gigante con el hacha en alto, solo en un puente de madera sobre un río, enfrentándose a una multitud de soldados ingleses en una mañana de niebla"
 fontes:
   - "*Crónica anglosajona*, versiones C, D y E, entradas del año 1066"

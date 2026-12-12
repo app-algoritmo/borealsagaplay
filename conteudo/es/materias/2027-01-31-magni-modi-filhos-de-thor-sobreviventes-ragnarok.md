@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-31
 imagem: "/estatico/img/materias/magni-modi-filhos-de-thor.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un niño de pocos días, de fuerza enorme, levantando con las dos manos el pie gigantesco de un gigante de piedra caído sobre el cuello de un dios de barba pelirroja, en una llanura de barro y tormenta; a lo lejos, un caballo dorado de crin brillante observa, y dos jóvenes guerreros de pie, uno al lado del otro, aparecen en un campo de ruinas al amanecer."
 fontes:
   - "Obras de referencia sobre «Móði and Magni» (significado de los nombres, madre de Magni, Hymiskviða, Þórsdrápa, Hárbarðsljóð, Gylfaginning, Skáldskaparmál, Vafþrúðnismál, estudios de Lindow y Simek)"

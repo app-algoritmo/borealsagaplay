@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/johan-e-os-trolls-o-criado-levado-para-dentro-da-montanha-em-ingeltrop-o-cavalo-bronte-a-moca-penteando-os-cabelos-e-as-roupas-que-o-patrao-jogou-para-ele-descer.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un acantilado de piedra gris en un paisaje de campo del sur de Suecia al atardecer, con niebla baja, un hombre con chaleco y sombrero parado y rígido en una saliente alta de la roca, un granjero abajo lanzando un abrigo hacia arriba, un caballo marrón a su lado y una joven de pelo largo sentada en una piedra en lo alto, de espaldas, peinándose."
 fontes:
   - "Herman Hofberg, Swedish Fairy Tales, traducción inglesa de W. H. Myers (Project Gutenberg), cuento «Johan and the Trolls»"

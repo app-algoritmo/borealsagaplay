@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-20
 imagem: "/estatico/img/materias/ashdown-871-colina.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma encosta nevada de Berkshire ao amanhecer, com uma linha de guerreiros vikings de escudos redondos no alto, ao lado de uma pequena árvore de espinheiro torta, e guerreiros saxões subindo a encosta com escudos e lanças; um jovem de capa vermelha à frente, gritando, e um segundo grupo ao longe, com um homem entrando numa tenda."
 fontes:
   - "Obras de referência sobre \"Battle of Ashdown\" (data, comandantes, formação, incertezas e bibliografia)"

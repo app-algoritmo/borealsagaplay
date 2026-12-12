@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-06
 imagem: "/estatico/img/materias/sigrdrifa-runa.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una colina de piedra rodeada por un muro de escudos bajo un cielo estrellado, donde una valquiria de armadura plateada, recién despierta, entrega un cuerno de bebida a un joven guerrero de pelo claro; runas luminosas flotan en el aire entre los dos."
 fontes:
   - "*Edda poética*, *Sigrdrífumál* (Codex Regius, hacia 1270, con laguna; estrofas finales en manuscritos de papel posteriores)"

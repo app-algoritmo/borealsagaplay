@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/os-sete-potros-e-o-tronco-de-betula.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en gutt i enkle klær som holder seg fast i halen på et føll i et løp over åser og daler, mens en gammel kone med en rokk i hånden roper fra en sprekk i et berg, og seks føll til løper foran, ved en hvit bjørkestamme."
 fontes:
   - "Peter Christen Asbjørnsen og Jørgen Moe, eventyr i George Webbe Dasents engelske oversettelse, «The Seven Foals», i Popular Tales from the Norse (Project Gutenberg)"

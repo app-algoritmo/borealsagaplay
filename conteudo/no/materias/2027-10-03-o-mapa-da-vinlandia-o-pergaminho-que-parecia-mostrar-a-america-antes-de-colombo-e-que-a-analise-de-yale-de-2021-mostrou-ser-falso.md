@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/o-mapa-da-vinlandia-o-pergaminho-que-parecia-mostrar-a-america-antes-de-colombo-e-que-a-analise-de-yale-de-2021-mostrou-ser-falso.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en benk i et konserveringslaboratorium, med et ark gammelt pergament utbredt under kaldt lys og et mikroskop ved siden av; arket har et enkelt kart med omriss av land i havet, og to forskere i labfrakk undersøker en liten prøve på en skjerm, mens innbundne middelaldermanuskripter hviler på en hylle i bakgrunnen."
 fontes:
   - "Yale News: «Analysis unlocks secret of the Vinland Map: it’s a fake» (1. september 2021)"

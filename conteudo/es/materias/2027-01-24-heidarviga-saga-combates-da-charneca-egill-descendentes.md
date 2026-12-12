@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-24
 imagem: "/estatico/img/materias/heidarviga-saga-charneca.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un páramo islandés vasto y sin árboles, de hierba amarillenta y charcos poco profundos, bajo un cielo de tormenta; en primer plano, dos grupos de hombres armados de capas oscuras se miran a distancia, con lanzas y escudos; al fondo, colinas azuladas y una casa de turba aislada, y un cuervo posado en una piedra."
 fontes:
   - "Obras de referencia sobre «Heiðarvíga saga» (pérdida de doce hojas en el incendio de Copenhague en 1728, resumen de Jón Grunnvíkingur, argumento, datación, bibliografía de Finlay, Shortt Butler, Wilson, Byock y Viðar Hreinsson)"

@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/kveld-ulfr-o-lobo-da-noite-o-pai-de-skalla-grimr-que-morreu-no-mar-e-o-caixao-na-praia.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um caixão de madeira escura, de lado, encalhado numa praia de seixos ao entardecer, com ondas frias, um longo navio ao longe na água cinza e uma faixa de luz laranja no horizonte."
 fontes:
   - "Egils saga Skalla-Grímssonar (Islândia, século XIII), capítulos iniciais sobre Kveld-Úlfr, Þórólfr e Skalla-Grímr"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-17
 imagem: "/estatico/img/materias/hermodr-cavalgada-hel-baldr.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un jinete de capa oscura montado en un gran caballo gris de ocho patas, galopando de noche por un valle hondo y sombrío hacia un puente cubierto de oro sobre un río negro; junto al puente, una joven de vestido claro lo observa con una lámpara, y al fondo se ve la puerta de un salón de piedra bajo un cielo sin estrellas."
 fontes:
   - "Obras de referencia sobre «Hermóðr» (Gylfaginning, cap. 49; Hyndluljóð; Hákonarmál; Beowulf; Codex Regius)"

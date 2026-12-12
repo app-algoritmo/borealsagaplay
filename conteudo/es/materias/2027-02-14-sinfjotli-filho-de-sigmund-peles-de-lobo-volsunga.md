@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-14
 imagem: "/estatico/img/materias/sinfjotli-peles-de-lobo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos lobos grises uno al lado del otro en un claro de bosque nevado, con los ojos claros fijos en el espectador y dos pieles dobladas al pie de un árbol; al fondo, un gran salón de madera entre pinos y, a la orilla de un río, un barquero de sombrero ancho con un pequeño bote."
 fontes:
   - "Obras de referencia sobre «Sinfjötli» (nacimiento, pieles de lobo, muerte, otras menciones)"

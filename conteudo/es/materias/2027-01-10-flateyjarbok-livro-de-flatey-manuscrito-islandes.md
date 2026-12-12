@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-10
 imagem: "/estatico/img/materias/flateyjarbok-livro-flatey-manuscrito.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una sala de escritura islandesa de turba y madera, a la luz de una lámpara, donde dos sacerdotes de hábito oscuro trabajan inclinados sobre grandes hojas de pergamino: uno escribe con pluma, otro dibuja una letra capital coloreada; pilas de hojas secándose, tinteros de cuerno y, por la estrecha ventana, el mar gris de una isla."
 fontes:
   - "Obras de referencia sobre «Flateyjarbók» (encargo, copistas, fechas, contenido, trayectoria hasta Copenhague y devolución en 1971)"

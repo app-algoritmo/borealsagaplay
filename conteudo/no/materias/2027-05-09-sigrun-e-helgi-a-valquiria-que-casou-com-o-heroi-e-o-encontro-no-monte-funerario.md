@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/sigrun-e-helgi-o-monte-aberto.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en kvinne i mørk kappe og med lyst hår som står foran den åpne døren til en gresskledd gravhaug med en lampe i hånden, og inne i haugen en kriger i ringbrynje dekket av rim som sitter på en steinbenk, under en himmel sent på natten."
 fontes:
   - "Den eldre Edda, Helgakviða Hundingsbana I og II (manuskriptet Codex Regius, rundt 1270; engelsk oversettelse av Henry Adams Bellows)"

@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/odin-e-a-filha-de-billingr-o-poema-havamal-conta-como-o-deus-ficou-esperando-sob-o-sol-voltou-a-noite-e-achou-o-salao-cheio-de-tochas.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor nordisk trehall om natten, med tente fakler langs veggene og væpnede menn som står rundt, en høy mann i mørkeblå kappe og bredt hatt i døra med et overrasket uttrykk, og i bakgrunnen en lav seng med en grå tispe bundet ved foten."
 fontes:
   - "Hávamál, strofe 96 til 102, i Den poetiske Edda"

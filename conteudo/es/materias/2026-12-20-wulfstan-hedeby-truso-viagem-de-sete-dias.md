@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-20
 imagem: "/estatico/img/materias/wulfstan-hedeby-truso.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un barco mercante de vela cuadrada navegando por el Báltico al amanecer, con un hombre de capa en el timón mirando la costa baja a la derecha, donde se ven bosques y cabañas; a lo lejos, islas verdes a la izquierda y, al fondo, un puerto con muelle de madera y barcos pequeños, bajo nubes claras."
 fontes:
   - "Obras de referencia sobre «Wulfstan of Hedeby» (viajero, viaje h. 880, tierras citadas, bibliografía)"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-20
 imagem: "/estatico/img/materias/brunanburh-937.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos ejércitos encontrándose en un valle empapado de lluvia: de un lado soldados anglosajones con escudos redondos y estandartes de dragón, del otro vikingos con yelmo y escoceses con lanza, bajo un cielo cargado de nubes y un río al fondo"
 fontes:
   - "*Crónica anglosajona* (anal de 937, con el poema «La batalla de Brunanburh»)"

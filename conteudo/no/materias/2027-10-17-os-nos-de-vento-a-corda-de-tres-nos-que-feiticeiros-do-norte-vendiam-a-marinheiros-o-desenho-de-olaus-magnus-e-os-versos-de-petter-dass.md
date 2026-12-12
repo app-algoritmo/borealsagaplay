@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/os-nos-de-vento-a-corda-de-tres-nos-que-feiticeiros-do-norte-vendiam-a-marinheiros-o-desenho-de-olaus-magnus-e-os-versos-de-petter-dass.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en sjømann med lue på en steinete strand i nord som får et langt tau med tre knuter av en trollmann i skinn; i bakgrunnen en liten trebåt med seilet fortsatt slakt, og på himmelen, til den ene siden, grå skyer og et virvlende vindbånd."
 fontes:
   - "Northern Lights Route, Universitetsbiblioteket i Tromsø (ub.uit.no): «Myths – Satan in the North»"

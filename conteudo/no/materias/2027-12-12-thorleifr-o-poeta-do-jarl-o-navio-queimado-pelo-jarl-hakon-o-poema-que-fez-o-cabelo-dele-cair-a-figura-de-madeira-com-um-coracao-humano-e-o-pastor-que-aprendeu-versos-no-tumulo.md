@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/thorleifr-o-poeta-do-jarl-o-navio-queimado-pelo-jarl-hakon-o-poema-que-fez-o-cabelo-dele-cair-a-figura-de-madeira-com-um-coracao-humano-e-o-pastor-que-aprendeu-versos-no-tumulo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en åpen slette ved en sprekk i mørk stein på Island, med en gresskledd jordhaug og en stående stein, en ung gjeter i ullkappe som sitter på haugen og ser mot morgenhimmelen, en høy skikkelse av mørkt tre som går sakte i det fjerne og blålige fjell bak."
 fontes:
   - "Þorleifs þáttr jarlaskálds, islandsk fortelling overlevert i Flateyjarbók, inne i den lange versjonen av sagaen om Óláfr Tryggvason"

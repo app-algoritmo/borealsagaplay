@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/as-expedicoes-dos-rus-ao-mar-caspio-de-864-a-1041-os-ataques-a-barda-os-500-navios-de-913-e-a-metade-da-pilhagem-entregue-aos-cazares.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma frota de barcos longos e baixos deslizando num mar largo e plano ao amanhecer, com o litoral de uma cidade de muros de barro ao fundo; homens de elmo e escudos redondos remando; na proa do barco da frente, um homem de capa vermelha aponta para a costa; no céu, gaivotas."
 fontes:
   - "Wikipédia em inglês: «Caspian expeditions of the Rus'»"

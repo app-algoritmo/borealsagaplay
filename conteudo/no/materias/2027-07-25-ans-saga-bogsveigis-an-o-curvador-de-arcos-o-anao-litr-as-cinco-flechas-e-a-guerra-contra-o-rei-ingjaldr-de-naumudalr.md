@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/ans-saga-bogsveigis-an-o-curvador-de-arcos-o-anao-litr-as-cinco-flechas-e-a-guerra-contra-o-rei-ingjaldr.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en høy, sterk ung norrøn kriger i pelskappe og enkle klær som står i en konges tømmerhall med en enorm bøyd bue, hoffmenn i fine klær som ler i bakgrunnen, en sprukket tredør bak ham og en bitteliten dverg med grønn hette sett i glimt ved ildstedet."
 fontes:
   - "Áns saga bogsveigis, islandsk sagnasaga (fornaldarsaga), i Guðni Jónsson og Bjarni Vilhjálmsson (red.), Fornaldarsögur Norðurlanda (Reykjavík, 1943–1944)"

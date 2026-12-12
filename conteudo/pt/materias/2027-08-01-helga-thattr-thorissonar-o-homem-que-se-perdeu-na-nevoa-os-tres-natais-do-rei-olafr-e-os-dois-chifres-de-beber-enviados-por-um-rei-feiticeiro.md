@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/helga-thattr-thorissonar-os-dois-chifres-grimr-e-a-mesa-de-natal-do-rei-olafr-tryggvason.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um grande salão de madeira de um rei nórdico na noite de Natal, com uma longa mesa de banquete, um rei de manto vermelho sentado no centro e dois homens sombrios de pé na entrada trazendo dois grandes chifres de beber de prata, um bispo de véstia branca erguendo a mão em bênção sobre os chifres, e velas que se apagam de repente."
 fontes:
   - "Helga þáttr Þórissonar, na Flateyjarbók, em Óláfs saga Tryggvasonar en mesta (texto em nórdico antigo, ed. Guðni Jónsson e Bjarni Vilhjálmsson)"

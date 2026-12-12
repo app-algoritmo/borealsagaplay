@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/os-lurs-de-brudevaelte-as-seis-trompas-de-bronze-achadas-numa-turfeira-da-dinamarca-em-1797-tocadas-em-pares-ha-quase-tres-mil-anos.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos largas trompas de bronce en forma de S, con discos decorados en los extremos, apoyadas una junto a la otra sobre la turba oscura de un pantano nórdico al amanecer, con niebla baja, juncos, un charco de agua quieta y la silueta de dos hombres con capa de lana sosteniendo las trompas con la boquilla en los labios."
 fontes:
   - "Relatos del hallazgo de 1797 y catálogos del Museo Nacional de Dinamarca, en Copenhague"

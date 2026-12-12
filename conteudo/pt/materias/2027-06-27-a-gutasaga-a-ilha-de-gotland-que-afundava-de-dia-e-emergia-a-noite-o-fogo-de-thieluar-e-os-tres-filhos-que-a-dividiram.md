@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/gutasaga-a-ilha-que-afundava-de-dia-e-o-fogo-de-thielvar.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma ilha rochosa de calcário que emerge de um mar de aurora, com um homem de capa acendendo uma pequena fogueira na praia, três cobras de pedra desenhadas num rolo de pergaminho a seus pés e, no horizonte, um barco longo se afastando."
 fontes:
   - "*Gutasaga*, saga do século XIII sobre Gotland, no manuscrito Codex Holm. B 64 (cerca de 1350), Biblioteca Nacional da Suécia, junto com a *Gutalag*"

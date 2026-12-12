@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/ginnungagap-o-vazio-primordial.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et veldig mørkt svelg mellom to land: på den ene siden isvegger og blålig tåke, på den andre røde gnister og glør som flyr gjennom lufta, og i midten dråper som samler seg til en sovende jotun."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Ginnungagap», med passasjene fra Völuspá og Gylfaginning, etymologien og de sene geografiske identifiseringene"

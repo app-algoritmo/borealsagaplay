@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/solarljod-o-pai-que-fala-do-alem.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en gråskjegget mann i lys kappe som står på en høyde ved daggry med hevet hånd foran en stor lav sol der strålene faller i gylne linjer over en dal, mens en ung mann lytter fra en stein."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Sólarljóð»"

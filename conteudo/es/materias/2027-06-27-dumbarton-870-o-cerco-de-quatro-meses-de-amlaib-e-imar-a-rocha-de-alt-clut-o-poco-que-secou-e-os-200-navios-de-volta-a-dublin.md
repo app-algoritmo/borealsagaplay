@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/dumbarton-870-o-cerco-de-quatro-meses-a-rocha-do-reino-de-alt-clut.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una roca alta de dos picos junto a un río ancho, con una fortaleza en lo alto, barcos largos vikingos fondeados en la orilla con escudos a los lados y una tienda de campamento al pie de la roca, bajo un cielo pálido de invierno."
 fontes:
   - "Annals of Ulster, entrada sobre el asedio de Alt Clut y la flota de 200 barcos que vuelve a Dublín (870–871)"

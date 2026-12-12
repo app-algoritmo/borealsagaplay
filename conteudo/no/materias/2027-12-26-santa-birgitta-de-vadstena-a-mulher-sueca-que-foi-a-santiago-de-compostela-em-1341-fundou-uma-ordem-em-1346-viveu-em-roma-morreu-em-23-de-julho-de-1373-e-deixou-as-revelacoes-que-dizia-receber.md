@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/santa-birgitta-de-vadstena-a-mulher-sueca-que-foi-a-santiago-de-compostela-em-1341-fundou-uma-ordem-em-1346-viveu-em-roma-morreu-em-23-de-julho-de-1373-e-deixou-as-revelacoes-que-dizia-receber.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en svensk kvinne i middelalderen med hvit slør og mørk kappe som sitter ved et trebord i et steinrom og skriver med en fjærpenn, med et smalt vindu som slipper inn lyset fra innsjøen, et rødt teglsteinskloster i bakgrunnen og en pilegrim med stav i døra."
 fontes:
   - "Oppslagstekst om Birgitta Birgersdotter og Åpenbaringene"

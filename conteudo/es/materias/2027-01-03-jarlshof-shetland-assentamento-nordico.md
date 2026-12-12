@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-03
 imagem: "/estatico/img/materias/jarlshof-shetland-casa-longa.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un yacimiento arqueológico junto a una bahía ventosa en el sur de las islas Shetland, con muros bajos de piedra de varias épocas apilados, una torre redonda de piedra de la Edad del Hierro al fondo y una casa larga nórdica de 20 metros con techo de turba en reconstrucción; en primer plano, un arqueólogo mide un trozo de pizarra con el dibujo de un barco con proa de dragón, y unas ovejas pastan en la loma."
 fontes:
   - "Obras de referencia sobre «Jarlshof» (Shetland, capas, excavaciones de 1925 y Alex Curle, asentamiento nórdico, hallazgos, nombre de Walter Scott, Patrimonio Mundial provisional)"

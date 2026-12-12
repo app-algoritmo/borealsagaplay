@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/austrfararvisur-sigvatr-e-as-portas-fechadas.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en mann i blå kappe og med en reisestav foran en låst tredør på en norrøn gård med torvtak, en kald høstettermiddag, med granskog bak og en kvinne i et smalt vindu som vinker ham bort."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Austrfararvísur»"

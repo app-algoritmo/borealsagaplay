@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/hjalmthes-saga-ok-olvis-a-madrasta-luda-o-escravo-hordr-a-maldicao-de-nao-descansar-e-a-filha-de-hundingr.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en steinete nordlig strand i skumringen, med en norrøn prins i blå kappe og en venn i ringbrynje ved siden av en sterk, dårlig kledd mann som ser ut som en bonde, et telt av gullstoff slått opp på sanden, et høystevnet skip ved vannkanten og en steinhytte i bakgrunnen."
 fontes:
   - "Hjálmþés saga ok Ölvis, islandsk sagnasaga (fornaldarsaga), i Guðni Jónsson og Bjarni Vilhjálmsson (red.), Fornaldarsögur Norðurlanda (Reykjavík, 1943–1944)"

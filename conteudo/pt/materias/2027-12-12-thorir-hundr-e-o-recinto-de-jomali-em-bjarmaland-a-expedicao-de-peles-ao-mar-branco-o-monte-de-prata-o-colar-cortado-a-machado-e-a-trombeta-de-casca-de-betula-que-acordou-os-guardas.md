@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/thorir-hundr-e-o-recinto-de-jomali-em-bjarmaland-a-expedicao-de-peles-ao-mar-branco-o-monte-de-prata-o-colar-cortado-a-machado-e-a-trombeta-de-casca-de-betula-que-acordou-os-guardas.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma larga margem de rio no norte ao amanhecer, com uma paliçada de troncos escuros em volta de um pequeno morro, dois navios longos de madeira encostados na margem, homens de capas de lã escalando a cerca em silêncio com machados nas costas e uma grande estátua dourada visível entre os troncos sob um céu pálido."
 fontes:
   - "Snorri Sturluson, Heimskringla, Saga de Olavo, o Santo (episódio da expedição a Bjarmaland), tradução inglesa de Lee M. Hollander"

@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/os-brinquedos-das-criancas-vikings-cavalinhos-barcos-e-espadas-de-madeira-e-o-barco-achado-num-poco-em-orland.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração do interior de uma casa comprida viking à luz do fogo, com três crianças de túnicas de lã sentadas no chão de terra batida brincando: uma menina empurra um pequeno barco de madeira com um furo para o mastro, um menino segura uma espada de madeira de brinquedo e um menor puxa um cavalinho de madeira por um barbante, enquanto uma mulher fia ao fundo."
 fontes:
   - "Museu Nacional da Dinamarca: «Children in the Viking period»"

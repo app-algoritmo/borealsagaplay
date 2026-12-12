@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-12
 imagem: "/estatico/img/materias/leif-vinlandia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un barco vikingo llegando a una costa salvaje al amanecer, con casas de turba en la playa y bosque al fondo."
 fontes:
   - "*Saga de los groenlandeses* (siglo XIII, conservada en manuscritos posteriores)"

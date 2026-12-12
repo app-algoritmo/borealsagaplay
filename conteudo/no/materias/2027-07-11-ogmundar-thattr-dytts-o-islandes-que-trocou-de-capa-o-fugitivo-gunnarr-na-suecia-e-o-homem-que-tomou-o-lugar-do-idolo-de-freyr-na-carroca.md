@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/ogmundr-dyttr-e-gunnarr-helmingr-o-fugitivo-que-tomou-o-lugar-do-idolo-de-freyr-na-carroca-sueca-em-meio-a-nevasca.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en trevogn trukket av en okse langs en snødekt sti i snøstorm, med en trefigur kledd i kappe og gylne smykker som sitter på vogna, en tjukt påkledd kvinne som går ved siden av og hvite fjell i bakgrunnen, under en grå himmel."
 fontes:
   - "Ögmundar þáttr dytts ok Gunnars helmings, i Óláfs saga Tryggvasonar en mesta"

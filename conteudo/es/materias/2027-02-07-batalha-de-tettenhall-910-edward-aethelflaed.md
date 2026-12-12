@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-07
 imagem: "/estatico/img/materias/batalha-de-tettenhall-910.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una llanura inglesa de campos verdes y ríos, con dos ejércitos de guerreros de escudos redondos y cotas de malla rodeando a un grupo de saqueadores vikingos junto a un montón de carga y barriles; al fondo, banderas de Wessex y de Mercia bajo un cielo de nubes bajas."
 fontes:
   - "Obras de referencia sobre «Battle of Tettenhall» (fecha de Æthelweard, campaña de 910, reyes vikingos muertos, consecuencias)"

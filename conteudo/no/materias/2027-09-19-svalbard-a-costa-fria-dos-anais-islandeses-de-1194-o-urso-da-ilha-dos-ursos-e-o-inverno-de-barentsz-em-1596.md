@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/svalbard-a-costa-fria-dos-anais-islandeses-de-1194-o-urso-da-ilha-dos-ursos-e-o-inverno-de-barentsz-em-1596.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et trebåt med råseil i iskaldt arktisk farvann, med nederlandske sjøfolk i luer og tunge frakker som forfølger en svømmende isbjørn mellom isblokker i to små båter; i bakgrunnen en kyst med takkete, snødekte topper under en grå, lys arktisk sommerhimmel."
 fontes:
   - "Oppslaget «Svalbards historie» (Store norske leksikon), med omtalen i 1194 i de islandske annalene, Landnámabók og Barentsz' ferd"

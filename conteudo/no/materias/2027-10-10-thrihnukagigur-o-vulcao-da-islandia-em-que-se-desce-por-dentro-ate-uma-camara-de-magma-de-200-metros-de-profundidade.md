@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/thrihnukagigur-o-vulcao-da-islandia-em-que-se-desce-por-dentro-ate-uma-camara-de-magma-de-200-metros-de-profundidade.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon i snitt av en sovende vulkan: øverst en smal åpning i lavafeltet; nedenfor et enormt tomt kammer med vegger i gult, oransje, blått og lilla; en liten heis med åpen kabin går ned på en kabel, med noen få personer med hjelm, til bunnen av mørk stein der et lys lyser opp gulvet."
 fontes:
   - "Engelsk Wikipedia: «Thrihnukagigur» (utbrudd, oppdagelse, turisme)"

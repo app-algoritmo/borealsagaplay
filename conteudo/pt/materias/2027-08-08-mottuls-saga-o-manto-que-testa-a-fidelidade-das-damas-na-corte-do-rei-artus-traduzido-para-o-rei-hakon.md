@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/mottuls-saga-o-manto-que-testa-a-fidelidade-das-damas-na-corte-do-rei-artus.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma grande sala de pedra medieval com o rei Artús de coroa e barba grisalha sentado no trono e, ao centro, uma dama de vestido verde tentando vestir um manto de seda dourada que se enrola torto em seu corpo, com outras damas e cavaleiros observando em silêncio, e um jovem mensageiro de joelhos ao lado do manto."
 fontes:
   - "Marianne E. Kalinke e P. M. Mitchell, Bibliography of Old Norse-Icelandic Romances (Cornell University Press, 1985)"

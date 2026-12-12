@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-21
 imagem: "/estatico/img/materias/ladby-navio.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una excavación en un campo danés donde aparece el contorno oscuro de un gran barco en la tierra, con hileras de remaches de hierro oxidados que dibujan la silueta de proa y popa, esqueletos de caballos y perros alrededor y arqueólogos de pie con palas y pinceles"
 fontes:
   - "Poul Helweg Mikkelsen, informes de la excavación del barco de Ladby, 1935 (Museo Nacional de Dinamarca)"

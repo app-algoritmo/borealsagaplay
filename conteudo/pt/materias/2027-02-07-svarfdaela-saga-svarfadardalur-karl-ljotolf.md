@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-07
 imagem: "/estatico/img/materias/svarfdaela-saga-vale.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um vale estreito no norte da Islândia, com um rio claro descendo entre montanhas escuras de topo nevado; no fundo do vale, uma casa de turfa com fumaça no teto, e duas figuras de capa, uma delas apoiada num bastão, discutindo diante da porta."
 fontes:
   - "Obras de referência sobre \"Svarfdæla saga\" (enredo, Thorstein Svarfað, Karl, Ljótólf, datação, capítulo de Rebecca Merkelbach de 2020)"

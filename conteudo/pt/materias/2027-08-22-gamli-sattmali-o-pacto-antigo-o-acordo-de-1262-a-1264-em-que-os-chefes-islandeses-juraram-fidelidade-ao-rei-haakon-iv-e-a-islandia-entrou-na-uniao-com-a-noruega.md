@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/gamli-sattmali-o-pacto-antigo-de-1262-a-1264-em-que-os-chefes-islandeses-juraram-fidelidade-ao-rei-haakon-iv-e-a-islandia-entrou-na-uniao-com-a-noruega.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma planície islandesa de lava e relva sob o céu cinzento, onde chefes de capas de lã escuras, de pé em círculo diante de uma rocha, estendem a mão direita sobre um livro aberto, diante de um mensageiro do rei de capa azul, enquanto ao longe se vê um navio de vela quadrada ancorado numa baía."
 fontes:
   - "Sturla Þórðarson, Hákonar saga Hákonarsonar (1264–65), sobre a submissão da Islândia"

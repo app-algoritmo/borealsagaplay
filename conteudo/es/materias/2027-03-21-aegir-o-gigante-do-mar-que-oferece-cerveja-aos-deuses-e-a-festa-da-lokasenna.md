@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-21
 imagem: "/estatico/img/materias/aegir-gigante-do-mar.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un salón de fiesta nórdico iluminado por oro, con dioses sentados en bancos de madera, una figura alta de barba verde mar sirviendo cerveza de un enorme caldero y, por la ventana, olas que rompen contra una isla rocosa."
 fontes:
   - "Edda poética, Lokasenna, Hymiskviða y Grímnismál"

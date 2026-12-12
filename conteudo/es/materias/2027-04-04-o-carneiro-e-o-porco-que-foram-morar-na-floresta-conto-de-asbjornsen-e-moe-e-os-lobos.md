@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-04
 imagem: "/estatico/img/materias/carneiro-e-porco-na-floresta.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una casita de troncos con tejado de turba en medio de un bosque de abetos, con un carnero, un cerdo, un ganso, una liebre y un gallo en la puerta, mientras dos lobos grises espían detrás de un árbol al atardecer."
 fontes:
   - "Peter Christen Asbjørnsen y Jørgen Moe, cuentos populares noruegos, traducción de George Webbe Dasent, «Tales from the Fjeld» (Project Gutenberg n.º 36385): «The Sheep and the Pig who Set Up House»"

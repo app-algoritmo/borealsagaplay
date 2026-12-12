@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/ingigerdr-a-princesa-de-ladoga.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer con capa azul y velo blanco, de pie en la proa de una amplia barca de madera en un río tranquilo, mirando una ciudad de murallas de madera y cúpulas en la orilla, con un hombre de barba clara y corona saludando desde el muelle y una barca de carga detrás de ella."
 fontes:
   - "Obras de referencia en inglés, artículo «Ingegerd Olofsdotter», con la información de Norsk biografisk leksikon, la Crónica Primaria Rusa (traducida por Cross y Sherbowitz-Wetzor) y los estudios de Nazarenko, Korogodina y Sirenov"

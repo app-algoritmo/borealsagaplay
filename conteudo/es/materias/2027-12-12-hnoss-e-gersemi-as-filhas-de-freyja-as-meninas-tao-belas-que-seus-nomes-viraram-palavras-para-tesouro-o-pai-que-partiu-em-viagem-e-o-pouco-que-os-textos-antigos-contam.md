@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/hnoss-e-gersemi-as-filhas-de-freyja-as-meninas-tao-belas-que-seus-nomes-viraram-palavras-para-tesouro-o-pai-que-partiu-em-viagem-e-o-pouco-que-os-textos-antigos-contam.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una sala de madera con fuego bajo al caer la tarde, dos niñas de pelo claro y vestidos de lino sentadas en el suelo ordenando cuentas de ámbar y pequeños objetos de oro sobre una tela azul, una mujer alta de cabellos dorados junto a la puerta mirando caer la nieve fuera."
 fontes:
   - "Edda en prosa de Snorri Sturluson, Gylfaginning, capítulos 34 y 35 (trad. Faulkes), y Skáldskaparmál, listas de nombres (þulur)"

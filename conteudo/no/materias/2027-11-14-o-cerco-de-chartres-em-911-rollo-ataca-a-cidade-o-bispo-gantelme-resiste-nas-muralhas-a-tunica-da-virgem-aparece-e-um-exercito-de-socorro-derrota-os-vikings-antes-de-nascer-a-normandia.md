@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/o-cerco-de-chartres-em-911-rollo-ataca-a-cidade-o-bispo-gantelme-resiste-nas-muralhas-a-tunica-da-virgem-aparece-e-um-exercito-de-socorro-derrota-os-vikings-antes-de-nascer-a-normandia.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en befestet middelalderby på en høyde, med en biskop i lys kappe og mitra oppe på steinmuren som løfter en hvit og gull duk i solen, mens krigere i enkle hjelmer og runde skjold trekker seg tilbake for ridere med lanser nedenfor, mellom telt og leirrøyk, på en grønn slette gjennomskåret av en elv."
 fontes:
   - "Wikipedia, oppslaget «Siege of Chartres (911)»"

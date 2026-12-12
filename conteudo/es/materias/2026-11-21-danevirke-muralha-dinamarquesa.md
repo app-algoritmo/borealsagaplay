@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-21
 imagem: "/estatico/img/materias/danevirke-muralha.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una larga muralla de tierra cubierta de hierba atravesando una llanura verde bajo un cielo de nubes bajas, con una empalizada de madera en lo alto, una puerta estrecha y guardias con casco y escudo redondo observando a lo lejos una columna de jinetes"
 fontes:
   - "Anales del Reino de los Francos (*Annales regni Francorum*, entrada del año 808, sobre el rey Godfred)"

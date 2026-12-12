@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/constantinopla-em-1043-o-ataque-dos-rus-de-vladimir-de-novgorod-o-fogo-grego-de-psellos-a-tempestade-das-cronicas-eslavas-e-a-ultima-guerra-entre-kiev-e-bizancio.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et opprørt hav foran en stor by med murer og kupler i bakgrunnen, med uthulte tømmerbåter som kastes mot bølgene; på den ene siden en bysantinsk galei som kaster en oransje flamme over vannet; på den andre svarte skyer og lyn; i forgrunnen en skjegget mann i rød kappe som trekkes opp i en båt."
 fontes:
   - "Engelsk Wikipedia: «Rus'–Byzantine War (1043)»"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-15
 imagem: "/estatico/img/materias/svolder-ormen.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran barco-dragón vikingo rodeado de barcos más pequeños en un mar gris, con guerreros de escudos redondos en la cubierta y una flecha que cruza el cielo"
 fontes:
   - "Heimskringla, Óláfs saga Tryggvasonar (Snorri Sturluson)"

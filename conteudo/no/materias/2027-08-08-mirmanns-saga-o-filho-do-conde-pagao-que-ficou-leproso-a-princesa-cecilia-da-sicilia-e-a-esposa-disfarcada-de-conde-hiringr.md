@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/mirmanns-saga-o-conde-leproso-cecilia-da-sicilia-e-a-esposa-disfarcada-de-conde-hiringr.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ung kvinne i full rustning og lukket hjelm, med et skjold med et annet våpenmerke enn hennes eget, som står over en beseiret ridder som ligger i jorda på en slagmark ved daggry, med riddere i bakgrunnen og et rødt og gyllent siciliansk banner, mens seierherrens hjelm viser en lokk av langt hår."
 fontes:
   - "Desmond Slay (utg.), Mírmanns saga (Editiones Arnamagnæanæ, serie A, København, 1997)"

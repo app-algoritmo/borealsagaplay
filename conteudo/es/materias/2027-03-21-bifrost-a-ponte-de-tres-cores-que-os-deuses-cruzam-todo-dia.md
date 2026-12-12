@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-21
 imagem: "/estatico/img/materias/bifrost-ponte-de-tres-cores.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un puente luminoso de tres franjas de color, una de ellas roja como brasa, arqueado entre una colina verde y un palacio en el cielo; en lo alto, un guardián con un gran cuerno vigila, y jinetes cruzan el puente al atardecer."
 fontes:
   - "Snorri Sturluson, Edda en prosa (Gylfaginning, capítulos 13, 15, 17, 27 y 51; Skáldskaparmál, capítulo 16)"

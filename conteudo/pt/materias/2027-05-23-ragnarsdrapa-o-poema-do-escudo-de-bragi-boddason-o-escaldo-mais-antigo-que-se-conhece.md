@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/ragnarsdrapa-o-escudo-de-bragi.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um escudo redondo de madeira dividido em quatro partes, cada uma com uma cena pintada, ao lado de um poeta de barba grisalha em pé diante de um chefe sentado num assento alto, num salão de madeira de luz amarelada."
 fontes:
   - "Obras de referência em inglês, artigo \"Ragnarsdrápa\""

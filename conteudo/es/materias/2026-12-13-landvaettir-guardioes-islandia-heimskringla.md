@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-13
 imagem: "/estatico/img/materias/landvaettir-ilha.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una isla volcánica vista desde el mar, con cuatro figuras gigantes guardando cada lado de la costa: un dragón alado rodeado de serpientes en el este, un ave enorme de alas abiertas en el norte, un toro de cuernos de bronce entrando en el agua en el oeste y un gigante con bastón de hierro más alto que las montañas en el sur; en el mar, una ballena oscura se aleja."
 fontes:
   - "Snorri Sturluson, *Heimskringla*, *Saga de Olaf Tryggvason* (h. 1230), pasaje sobre el espionaje de Harald Gormsson"

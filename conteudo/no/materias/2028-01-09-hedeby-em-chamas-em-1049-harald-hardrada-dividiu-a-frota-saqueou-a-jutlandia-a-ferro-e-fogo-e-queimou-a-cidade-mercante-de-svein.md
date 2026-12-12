@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-09
 imagem: "/estatico/img/materias/hedeby-em-chamas-em-1049-harald-hardrada-dividiu-a-frota-saqueou-a-jutlandia-a-ferro-e-fogo-e-queimou-a-cidade-mercante-de-svein.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en handelsby i tre ved kanten av en grunn bukt i Sør-Jylland om natten, tak og vegger i flammer, norrøne krigere med runde skjold og kapper som kommer ned fra langskip med fakler i hånden, innbyggere og kjøpmenn som flykter langs kaia, små båter for anker og mørk røyk mot en rødfarget himmel."
 fontes:
   - "Heimskringla, sagaen om Harald Sigurdsson, av Snorre Sturlason"

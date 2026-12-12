@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/gilitrutt-o-conto-islandes-da-esposa-preguicosa-e-da-troll-que-tecia-la-o-saco-de-la-os-tres-palpites-e-o-nome-descoberto-num-verso.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma fazenda islandesa de turfa no inverno, com uma jovem de lenço na cabeça segurando um novelo de lã, uma troll gigante de cabelos desgrenhados e capa cinzenta sentada diante de um tear dentro de um monte de pedras, e o marido espiando à luz de uma pequena lamparina."
 fontes:
   - "Jón Árnason, Íslenzkar þjóðsögur og æfintýri (1862–1864), conto «Gilitrutt»"

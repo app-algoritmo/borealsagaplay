@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/grimsey-e-o-xadrez-de-willard-fiske-a-ilha-sobre-o-circulo-polar-artico-e-o-americano-que-mandou-um-tabuleiro-a-cada-casa.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en liten, flat øy av gress og stein i det kalde havet i nord, med noen få fargerike trehus og en steinkule på en hvit linje tegnet på bakken; inne i en enkel stue spiller to innbyggere i tykke klær sjakk ved et trebord i lyset fra et vindu, og en hylle rommer bøker og fotografier."
 fontes:
   - "Engelsk Wikipedia: «Grímsey» (polarsirkelen, folketall, areal, Fiske)"

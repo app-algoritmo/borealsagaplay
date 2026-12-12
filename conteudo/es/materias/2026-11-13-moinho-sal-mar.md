@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-13
 imagem: "/estatico/img/materias/moinho-sal-mar.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un molino de piedra mágico que gira en el fondo de un mar oscuro y suelta sal blanca brillante, con el casco de un barco vikingo hundiéndose al fondo"
 fontes:
   - "Peter Christen Asbjørnsen y Jørgen Moe, *Norske Folkeeventyr* (1841-1844)"

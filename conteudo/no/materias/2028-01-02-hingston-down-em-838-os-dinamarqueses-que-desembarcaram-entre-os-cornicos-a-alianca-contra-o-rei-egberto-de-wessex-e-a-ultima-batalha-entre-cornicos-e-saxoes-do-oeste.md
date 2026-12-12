@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/hingston-down-em-838-os-dinamarqueses-que-desembarcaram-entre-os-cornicos-a-alianca-contra-o-rei-egberto-de-wessex-e-a-ultima-batalha-entre-cornicos-e-saxoes-do-oeste.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en høyde med grønn hei og granitt i Cornwall med sterk vind, kornske krigere med malte skjold og danske krigere med runde skjold side om side, en saksisk hær med hevede spyd som klatrer opp bakken mot dem, skip med utskårne stavner på stranda i bakgrunnen og lave skyer over havet."
 fontes:
   - "Referansetekst om slaget ved Hingston Down, 838"

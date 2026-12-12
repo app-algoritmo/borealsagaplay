@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/asmundar-saga-kappabana-o-matador-de-campeoes-a-espada-no-lago-loginn-hildibrand-e-o-duelo-no-reno.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de dois guerreiros nórdicos de cota de malha duelando à beira de um rio largo ao amanhecer, um de capacete e escudo redondo erguendo a espada, o outro mais velho, de barba grisalha, com a espada quebrada no cabo, um homem de capa observando de longe e névoa sobre a água."
 fontes:
   - "Ásmundar saga kappabana, saga lendária islandesa (fornaldarsaga), manuscrito Stockholm, Holm perg. 7 4to (primeira metade do século XIV)"

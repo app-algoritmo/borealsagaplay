@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-31
 imagem: "/estatico/img/materias/viga-glums-saga-eyjafjordur.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran jefe islandés de capa azul y lanza en la mano, parado ante un campo verde con una cerca de piedra, en un valle al pie de un fiordo al atardecer; a su lado, un templo de madera y un buey coronado de flores, y a lo lejos una granja de turba con humo subiendo."
 fontes:
   - "Obras de referencia sobre «Víga-Glúms saga» (Glúmr Eyjólfsson, Eyjafjörður, Þverá, Vigfúss, Vitazgjafi, culto de Freyr, ceguera y bautismo, Möðruvallabók, fecha de composición, interpolaciones, DuBois, Turville-Petre)"

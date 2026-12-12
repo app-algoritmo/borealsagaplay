@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/a-viagem-da-kon-tiki-em-1947-seis-homens-e-um-papagaio-saem-do-peru-numa-balsa-de-troncos-de-balsa-e-chegam-101-dias-depois-ao-recife-de-raroia-no-pacifico.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una balsa de troncos claros atados con cuerda, con una pequeña cabina de bambú con techo de hojas de palma y una gran vela cuadrada con el dibujo de un rostro barbado, navegando en mar abierto de olas altas y cielo despejado, con seis hombres a bordo, algunos peces voladores en el aire y un loro verde posado en el mástil."
 fontes:
   - "Wikipedia, entrada «Kon-Tiki expedition»"

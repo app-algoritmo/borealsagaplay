@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-10
 imagem: "/estatico/img/materias/nuckelavee-cavalo-orkney.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un brezal costero en las Órcadas al atardecer, con un mar gris al fondo y una enorme criatura parecida a un caballo, sin piel y con los músculos al aire, con un único ojo rojo y un torso humano sobre el lomo, avanzando entre piedras; en primer plano, un campesino con un farol corre hacia un arroyo que cruza el campo."
 fontes:
   - "Obras de referencia sobre «Nuckelavee» (origen, registro de Walter Traill Dennison, aspecto, debilidad, Mither o' the Sea)"

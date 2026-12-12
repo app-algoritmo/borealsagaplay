@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/geitarlauf-a-madressilva-e-a-aveleira-o-encontro-secreto-de-tristram-e-isond-nos-strengleikar.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um cavaleiro de capa escura entalhando letras num galho de aveleira à beira de uma estrada de floresta, com uma trepadeira de madressilva em flor enroscada no tronco, enquanto ao fundo, entre as árvores, uma comitiva com uma rainha num cavalo pálido se aproxima ao amanhecer, com névoa baixa e luz dourada."
 fontes:
   - "Robert Cook e Mats Malm (eds. e trads.), Strengleikar: An Old Norse Translation of Twenty-One Old French Lais (Uppsala, 2006)"

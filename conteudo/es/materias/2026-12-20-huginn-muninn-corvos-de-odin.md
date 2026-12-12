@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-20
 imagem: "/estatico/img/materias/huginn-muninn-corvos.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un dios tuerto, de capa azul y sombrero ancho, sentado en un trono alto al atardecer, con dos cuervos negros posados en los hombros, uno susurrándole en cada oído; al fondo, un vasto mundo de campos, bosques y mar visto desde lo alto, y una tercera ave volando a lo lejos sobre una montaña."
 fontes:
   - "Obras de referencia sobre «Huginn and Muninn» (fuentes primarias, significado de los nombres, hallazgos arqueológicos e interpretaciones modernas)"

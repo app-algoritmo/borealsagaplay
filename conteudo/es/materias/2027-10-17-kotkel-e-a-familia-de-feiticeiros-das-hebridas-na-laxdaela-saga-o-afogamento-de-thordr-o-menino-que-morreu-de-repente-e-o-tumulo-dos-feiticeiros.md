@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/kotkel-e-a-familia-de-feiticeiros-das-hebridas-na-laxdaela-saga-o-afogamento-de-thordr-o-menino-que-morreu-de-repente-e-o-tumulo-dos-feiticeiros.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un valle islandés verde con un río y granjas de turba; en primer plano, un hombre con capa y un caballo mira hacia atrás a un grupo de hombres armados que baja por la ladera; a su lado, una mujer con chal y dos jóvenes corren hacia las montañas; al fondo, un montón de piedras aislado bajo un cielo nublado."
 fontes:
   - "Wikipedia en inglés: «Laxdæla saga»"

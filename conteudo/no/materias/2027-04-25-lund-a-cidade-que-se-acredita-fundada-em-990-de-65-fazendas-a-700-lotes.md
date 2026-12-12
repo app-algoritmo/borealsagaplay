@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/lund-a-cidade-fundada-em-990.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ny tre-by på den skånske sletten omkring år 1000, med jordgater, hus på inngjerdede tomter, en trekirke med smalt tårn i midten og en grøft med palisade rundt, under klar himmel."
 fontes:
   - "Medieval Histories (medieval.eu), artikkelen «The Medieval City of Lund», med datoene for grunnleggelsen, kirkene, katedralen og byens vekst"

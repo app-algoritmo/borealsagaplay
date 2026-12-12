@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-14
 imagem: "/estatico/img/materias/batalha-de-nesjar-fiorde.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un fiordo noruego de aguas grises en una mañana de marzo, con decenas de barcos largos de proas talladas amarrados lado a lado, gente con capa y escudos en las orillas, nieve en las laderas y una iglesia de madera a lo lejos; en primer plano, un poeta con capa anotando versos en una tablilla."
 fontes:
   - "Obras de referencia sobre «Battle of Nesjar» (fecha, fuerzas, lugar, poemas, consecuencias, monumento)"

@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/trekyllisvik-1654-a-caca-as-bruxas-na-islandia-o-pastor-jon-magnusson-e-a-filha-que-foi-absolvida-no-althing.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma costa de fiorde islandês no inverno, com montanhas nevadas e uma pequena igreja de turfa; em primeiro plano, um pastor de batina escura segurando um manuscrito aberto, com a testa franzida, e atrás dele uma jovem de xale, de pé e firme, olhando para um salão de pedra onde homens se reúnem; no céu, nuvens pesadas."
 fontes:
   - "Wikipédia em inglês: «Jón Magnússon (author)»"

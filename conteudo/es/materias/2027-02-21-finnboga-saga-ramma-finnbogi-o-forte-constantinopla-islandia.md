@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-21
 imagem: "/estatico/img/materias/finnbogi-constantinopla-portao.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre alto y de hombros anchos, de capa roja, ante una gran puerta de ciudad con cúpulas al fondo, mientras un hombre de ricas vestiduras le entrega una bolsa; a sus pies, la piel de un oso."
 fontes:
   - "Obras de referencia sobre «Finnboga saga ramma» (argumento, manuscritos, datación, relación con la Vatnsdæla saga)"

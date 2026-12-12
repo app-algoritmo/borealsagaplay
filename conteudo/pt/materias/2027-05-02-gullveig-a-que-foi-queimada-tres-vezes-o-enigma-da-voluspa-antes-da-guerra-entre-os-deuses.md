@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/gullveig-queimada-tres-vezes.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um grande salão de madeira escura iluminado por uma fogueira, com lanças apontadas para uma mulher de cabelo dourado no centro, cercada por figuras de guerreiros em silêncio, e ao fundo uma porta aberta para uma noite estrelada."
 fontes:
   - "Obras de referência em inglês, artigo \"Gullveig\", com as passagens da Völuspá e as hipóteses dos estudiosos"

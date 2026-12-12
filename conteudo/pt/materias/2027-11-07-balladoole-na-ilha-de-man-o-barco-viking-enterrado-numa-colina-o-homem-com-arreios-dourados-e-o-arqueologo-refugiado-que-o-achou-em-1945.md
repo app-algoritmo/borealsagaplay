@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/balladoole-na-ilha-de-man-o-barco-viking-enterrado-numa-colina-o-homem-com-arreios-dourados-e-o-arqueologo-refugiado-que-o-achou-em-1945.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma colina verde sobre o mar da Ilha de Man, com o contorno de um barco comprido marcado por uma fileira de pedras no alto, uma pequena capela de pedra antiga ao lado e túmulos de lajes ao redor; no primeiro plano, um arqueólogo de óculos de casaco e chapéu e dois homens de pás e peneiras trabalham numa vala aberta, sob céu de nuvens rápidas."
 fontes:
   - "Manx National Heritage, página sobre o enterro viking em barco de Balladoole, em Chapel Hill"

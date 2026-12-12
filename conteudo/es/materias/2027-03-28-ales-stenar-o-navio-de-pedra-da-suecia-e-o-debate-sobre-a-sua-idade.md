@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-28
 imagem: "/estatico/img/materias/ales-stenar-navio-de-pedra.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran barco formado por bloques de piedra en pie, con proa y popa más altas, en lo alto de un acantilado cubierto de hierba sobre el mar Báltico, con el sol bajo detrás y una persona pequeña caminando entre las piedras."
 fontes:
   - "Märta Strömberg, «Ale's Stones: A Monument of Recycled Boulders?», Lund Archaeological Review 7, pp. 77-87, Universidad de Lund (publicado en 2003)"

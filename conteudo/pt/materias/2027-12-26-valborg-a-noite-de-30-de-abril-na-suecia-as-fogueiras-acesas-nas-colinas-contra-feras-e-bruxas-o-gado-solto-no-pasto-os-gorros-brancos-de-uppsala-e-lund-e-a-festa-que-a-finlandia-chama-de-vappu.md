@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/valborg-a-noite-de-30-de-abril-na-suecia-as-fogueiras-acesas-nas-colinas-contra-feras-e-bruxas-o-gado-solto-no-pasto-os-gorros-brancos-de-uppsala-e-lund-e-a-festa-que-a-finlandia-chama-de-vappu.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma colina de campo sueco ao entardecer de primavera com uma grande fogueira acesa no topo, jovens de gorros brancos e casacos de lã cantando em volta, vacas soltas num pasto ao fundo, uma vassoura apoiada numa cerca e a primeira luz verde nas bétulas."
 fontes:
   - "Texto de referência sobre a Noite de Valburga e as fogueiras de primavera na Suécia e na Finlândia"

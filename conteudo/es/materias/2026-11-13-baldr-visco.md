@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-13
 imagem: "/estatico/img/materias/baldr-visco.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración del dios Baldr radiante en un salón de Asgard mientras los dioses lanzan lanzas y piedras que rebotan, y un brote de muérdago brilla en un rincón oscuro"
 fontes:
   - "Snorri Sturluson, *Edda en prosa*, parte Gylfaginning (hacia 1220)"

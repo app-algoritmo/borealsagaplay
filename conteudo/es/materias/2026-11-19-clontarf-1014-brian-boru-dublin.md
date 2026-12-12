@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-19
 imagem: "/estatico/img/materias/clontarf-1014.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una playa amplia al atardecer con guerreros en cota de malla luchando entre barcos varados y una marea que sube, un estandarte negro con un cuervo ondeando al fondo y una tienda de campaña aislada en una duna"
 fontes:
   - "*Anales de Ulster* y *Anales de Inisfallen* (registros irlandeses medievales, entrada del año 1014)"

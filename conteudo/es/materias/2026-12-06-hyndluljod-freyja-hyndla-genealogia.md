@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-06
 imagem: "/estatico/img/materias/hyndla-gruta.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una gruta oscura iluminada por antorchas, donde una diosa rubia de manto rojo, montada en un gran jabalí de cerdas doradas, se enfrenta a una anciana giganta de cabellos canosos sentada junto al fuego; al fondo, un joven de capa sencilla observa la escena."
 fontes:
   - "*Edda poética*, *Hyndluljóð* (conservado en la *Flateyjarbók*, finales del siglo XIV)"

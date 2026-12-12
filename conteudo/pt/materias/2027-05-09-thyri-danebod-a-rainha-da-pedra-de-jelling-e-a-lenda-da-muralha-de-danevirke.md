@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/thyri-danebod-a-muralha-de-jelling.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma mulher de manto longo e véu, de pé numa colina verde ao lado de uma grande pedra com sulcos entalhados, olhando para uma longa muralha de terra e estacas de madeira que corta uma planície até o horizonte, com operários empilhando blocos de turfa ao longe sob um céu aberto."
 fontes:
   - "Obras de referência em inglês, artigo \"Thyra Danebod\", com as passagens de Saxo Grammaticus, Sven Aggesen, Historia Norwegiæ, Jómsvíkinga saga e a inscrição de Jelling 1"

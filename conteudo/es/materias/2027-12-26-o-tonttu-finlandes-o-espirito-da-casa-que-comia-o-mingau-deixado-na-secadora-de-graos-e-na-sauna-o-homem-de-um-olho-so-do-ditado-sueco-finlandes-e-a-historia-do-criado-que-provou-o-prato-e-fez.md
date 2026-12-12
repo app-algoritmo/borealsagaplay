@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/o-tonttu-finlandes-o-espirito-da-casa-que-comia-o-mingau-deixado-na-secadora-de-graos-e-na-sauna-o-homem-de-um-olho-so-do-ditado-sueco-finlandes-e-a-historia-do-criado-que-provou-o-prato-e-fez.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un pequeño ser de barba gris y gorro rojo, con un solo ojo, sentado en un banco de madera junto a la entrada de un secadero de granos de troncos oscuros, con un cuenco de papilla de madera delante, nieve fina en el suelo, la luz de una sauna al fondo y un gato mirando."
 fontes:
   - "Texto de referencia sobre el tonttu y el tomte en las tradiciones finlandesa y sueca"

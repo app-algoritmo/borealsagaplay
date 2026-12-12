@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/bornhoved-22-de-julho-de-1227-a-batalha-em-que-dithmarschen-mudou-de-lado-o-rei-valdemar-ii-perdeu-um-olho-e-a-fronteira-dinamarquesa-recuou-do-elba-para-o-eider.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en slette med enger og innsjøer i Holstein en varm sommerdag, der to rekker ryttere med fargerike skjold støter sammen på en nedtrampet mark; i forgrunnen forlater en gruppe menn med høygafler og økser de danske rekkene og løper over til den andre siden, og i bakgrunnen blir en kronet rytter med ett øye dekket av et bind ført bort av en ridder i ringbrynje."
 fontes:
   - "Oppslagsverk om «Battle of Bornhöved (1227)» (dato, stridende parter, utfall, følger)"

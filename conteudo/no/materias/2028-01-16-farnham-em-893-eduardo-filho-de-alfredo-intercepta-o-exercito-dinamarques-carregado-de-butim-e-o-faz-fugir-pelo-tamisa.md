@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/farnham-em-893-eduardo-filho-de-alfredo-intercepta-o-exercito-dinamarques-carregado-de-butim-e-o-faz-fugir-pelo-tamisa.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en grusvei mellom marker og skoger i Sør-England, en ung saksisk sjef i blå kappe og hjelm foran krigere med runde skjold og spyd, dansker i ringbrynjer som slipper sekker og vogner med bytte langs veien, redde sauer og hester, en bred elv i bakgrunnen og en ettermiddagshimmel."
 fontes:
   - "Den angelsaksiske krøniken, innføringene for årene 892 og 893"

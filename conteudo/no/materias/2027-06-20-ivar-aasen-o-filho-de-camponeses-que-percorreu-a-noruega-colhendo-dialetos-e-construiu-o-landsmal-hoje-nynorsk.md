@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/ivar-aasen-o-filho-de-camponeses-que-percorreu-a-noruega-colhendo-dialetos-e-criou-o-landsmal.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en mann i mørk frakk og hatt, med en veske over skulderen, som sitter på en stein foran en norsk dal med fjord og gårder og skriver i en notatbok, med andre notatbøker og en bukett markblomster ved siden av seg."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Ivar Aasen»"

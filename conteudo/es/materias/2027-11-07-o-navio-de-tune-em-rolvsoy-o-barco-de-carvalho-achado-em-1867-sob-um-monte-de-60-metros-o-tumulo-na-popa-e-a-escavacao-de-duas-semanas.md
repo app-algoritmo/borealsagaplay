@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/o-navio-de-tune-em-rolvsoy-o-barco-de-carvalho-achado-em-1867-sob-um-monte-de-60-metros-o-tumulo-na-popa-e-a-escavacao-de-duas-semanas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran montículo de tierra cubierto de hierba en un campo noruego, con una excavación abierta en lo alto que deja ver la proa y las tablas de roble de un barco largo enterrado en arcilla; en primer plano, hombres del siglo XIX con abrigos y sombreros, con palas y carretillas, y un señor barbudo que anota en un cuaderno, bajo un cielo nublado de otoño."
 fontes:
   - "Store norske leksikon, entrada «Tuneskipet»"

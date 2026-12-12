@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/geitarlauf-a-madressilva-e-a-aveleira-o-encontro-secreto-de-tristram-e-isond-nos-strengleikar.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ridder i mørk kappe som skjærer bokstaver i en hasselkvist ved kanten av en skogsvei, med en blomstrende kaprifol slynget rundt stammen, mens det i bakgrunnen, mellom trærne, et følge med en dronning på en blek hest nærmer seg ved daggry, med lav tåke og gyllent lys."
 fontes:
   - "Robert Cook og Mats Malm (utg. og overs.), Strengleikar: An Old Norse Translation of Twenty-One Old French Lais (Uppsala, 2006)"

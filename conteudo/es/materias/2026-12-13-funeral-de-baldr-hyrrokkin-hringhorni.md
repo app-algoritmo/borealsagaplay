@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-13
 imagem: "/estatico/img/materias/baldr-funeral-navio.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una playa al atardecer, con un barco enorme de proa alta que una giganta de pelo negro, montada en un lobo enorme y con serpientes en lugar de riendas, empuja hacia el agua, mientras dioses de capas oscuras observan y los rodillos de madera sueltan chispas."
 fontes:
   - "Snorri Sturluson, *Edda prosaica*, *Gylfaginning* (hacia 1220), capítulo sobre la muerte de Baldr"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/a-concordia-de-tonsberg-de-1277-o-acordo-entre-o-rei-magnus-lagabote-e-o-arcebispo-jon-raude-que-deu-a-igreja-o-direito-de-cunhar-moeda.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una sala de piedra en un castillo junto al fiordo en Tønsberg, donde un rey de capa azul y corona de oro y un arzobispo de manto bordado y mitra blanca, sentados ante una mesa larga, firman un pergamino con sellos de cera, rodeados de obispos, escribanos y una bandeja de monedas de plata."
 fontes:
   - "Diplomatarium Norvegicum, textos de la concordia de 1277 y de los acuerdos anteriores"

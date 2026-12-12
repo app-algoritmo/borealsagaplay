@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/erling-skakke-o-jarl-de-pescoco-torto-com-o-cruzado-rognvaldr-kali-na-sicilia-e-a-emboscada-de-rydjokul-na-neve.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un noble noruego con la cabeza ligeramente inclinada a un lado, con cota de malla y capa verde, que cabalga por la nieve de un bosque; delante, dos hombres con lanzas salen de detrás de los árboles en una emboscada, y una flecha alcanza el hombro del jinete."
 fontes:
   - "Snorri Sturluson, Heimskringla; Fagrskinna (ed. Alison Finlay, Brill, 2004)"

@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-22
 imagem: "/estatico/img/materias/kong-lindorm.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una habitación de castillo a la luz de las velas, donde una joven de vestido sencillo sentada junto a una cama, con un haz de varas, una tina de leche y otra de lejía a los pies, observa a un gran gusano de escamas verdes que suelta la piel, y bajo la piel aparece el contorno de un muchacho"
 fontes:
   - "Svend Grundtvig, *Gamle danske Minder i Folkemunde* (Copenhague, 1854-1861)"

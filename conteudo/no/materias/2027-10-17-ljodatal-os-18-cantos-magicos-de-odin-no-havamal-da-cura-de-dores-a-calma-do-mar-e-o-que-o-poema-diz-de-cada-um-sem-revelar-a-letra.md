@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/ljodatal-os-18-cantos-magicos-de-odin-no-havamal-da-cura-de-dores-a-calma-do-mar-e-o-que-o-poema-diz-de-cada-um-sem-revelar-a-letra.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en gammel mann i blå kappe og bredbremmet hatt, stående på en vindfull høyde om natten med en hånd hevet; i luften pil som har stoppet noen håndsbredder fra ham, som hengende, og i bakgrunnen et trebåt på rolig hav under stjerner; ved siden av runer risset i en stein."
 fontes:
   - "Wikipedia på engelsk: «Hávamál»"

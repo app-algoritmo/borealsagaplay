@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-16
 imagem: "/estatico/img/materias/alfredo-edington.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un rey de barba corta sentado junto a un hogar en una cabaña, pensativo, mientras una mujer lo observa y unos panes oscuros humean sobre las brasas, con pantano y niebla por la ventana"
 fontes:
   - "Crónica anglosajona (entradas de los años 871 a 878)"

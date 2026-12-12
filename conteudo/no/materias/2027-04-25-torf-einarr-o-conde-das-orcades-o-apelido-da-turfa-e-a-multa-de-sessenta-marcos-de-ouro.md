@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/torf-einarr-o-conde-das-orcades.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en vikingjarl med gråsprengt skjegg, blind på det ene øyet, stående på en grønn ås på Orknøyene med et torvspade i hånden, en haug med skårne torver ved siden av og et langskip ankret i en bukt bak ham, under en vindfull himmel."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Torf-Einarr», med avsnittene om opprinnelsen hans, Orknøyingenes saga, versene i Landnámabók og boten på seksti gullmark"

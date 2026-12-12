@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-25
 imagem: "/estatico/img/materias/a-pedra-de-tjangvide.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor, risset kalksteinshelle med en hest med åtte bein og en liten rytter som en kvinne rekker et drikkehorn, en mann med bue bak henne og nederst et langskip med bredt seil, med runer risset langs kantene, i en eng på Gotland."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Tjängvide image stone», med beskrivelsen av steinen, innskriften og tolkningene"

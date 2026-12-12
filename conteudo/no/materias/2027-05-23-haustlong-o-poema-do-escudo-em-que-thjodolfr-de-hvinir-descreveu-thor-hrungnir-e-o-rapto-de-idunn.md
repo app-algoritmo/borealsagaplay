@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/haustlong-o-escudo-de-thjodolfr.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et stort rundt treskjold som lener seg mot en hallvegg, med to malte scener, en kjempeørn som bærer bort en kvinne med epler og en rødskjegget gud som løfter en hammer foran en steinjotun, i fakkelskjær."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Haustlöng»"

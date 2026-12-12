@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/fotevik-4-de-junho-de-1134-a-batalha-entre-o-rei-niels-e-erik-emune-na-escania-os-bispos-mortos-e-o-fim-da-guerra-civil-dinamarquesa-de-1131.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma baía de águas cinzentas na Escânia, com dezenas de navios de proa alta encostados na praia de areia e soldados de cota de malha e escudos redondos desembarcando; na colina, cavaleiros de armadura e lanças baixas descem em linha contra uma tropa a pé, sob um céu de nuvens baixas, com um estandarte vermelho ao vento."
 fontes:
   - "Verbete «Battle of Fotevik», obra de referência"

@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-04
 imagem: "/estatico/img/materias/hraesvelgr-gigante-aguia-vento.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una enorme águila oscura de alas abiertas, posada en una roca en el límite de un cielo gris, con nubes y ondas de viento que se curvan debajo de ella y diminutos barcos de vela navegando en un mar lejano."
 fontes:
   - "Edda poética, Vafþrúðnismál (estrofa 37)"

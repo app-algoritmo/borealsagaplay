@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/as-deusas-menores-da-gylfaginning-sjofn-lofn-var-vor-syn-hlin-snotra-e-gna-as-servas-de-frigg-que-cuidavam-de-amores-juramentos-e-portas.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av åtte kvinnefigurer i fargede kapper i en stor nordisk trehall, hver med en ulik gjenstand: et gyllent hjerte, en edsring, en utskåret tredør, en hest med skinnende hover og en runebok, under mørke bjelker og lys fra ildstedet."
 fontes:
   - "Snorre Sturluson, Snorres Edda, «Gylfaginning» (omkring 1220), listen over gudinner"

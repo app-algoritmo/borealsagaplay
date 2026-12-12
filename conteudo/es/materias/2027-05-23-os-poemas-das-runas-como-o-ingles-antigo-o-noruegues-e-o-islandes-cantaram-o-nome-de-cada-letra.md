@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/poemas-das-runas-fe-ur-e-thurs.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un pergamino antiguo abierto sobre una mesa de madera, con tres grandes runas pintadas con tinta oscura arriba, cada una con un dibujo al lado, un montón de monedas, una nube de lluvia y un gigante de piedra, a la luz de una vela."
 fontes:
   - "Obras de referencia en inglés, artículo «Rune poem»"

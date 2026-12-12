@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/a-segunda-expedicao-do-fram-em-1898-1902-otto-sverdrup-passa-quatro-invernos-no-artico-canadense-mapeia-ilhas-que-ninguem-tinha-visto-e-volta-com-o-navio-e-a-tripulacao-quase-inteiros.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et skip med bredt skrog og tre master som sitter fast i en isbukt, med telt og hauger av kasser og tømmerstokker på stranden, menn i tunge klær som stabler stokker ved siden av skroget, sleder med hunder i bakgrunnen og fjell av is og mørk stein under en klar vinterhimmel."
 fontes:
   - "Wikipedia, oppslaget «Otto Sverdrup»"

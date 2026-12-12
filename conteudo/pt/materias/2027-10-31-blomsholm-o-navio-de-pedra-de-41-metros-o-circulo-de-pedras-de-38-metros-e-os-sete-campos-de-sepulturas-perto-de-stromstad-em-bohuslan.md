@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/blomsholm-o-navio-de-pedra-de-41-metros-o-circulo-de-pedras-de-38-metros-e-os-sete-campos-de-sepulturas-perto-de-stromstad-em-bohuslan.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um campo aberto na costa oeste da Suécia ao entardecer, com um enorme navio de pedra desenhado no chão por pedras altas na proa e na popa e baixas no meio, ao lado de um círculo largo de grandes blocos com uma pedra no centro; ao fundo, um monte redondo e baixo e uma floresta de pinheiros."
 fontes:
   - "Verbete «Blomsholm», obra de referência"

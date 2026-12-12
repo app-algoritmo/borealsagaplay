@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/strengleikar-os-vinte-e-um-lais-de-marie-de-france-em-nordico-antigo-para-o-rei-hakon.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en middelaldersk geistlig i mørk drakt som sitter foran et oppslått pergament i en steinsal ved det norske hoffet, ved siden av en spillemann som spiller en liten harpe, mens en gråskjegget konge i rød kappe står og lytter, under et høyt vindu med fjell og fjord."
 fontes:
   - "Robert Cook og Mats Malm (utg. og overs.), Strengleikar: An Old Norse Translation of Twenty-One Old French Lais (Uppsala, 2006)"

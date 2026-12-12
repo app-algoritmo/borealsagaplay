@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/thorleifs-thattr-jarlsskalds-o-poeta-que-recitou-o-verso-de-ofensa-diante-do-jarl-hakon.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un poeta nórdico con capa azul de pie en el centro de un gran salón de madera iluminado por antorchas, señalando con el dedo a un jarl de pelo ralo sentado en un asiento alto entre guerreros, mientras la sombra de una mujer con capa negra flota tras el trono y un barco en llamas se ve en una ventana al fondo."
 fontes:
   - "Þorleifs þáttr jarlsskálds, en la Flateyjarbók, en Óláfs saga Tryggvasonar en mesta (texto en nórdico antiguo disponible en heimskringla.no)"

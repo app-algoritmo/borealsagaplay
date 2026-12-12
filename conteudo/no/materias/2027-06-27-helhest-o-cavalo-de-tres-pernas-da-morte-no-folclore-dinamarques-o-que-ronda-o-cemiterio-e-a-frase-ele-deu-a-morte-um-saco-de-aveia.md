@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/helhest-o-cavalo-de-tres-pernas-da-morte-que-ronda-o-cemiterio-dinamarques.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en tynn grå hest med bare tre bein som står blant tåkedekte gravsteiner på en dansk kirkegård i skumringen, ved siden av en teglsteinskirke med firkantet tårn, med en blek mann i det fjerne som står ved muren og ser på den."
 fontes:
   - "Grimm, Deutsche Mythologie (1835), og Finnur Magnússon (1826)"

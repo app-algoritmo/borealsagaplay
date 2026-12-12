@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/flugumyri-1253-o-casamento-que-acabou-em-incendio-em-skagafjordur-o-tonel-de-soro-e-a-vinganca.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una gran granja islandesa de turba y madera ardiendo de noche bajo un cielo oscuro de otoño, con figuras de capa y antorchas alrededor, un tonel de madera junto al muro trasero y, a lo lejos, la silueta de montañas cubiertas de nieve."
 fontes:
   - "Sturla Þórðarson, Íslendinga saga (siglo XIII), parte de la Sturlunga saga"

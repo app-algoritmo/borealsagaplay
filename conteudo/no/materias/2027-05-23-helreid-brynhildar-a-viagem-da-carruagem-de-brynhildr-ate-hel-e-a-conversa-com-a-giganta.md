@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/helreid-brynhildar-a-carruagem-de-brynhildr.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en rikt dekorert trevogn omgitt av lave flammer, som bærer en kvinne med langt lyst hår og rød kappe langs en steinvei mot et steinhus i en li, der en gyger i mørk kappe venter ved døren, under en grå himmel."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Helreið Brynhildar»"

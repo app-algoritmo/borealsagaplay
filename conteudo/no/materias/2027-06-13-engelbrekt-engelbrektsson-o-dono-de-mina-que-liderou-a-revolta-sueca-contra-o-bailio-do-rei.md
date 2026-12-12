@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/engelbrekt-o-dono-de-mina-que-liderou-a-revolta-sueca-de-1434.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en mann i ullkappe og kort skjegg som leder gruvearbeidere og bønder bevæpnet med ljåer og økser langs en snødekt vei, med et brennende steinslott i bakgrunnen under grå himmel."
 fontes:
   - "Engelskspråklig Oppslagsverk om artikkelen «Engelbrekt Engelbrektsson»"

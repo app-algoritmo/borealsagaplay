@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/o-kontor-alemao-de-bergen-os-mercadores-da-hansa-que-de-cerca-de-1360-a-1754-trocaram-em-bryggen-o-peixe-seco-do-norte-da-noruega-por-grao-da-europa-cozinhavam-so-nos-schotstuene-e-perderam-o-cais.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma fileira de armazéns de madeira coloridos de frente para o porto de Bergen, com sacos e fardos de peixe seco empilhados em andares, homens de gorros e casacos pesados carregando um fardo por uma escada estreita e um navio de comércio amarrado ao cais com montanhas ao fundo."
 fontes:
   - "Texto de referência sobre Bryggen, o cais de Bergen, e o Kontor da Liga Hanseática"

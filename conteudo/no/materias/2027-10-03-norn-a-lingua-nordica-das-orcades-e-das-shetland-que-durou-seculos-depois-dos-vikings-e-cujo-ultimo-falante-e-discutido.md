@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/norn-a-lingua-nordica-das-orcades-e-das-shetland-que-durou-seculos-depois-dos-vikings-e-cujo-ultimo-falante-e-discutido.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en skotsk øy med tynt gress og sterk vind, med et lavt steinhus med stråtak; inne ved ildstedet forteller en gammel mann i tykk ull en historie til en ung mann som skriver i en notatbok, mens man gjennom vinduet ser sauer og en fiskebåt med høy stavn på det grå havet."
 fontes:
   - "Michael Barnes, «The Study of Norn» (2010, Universitetet i Aberdeen)"

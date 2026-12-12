@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/bjorn-ironside-e-hastein-a-expedicao-viking-ao-mediterraneo-em-859-862.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en flåte langskip med stripete seil som seiler inn i en turkis middelhavshavn, med lyse steinmurer ved kysten, hevede årer og en høvding i rød kappe som står i baugen på et skip under en blå sommerhimmel."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Björn Ironside»"

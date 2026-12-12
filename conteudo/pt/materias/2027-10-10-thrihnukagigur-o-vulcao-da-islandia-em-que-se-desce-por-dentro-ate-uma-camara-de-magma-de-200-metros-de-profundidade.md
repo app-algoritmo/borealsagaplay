@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/thrihnukagigur-o-vulcao-da-islandia-em-que-se-desce-por-dentro-ate-uma-camara-de-magma-de-200-metros-de-profundidade.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração em corte de um vulcão adormecido: no alto, uma abertura estreita no campo de lava; abaixo, uma câmara enorme e vazia com paredes de cores amarelas, laranjas, azuis e roxas; um pequeno elevador de cabine aberta desce por um cabo, com algumas pessoas de capacete, até o fundo de rocha escura onde uma luz ilumina o chão."
 fontes:
   - "Wikipédia em inglês: «Thrihnukagigur» (erupção, descoberta, turismo)"

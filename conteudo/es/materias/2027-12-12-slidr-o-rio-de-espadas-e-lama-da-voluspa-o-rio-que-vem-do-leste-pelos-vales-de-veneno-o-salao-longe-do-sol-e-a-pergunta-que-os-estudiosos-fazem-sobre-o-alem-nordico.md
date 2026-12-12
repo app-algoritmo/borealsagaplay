@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/slidr-o-rio-de-espadas-e-lama-da-voluspa-o-rio-que-vem-do-leste-pelos-vales-de-veneno-o-salao-longe-do-sol-e-a-pergunta-que-os-estudiosos-fazem-sobre-o-alem-nordico.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un valle estrecho y oscuro bajo un cielo gris sin sol, con un ancho río de agua turbia y plateada corriendo entre piedras negras, hojas de metal oxidado clavadas en el barro de las orillas, una figura con capa de lana parada en el borde mirando en silencio y un gran salón de techo bajo a lo lejos, de paredes escamosas."
 fontes:
   - "Edda poética, Völuspá, estrofas sobre el río Slíðr y el salón de Náströnd (traducción de Bellows)"

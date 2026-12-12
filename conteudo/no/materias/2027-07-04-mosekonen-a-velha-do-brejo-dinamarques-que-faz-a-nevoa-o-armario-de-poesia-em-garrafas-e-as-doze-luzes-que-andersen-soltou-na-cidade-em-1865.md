@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/mosekonen-a-velha-do-brejo-que-faz-a-nevoa-as-garrafas-de-poesia-e-os-lygtemaend-de-andersen.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en pukkelrygget gammel kvinne i grått sjal som står ved kanten av en myr i skumringen og rører i en stor tønne der en blek tåke stiger opp, med små blålige flammer som flyter over vannet bak henne og et opplyst vindu langt borte."
 fontes:
   - "«Lygtemændene ere i Byen, sagde Mosekonen» av Hans Christian Andersen, i Nye Eventyr og Historier, andre rekke, tredje samling (17. november 1865)"

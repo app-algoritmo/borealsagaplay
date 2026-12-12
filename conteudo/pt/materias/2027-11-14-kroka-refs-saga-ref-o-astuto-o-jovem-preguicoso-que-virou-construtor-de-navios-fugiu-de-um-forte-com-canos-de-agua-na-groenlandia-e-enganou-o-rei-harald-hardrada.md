@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/kroka-refs-saga-ref-o-astuto-o-jovem-preguicoso-que-virou-construtor-de-navios-fugiu-de-um-forte-com-canos-de-agua-na-groenlandia-e-enganou-o-rei-harald-hardrada.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma fortaleza de pedra e turfa numa costa rochosa da Groenlândia, com um barco de madeira descendo para o mar sobre troncos redondos enquanto fumaça sobe das muralhas, e um homem de barba curta e capuz ao leme olhando para trás, enquanto um navio maior de vela listrada se aproxima ao longe, entre blocos de gelo e um céu de nuvens baixas."
 fontes:
   - "Wikipédia, verbete «Króka-Refs saga»"

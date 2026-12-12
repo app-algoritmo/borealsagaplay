@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-20
 imagem: "/estatico/img/materias/reginsmal-andvari-ouro.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una cascada oscura en un bosque nórdico, con un enano de barba larga agachado en el agua, medio transformado en lucio, y un dios de capa roja sosteniendo una red en la orilla; al fondo, una piel de nutria extendida en el suelo, cubierta de montones de oro, y un anillo dorado brillando sobre el último pelo del bigote."
 fontes:
   - "*Edda poética*, traducción de Henry Adams Bellows (1936), prosa y notas de «Reginsmál» (Mythopedia, biblioteca de la Edda poética)"

@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/havardar-saga-isfirdings-o-velho-que-se-levantou-da-cama-para-vingar-o-filho-e-o-saco-de-dentes.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um velho de barba branca e capa pesada de pé diante de uma fazenda de turfa nos fiordes islandeses, ao crepúsculo, apoiado numa lança, com uma mulher de lenço azul ao lado e, no chão a seus pés, um pequeno saco de couro."
 fontes:
   - "Hávarðar saga Ísfirðings (saga islandesa, provavelmente do início do século XIV)"

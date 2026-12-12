@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/stortebeker-o-pirata-do-baltico-e-do-mar-do-norte-executado-em-hamburgo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et krigsskip av tre, med brede seil og akterslott, som entrer et annet skip i et grått Nordsjøen-hav, med menn i vams og korte sverd på dekk, uten blod, under tunge skyer ved daggry."
 fontes:
   - "Engelskspråklig Oppslagsverk om artikkelen «Klaus Störtebeker»"

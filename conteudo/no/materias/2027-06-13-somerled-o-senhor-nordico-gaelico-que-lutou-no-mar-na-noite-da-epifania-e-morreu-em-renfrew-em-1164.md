@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/somerled-o-senhor-nordico-gaelico-da-batalha-naval-de-1156.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et nattlig sjøslag mellom to grupper skip med drakehoder i baugen, på et mørkt hav lyst opp av fakler, med en kriger med hjelm og rundt skjold i baugen på det fremste skipet og skotske fjell i bakgrunnen."
 fontes:
   - "Engelskspråklig Oppslagsverk om artikkelen «Somerled»"

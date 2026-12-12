@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-14
 imagem: "/estatico/img/materias/barco-de-pedra-corrente.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un barco de proa alta hecho de piedra gris que se desliza sobre un mar en calma al anochecer, con una figura femenina corpulenta y sombría de pie en la proa; en la cubierta de un barco de madera junto a él, un hombre dormido y una mujer con un niño en brazos."
 fontes:
   - "Jón Árnason, «Skessan á steinnökkvanum», en Íslenzkar Þjóðsögur og Æfintýri, volumen 2 (1864)"

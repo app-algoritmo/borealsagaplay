@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/bjarkamal-o-poema-perdido-que-acordava-guerreiros-o-ataque-noturno-em-lejre-e-a-recitacao-antes-da-batalha-de-stiklestad.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran salón de madera ardiendo de noche en la antigua Dinamarca, con un joven guerrero con cota de malla y espada en la puerta llamando a sus compañeros, junto a un hombre enorme con piel de oso caído de rodillas en un sueño mágico, mientras sombras de atacantes con lanzas se acercan por el patio y una figura con capa y sombrero de ala ancha, con un solo ojo, observa desde lo alto de una colina."
 fontes:
   - "Sacred-Texts (Legends & Sagas, Islandia): página sobre el «Old Biarkamól», con la reconstrucción de Axel Olrik, «The Heroic Legends of Denmark» (traducción inglesa de 1916)"

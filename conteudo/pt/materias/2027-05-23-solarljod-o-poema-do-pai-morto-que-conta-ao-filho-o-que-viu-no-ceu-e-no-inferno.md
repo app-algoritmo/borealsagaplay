@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/solarljod-o-pai-que-fala-do-alem.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um homem de barba grisalha e manto claro, de pé numa colina ao amanhecer, com a mão levantada, diante de um grande sol baixo cujos raios caem em linhas douradas sobre um vale, enquanto um jovem escuta sentado numa pedra."
 fontes:
   - "Obras de referência em inglês, artigo \"Sólarljóð\""

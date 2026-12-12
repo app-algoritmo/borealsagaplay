@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/as-baladas-de-marsk-stig-e-os-piratas-de-hjelm-o-marechal-dinamarques-fora-da-lei-a-ilha-fortificada-no-kattegat-as-duas-versoes-da-balada-e-o-que-as-escavacoes-sugerem.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en liten befestet klippeøy i det grå havet ved daggry, med et steintårn og et palisadegjerde av tre, krigsskip med firkantet seil ankret rundt, menn med hjelm som laster tønner i en båt og en stormsky som nærmer seg."
 fontes:
   - "Oppslagstekst om Marsk Stig og balladene som bærer navnet hans"

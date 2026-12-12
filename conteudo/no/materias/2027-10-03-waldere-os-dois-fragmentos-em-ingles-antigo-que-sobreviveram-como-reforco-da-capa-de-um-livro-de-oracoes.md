@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/waldere-os-dois-fragmentos-em-ingles-antigo-que-sobreviveram-como-reforco-da-capa-de-um-livro-de-oracoes.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et middelaldersk skriveværelse der en munk bøyer seg over et trebord og leser ved lysets skinn et revet pergamentark med skrevne linjer; ved siden av ligger en åpen lærbokperm med det foldede arket som forsterkning, og i bakgrunnen på et vevd teppe duellerer to krigere med sverd."
 fontes:
   - "Oppslagsverk om Waldere og sagnet om Waltharius"

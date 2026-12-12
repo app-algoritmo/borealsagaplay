@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/piteas-de-massalia-e-a-viagem-a-tule-por-volta-de-325-a-c-o-grego-que-descreveu-o-sol-da-meia-noite-e-o-mar-congelado-no-norte-e-o-livro-perdido-que-os-antigos-chamaram-de-mentira.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et gresk handelsskip av tre med firkantet lerretsseil og et malt øye på baugen, som seiler på et kaldt, grått hav ved en fjern kyst av mørke steiner og drivende isblokker, under en klar, lav himmel der sola berører horisonten ved midnatt, med en mann i tunika og kort skjegg stående i baugen, med en rull i hendene, som ser fremover."
 fontes:
   - "Wikipedia, oppslaget «Pytheas»"

@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/a-viagem-do-vega-em-1878-1879-um-navio-a-vapor-sai-de-tromso-fica-preso-no-gelo-perto-do-estreito-de-bering-e-e-o-primeiro-a-atravessar-a-passagem-do-nordeste.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um navio a vapor de casco escuro com três mastros e uma chaminé fina, preso num mar de gelo plano e branco ao pé de uma costa baixa e nevada, com algumas tendas e cabanas de couro na praia, pessoas de roupas pesadas conversando perto de um trenó puxado por cães e uma aurora verde fraca no céu."
 fontes:
   - "Wikipédia, verbete «Vega expedition»"

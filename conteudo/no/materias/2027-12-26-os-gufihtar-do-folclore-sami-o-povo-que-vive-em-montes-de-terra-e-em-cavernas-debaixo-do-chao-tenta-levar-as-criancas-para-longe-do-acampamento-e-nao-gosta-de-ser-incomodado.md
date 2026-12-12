@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/os-gufihtar-do-folclore-sami-o-povo-que-vive-em-montes-de-terra-e-em-cavernas-debaixo-do-chao-tenta-levar-as-criancas-para-longe-do-acampamento-e-nao-gosta-de-ser-incomodado.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en lav li dekket av mose og dvergbjørk i den nordlige tundraen i skumringen, med en liten mørk åpning i en jordhaug der det kommer et svakt lys, et lite barn med rød lue som står ved kanten av en samisk leir med kjegleformede telt i bakgrunnen, og rein i det fjerne."
 fontes:
   - "Antropologisk studie om samisk folketro og tilbakekomsten av tradisjonelle fortellinger, som viser til det samiske museet i Várjjat"

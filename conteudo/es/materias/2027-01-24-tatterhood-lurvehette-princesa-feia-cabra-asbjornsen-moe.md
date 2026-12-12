@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-24
 imagem: "/estatico/img/materias/tatterhood-lurvehette-princesa-feia.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una niña de pelo revuelto y capucha hecha jirones, montada en una cabra de pelaje oscuro, con una cuchara de madera en la mano, junto a un barco en una playa de piedras; en la isla del fondo, tres trolls retroceden ante ella, y una joven de vestido claro espera en el barco, con un paño alrededor del cuello; cielo de nubes bajas y luz fría de invierno."
 fontes:
   - "Obras de referencia sobre «Tatterhood» (Lurvehette; colección de Asbjørnsen y Moe, Norske Folkeeventyr; traducción de Dasent; tipo ATU 711; variantes noruegas, islandesas, suecas, danesas, irlandesas y americanas; Stith Thompson, Hodne, Liungman, El-Shamy y Sehmsdorf)"

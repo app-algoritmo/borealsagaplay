@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-16
 imagem: "/estatico/img/materias/pente-de-vimose-harja-runas-mais-antigas.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en fintannet beinkam med runer risset inn i ryggen, ved siden av et bronsespenne, en slirebeslag og en spydspiss, lagt ut på en mørk klut på en arkeologs bord, med et forstørrelsesglass ved siden av."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Vimose inscriptions» (liste over gjenstander, dateringer og lesninger)"

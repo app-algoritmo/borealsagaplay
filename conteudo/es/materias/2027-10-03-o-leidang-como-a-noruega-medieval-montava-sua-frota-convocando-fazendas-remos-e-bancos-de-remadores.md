@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/o-leidang-como-a-noruega-medieval-montava-sua-frota-convocando-fazendas-remos-e-bancos-de-remadores.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una costa noruega al amanecer, con una hoguera de aviso encendida en lo alto de una colina y campesinos con hachas y escudos bajando por senderos hasta la playa; allí, un largo barco de guerra de proa alta es cargado con provisiones por hombres con túnicas sencillas, y filas de bancos de remo aparecen vacías, a la espera de la tripulación."
 fontes:
   - "Obras de referencia sobre el leidang (leiðangr) y las skipreide"

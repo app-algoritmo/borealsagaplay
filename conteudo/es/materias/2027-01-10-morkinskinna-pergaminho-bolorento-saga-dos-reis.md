@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-10
 imagem: "/estatico/img/materias/morkinskinna-pergaminho-bolorento-reis.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un pergamino antiguo, amarillento y manchado de moho oscuro en los bordes, abierto sobre una mesa de madera en una biblioteca real de piedra, con texto en columnas y una letra inicial roja; al lado, una vela, una pluma y un tintero, y al fondo estantes con otros códices bajo una luz suave de final de tarde."
 fontes:
   - "Obras de referencia sobre «Morkinskinna» (nombre, fecha, manuscrito GKS 1009 fol., periodo, estrofas escáldicas, þættir, relación con Fagrskinna y Heimskringla)"

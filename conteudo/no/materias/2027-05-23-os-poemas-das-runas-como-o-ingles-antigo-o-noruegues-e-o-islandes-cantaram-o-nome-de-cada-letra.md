@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-23
 imagem: "/estatico/img/materias/poemas-das-runas-fe-ur-e-thurs.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et gammelt pergament som ligger åpent på et trebord, med tre store runer malt med mørkt blekk øverst, hver med en tegning ved siden av, en haug med mynter, en regnsky og en steinjotun, i lysskjær."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Rune poem»"

@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/o-mestre-ferreiro-e-o-diabo-na-bolsa.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um ferreiro forte de avental de couro batendo com um martelo numa bolsa de aço sobre uma bigorna, com um diabo pequeno de chifres sendo espremido lá dentro, ao lado de uma pereira carregada de frutos e uma cadeira de braços, numa forja iluminada pelo fogo."
 fontes:
   - "Peter Christen Asbjørnsen e Jørgen Moe, conto na tradução inglesa de George Webbe Dasent, \"The Master-Smith\", em Popular Tales from the Norse (Projeto Gutenberg)"

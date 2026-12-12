@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/hrimgerdr-a-giganta-que-falou-demais-ate-o-sol-nascer-a-conversa-com-atli-e-a-pedra-na-beira-do-fiorde.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma giganta enorme de pele acinzentada, cabelo emaranhado e capa de peles, de pé numa margem rochosa de um fiorde, com os primeiros raios de sol rosados cortando o céu ao fundo e uma fileira de navios vikings ancorados atrás dela, e um marinheiro pequeno de pé numa proa."
 fontes:
   - "Helgakviða Hjörvarðssonar, na Edda Poética"

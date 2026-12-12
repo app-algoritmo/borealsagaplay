@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/piteas-de-massalia-o-grego-que-foi-ate-thule-por-volta-de-325-a-c-o-sol-que-nao-se-punha-o-pulmao-do-mar-e-o-ambar-na-foz-de-um-rio-germanico.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um navio grego de casco largo e vela quadrada num mar cinzento do Norte, ao amanhecer de verão, com um sol baixo que quase toca o horizonte sem desaparecer; à frente, blocos de gelo flutuante e uma névoa espessa que mistura água e ar, e um homem de manto na proa mede a sombra de uma vareta fincada num suporte de madeira; na praia ao fundo, grãos de âmbar brilham na espuma."
 fontes:
   - "Estrabão, Geografia (críticas e citações de Píteas)"

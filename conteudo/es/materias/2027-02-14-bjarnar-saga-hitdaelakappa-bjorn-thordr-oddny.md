@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-14
 imagem: "/estatico/img/materias/bjarnar-saga-poetas-rivais.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos hombres con capa en lados opuestos de una playa pedregosa de Snæfellsnes, con el glaciar al fondo, y una mujer con velo en medio observando desde una casa de turba; en el suelo, una tablilla de madera con signos rayados, bajo un cielo de invierno."
 fontes:
   - "Obras de referencia sobre «Bjarnar saga Hítdœlakappa» (argumento, personajes, manuscritos)"

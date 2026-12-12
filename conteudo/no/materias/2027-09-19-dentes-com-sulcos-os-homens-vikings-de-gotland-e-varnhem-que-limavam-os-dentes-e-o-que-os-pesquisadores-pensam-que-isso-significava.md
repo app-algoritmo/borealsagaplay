@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/dentes-com-sulcos-os-homens-vikings-de-gotland-e-varnhem-que-limavam-os-dentes-e-o-que-os-pesquisadores-pensam-que-isso-significava.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Nærbilde-illustrasjon av en smilende vikingmann med kort skjegg og flettet hår, med fine vannrette riller i overtennene; bak ham, på en gravplass på en li på øya Gotland, knesitter forskere og undersøker en hodeskalle på en lys duk, med forstørrelsesglass og notatbok ved siden av, under overskyet himmel og grønne enger."
 fontes:
   - "Artikkelen «Vikings and their filed teeth» (Medievalists.net, 5. januar 2020), om Caroline Arcinis studie (2005) og boka hennes fra 2018"

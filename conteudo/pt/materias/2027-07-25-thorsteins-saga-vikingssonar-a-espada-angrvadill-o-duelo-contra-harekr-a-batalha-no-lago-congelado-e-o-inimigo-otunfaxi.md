@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/thorsteins-saga-vikingssonar-a-espada-angrvadill-o-duelo-contra-harekr-a-batalha-no-gelo-e-o-gigante-otunfaxi.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um lago congelado ao entardecer com dois grupos de guerreiros nórdicos de cota de malha se enfrentando sobre o gelo, um estranho de capa escura erguendo um saco de couro de onde sopra um vento gelado, uma espada reluzente na mão de um jovem guerreiro de cabelo claro em primeiro plano e montanhas cobertas de neve ao fundo."
 fontes:
   - "Þorsteins saga Víkingssonar, saga lendária islandesa (fornaldarsaga), texto nórdico antigo com tradução em Rasmus B. Anderson e Jón Bjarnason, Viking Tales of the North (1877)"

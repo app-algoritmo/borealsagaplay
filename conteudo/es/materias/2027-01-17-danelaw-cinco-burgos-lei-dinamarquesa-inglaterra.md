@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-17
 imagem: "/estatico/img/materias/danelaw-cinco-burgos-inglaterra.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una llanura inglesa de campos y ciénagas a principios del siglo X, con un poblado de casas de madera rodeado por un foso y una empalizada, y un camino de tierra batida donde un grupo mixto de hombres con capas de lana discute junto a una piedra; a lo lejos, un puente y una iglesia de piedra, bajo nubes bajas."
 fontes:
   - "Obras de referencia sobre «Danelaw» (origen del nombre, tratado de Alfredo y Guthrum, Cinco Burgos, extensión, nombres de lugar, reconquista por Eduardo el Viejo)"

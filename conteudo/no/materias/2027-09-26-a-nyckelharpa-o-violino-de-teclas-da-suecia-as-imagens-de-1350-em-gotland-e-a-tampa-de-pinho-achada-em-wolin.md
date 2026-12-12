@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/a-nyckelharpa-o-violino-de-teclas-da-suecia-as-imagens-de-1350-em-gotland-e-a-tampa-de-pinho-achada-em-wolin.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en musiker i ullfrakk og hatt som sitter på en trebenk i et svensk bondehus og spiller nøkkelharpa mot brystet, med høyre hånd som trekker buen og venstre som trykker rader med trenøkler; i bakgrunnen et snødekt vindu, et tent lys på et bord og to lyttere i sjal som tramper takten på plankegulvet."
 fontes:
   - "Per Ulf Allmo: «The history of the nyckelharpa» (tekst publisert på nyckelharpa.eu)"

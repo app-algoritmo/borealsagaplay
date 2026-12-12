@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-04
 imagem: "/estatico/img/materias/olkofra-cervejeiro-capuz.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre bajo con capucha de lana ante un bosque de abedules a medio quemar, con humo subiendo y seis caudillos de capas de colores sobre una roca al fondo, bajo un cielo de primavera en Islandia."
 fontes:
   - "Ölkofra þáttr (Möðruvallabók, siglo XIV), en traducción inglesa leída en la página «The Saga of Ale-Hood» (wevikings.com)"

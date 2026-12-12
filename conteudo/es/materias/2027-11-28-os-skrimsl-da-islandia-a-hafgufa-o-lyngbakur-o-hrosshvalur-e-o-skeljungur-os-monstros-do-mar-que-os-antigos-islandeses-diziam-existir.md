@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/os-skrimsl-da-islandia-a-hafgufa-o-lyngbakur-o-hrosshvalur-e-o-skeljungur-os-monstros-do-mar-que-os-antigos-islandeses-diziam-existir.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un mar gris de fiordo al atardecer, con un barco pequeño de vela cuadrada a lo lejos y, en el agua, una gran forma oscura cubierta de brezo y hierba, como una isla extraña, con dos rocas que parecen fosas nasales al lado, olas lentas, gaviotas y una montaña nevada al fondo."
 fontes:
   - "Konungs skuggsjá, el Espejo del Rey, texto noruego del siglo XIII"

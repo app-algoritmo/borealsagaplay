@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/widsith-o-poema-do-cantor-viajante-do-exeter-book.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en angelsaksisk sanger i grønn kappe med en harpe foran en konge som sitter i en stor tømmerhall, med en gullring på den utstrakte armen og et gammelt kart tegnet med blekk på veggen bak."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Widsith»"

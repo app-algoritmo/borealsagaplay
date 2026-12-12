@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/holmganga-o-duelo-sobre-o-couro.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av to menn med skjold og sverd som står mot hverandre på en oksehud spent ut på bakken på en slette, med hasselstaver i hjørnene og linjer risset rundt, mens en liten folkemengde ser på i stillhet fra en bakketopp."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Holmgang», med reglene fra Kormáks saga, Egils saga, fragmentet fra Västgötalagen og forbudet"

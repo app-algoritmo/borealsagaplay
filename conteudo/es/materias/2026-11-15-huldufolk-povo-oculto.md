@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-15
 imagem: "/estatico/img/materias/huldufolk-pedra.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una gran roca de lava cubierta de musgo en un campo islandés, con una pequeña puerta luminosa en la base y una carretera de asfalto que hace una curva para rodearla"
 fontes:
   - "Encuestas de opinión de la Universidad de Islandia (2007) y del periódico DV (1998)"

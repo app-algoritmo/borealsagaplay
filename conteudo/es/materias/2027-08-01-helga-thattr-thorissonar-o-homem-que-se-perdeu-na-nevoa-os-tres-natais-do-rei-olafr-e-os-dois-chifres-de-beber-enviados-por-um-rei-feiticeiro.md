@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/helga-thattr-thorissonar-os-dois-chifres-grimr-e-a-mesa-de-natal-do-rei-olafr-tryggvason.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran salón de madera de un rey nórdico en la noche de Navidad, con una larga mesa de banquete, un rey con capa roja sentado en el centro y dos hombres sombríos de pie en la entrada que traen dos grandes cuernos para beber de plata, un obispo con vestidura blanca alzando la mano en bendición sobre los cuernos, y velas que se apagan de repente."
 fontes:
   - "Helga þáttr Þórissonar, en la Flateyjarbók, en Óláfs saga Tryggvasonar en mesta (texto en nórdico antiguo, ed. Guðni Jónsson y Bjarni Vilhjálmsson)"

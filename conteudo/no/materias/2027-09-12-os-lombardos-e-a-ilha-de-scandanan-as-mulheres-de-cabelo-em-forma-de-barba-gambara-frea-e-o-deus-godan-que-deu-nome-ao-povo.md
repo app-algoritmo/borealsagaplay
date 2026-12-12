@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/os-lombardos-e-a-ilha-de-scandanan-as-mulheres-de-cabelo-em-forma-de-barba-gambara-frea-e-o-deus-godan-que-deu-nome-ao-povo.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en strand ved daggry på en nordlig øy, med en rekke kvinner i lange kjoler og lyst hår bundet foran ansiktet som skjegg, stilt opp ved siden av menn med skjold; i bakgrunnen, i det åpne vinduet i et høyt hus vendt mot øst, ser silhuetten av en skjegget gud med bredbremmet hatt på dem, og den første solen stiger over havet."
 fontes:
   - "Origo gentis Langobardorum (latinsk tekst fra 600-tallet, bevart i tre håndskrifter)"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/valla-ljots-saga-o-vale-de-svarfadardalur.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un valle estrecho del norte de Islandia, con campos verdes entre montañas oscuras, una granja de turba en el centro y, ante ella, un jefe con capa gris y cabello canoso, de pie, frente a otro hombre poderoso con manto azul, a caballo, con una cruz de madera al fondo."
 fontes:
   - "Obras de referencia en inglés, artículo «Valla-Ljóts saga»"

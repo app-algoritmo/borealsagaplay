@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-19
 imagem: "/estatico/img/materias/pedra-sabao-as-panelas-que-os-nordicos-levaram-para-o-atlantico-e-a-pedreira-de-catpund-na-shetland.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et steinbrudd ved en bekk på Shetland, med en mann i ulltunika og lue som hugger med meisel et rundt kar som fortsatt sitter fast i det grå fjellet; ved siden av står ferdige kar stablet og andre bare grovhugget, under klar himmel og grønne åser uten trær."
 fontes:
   - "Oppslagsverk om bruddet i Catpund (Dunrossness, Shetland): karmerker, utgravingene i 1988, materiale, datering"

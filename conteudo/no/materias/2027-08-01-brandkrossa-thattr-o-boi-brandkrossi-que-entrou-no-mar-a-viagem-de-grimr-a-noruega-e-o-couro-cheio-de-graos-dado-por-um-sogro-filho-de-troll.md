@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/brandkrossa-thattr-o-boi-brandkrossi-nadando-para-o-mar-e-o-gigante-geitir-na-noruega.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor rød okse med sterke horn og et rasende blikk som svømmer på åpent hav ved daggry, på vei bort fra en islandsk kyst der en norrøn bonde står på stranden og ser på langveisfra, og i bakgrunnen, på en fjellrik øy, et steinhus tilhørende en svært høy mann med datteren med langt hår i døren."
 fontes:
   - "Jón Jóhannesson (utg.), «Brandkrossa þáttur», i Austfirðinga sögur, Íslenzk fornrit XI (Reykjavík, 1950), s. 183–191"

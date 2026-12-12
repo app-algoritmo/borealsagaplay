@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-31
 imagem: "/estatico/img/materias/holger-danske-kronborg.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un guerrero de barba y cabellos blancos, con cota de malla y yelmo, sentado dormido sobre una mesa de piedra en una cripta bajo un castillo renacentista junto al mar, con la barba atravesando la mesa y la espada apoyada en la rodilla; al fondo, una escalera de piedra y una luz de antorcha, y una pequeña bandera danesa en una esquina."
 fontes:
   - "Obras de referencia sobre «Holger Danske» (Chanson de Roland, La Chevalerie Ogier de Danemarche, Karlamagnús saga, Christiern Pedersen en 1534, leyenda de Kronborg, Keightley, Thiele, Andersen, estatua de 1907, ópera de Kunzen, Ingemann, resistencia danesa, posibles modelos históricos)"

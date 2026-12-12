@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/reykdaela-saga-askell-e-o-barranco-de-leyningsbakki.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um velho chefe islandês de barba grisalha e manto verde, apoiado num bastão, de pé num barranco de cascalho à beira de um rio de águas claras, olhando a paisagem verde do vale, com uma fazenda de turfa à distância e montanhas azuladas ao fundo."
 fontes:
   - "Obras de referência em inglês, artigo \"Reykdæla saga ok Víga-Skútu\""

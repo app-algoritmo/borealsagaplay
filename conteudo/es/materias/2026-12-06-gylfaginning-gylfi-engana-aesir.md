@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-06
 imagem: "/estatico/img/materias/gylfi-salao.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran salón dorado de tejado cubierto de escudos, donde un viajero de capa gris y cayado está ante tres hombres sentados en tronos superpuestos; al fondo, las paredes del salón empiezan a disolverse en niebla, dejando ver una llanura vacía."
 fontes:
   - "Snorri Sturluson, *Edda en prosa*, *Gylfaginning* (siglo XIII; manuscritos: Codex Regius GKS 2367 4to, Codex Wormianus, Codex Upsaliensis)"

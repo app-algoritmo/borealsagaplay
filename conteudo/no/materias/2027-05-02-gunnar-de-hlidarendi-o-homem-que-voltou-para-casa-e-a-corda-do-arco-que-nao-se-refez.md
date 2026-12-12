@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-02
 imagem: "/estatico/img/materias/gunnar-de-lithend-a-colina-bonita.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en høy mann i blå kappe som står på en grusvei og ser tilbake mot en grønn li og en gård med torvtak i det fjerne, mens en hest ved siden av ham løfter hodet og en annen mann går videre mot et skip."
 fontes:
   - "Njåls saga (Brennu-Njáls saga), engelsk oversettelse av George Webbe Dasent, The Story of Burnt Njal, Project Gutenberg, kap. 48, 55 og 72 til 78"

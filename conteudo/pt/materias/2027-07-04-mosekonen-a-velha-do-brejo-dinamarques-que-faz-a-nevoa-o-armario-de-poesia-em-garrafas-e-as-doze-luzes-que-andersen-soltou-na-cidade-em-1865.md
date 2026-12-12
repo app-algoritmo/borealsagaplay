@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-04
 imagem: "/estatico/img/materias/mosekonen-a-velha-do-brejo-que-faz-a-nevoa-as-garrafas-de-poesia-e-os-lygtemaend-de-andersen.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma velha corcunda de xale cinza, de pé à beira de um brejo ao entardecer, mexendo um grande barril de onde sobe uma névoa pálida, com pequenas chamas azuladas flutuando sobre a água ao fundo e uma janela acesa ao longe."
 fontes:
   - "\"Lygtemændene ere i Byen, sagde Mosekonen\", de Hans Christian Andersen, em Nye Eventyr og Historier, segunda série, terceira coleção (17 de novembro de 1865)"

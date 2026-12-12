@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-10
 imagem: "/estatico/img/materias/surtr-gigante-fogo-muspelheim.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una llanura de lava bajo un cielo rojo oscuro, donde una figura gigantesca de silueta negra avanza desde el sur con una espada que emite luz blanca; al fondo, un puente de arcoíris en llamas sobre un abismo, ríos de fuego que corren entre rocas oscuras y humo que sube en columnas."
 fontes:
   - "Obras de referencia sobre «Surtr» (Völuspá, Vafþrúðnismál, Gylfaginning, Skáldskaparmál; Surtshellir; Surtsey; teorías de Simek, Phillpotts, Orchard y Lindow)"

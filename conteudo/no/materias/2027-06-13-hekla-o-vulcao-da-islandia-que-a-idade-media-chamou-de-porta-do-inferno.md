@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/hekla-o-vulcao-islandes-que-a-idade-media-chamou-de-porta-do-inferno.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en islandsk vulkan med langstrakt, snødekt topp, som sender ut mørk røyk og et rødlig skjær i en sprekk, over en slette av mørk lava og mose, med sauer i det fjerne og en tung grå himmel."
 fontes:
   - "Engelskspråklig Oppslagsverk om artikkelen «Hekla»"

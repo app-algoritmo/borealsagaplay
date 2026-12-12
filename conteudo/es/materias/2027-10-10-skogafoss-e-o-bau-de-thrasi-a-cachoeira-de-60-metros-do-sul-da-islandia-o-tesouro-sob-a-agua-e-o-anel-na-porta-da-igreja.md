@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-10
 imagem: "/estatico/img/materias/skogafoss-e-o-bau-de-thrasi-a-cachoeira-de-60-metros-do-sul-da-islandia-o-tesouro-sob-a-agua-e-o-anel-na-porta-da-igreja.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una cascada ancha y alta que cae recta sobre una poza de agua clara en el sur de Islandia, con una pared de roca verde de musgo a los lados; en la orilla, tres hombres con capa y una cuerda intentan sacar un cofre oscuro medio sumergido, y uno de ellos sostiene un gran anillo de hierro suelto; al fondo, una pequeña iglesia de madera con una puerta oscura."
 fontes:
   - "Agencia Ambiental de Islandia (ust.is): texto sobre Skógafoss y el cofre de Þrasi"

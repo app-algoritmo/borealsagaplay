@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-27
 imagem: "/estatico/img/materias/danca-de-roda-das-ilhas-faroe-onde-a-balada-se-canta-de-mao-dada.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un círculo de hombres y mujeres de la mano dentro de un salón de madera, con lámparas encendidas en las paredes, vestidos con trajes tradicionales de lana, con los pies marcando el paso y un cantor al frente guiando el corro, en una noche de invierno."
 fontes:
   - "Hammershaimb, Færøsk Anthologi (1891), con las baladas feroesas"

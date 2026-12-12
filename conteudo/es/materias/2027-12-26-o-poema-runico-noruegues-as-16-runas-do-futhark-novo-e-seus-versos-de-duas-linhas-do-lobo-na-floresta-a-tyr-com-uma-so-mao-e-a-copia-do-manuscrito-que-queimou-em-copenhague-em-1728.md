@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-26
 imagem: "/estatico/img/materias/o-poema-runico-noruegues-as-16-runas-do-futhark-novo-e-seus-versos-de-duas-linhas-do-lobo-na-floresta-a-tyr-com-uma-so-mao-e-a-copia-do-manuscrito-que-queimou-em-copenhague-em-1728.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una hilera de dieciséis piedras grises de pie en un campo nevado al atardecer, cada una con una runa grabada y un pequeño dibujo al lado, entre ellos un lobo, un reno, una espada, un tejo y una cascada, y un poeta con manto de lana mirándolas con una lámpara."
 fontes:
   - "Edición inglesa de poemas rúnicos y heroicos, de 1915, con el poema noruego y su introducción"

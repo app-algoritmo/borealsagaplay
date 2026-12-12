@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/gettlinge-o-campo-de-sepulturas-de-oland-com-navios-de-pedra-de-granito-montes-da-idade-do-bronze-e-tumulos-da-era-viking-na-crista-de-solo-fundo.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma crista baixa e estreita de campo aberto numa ilha sueca, com navios de pedra formados por grandes blocos de granito cinzento postos em pé, de proa e popa mais altas, entre montes redondos cobertos de grama; ao fundo, uma planície rasa de calcário e, mais longe, o mar sob céu claro de verão."
 fontes:
   - "Verbete «Gettlinge», obra de referência"

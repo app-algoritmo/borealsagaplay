@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/a-menina-de-egtved-uma-jovem-de-16-a-18-anos-enterrada-em-1370-a-c-num-caixao-de-carvalho-com-saia-de-cordoes-um-balde-de-bebida-e-as-cinzas-de-uma-crianca.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en gravhaug fra bronsealderen på Jylland om sommeren, med en eikestokkiste åpen midt i en utgravning; inni ligger en ung kvinne med kort lyst hår, kort ullbluse og snorskjørt viklet om livet, holdt av en stor bronseskive med spiraler, på et oksehud; ved foten av kisten står en bøtte av never og en liten tøybunt."
 fontes:
   - "Lex.dk, «Egtvedpigen» (funnet i 1921, klær, drikke, barn, strontiumdebatten)"

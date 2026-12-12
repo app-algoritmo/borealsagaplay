@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-28
 imagem: "/estatico/img/materias/brand-o-generoso-tres-pedidos.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un salón de madera en Nidaros, con un islandés de pie ante el rey Harald, rasgando la manga de una túnica roja y tirando el resto, mientras un poeta a su lado observa; una capa y un hacha con oro incrustado están sobre el banco."
 fontes:
   - "Brands þáttr örva («El cuento de Brand el Generoso»), traducción de Eiður Eyþórsson para We Vikings, a partir de la Morkinskinna (GKS 1009 fol.), la Hulda (AM 66 fol.) y la Hrokkinskinna (GKS 1010 fol.), edición de Einar Ól. Sveinsson, Íslenzk fornrit IV"

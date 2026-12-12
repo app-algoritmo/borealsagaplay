@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-21
 imagem: "/estatico/img/materias/panqueca-que-fugiu.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una gran tortita dorada rodando como una rueda por un camino de colina, perseguida por una mujer, un hombre y niños; más adelante esperan una gallina, un gallo, un ganso y un cerdo gordo junto a un arroyo."
 fontes:
   - "Peter Christen Asbjørnsen, Tales from the Fjeld, traducción de George Webbe Dasent (Proyecto Gutenberg, ebook 36385)"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/birger-jarl-o-regente-que-segundo-a-tradicao-fundou-estocolmo-em-1252.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en middelalderhøvding i grønn kappe og hertugkrone som står på en liten klippeøy i en innsjø, med stablede tømmerstokker ved siden av, kjøpmannsbåter i bakgrunnen og et steintårn som fortsatt er under bygging."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Birger Jarl»"

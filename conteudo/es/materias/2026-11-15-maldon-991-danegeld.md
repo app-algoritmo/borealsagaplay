@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-15
 imagem: "/estatico/img/materias/maldon-calcada.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una estrecha calzada de piedra rodeada de agua en un estuario al amanecer, con tres guerreros anglosajones con escudos redondos defendiendo el paso contra una horda de vikingos del otro lado"
 fontes:
   - "La batalla de Maldon, poema en inglés antiguo (fragmento de 325 versos)"

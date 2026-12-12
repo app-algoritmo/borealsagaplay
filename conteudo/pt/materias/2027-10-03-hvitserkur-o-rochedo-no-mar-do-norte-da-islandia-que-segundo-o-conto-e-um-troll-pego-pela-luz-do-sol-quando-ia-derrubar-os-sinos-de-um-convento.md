@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/hvitserkur-o-rochedo-no-mar-do-norte-da-islandia-que-segundo-o-conto-e-um-troll-pego-pela-luz-do-sol-quando-ia-derrubar-os-sinos-de-um-convento.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um rochedo alto e estreito de rocha escura, com duas pernas assentadas na água rasa de uma baía islandesa, coberto de manchas brancas e cercado de aves marinhas; ao amanhecer, um primeiro raio de sol atinge o topo, e na praia um viajante de capa olha de longe para a silhueta, que lembra um troll curvado."
 fontes:
   - "Guide to Iceland: «The Majestic Hvítserkur Sea Stack» (blog de Regina)"

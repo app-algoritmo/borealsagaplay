@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/a-tapecaria-de-bayeux-68-metros-de-la-bordada-sobre-linho-que-contam-a-conquista-da-inglaterra-em-1066-e-o-que-nao-sabemos-sobre-quem-a-fez.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma sala de bordado do século XI, com várias mulheres de véu sentadas em volta de uma longa faixa de linho clara, bordando com lã colorida cenas de navios de proa de dragão, cavaleiros e uma batalha; ao lado, um clérigo de vestes ricas examina o desenho, e pela janela se vê a torre de uma catedral."
 fontes:
   - "Museu Britânico: «Everything you need to know about the Bayeux Tapestry»"

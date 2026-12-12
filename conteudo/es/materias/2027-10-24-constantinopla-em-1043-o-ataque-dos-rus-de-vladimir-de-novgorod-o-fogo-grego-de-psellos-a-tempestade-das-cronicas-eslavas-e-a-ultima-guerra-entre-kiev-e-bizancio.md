@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-24
 imagem: "/estatico/img/materias/constantinopla-em-1043-o-ataque-dos-rus-de-vladimir-de-novgorod-o-fogo-grego-de-psellos-a-tempestade-das-cronicas-eslavas-e-a-ultima-guerra-entre-kiev-e-bizancio.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un mar agitado ante una gran ciudad de murallas y cúpulas al fondo, con barcos excavados en troncos lanzados contra las olas; a un lado, una galera bizantina lanzando una llama anaranjada sobre el agua; al otro, nubes negras y relámpagos; en primer plano, un hombre barbudo de capa roja siendo subido a un barco."
 fontes:
   - "Wikipedia en inglés: «Rus'–Byzantine War (1043)»"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/erik-plovpenning-1250-o-rei-degolado-no-fiorde-de-schlei-depois-de-jogar-com-um-cavaleiro-alemao-o-corpo-achado-por-pescadores-e-o-irmao-abel-no-trono.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en smal fjord ved daggry, med lav tåke over det grå vannet og et steinslott i bakgrunnen; i forgrunnen trekker to fiskere med ullluer et fullt garn i en liten båt, og i garnet, blant fisk, skimtes konturene av en kropp pakket inn i en mørkeblå kappe, mens en annen båt glir bort i tåken."
 fontes:
   - "Oppslagsverk om «Eric IV of Denmark» (tilnavn, plogskatt, drapet 10. august 1250, gravlegging, barn)"

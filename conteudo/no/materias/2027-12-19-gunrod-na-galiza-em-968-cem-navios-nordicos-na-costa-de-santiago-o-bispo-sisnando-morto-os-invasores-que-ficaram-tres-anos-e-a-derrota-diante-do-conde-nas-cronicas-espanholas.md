@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/gunrod-na-galiza-em-968-cem-navios-nordicos-na-costa-de-santiago-o-bispo-sisnando-morto-os-invasores-que-ficaram-tres-anos-e-a-derrota-diante-do-conde-nas-cronicas-espanholas.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en grønn, steinete kyst i Galicia ved daggry, med mange langskip med høy forstavn trukket opp på stranda, menn med skjold og hjelmer som går ned på sanden, et kirketårn av stein på en høyde i det fjerne og røyk som stiger fra en landsby."
 fontes:
   - "Oppslagstekst om Gunrod (Gundered), basert på Historia Silense, Pelayo av Oviedo og Chronica Naierense, alle avledet av den tapte krøniken til Sampiro"

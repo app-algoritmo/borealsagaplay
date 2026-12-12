@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-13
 imagem: "/estatico/img/materias/engelbrekt-o-dono-de-mina-que-liderou-a-revolta-sueca-de-1434.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre con capa de lana y barba corta al frente de mineros y campesinos armados con hoces y hachas, en un camino nevado junto a un castillo de piedra en llamas al fondo, bajo un cielo gris."
 fontes:
   - "Obras de referencia en inglés, artículo «Engelbrekt Engelbrektsson»"

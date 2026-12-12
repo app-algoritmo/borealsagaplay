@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/valla-ljots-saga-o-vale-de-svarfadardalur.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en trang dal i Nord-Island, med grønne jorder mellom mørke fjell, en torvgård i midten og foran den en høvding i grå kappe med gråsprengt hår, stående, mot en annen mektig mann i blå mantel til hest, med et trekors i bakgrunnen."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Valla-Ljóts saga»"

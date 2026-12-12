@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/sedna-a-mulher-do-mar-dos-inuites-a-moca-que-nao-quis-casar-caiu-do-barco-do-pai-e-virou-a-dona-das-focas-das-morsas-e-das-baleias.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer de cabello largo y oscuro flotando en el fondo de un mar azul profundo, rodeada de focas, una morsa y una ballena que nadan a su alrededor, con burbujas subiendo, un peine de hueso caído a su lado y, muy arriba, la luz tenue del hielo y la sombra de un kayak."
 fontes:
   - "Franz Boas, The Central Eskimo, relato de Baffin recogido en la década de 1880"

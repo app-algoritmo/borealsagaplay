@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/orm-ungersvend-e-o-gigante-de-bern-o-jovem-mais-humilde-da-mesa-que-aceita-o-desafio-o-pai-acordado-no-tumulo-a-espada-birting-o-duelo-de-dois-dias-e-a-vinganca-na-irlanda.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et åpent jorde i skumringen med en stor gresskledd gravhaug og en gammel konge i rustning som stiger ut av den med et sverd i hånden, en lyshåret ung mann som kneler foran ham, en enorm grå kjempe i det fjerne og runer risset i en stein."
 fontes:
   - "Oppslagstekst om den danske balladen om Orm Ungersvend"

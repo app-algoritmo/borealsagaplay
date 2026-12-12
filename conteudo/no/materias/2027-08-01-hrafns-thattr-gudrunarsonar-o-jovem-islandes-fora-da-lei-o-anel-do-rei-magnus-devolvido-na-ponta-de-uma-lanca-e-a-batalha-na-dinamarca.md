@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/hrafns-thattr-gudrunarsonar-o-fora-da-lei-islandes-na-floresta-e-o-anel-do-rei-magnus-na-ponta-da-lanca.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en ung norrøn kriger i grønn kappe ved kanten av en furuskog i skumringen, som legger igjen en gullring på spissen av et spyd satt i snøen, med en lyshåret konge i rød kappe som jakter til hest med hunder i bakgrunnen, og på fjordstranden en flåte av høystavnede skip med stripete seil."
 fontes:
   - "Hrafns þáttr Guðrúnarsonar, norrøn tekst tilgjengelig på heimskringla.no"

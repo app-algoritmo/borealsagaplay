@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/os-einherjar-de-valholl-os-guerreiros-que-treinam-todos-os-dias-no-patio-de-odinn-o-javali-que-renasce-a-cada-noite-a-cabra-que-da-hidromel-e-a-ultima-batalha-em-vigridr.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um grande salão nórdico de teto de escudos dourados sobre um pátio ao ar livre, com guerreiros de elmos e espadas treinando em duplas, valquírias de lanças a cavalo no céu, uma cabra num telhado e um grande javali assado numa mesa comprida."
 fontes:
   - "Texto de referência sobre os einherjar, com base nos poemas Vafþrúðnismál e Grímnismál"

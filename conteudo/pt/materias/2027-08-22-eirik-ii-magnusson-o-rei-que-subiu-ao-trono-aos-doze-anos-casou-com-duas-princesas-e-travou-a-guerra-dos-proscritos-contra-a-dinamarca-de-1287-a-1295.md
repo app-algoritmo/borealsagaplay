@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/eirik-ii-magnusson-o-rei-que-subiu-ao-trono-aos-doze-anos-casou-com-duas-princesas-e-travou-a-guerra-dos-proscritos-contra-a-dinamarca-de-1287-a-1295.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um rei jovem de capa azul e coroa de ouro de pé na proa de um navio de guerra de madeira, com o escudo no braço, diante de uma costa rochosa com um castelo ao fundo, enquanto atrás dele homens armados, de capas escuras, descem de um segundo navio com velas listradas de vermelho e branco."
 fontes:
   - "Knut Helle, Under kirke og kongemakt, 1130–1350 (Aschehougs Norgeshistorie, vol. 3, 1995)"

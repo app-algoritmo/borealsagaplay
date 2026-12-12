@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/a-saga-de-yngvar-o-viajante-os-trinta-navios-que-foram-ao-leste-o-anel-tirado-das-serpentes-o-dragao-voador-jakulus-e-o-que-a-saga-mistura-com-a-historia-de-1041.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um navio longo de madeira de vela vermelha descendo um rio largo ao entardecer, com guerreiros de capas de lã no convés olhando para um grande dragão alado de escamas escuras que sobrevoa a margem, um reflexo de ouro nas águas e florestas escuras dos dois lados sob um céu alaranjado."
 fontes:
   - "Yngvars saga víðförla, saga islandesa, registrada em manuscritos do século XV e em tradução de um original perdido"

@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/duggals-leidsla-a-visao-do-cavaleiro-irlandes-tnugdalus-traduzida-para-o-nordico-antigo-num-prologo-que-cita-um-rei-hakon-e-a-viagem-da-alma-pelo-ceu-e-pelo-inferno.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et middelaldersk drømmelandskap i tre bånd: nederst en mørk dal med spisse steiner og røde ild; i midten en smal bro over en avgrunn; øverst gylne marker og en lysmur, med en ridder i ringbrynje ført av en engel med hvite vinger, hånd i hånd, i midten."
 fontes:
   - "Bror Marcus av Regensburg, Visio Tnugdali (like etter 1149)"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-12
 imagem: "/estatico/img/materias/harald-hafrsfjord.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una batalla naval entre barcos vikingos en un fiordo noruego, con un rey de pelo largo en la proa del barco principal."
 fontes:
   - "Snorri Sturluson, *Heimskringla*, Saga de Harald Cabello Hermoso (hacia 1230)"

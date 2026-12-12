@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/ljodatal-os-18-cantos-magicos-de-odin-no-havamal-da-cura-de-dores-a-calma-do-mar-e-o-que-o-poema-diz-de-cada-um-sem-revelar-a-letra.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un anciano con capa azul y sombrero de ala ancha, de pie en una colina ventosa de noche con una mano en alto; en el aire, flechas detenidas a pocos palmos de él, como suspendidas, y al fondo un barco de madera en un mar en calma bajo las estrellas; a su lado, runas talladas en una piedra."
 fontes:
   - "Wikipedia en inglés: «Hávamál»"

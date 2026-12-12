@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/paris-em-845-120-navios-no-sena-a-peste-no-acampamento-e-as-sete-mil-libras-de-prata-que-fizeram-os-vikings-voltar-para-casa.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma vista do rio Sena em março, com uma frota de cerca de cem navios longos de proa entalhada subindo a corrente sob um céu pálido, guerreiros vikings de escudos redondos na amurada, uma cidade de muralhas baixas e torres de madeira à frente, sinos de igreja, baús abertos cheios de barras de prata sobre uma pequena ilha e fumaça de um acampamento na margem."
 fontes:
   - "Annales Bertiniani (Anais de Saint-Bertin), entrada do ano de 845"

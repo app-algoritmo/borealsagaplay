@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/hakonshallen-o-grande-salao-de-pedra-que-o-rei-haakon-iv-mandou-construir-em-bergen-de-1247-a-1261-e-a-explosao-de-1944-que-destruiu-seu-interior.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor middelalderhall av grå stein, med høyt tak og trappegavler, ved havnen i Bergen under den klare himmelen i sensommeren, med fjell bak, trehus ved siden av og folk i fargerike kapper som går inn gjennom den store inngangstrappen."
 fontes:
   - "Store norske leksikon, oppslaget «Håkonshallen» (bygget mellom 1247 og 1261, første kjente fest i september 1261, restaureringer og eksplosjonen i 1944)"

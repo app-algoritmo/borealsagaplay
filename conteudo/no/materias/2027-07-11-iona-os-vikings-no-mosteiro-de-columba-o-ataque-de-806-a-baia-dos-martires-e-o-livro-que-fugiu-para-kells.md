@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/iona-os-vikings-no-mosteiro-de-columba-o-ataque-de-806-a-baia-dos-martires-e-o-livro-que-fugiu-para-kells.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en liten grønn øy med et steinkloster og et høyt steinkors, og to skip med buet forstavn og stripete seil som kommer til en lys sandstrand, under en grå himmel, med munker i brune kutter som løper langs stien med bøker i armene."
 fontes:
   - "Annals of Ulster, innføringer for årene 795, 806 og 825"

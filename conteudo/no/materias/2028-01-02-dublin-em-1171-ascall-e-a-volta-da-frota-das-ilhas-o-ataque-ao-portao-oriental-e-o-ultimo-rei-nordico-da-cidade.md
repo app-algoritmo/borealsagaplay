@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-02
 imagem: "/estatico/img/materias/dublin-em-1171-ascall-e-a-volta-da-frota-das-ilhas-o-ataque-ao-portao-oriental-e-o-ultimo-rei-nordico-da-cidade.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en bymurt by av stein og tre ved en elv, med en befestet østport, krigere fra øyene med runde skjold og økser som rykker fram i formasjon langs en steinstrand, normanniske riddere i ringbrynje som forsvarer porten, en flåte av skip med utskårne stavner forankret i bukta og tunge sommerskyer."
 fontes:
   - "Expugnatio Hibernica, av Giraldus Cambrensis, beretningen om beleiringen og Ascalls retur"

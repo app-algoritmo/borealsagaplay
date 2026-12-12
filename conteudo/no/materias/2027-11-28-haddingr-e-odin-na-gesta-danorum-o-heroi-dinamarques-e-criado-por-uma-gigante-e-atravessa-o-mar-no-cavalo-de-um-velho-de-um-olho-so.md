@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-28
 imagem: "/estatico/img/materias/haddingr-e-odin-na-gesta-danorum-o-heroi-dinamarques-e-criado-por-uma-gigante-e-atravessa-o-mar-no-cavalo-de-um-velho-de-um-olho-so.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en høy gammel mann i mørkeblå kappe, med ett øye og bredt hengende hatt, som bærer en ung lyshåret kriger foran seg på en grå hest med åtte bein som løper over bølgene i et mørkt hav, med måker rundt og en kyst av stein i bakgrunnen."
 fontes:
   - "Saxo Grammaticus, Gesta Danorum, bok I"

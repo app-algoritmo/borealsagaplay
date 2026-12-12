@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-07
 imagem: "/estatico/img/materias/valemon-urso-branco.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una joven de capa azul y guantes de hierro que sube por una ladera de hielo y nieve al anochecer, rumbo a un castillo de torres altas y ventanas encendidas en la cumbre; a su lado, la huella fresca de un gran oso blanco y, al fondo, un bosque de pinos cubiertos de nieve."
 fontes:
   - "Entrada «White-Bear-King-Valemon», obra de referencia"

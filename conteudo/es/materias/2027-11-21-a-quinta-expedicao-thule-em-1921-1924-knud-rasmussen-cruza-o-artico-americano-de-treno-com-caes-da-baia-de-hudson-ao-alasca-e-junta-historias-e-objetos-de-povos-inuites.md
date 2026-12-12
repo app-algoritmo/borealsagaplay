@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/a-quinta-expedicao-thule-em-1921-1924-knud-rasmussen-cruza-o-artico-americano-de-treno-com-caes-da-baia-de-hudson-ao-alasca-e-junta-historias-e-objetos-de-povos-inuites.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de tres personas con ropa de piel caminando junto a un trineo tirado por muchos perros, en un campo de hielo plano bajo un cielo claro de invierno, con un pequeño iglú al fondo, una persona escribiendo en un cuaderno, otra sosteniendo un objeto de hueso y una tierra baja y blanca en el horizonte."
 fontes:
   - "Wikipedia, entrada «Knud Rasmussen»"

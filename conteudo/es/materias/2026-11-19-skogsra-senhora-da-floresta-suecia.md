@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-19
 imagem: "/estatico/img/materias/skogsra-floresta.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mujer esbelta de largos cabellos y vestido verde musgo parada entre abetos en un atardecer de niebla, vista de frente hermosa y de espaldas con el tronco hueco como un árbol viejo, mientras un cazador con capucha, rifle y perro la mira desde lejos"
 fontes:
   - "Gunnar Olof Hyltén-Cavallius, *Wärend och Wirdarne* (1863–1868, registro de tradiciones populares de Småland)"

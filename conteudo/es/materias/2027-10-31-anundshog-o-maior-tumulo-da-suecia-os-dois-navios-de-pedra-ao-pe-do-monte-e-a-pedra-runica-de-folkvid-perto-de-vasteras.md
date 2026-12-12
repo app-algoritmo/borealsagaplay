@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-31
 imagem: "/estatico/img/materias/anundshog-o-maior-tumulo-da-suecia-os-dois-navios-de-pedra-ao-pe-do-monte-e-a-pedra-runica-de-folkvid-perto-de-vasteras.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un gran montículo de tierra cubierto de hierba, redondo y bajo, en una llanura verde de Suecia bajo un cielo abierto; a su pie, dos largas hileras de piedras dispuestas en forma de casco de barco, de proa y popa puntiagudas, y al lado una hilera de piedras altas con una piedra rúnica en el centro; a lo lejos, un bosque de pinos."
 fontes:
   - "Entrada «Anundshög», obra de referencia"

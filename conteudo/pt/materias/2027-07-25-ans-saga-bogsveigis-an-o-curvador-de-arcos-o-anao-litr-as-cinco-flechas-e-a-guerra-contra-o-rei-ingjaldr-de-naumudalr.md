@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/ans-saga-bogsveigis-an-o-curvador-de-arcos-o-anao-litr-as-cinco-flechas-e-a-guerra-contra-o-rei-ingjaldr.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um jovem guerreiro nórdico alto e forte, de manto de pele e roupas simples, de pé no salão de madeira de um rei, segurando um enorme arco curvado, com cortesãos de roupas finas rindo ao fundo, uma porta de madeira rachada atrás dele e um anão de capuz verde minúsculo visto de relance perto da lareira."
 fontes:
   - "Áns saga bogsveigis, saga lendária islandesa (fornaldarsaga), em Guðni Jónsson e Bjarni Vilhjálmsson (eds.), Fornaldarsögur Norðurlanda (Reykjavík, 1943–1944)"

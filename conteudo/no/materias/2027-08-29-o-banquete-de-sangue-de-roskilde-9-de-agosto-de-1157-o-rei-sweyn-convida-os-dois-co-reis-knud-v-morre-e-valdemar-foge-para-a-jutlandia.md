@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/o-banquete-de-sangue-de-roskilde-9-de-agosto-de-1157-o-rei-sweyn-convida-os-dois-co-reis-knud-v-morre-e-valdemar-foge-para-a-jutlandia.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av det indre av en stor trehall i Roskilde i fakkellys, med et langt bord dekket med begre, brød og fat og menn i fargerike tunikaer på beina, noen som velter benker; ved sidedøren flykter en ung mann i rød kappe ut i natten, mens kongen med brunt skjegg løfter en hånd innerst i hallen."
 fontes:
   - "Oppslagsverk om «Sweyn III of Denmark» (gildet i Roskilde, Grathe Hede, Sweyns død)"

@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-04
 imagem: "/estatico/img/materias/pesta-velha-da-peste-negra.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una vieja pálida y grisácea con manto oscuro caminando por un sendero de granjas en la ladera, con una escoba en una mano y un rastrillo en la otra, bajo un cielo de niebla; a lo lejos, una niña pequeña mira desde una ventana."
 fontes:
   - "«Pesta kommer», Tidsskrift for Den norske legeforening (tidsskriftet.no, 2007), sobre las leyendas noruegas de la Peste Negra y los dibujos de Theodor Kittelsen"

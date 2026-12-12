@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/os-utilegumenn-da-islandia-o-povo-fora-da-lei-que-segundo-a-crenca-vivia-no-interior-da-ilha-roubava-ovelhas-e-negociava-de-noite-e-a-cabana-de-fjalla-eyvindur.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en mørk lavaslette og mose under en isbre i bakgrunnen, med en mann i ullkappe og hette som sitter på huk foran en lav steinhytte dekket av gress, en mager hest ved siden av, en tynn damp som stiger fra en kilde og en klar himmel sent på ettermiddagen."
 fontes:
   - "Charles Forbes, Iceland: its volcanoes, geysers and glaciers, 1860, beretninger om útilegumenn"

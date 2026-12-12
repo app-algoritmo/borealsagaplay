@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-10
 imagem: "/estatico/img/materias/valravn-corvo-cavaleiro-dinamarca.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un campo de batalla danés al amanecer, con niebla baja y lanzas caídas en la hierba, donde un enorme cuervo negro de ojos humanos se posa sobre la armadura de un caballero caído; al fondo, un castillo de ladrillo en silueta, una bandada de cuervos comunes en el cielo pálido y un caballo suelto de pie a lo lejos."
 fontes:
   - "Obras de referencia sobre «Valravn» (balada «Valravnen», Jens Bille 1555-1559, Evald Tang Kristensen 1893, Svend Grundtvig 1856, Jacob Grimm)"

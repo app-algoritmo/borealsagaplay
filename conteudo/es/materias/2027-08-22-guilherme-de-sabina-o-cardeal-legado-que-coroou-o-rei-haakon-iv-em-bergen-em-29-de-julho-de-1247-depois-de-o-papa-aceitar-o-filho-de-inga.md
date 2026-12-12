@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-22
 imagem: "/estatico/img/materias/guilherme-de-sabina-o-cardeal-legado-que-coroou-o-rei-haakon-iv-em-bergen-em-29-de-julho-de-1247-depois-de-o-papa-aceitar-o-filho-de-inga.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración del interior de una iglesia de madera y piedra en Bergen, donde un cardenal de manto rojo y mitra blanca alza una corona de oro sobre la cabeza de un rey arrodillado de capa azul, ante obispos, nobles y una reina, con velas encendidas y una luz dorada que entra por las ventanas."
 fontes:
   - "Sturla Þórðarson, Hákonar saga Hákonarsonar (1264–65), sobre la coronación y la legitimidad del rey"

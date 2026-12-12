@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-28
 imagem: "/estatico/img/materias/eiriksmal-erico-no-valhalla.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración del interior de un gran salón de madera con escudos en las paredes y una puerta abierta; Odín, de capa azul, de pie al frente, junto a dos guerreros que se levantan de sus bancos para recibir a un rey de capa roja que llega a la puerta con otros cinco reyes detrás."
 fontes:
   - "Obras de referencia sobre «Eiríksmál» (fecha, Gunnhild, diálogo entre Odín, Bragi y Sigmund, métrica fornyrðislag, relación con Hákonarmál, Roger de Wendover)"

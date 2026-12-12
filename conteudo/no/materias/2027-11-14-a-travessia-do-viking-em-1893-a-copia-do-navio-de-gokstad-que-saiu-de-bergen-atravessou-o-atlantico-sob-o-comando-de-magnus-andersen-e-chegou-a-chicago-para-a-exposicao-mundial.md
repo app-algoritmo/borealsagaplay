@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-14
 imagem: "/estatico/img/materias/a-travessia-do-viking-em-1893-a-copia-do-navio-de-gokstad-que-saiu-de-bergen-atravessou-o-atlantico-sob-o-comando-de-magnus-andersen-e-chegou-a-chicago-para-a-exposicao-mundial.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et langt trebygget skip i vikingstil, med et firkantet seil stripet i rødt og hvitt, som skjærer gjennom høye mørkegrønne bølger i Nord-Atlanteren, med en rad runde skjold festet langs skipssiden, ti roere i ullskjorter og luer klare ved årene, og en lyshåret kaptein ved styreåren, under tunge skyer og kaldt morgenlys."
 fontes:
   - "Wikipedia, oppslaget «Viking (replica Viking longship)»"

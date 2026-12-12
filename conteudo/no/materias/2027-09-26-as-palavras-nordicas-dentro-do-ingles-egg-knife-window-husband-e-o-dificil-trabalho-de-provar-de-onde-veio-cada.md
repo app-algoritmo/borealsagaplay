@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-26
 imagem: "/estatico/img/materias/as-palavras-nordicas-dentro-do-ingles-egg-knife-window-husband-e-o-dificil-trabalho-de-provar-de-onde-veio-cada.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et trebord i et gammelt engelsk hus med håndskrevne kort spredt utover, hvert med et ord som «egg», «knife» og «window», og røde ulltråder som knytter noen av dem til en liten leketøysbåt av viking; i bakgrunnen et smalt vindu med utsikt over en åker og en kvinne med slør som skriver på pergament i lys fra et stearinlys."
 fontes:
   - "Akademisk artikkel fra Cardiff University om hvordan man identifiserer og daterer norrøne lånord i gammelengelsk (arkivet ORCA)"

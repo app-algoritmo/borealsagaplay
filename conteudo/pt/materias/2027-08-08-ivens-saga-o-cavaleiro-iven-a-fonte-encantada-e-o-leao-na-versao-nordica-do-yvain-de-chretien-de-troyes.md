@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-08
 imagem: "/estatico/img/materias/ivens-saga-o-cavaleiro-iven-a-fonte-encantada-e-o-leao-na-versao-nordica-de-chretien.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um cavaleiro de cota de malha e manto azul montado num cavalo ao lado de um grande leão dourado, diante de uma fonte de pedra sob um pinheiro numa clareira de floresta, com um recipiente de metal pendurado numa corrente sobre a água e nuvens de tempestade se formando atrás das árvores."
 fontes:
   - "Marianne E. Kalinke, King Arthur, North-by-Northwest: The Matière de Bretagne in Old Norse-Icelandic Romances (Museum Tusculanum, Copenhague, 1981)"

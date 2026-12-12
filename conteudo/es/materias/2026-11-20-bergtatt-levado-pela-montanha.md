@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-20
 imagem: "/estatico/img/materias/bergtatt-montanha.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una joven de falda roja y pañuelo caminando sola al crepúsculo por una ladera rocosa de Noruega, con la entrada de una cueva iluminada por una luz dorada tras una piedra, y figuras difusas de criaturas con cola asomando entre las rocas"
 fontes:
   - "Peter Christen Asbjørnsen, *Norske Huldre-Eventyr og Folkesagn* (1845–1848)"

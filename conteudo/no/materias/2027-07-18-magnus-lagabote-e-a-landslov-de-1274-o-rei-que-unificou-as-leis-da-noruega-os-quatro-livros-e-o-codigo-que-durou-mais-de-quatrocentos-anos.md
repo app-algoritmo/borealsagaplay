@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/magnus-lagabote-e-a-landslov-de-1274-o-rei-que-unificou-as-leis-da-noruega-os-quatro-livros-e-o-codigo-que-durou-quatrocentos-anos.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor oppslått pergamentbok på et trebord i en middelaldersk norsk hall, med en skriver i mørk kappe som skriver med en fjærpenn ved siden av et lys, stabler av garvede skinn, en kronet konge som står og ser på, og ettermiddagslys gjennom et smalt vindu."
 fontes:
   - "Stortinget, historiske sider om Magnus Lagabøtes landslov og jubileet i 2024"

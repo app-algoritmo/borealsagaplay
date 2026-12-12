@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/o-skuggabaldur-islandes-o-filhote-de-raposa-do-artico-e-gato-a-mordida-que-ninguem-curava-a-bala-de-prata-e-o-recado-levado-ao-gato-de-bollastadir.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una ladera islandesa de piedra oscura y hierba rala al anochecer, con un animal gris de hocico largo y cola gruesa, mitad zorro y mitad gato, parado delante de una roca, un cazador con capucha y un fusil antiguo a lo lejos y una pequeña granja de techo de turba con un gato sentado en lo alto."
 fontes:
   - "Episodio de la serie Folklore Friday, del pódcast All Things Iceland, sobre el skuggabaldur"

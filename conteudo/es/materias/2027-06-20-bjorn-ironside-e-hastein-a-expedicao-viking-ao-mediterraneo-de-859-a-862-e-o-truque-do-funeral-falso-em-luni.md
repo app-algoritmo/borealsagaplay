@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-20
 imagem: "/estatico/img/materias/bjorn-ironside-e-hastein-a-expedicao-viking-ao-mediterraneo-em-859-862.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una flota de drakkars con velas rayadas entrando en un puerto mediterráneo de aguas turquesa, con murallas de piedra clara en la costa, remos en alto y un jefe con capa roja de pie en la proa de un barco bajo un cielo azul de verano."
 fontes:
   - "Obras de referencia en inglés, artículo «Björn Ironside»"

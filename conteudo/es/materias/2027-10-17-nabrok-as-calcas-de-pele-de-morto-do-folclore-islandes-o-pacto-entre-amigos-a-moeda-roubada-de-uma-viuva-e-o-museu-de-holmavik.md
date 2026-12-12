@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/nabrok-as-calcas-de-pele-de-morto-do-folclore-islandes-o-pacto-entre-amigos-a-moeda-roubada-de-uma-viuva-e-o-museu-de-holmavik.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una vitrina de museo con un par de pantalones de piel pálida, cosidos, colgados de un gancho, con una moneda de plata brillando dentro; al lado, una tarjeta con texto antiguo y un pequeño signo mágico dibujado en una hoja; al fondo, las paredes de madera de una sala de museo iluminada por una lámpara débil."
 fontes:
   - "Wikipedia en inglés: «Nábrók»"

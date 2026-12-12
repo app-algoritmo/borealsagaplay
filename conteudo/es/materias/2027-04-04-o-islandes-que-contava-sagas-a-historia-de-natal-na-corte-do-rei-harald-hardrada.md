@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-04
 imagem: "/estatico/img/materias/islandes-que-contava-sagas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un joven de túnica sencilla de pie ante un rey de barba pelirroja sentado en un sillón alto en un salón iluminado por velas, con hombres de la guardia sentados a la mesa y ramas de pino en la pared, en una noche de invierno."
 fontes:
   - "Íslendings þáttr sögufróða, conservado en Morkinskinna, Hulda y Hrokkinskinna"

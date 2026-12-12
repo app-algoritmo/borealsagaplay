@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-14
 imagem: "/estatico/img/materias/gull-thoris-saga-ouro-dragoes.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un guerrero nórdico de capa oscura en la entrada de una cueva húmeda junto a una cascada, con cofres y monedas de oro al fondo y la sombra de un dragón enroscado sobre el tesoro; a lo lejos, las colinas verdes de un fiordo islandés bajo un cielo de nubes bajas."
 fontes:
   - "Obras de referencia sobre «Gull-Þóris saga» (escenario, argumento, autoría atribuida a Sturla Þórðarson)"

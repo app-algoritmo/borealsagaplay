@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/o-encanto-das-nove-ervas-o-feitico-anglo-saxao-do-seculo-x-as-nove-plantas-woden-e-as-nove-varas-da-gloria-que-partem-a-serpente.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una mesa de monje anglosajón con nueve pequeños manojos de hierbas distintas dispuestos en fila, un mortero de piedra y un manuscrito abierto con letras antiguas; sobre la mesa, una serpiente de piedra dibujada en un pergamino y dividida en nueve partes; al fondo, una ventana estrecha con luz suave."
 fontes:
   - "Wikipedia en inglés: «Nine Herbs Charm»"

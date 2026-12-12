@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/vegvisir-o-simbolo-do-manuscrito-huld-de-1860.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una hoja de pergamino antiguo, manchada y amarillenta, sobre una mesa de madera, con un gran símbolo de ocho varas talladas dispuestas en círculo, dibujado con tinta oscura, junto a una pluma, un tintero y una pequeña brújula de latón."
 fontes:
   - "Obras de referencia en inglés, artículo «Vegvísir»"

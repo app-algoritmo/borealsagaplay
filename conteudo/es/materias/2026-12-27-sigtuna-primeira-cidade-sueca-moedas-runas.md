@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-12-27
 imagem: "/estatico/img/materias/sigtuna-oficina-moedas-runas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una calle ancha de tierra batida en una ciudad de madera a orillas de un lago, con parcelas largas y estrechas a cada lado, casas de troncos con tejado de turba y talleres en la parte delantera; en primer plano, un artesano se inclina sobre un banco con cuños de moneda, y al fondo una piedra rúnica junto al camino y una iglesia de piedra en construcción."
 fontes:
   - "medieval.eu, «Sigtuna – a powerful political and cultural centre in Sweden c. 980–1200» (fundación, monedas, planos, runas, iglesias, población)"

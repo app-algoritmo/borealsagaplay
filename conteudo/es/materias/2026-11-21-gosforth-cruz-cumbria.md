@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-21
 imagem: "/estatico/img/materias/gosforth-cruz.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una alta cruz de piedra roja en un cementerio de aldea inglesa, cubierta de entrelazados y figuras talladas, con una iglesia de piedra al fondo, colinas verdes y un cielo nublado, y una figura de hombre en la piedra pisando la boca de un lobo"
 fontes:
   - "Richard N. Bailey, *Viking Age Sculpture in Northern England* (Collins, 1980)"

@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-04
 imagem: "/estatico/img/materias/marbendill-homem-do-mar.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un pequeño ser de piel verdosa y barba de algas, atrapado por una red de un bote de remos en un mar gris, mirando a un campesino barbudo de gorro de lana, mientras gaviotas vuelan alrededor bajo un cielo frío del norte."
 fontes:
   - "Jón Árnason, «Þá hló marbendill», en Íslenzkar þjóðsögur og æfintýri (siglo XIX)"

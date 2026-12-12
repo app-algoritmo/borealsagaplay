@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/gardar-na-groenlandia-a-catedral-de-arenito-vermelho-de-sao-nicolau-a-sede-do-bispo-e-as-caveiras-de-morsa-achadas-nas-ruinas.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de ruínas de uma igreja de blocos de arenito vermelho, em forma de cruz, sobre um gramado verde de um fiorde da Groenlândia, com icebergs brancos na água ao fundo e montanhas nevadas; no primeiro plano, ovelhas pastando entre as pedras caídas e uma arqueóloga de casaco anotando num caderno, sob céu azul-claro de verão."
 fontes:
   - "Atlas Obscura, página sobre as ruínas da catedral de Garðar, em Igaliku"

@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-22
 imagem: "/estatico/img/materias/ran-rede.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración del fondo del mar en tonos de verde y azul oscuro, con una mujer de cabellos largos y flotantes sosteniendo una gran red de pesca que sube hacia la superficie, nueve olas con forma de jóvenes alrededor y, al fondo, el brillo dorado de un salón sumergido"
 fontes:
   - "Snorri Sturluson, *Skáldskaparmál* (h. 1220, capítulos sobre Ægir, Rán y sus hijas)"

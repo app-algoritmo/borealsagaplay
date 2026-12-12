@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-17
 imagem: "/estatico/img/materias/kennings-escaldo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un poeta de barba castaña y capa roja de pie en un salón de madera ante un rey sentado, declamando, con símbolos flotando en el aire: un caballo de olas, una cabellera dorada y un cuervo"
 fontes:
   - "Snorri Sturluson, *Edda en prosa*, parte *Skáldskaparmál* (hacia 1220)"

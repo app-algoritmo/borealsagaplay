@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/vastgotalagen-a-lei-da-gotia-ocidental-o-texto-mais-antigo-em-sueco-no-alfabeto-latino-e-a-regra-de-que-ninguem-herda-enquanto-estiver-na-grecia.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av et skriverom av stein i Västergötland sent på 1200-tallet, med en munk med brun hette bøyd over et skrått skrivebord, som kopierer en lov på pergament med fjærpenn, et blekkhorn, et lys og andre ruller stablet opp; gjennom det smale vinduet faller vinterlyset over snødekte marker."
 fontes:
   - "Oppslagsverk om «Västgötalagen» (årstall, versjonene Äldre og Yngre, håndskrifter, Eskil Magnusson, oppbygging, regelen om «Grekenland», utgaver)"

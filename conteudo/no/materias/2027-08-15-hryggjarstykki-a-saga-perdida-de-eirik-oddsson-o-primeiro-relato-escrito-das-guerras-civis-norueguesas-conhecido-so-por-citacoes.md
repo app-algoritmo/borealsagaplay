@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-15
 imagem: "/estatico/img/materias/um-escriba-islandes-por-volta-de-1150-escrevendo-a-saga-hryggjarstykki-a-luz-de-uma-lamparina-com-folhas-de-pergaminho-espalhadas.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en skriver med hette, sett fra siden, som skriver ved lyset fra en oljelampe ved et trebord; på bordet og på gulvet ligger pergamentark, noen hele og noen revet i stykker; penn, blekkhus og en trekiste i bakgrunnen; varmt lys og blålige skygger."
 fontes:
   - "Heimskringla (Snorre Sturlason), Morkinskinna og Fagrskinna, som siterer eller bruker verket"

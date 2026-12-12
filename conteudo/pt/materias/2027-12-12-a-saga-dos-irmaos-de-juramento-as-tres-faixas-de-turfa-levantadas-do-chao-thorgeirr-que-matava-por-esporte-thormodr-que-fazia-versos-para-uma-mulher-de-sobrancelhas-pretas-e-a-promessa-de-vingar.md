@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-12
 imagem: "/estatico/img/materias/a-saga-dos-irmaos-de-juramento-as-tres-faixas-de-turfa-levantadas-do-chao-thorgeirr-que-matava-por-esporte-thormodr-que-fazia-versos-para-uma-mulher-de-sobrancelhas-pretas-e-a-promessa-de-vingar.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de dois homens de capas de lã numa campina verde do norte, um alto e um mais baixo, passando de joelhos sob uma longa faixa de turfa levantada do chão e apoiada em uma lança, com um fiorde azul e montanhas nevadas ao fundo e uma bandeira de nuvens no céu."
 fontes:
   - "Fóstbrœðra saga, saga islandesa, em três manuscritos antigos: Hauksbók, Möðruvallabók e Flateyjarbók"

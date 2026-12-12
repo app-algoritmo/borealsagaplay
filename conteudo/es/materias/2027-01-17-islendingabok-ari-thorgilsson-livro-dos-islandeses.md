@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-17
 imagem: "/estatico/img/materias/islendingabok-ari-livro-islandeses.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un sacerdote de hábito sencillo escribiendo a la luz de una vela en una mesa de madera, sobre pergamino, con un tintero de cuerno y plumas al lado; tras él, una ventana estrecha deja ver una llanura de lava y montañas azuladas, y en un estante se ven rollos de pergamino y un pequeño barco de madera tallada."
 fontes:
   - "Obras de referencia sobre «Íslendingabók» (autoría, fecha, versiones, contenido, manuscritos AM 113 a y b fol., Jón Erlendsson)"

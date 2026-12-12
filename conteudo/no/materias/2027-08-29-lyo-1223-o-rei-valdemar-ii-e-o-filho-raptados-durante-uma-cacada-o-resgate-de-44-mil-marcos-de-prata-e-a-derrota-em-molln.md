@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-29
 imagem: "/estatico/img/materias/lyo-1223-o-rei-valdemar-ii-e-o-filho-raptados-durante-uma-cacada-o-resgate-de-44-mil-marcos-de-prata-e-a-derrota-em-molln.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en liten dansk øy med lave skoger og en steinstrand ved daggry, der en gruppe ryttere i ringbrynje omringer en ubevæpnet mann med gullkrone og en ung mann i grønn kappe ved siden av en felt hjort; i bakgrunnen en bredbygd båt trukket opp på stranden og det grå Østersjøen."
 fontes:
   - "Oppslagsverk om «Valdemar II of Denmark» (bortføringen i 1223 på øya Lyø, krav, Mölln i 1225, løsepenger på 44 000 mark sølv, annullering av eden ved pave Honorius III)"

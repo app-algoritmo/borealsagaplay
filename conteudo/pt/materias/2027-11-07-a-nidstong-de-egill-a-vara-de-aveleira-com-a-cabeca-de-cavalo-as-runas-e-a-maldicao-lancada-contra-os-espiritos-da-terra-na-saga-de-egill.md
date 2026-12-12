@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-07
 imagem: "/estatico/img/materias/a-nidstong-de-egill-a-vara-de-aveleira-com-a-cabeca-de-cavalo-as-runas-e-a-maldicao-lancada-contra-os-espiritos-da-terra-na-saga-de-egill.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma ponta de rocha escura sobre o mar, onde um homem de capa de lã e barba espessa, de costas, finca uma vara de madeira numa fenda da pedra, com a cabeça de um cavalo virada para a terra e runas riscadas na haste; ao fundo, um navio comprido de vela quadrada aguarda na enseada, sob céu carregado de nuvens ao entardecer."
 fontes:
   - "Egils saga Skalla-Grímssonar, texto em nórdico antigo, capítulo 57, na edição disponível na internet"

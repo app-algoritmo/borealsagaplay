@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-20
 imagem: "/estatico/img/materias/hervor-tumulo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una joven guerrera de manto oscuro y casco, con una antorcha ante un túmulo de piedras rodeado de llamas azules en una isla azotada por el viento, con la figura pálida de un guerrero que surge del montículo a la luz de la luna"
 fontes:
   - "Autor desconocido, *Hervarar saga ok Heiðreks* (saga islandesa del siglo XIII, conservada en varias versiones)"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/thimeon-em-880-o-rei-luis-o-jovem-marcha-contra-os-vikings-do-escalda-a-debandada-do-acampamento-e-o-filho-do-rei-que-nao-voltou.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en vintermark med tynn snø i Wallonia, frankiske krigere til hest og til fots med skjold og spyd som angriper en vikingleir med telt og båter trukket opp på en elvebredd, vikinger med økser som løper i vill flukt, en konge i rød kappe og krone foran, bannere i vinden og grå røyk i lufta."
 fontes:
   - "Annaler fra tiden om krigene til Ludvig den yngre mot vikingene"

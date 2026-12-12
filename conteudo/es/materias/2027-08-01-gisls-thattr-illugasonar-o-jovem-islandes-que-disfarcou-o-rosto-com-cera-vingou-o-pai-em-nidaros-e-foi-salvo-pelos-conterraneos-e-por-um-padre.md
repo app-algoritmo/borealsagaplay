@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/gisls-thattr-illugasonar-o-jovem-islandes-com-cera-no-rosto-e-a-fuga-de-barco-em-nidaros.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un joven nórdico con el rostro marcado por cera endurecida saltando a un pequeño bote cargado de leña en una calle de río de una ciudad de madera noruega al amanecer, con un barquero bajo remando, un guerrero herido caído en la calle al fondo y un sacerdote con túnica oscura corriendo tras un grupo de hombres armados."
 fontes:
   - "Gísls þáttr Illugasonar, texto en nórdico antiguo disponible en heimskringla.no"

@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/styrbjarnar-thattr-svia-kappa-os-navios-queimados-e-o-rebanho-com-galhos-em-fyrisvellir.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um grande campo aberto ao amanhecer, com um enorme rebanho de bois e cavalos com feixes de galhos presos aos corpos correndo em tropel contra uma linha de guerreiros nórdicos de escudos redondos, navios de proa alta queimando ao fundo na margem de um rio e, em primeiro plano, um homem alto de chapéu largo e capa escura erguendo uma lança de junco."
 fontes:
   - "Styrbjarnar þáttr Svíakappa, texto em nórdico antigo disponível em heimskringla.no"

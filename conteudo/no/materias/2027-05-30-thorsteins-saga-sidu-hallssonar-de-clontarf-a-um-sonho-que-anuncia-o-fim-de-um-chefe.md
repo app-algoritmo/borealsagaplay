@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/thorsteins-saga-sidu-hallssonar-clontarf-e-os-sonhos.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en trebåt med høy stavn som ros over et grått hav i morgengry mot en kyst av mørke bergarter, med krigere med runde skjold som sitter på tofter og en mann i kappe som står i stavnen og ser mot land."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Þorsteins saga Síðu-Hallssonar»"

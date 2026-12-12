@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-19
 imagem: "/estatico/img/materias/alfablot-elfos.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre de capa empapada de nieve ante la puerta cerrada de una casa baja en un bosque al anochecer, con luz cálida en las rendijas, mientras una mujer con pañuelo habla desde detrás de la puerta y pequeñas luces pálidas flotan entre los árboles"
 fontes:
   - "Sigvatr Þórðarson, *Austrfaravísur* (poema escáldico del siglo XI, conservado en *Heimskringla* y en otras sagas)"

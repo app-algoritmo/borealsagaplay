@@ -6,7 +6,7 @@ natureza: "Mito ou lenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/os-nos-de-vento-a-corda-de-tres-nos-que-feiticeiros-do-norte-vendiam-a-marinheiros-o-desenho-de-olaus-magnus-e-os-versos-de-petter-dass.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um marinheiro de gorro numa praia rochosa do norte, recebendo de um feiticeiro de peles uma corda comprida com três nós; ao fundo, um pequeno barco de madeira com a vela ainda caída, e no céu, de um lado, nuvens cinzentas e uma faixa de vento em redemoinho."
 fontes:
   - "Northern Lights Route, Biblioteca da Universidade de Tromsø (ub.uit.no): «Myths – Satan in the North»"

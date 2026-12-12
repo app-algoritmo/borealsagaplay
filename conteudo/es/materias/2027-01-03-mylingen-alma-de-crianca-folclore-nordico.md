@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-03
 imagem: "/estatico/img/materias/mylingen-alma-crianca-estrada.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un camino de tierra solitario en Suecia, de noche, bajo la luna llena entre pinos y una niebla baja, con un viajero con un farol en la mano que mira hacia atrás y una pequeña figura pálida en camisón que surge al borde del camino; al fondo, las cruces de un cementerio de aldea con un muro de piedra y una iglesia de madera."
 fontes:
   - "Obras de referencia sobre «Myling» (nombre y etimología, el encuentro y el peso, remedios, contexto histórico, estudios de af Klintberg, Kvideland y Sehmsdorf, Pentikäinen y Simpson)"

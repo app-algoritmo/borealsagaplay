@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/mielikki-a-dona-da-floresta-na-tradicao-finlandesa-a-esposa-de-tapio-o-pedido-dos-cacadores-o-gado-nos-bosques-e-o-urso-criado-debaixo-de-um-abeto.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en finsk skog av gran og bjørk sent på sommeren, med gyllent lys mellom trærne, en høy, rolig kvinneskikkelse i grønn kjole, langt hår med blader og en kurv med røde bær ved en stor gran, en brun bjørneunge ved siden av henne, en elg i bakgrunnen og blåbærlyng på bakken."
 fontes:
   - "Oppslagsverk på engelsk, artikkel «Mielikki», om finsk mytologi"

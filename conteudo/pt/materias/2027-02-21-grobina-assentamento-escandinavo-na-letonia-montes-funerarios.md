@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-21
 imagem: "/estatico/img/materias/grobina-montes-funerarios.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma paisagem plana junto ao mar Báltico, com dezenas de pequenos montes cobertos de grama alinhados em campo aberto, uma colina com restos de um forte ao fundo e uma pedra com desenhos gravados em pé entre os montes."
 fontes:
   - "Obras de referência sobre \"Grobin\" (localização, escavações de Nerman, cemitérios, pedra decorada, Rimbert)"

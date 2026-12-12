@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-21
 imagem: "/estatico/img/materias/trow-monte-violino.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en gresskledd haug under månen, med en åpen dør i flanken lyst opp av et gyllent lys, der små skikkelser kommer ut og danser i ring til en fele spilt av en mann som sitter på torven; i bakgrunnen en krets av reiste steiner."
 fontes:
   - "Oppslagsverk om «Trow (folklore)» (beskrivelse, haugtrow og sjøtrow, etymologi, Haltadans, 1529)"

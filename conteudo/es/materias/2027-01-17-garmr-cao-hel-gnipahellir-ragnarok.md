@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-01-17
 imagem: "/estatico/img/materias/garmr-cao-hel-gnipahellir.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un enorme perro negro de pecho y hocico manchados de rojo, atado con una cadena gruesa ante la boca de una cueva de piedra, en un acantilado azotado por el viento, con la cabeza erguida y la boca abierta en un aullido; al fondo, un cielo de nubes bajas y un resplandor rojizo en el horizonte."
 fontes:
   - "Obras de referencia sobre «Garmr» (Grímnismál, Völuspá, Baldrs draumar, Gylfaginning; Fenrir; Cerbero; etimología)"

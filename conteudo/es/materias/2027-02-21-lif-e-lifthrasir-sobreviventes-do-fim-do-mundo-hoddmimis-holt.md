@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-21
 imagem: "/estatico/img/materias/lif-bosque-de-hoddmimir.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un bosque cubierto de nieve al amanecer, con dos figuras, un hombre y una mujer, abrigadas entre las gruesas raíces de un gran árbol y bebiendo el rocío de las hojas al primer sol, mientras a lo lejos el cielo se tiñe de rojo."
 fontes:
   - "Obras de referencia sobre «Líf and Lífþrasir» (pasajes de la Vafþrúðnismál y del Gylfaginning, nombres, interpretaciones de Larrington y Simek)"

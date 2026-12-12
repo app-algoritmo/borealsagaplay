@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-06-06
 imagem: "/estatico/img/materias/brattahlid-a-igreja-de-thjodhild-na-groenlandia.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en grønn skråning ved en fjord på Grønland, med en liten kirke med torvvegger og trekledd tak, en kirkegård rundt og, lenger bak, et langhus og beitende sauer, under en klar sommerhimmel og snødekte fjell i det fjerne."
 fontes:
   - "Engelsk Oppslagsverk om artikkelen «Brattahlíð»"

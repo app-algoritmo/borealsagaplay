@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/herr-mannelig-a-balada-sueca-da-mulher-do-monte-que-oferece-doze-cavalos-doze-moinhos-e-uma-espada-dourada-para-casar-com-um-cavaleiro.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en svensk skog i skumringen, med en ridder i blå kappe som står foran en mosegrodd høyde der en kvinnefigur med langt hår og mørk kjole tilbyr et forgylt sverd og en silkeskjorte, med hester i bakgrunnen og en klar måne."
 fontes:
   - "H. Aminson, Bidrag till Södermanlands äldre kulturhistoria, bd. I (1877), s. 21–23, og bd. 3 (1882)"

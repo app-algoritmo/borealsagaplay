@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-12
 imagem: "/estatico/img/materias/a-menina-de-egtved-uma-jovem-de-16-a-18-anos-enterrada-em-1370-a-c-num-caixao-de-carvalho-com-saia-de-cordoes-um-balde-de-bebida-e-as-cinzas-de-uma-crianca.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um monte funerário da Idade do Bronze na Jutlândia, no verão, com um caixão de tronco de carvalho aberto no centro de uma escavação; dentro, uma jovem de cabelo louro curto, blusa curta de lã e uma saia de cordões enrolada na cintura presa por um grande disco de bronze com espirais, sobre uma pele de boi; ao pé do caixão, um balde de casca de bétula e um pequeno embrulho de tecido."
 fontes:
   - "Lex.dk, «Egtvedpigen» (descoberta em 1921, roupas, bebida, criança, debate sobre o estrôncio)"

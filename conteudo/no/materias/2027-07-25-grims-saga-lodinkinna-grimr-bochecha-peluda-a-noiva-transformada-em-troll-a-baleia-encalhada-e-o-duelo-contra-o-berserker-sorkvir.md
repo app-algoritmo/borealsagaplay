@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-25
 imagem: "/estatico/img/materias/grims-saga-lodinkinna-grimr-bochecha-peluda-a-noiva-transformada-em-troll-a-baleia-encalhada-e-o-duelo-contra-sorkvir.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en steinete strand ved Gandvík under grå himmel, med en enorm hval strandet på steinene, en norrøn kriger med mørkt skjegg og den ene kinnet dekket av hår som står med en øks, to trollkvinner med mørk hud i silhuett ved en hule og en høystevnet båt på vannet."
 fontes:
   - "Gríms saga loðinkinna, islandsk sagnasaga (fornaldarsaga), i Guðni Jónsson og Bjarni Vilhjálmsson (red.), Fornaldarsögur Norðurlanda (Reykjavík, 1943–1944)"

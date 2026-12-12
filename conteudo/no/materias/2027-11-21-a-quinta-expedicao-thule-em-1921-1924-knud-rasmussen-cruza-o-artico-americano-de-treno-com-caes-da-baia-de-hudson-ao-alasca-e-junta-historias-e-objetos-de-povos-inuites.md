@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-11-21
 imagem: "/estatico/img/materias/a-quinta-expedicao-thule-em-1921-1924-knud-rasmussen-cruza-o-artico-americano-de-treno-com-caes-da-baia-de-hudson-ao-alasca-e-junta-historias-e-objetos-de-povos-inuites.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av tre personer i pelsklær som går ved siden av en slede trukket av mange hunder, på et flatt isfelt under en klar vinterhimmel, med en liten igloo i bakgrunnen, en person som skriver i en notatbok, en annen som holder en gjenstand av bein og et lavt hvitt land i horisonten."
 fontes:
   - "Wikipedia, oppslaget «Knud Rasmussen»"

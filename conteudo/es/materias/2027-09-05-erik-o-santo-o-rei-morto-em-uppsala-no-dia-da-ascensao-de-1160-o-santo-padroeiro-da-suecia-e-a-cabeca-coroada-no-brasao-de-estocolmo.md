@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/erik-o-santo-o-rei-morto-em-uppsala-no-dia-da-ascensao-de-1160-o-santo-padroeiro-da-suecia-e-a-cabeca-coroada-no-brasao-de-estocolmo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración del interior de una iglesia de madera y piedra en Uppsala en el siglo XII, en una mañana de primavera, con un rey de barba corta y manto rojo arrodillado ante un altar sencillo, una vela encendida y un sacerdote de espaldas; por la puerta abierta, al fondo, se ven jinetes de capa oscura que desmontan en el patio, y un caballo blanco espera solo junto a la puerta."
 fontes:
   - "Obras de referencia sobre «Eric IX of Sweden» (familia, reinado, leyenda, muerte en 1160, reliquias, estudio de los huesos, escudo de Estocolmo)"

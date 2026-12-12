@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-07
 imagem: "/estatico/img/materias/hlodskvida-godos-hunos.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de dos ejércitos en una llanura, uno de guerreros de cota de malla y escudos redondos, otro de jinetes arqueros con gorros de piel, frente a frente al borde de un bosque; en el centro, un jefe de capa roja levanta el brazo y, detrás de él, una joven guerrera con yelmo observa la escena."
 fontes:
   - "Obras de referencia sobre «Hlöðskviða» (argumento, Hervarar saga, manuscritos H y R, Christopher Tolkien, identificaciones históricas, tradiciones paralelas)"

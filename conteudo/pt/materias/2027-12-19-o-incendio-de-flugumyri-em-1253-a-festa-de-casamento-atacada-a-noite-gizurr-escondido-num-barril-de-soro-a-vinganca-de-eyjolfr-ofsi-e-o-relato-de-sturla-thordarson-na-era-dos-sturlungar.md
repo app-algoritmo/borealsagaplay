@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/o-incendio-de-flugumyri-em-1253-a-festa-de-casamento-atacada-a-noite-gizurr-escondido-num-barril-de-soro-a-vinganca-de-eyjolfr-ofsi-e-o-relato-de-sturla-thordarson-na-era-dos-sturlungar.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de uma grande fazenda islandesa de turfa e madeira à noite, com o telhado em chamas, homens de capas escuras com tochas no pátio coberto de neve, mulheres e convidados saindo pela porta e um grande barril de madeira aberto num canto com um homem escondido."
 fontes:
   - "Texto de referência sobre o incêndio de Flugumýri, com base na Íslendinga saga"

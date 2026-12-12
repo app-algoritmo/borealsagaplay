@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-21
 imagem: "/estatico/img/materias/selkie-foca-rochas.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una costa de rocas negras al atardecer, con una foca gris echada en una piedra a la orilla del agua y, al lado, una piel de foca dejada sobre la roca; al fondo, una joven de cabellos mojados mirando el mar."
 fontes:
   - "Obras de referencia sobre «Selkie» (nombre, variantes, Orkney, Unst, Islandia, islas Feroe, Sule Skerry, teorías)"

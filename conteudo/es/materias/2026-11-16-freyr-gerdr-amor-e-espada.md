@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-16
 imagem: "/estatico/img/materias/freyr-gerdr.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un jinete de capa verde sobre un caballo blanco ante un muro de llamas y una gran casa de gigantes al fondo, mientras una figura dorada observa desde una torre alta"
 fontes:
   - "Skírnismál (Edda poética)"

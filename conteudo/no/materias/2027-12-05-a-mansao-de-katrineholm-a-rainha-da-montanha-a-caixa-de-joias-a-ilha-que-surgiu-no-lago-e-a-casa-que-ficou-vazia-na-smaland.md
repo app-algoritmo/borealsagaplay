@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-05
 imagem: "/estatico/img/materias/a-mansao-de-katrineholm-a-rainha-da-montanha-a-caixa-de-joias-a-ilha-que-surgiu-no-lago-e-a-casa-que-ficou-vazia-na-smaland.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en gammel, mørk tømret herregård ved en foss i en svart elv i Sør-Sverige, med lukkede porter og forspikrede vinduer, en liten steinøy midt i en innsjø i skumringen, en robåt på land og en kvinne i lang kjole som står på stranda og holder et lite skrin i hendene."
 fontes:
   - "Herman Hofberg, Swedish Fairy Tales, engelsk oversettelse ved W. H. Myers (Project Gutenberg), fortellingen om herregården Katrineholm"

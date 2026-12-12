@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2028-01-16
 imagem: "/estatico/img/materias/farnham-em-893-eduardo-filho-de-alfredo-intercepta-o-exercito-dinamarques-carregado-de-butim-e-o-faz-fugir-pelo-tamisa.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un camino de tierra entre campos y bosques del sur de Inglaterra, un joven jefe sajón con manto azul y yelmo al frente de guerreros con escudos redondos y lanzas, daneses con cotas de malla soltando sacos y carretas de botín en el camino, ovejas y caballos asustados, un río ancho al fondo y un cielo de fin de tarde."
 fontes:
   - "Crónica anglosajona, entradas de los años 892 y 893"

@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-15
 imagem: "/estatico/img/materias/trelleborg-anel.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración aérea de una fortaleza vikinga circular de tierra y empalizada, con cuatro puertas en cruz y casas largas dispuestas en cuadrados, rodeada de campos verdes en Dinamarca"
 fontes:
   - "Museo Nacional de Dinamarca, excavaciones y datación por dendrocronología en Trelleborg"

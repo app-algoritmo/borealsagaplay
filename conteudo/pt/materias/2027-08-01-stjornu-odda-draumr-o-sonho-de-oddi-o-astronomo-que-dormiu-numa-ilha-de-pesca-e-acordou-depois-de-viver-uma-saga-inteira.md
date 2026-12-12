@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-08-01
 imagem: "/estatico/img/materias/stjornu-odda-draumr-o-astronomo-oddi-dormindo-em-flatey-e-o-sonho-do-rei-geirvidr.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um homem nórdico de meia-idade dormindo sob um abrigo de pedra e turfa numa pequena ilha de pesca na Islândia, de madrugada, com um céu cheio de estrelas, e acima dele, numa nuvem de sonho, um jovem rei de manto vermelho sobre um monte e um poeta ao seu lado, com navios de proa alta ao fundo no mar."
 fontes:
   - "Stjörnu-Odda draumr, em Þórhallur Vilmundarson e Bjarni Vilhjálmsson (eds.), Harðar saga, Íslenzk fornrit XIII (Reykjavík, 1991)"

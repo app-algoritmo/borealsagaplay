@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-03-14
 imagem: "/estatico/img/materias/floki-feno-e-gelo.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un hombre barbudo de capa oscura en la ladera de un fiordo al final del invierno, mirando un fiordo lleno de bloques de hielo; a su lado, una cabaña de turba, redes de pesca colgadas y un cuervo posado en una piedra; ovejas muertas en la nieve."
 fontes:
   - "Landnámabók (Libro de los asentamientos), según lo relata la Agencia Ambiental de Islandia (Umhverfisstofnun) sobre Vatnsfjörður"

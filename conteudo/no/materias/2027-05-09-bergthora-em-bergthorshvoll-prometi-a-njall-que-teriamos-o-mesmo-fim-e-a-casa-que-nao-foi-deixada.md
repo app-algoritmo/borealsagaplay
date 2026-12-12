@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-09
 imagem: "/estatico/img/materias/bergthora-ficamos-juntos.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en kvinne med flettet grått hår og mørkeblå kjole som står i døren til et stort hus av torv og tømmer i skumringen, med en gammel mann med hvitt skjegg ved siden av seg, og ser mot en gruppe menn med fakler i det fjerne, mens barn og tjenestepiker går rolig ut på den ene siden av huset."
 fontes:
   - "The Story of Burnt Njal, engelsk oversettelse av George Webbe Dasent (1861), i utgaven til Sacred Texts, kapittelet «Njal's Burning»"

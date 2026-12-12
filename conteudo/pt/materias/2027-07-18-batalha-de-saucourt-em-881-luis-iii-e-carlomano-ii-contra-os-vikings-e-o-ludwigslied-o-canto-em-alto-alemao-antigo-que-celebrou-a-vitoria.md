@@ -6,7 +6,7 @@ natureza: "História documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-18
 imagem: "/estatico/img/materias/batalha-de-saucourt-em-881-luis-iii-e-carlomano-ii-contra-os-vikings-e-o-ludwigslied-o-canto-em-alto-alemao-antigo-que-celebrou-a-vitoria.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um campo de batalha no norte da França carolíngia ao amanhecer, com cavaleiros francos de cotas de malha e estandartes avançando contra guerreiros nórdicos de escudos redondos, uma igreja de pedra ao fundo, terra revolvida e céu rosado."
 fontes:
   - "Annales Fuldenses (Anais de Fulda), registro do ano de 881"

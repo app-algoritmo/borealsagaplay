@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-13
 imagem: "/estatico/img/materias/fossegrim-violino.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un espíritu pálido de cabellos de agua blanca sentado en una piedra cubierta de musgo junto a una cascada al atardecer, tocando un violín, con un muchacho de granja arrodillado que lo escucha"
 fontes:
   - "Benjamin Thorpe, *Northern Mythology*, 1851-1852, volumen 2"

@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-09-05
 imagem: "/estatico/img/materias/magnus-eriksson-o-rei-eleito-aos-tres-anos-em-1319-a-compra-da-escania-por-34-mil-marcos-de-prata-o-fim-da-escravidao-em-1335-e-a-morte-no-naufragio-de-1374.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en forsamling utendørs på en fuktig mark i Sverige i juli, med hundrevis av menn i ullkapper i en ring rundt en stor flat stein, hvor en liten gutt i blå tunika løftes i armene til en mann med grått skjegg; i bakgrunnen telt, bundne hester og et enkelt flagg som blafrer i vinden."
 fontes:
   - "Oppslagsverk om «Magnus IV of Sweden» (fødsel i 1316, valget i 1319, Skåne i 1332, loven fra 1335, kroningen i 1336, korstoget i 1348, avsettelsen i 1364, død i 1374, tilnavnet Smek)"

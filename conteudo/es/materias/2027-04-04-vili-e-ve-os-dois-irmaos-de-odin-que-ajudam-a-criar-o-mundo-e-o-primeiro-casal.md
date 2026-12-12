@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-04
 imagem: "/estatico/img/materias/vili-e-ve-irmaos-de-odin.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de tres figuras altas con capa a la orilla del mar, una con capucha azul y dos con capas grises y marrones, ante dos troncos de árbol tumbados en la arena, con olas frías y un cielo de nubes al amanecer."
 fontes:
   - "Snorri Sturluson, Edda en prosa (Gylfaginning, sobre la creación del mundo y de Ask y Embla)"

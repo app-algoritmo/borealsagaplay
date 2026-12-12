@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-20
 imagem: "/estatico/img/materias/geirrod-ferro.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un dios barbudo de anchos hombros, con guantes de hierro, atrapando en el aire una barra de hierro incandescente en un salón de gigantes, con un gigante escondiéndose tras una columna de hierro y chispas naranjas por todas partes"
 fontes:
   - "Snorri Sturluson, *Edda en prosa* (*Skáldskaparmál*, relato de Thor en la casa de Geirrøðr, hacia 1220)"

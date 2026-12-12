@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-07-11
 imagem: "/estatico/img/materias/ogmundr-dyttr-e-gunnarr-helmingr-o-fugitivo-que-tomou-o-lugar-do-idolo-de-freyr-na-carroca-sueca-em-meio-a-nevasca.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un carro de madera tirado por un buey por un camino cubierto de nieve, en plena ventisca, con una figura de madera vestida con capa y adornos dorados sentada en el carro, una mujer muy abrigada caminando a su lado y montañas blancas al fondo, bajo un cielo gris."
 fontes:
   - "Ögmundar þáttr dytts ok Gunnars helmings, en la Óláfs saga Tryggvasonar en mesta"

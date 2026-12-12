@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-17
 imagem: "/estatico/img/materias/kotkel-e-a-familia-de-feiticeiros-das-hebridas-na-laxdaela-saga-o-afogamento-de-thordr-o-menino-que-morreu-de-repente-e-o-tumulo-dos-feiticeiros.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en grønn islandsk dal med en elv og torvgårder; i forgrunnen en mann i kappe, med en hest, som ser tilbake mot en gruppe væpnede menn som kommer ned skråningen; ved siden av ham løper en kvinne i sjal og to unge menn mot fjellene; i bakgrunnen en isolert steinhaug under en skyet himmel."
 fontes:
   - "Engelsk Wikipedia: «Laxdæla saga»"

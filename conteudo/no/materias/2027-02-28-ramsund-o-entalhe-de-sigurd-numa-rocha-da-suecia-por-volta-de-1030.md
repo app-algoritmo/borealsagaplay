@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-28
 imagem: "/estatico/img/materias/ramsund-entalhe-de-sigurd.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor, glatt grå berghåll i en bjørkeskog, med en slangeramme risset i en kurve og, inni den, innrissede scener: en mann ved et bål med fingeren i munnen, fugler over ham, en lastet hest og en falt kropp ved siden av et hode og smedverktøy."
 fontes:
   - "Oppslagsverk om \"Sigurd stones\" (oversikt, Ramsundsristningen, Gökstenen, Drävlestenen, andre steiner og bilder)"

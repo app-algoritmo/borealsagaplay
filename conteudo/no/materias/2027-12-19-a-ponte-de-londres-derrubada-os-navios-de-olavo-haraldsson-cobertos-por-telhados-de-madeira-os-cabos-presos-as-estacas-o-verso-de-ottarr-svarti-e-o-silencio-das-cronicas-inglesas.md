@@ -6,7 +6,7 @@ natureza: "Saga eller middelalderkilde"
 autor: "Paulo Fernando de Barros"
 data: 2027-12-19
 imagem: "/estatico/img/materias/a-ponte-de-londres-derrubada-os-navios-de-olavo-haraldsson-cobertos-por-telhados-de-madeira-os-cabos-presos-as-estacas-o-verso-de-ottarr-svarti-e-o-silencio-das-cronicas-inglesas.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en bred tømmerbro over en grå elv ved daggry, med langskip med høy forstavn under, tak av flettede kvister over dekkene, menn med hevede skjold som ror hardt, tykke tau festet til pelene og broen som begynner å helle, med trehus i bakgrunnen."
 fontes:
   - "Heimskringla, sagaen om Olav den hellige, den «sjette kampen» i London (utdrag i engelsk oversettelse)"

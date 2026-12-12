@@ -6,7 +6,7 @@ natureza: "Historia documentada"
 autor: "Paulo Fernando de Barros"
 data: 2027-02-14
 imagem: "/estatico/img/materias/tapecarias-de-overhogdal.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de un tejido largo y estrecho extendido sobre una mesa de museo, tejido en lana en franjas horizontales, con filas de figuras humanas estilizadas, caballos, ciervos, árboles y pequeñas casas, en tonos de rojo, azul y ocre desvaídos; al fondo, la ventana de una iglesia de madera sueca bajo la nieve."
 fontes:
   - "Obras de referencia sobre «Överhogdal tapestries» (hallazgo, secciones, recuento de figuras, datación, materiales, interpretaciones)"

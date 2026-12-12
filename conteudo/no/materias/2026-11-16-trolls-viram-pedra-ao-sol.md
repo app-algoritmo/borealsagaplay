@@ -6,7 +6,7 @@ natureza: "Myte eller legende"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-16
 imagem: "/estatico/img/materias/trolls-pedra-sol.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av tre store troll med lange neser og mosehår som løper over et fjell ved daggry, med de første solstrålene på ett av dem, hvis ene bein allerede ser ut som stein"
 fontes:
   - "Skandinaviske eventyrsamlinger fra 1800-tallet, som Norske Folkeeventyr av Asbjørnsen og Moe"

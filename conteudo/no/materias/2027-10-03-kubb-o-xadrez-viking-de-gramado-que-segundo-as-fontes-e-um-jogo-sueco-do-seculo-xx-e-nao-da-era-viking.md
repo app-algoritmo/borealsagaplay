@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-10-03
 imagem: "/estatico/img/materias/kubb-o-xadrez-viking-de-gramado-que-segundo-as-fontes-e-um-jogo-sueco-do-seculo-xx-e-nao-da-era-viking.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en grønn plen i skumringen, med to grupper mennesker på hver sin side av en rektangulær bane; mellom dem står trekubber på rad og, i midten, en større kubbe med utskåret krone, kongen, mens en kvinnelig spiller kaster en trekjepp som roterer i luften, og i bakgrunnen skimtes et lite steinhus fra Gotland."
 fontes:
   - "Life in Norway: «Kubb: Play Chess Like a Viking»"

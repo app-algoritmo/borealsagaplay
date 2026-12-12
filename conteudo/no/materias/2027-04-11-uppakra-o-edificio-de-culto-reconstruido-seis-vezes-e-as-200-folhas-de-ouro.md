@@ -6,7 +6,7 @@ natureza: "Dokumentert historie"
 autor: "Paulo Fernando de Barros"
 data: 2027-04-11
 imagem: "/estatico/img/materias/uppakra-o-edificio-do-culto.webp"
-imagem_credito: "Illustrasjon generert av KI"
+imagem_credito: "Illustrasjon"
 imagem_alt: "Illustrasjon av en stor tømmerhall med eikestolper på en skånsk åker ved daggry, med fire indre søyler synlige gjennom en åpen dør og bittesmå gullblad som glinser i jorden i forgrunnen."
 fontes:
   - "Engelsk Oppslagsverk om artiklene «Uppåkra» og «Uppåkra temple», for utgravingsdataene"

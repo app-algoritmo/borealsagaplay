@@ -6,7 +6,7 @@ natureza: "Saga o fuente medieval"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-14
 imagem: "/estatico/img/materias/njal-queima.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una gran casa de turba y madera en llamas de noche, en una llanura islandesa, con hombres armados en círculo y una figura saltando desde el tejado en llamas"
 fontes:
   - "*Brennu-Njáls saga*, la Saga de Njál el Quemado (finales del siglo XIII)"

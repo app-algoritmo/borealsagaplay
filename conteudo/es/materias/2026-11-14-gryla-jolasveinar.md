@@ -6,7 +6,7 @@ natureza: "Mito o leyenda"
 autor: "Paulo Fernando de Barros"
 data: 2026-11-14
 imagem: "/estatico/img/materias/gryla-jolasveinar.webp"
-imagem_credito: "Ilustración generada por IA"
+imagem_credito: "Ilustración"
 imagem_alt: "Ilustración de una troll encorvada de nariz grande a la puerta de una cueva nevada, rodeada de trece figuras con gorro rojo que espían una casa islandesa de tejado de turba, con la ventana encendida"
 fontes:
   - "Folclore islandés sobre Grýla, Leppalúði y los Jólasveinar, recogido en colecciones de cuentos"

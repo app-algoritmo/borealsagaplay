@@ -6,7 +6,7 @@ natureza: "Saga ou fonte medieval"
 autor: "Paulo Fernando de Barros"
 data: 2027-05-30
 imagem: "/estatico/img/materias/kjalnesinga-saga-bui-esja-e-o-templo-em-chamas.webp"
-imagem_credito: "Ilustração gerada por IA"
+imagem_credito: "Ilustração"
 imagem_alt: "Ilustração de um rapaz alto de pele clara, com um estilingue de couro na mão, parado diante de um templo de madeira em chamas à noite, com uma grande mulher-troll de cabelos longos e escuros atrás dele na encosta do monte, sob um céu cheio de faíscas."
 fontes:
   - "Obras de referência em inglês, artigo \"Kjalnesinga saga\", e comentário em blog sobre a saga"
