@@ -285,7 +285,7 @@
   function ferramentaMapa(box) {
     var CROP = { y0: 225, h: 180 }, W0 = VB.w * VB.k, H0 = CROP.h * VB.k, Y0 = (CROP.y0 - VB.y) * VB.k;
     var paises = PAISES.map(function (c) { return '<text class="pais" data-t="' + c[3] + '" x="' + ((projX(c[0]) - VB.x) * VB.k) + '" y="' + ((projY(c[1]) - VB.y) * VB.k) + '">' + esc(c[2][IDX]) + '</text>'; }).join('');
-    box.innerHTML = '<p class="of-ajuda">' + esc(TX.toque) + '</p><div class="of-mapa of-cheio"><svg id="of-svg" viewBox="0 ' + Y0 + ' ' + W0 + ' ' + H0 + '" preserveAspectRatio="xMidYMid slice" role="img" aria-label="' + esc(TX.hub[3][2]) + '"><g transform="scale(' + VB.k + ') translate(-' + VB.x + ' -' + VB.y + ')"><path class="terra" d=""></path></g><g class="paises">' + paises + '</g><g class="pins"></g></svg></div><div class="of-sel"></div>';
+    box.innerHTML = '<div class="of-mapa of-cheio"><svg id="of-svg" viewBox="0 ' + Y0 + ' ' + W0 + ' ' + H0 + '" preserveAspectRatio="xMidYMid slice" role="img" aria-label="' + esc(TX.hub[3][2]) + '"><g transform="scale(' + VB.k + ') translate(-' + VB.x + ' -' + VB.y + ')"><path class="terra" d=""></path></g><g class="paises">' + paises + '</g><g class="pins"></g></svg></div><div class="of-sel"></div>';
     var mapa = box.querySelector('.of-mapa'), svg = box.querySelector('svg');
     function ajustar() {
       var W = document.documentElement.clientWidth, vh = window.innerHeight, pequeno = W < 700, H;
