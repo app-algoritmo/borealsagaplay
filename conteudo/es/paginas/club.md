@@ -95,7 +95,7 @@ cl:
     ia_titulo: 'Retrato vikingo'
     ia_txt: 'Los miembros del Club crean retratos con el estilo, el casco, el arma y el reino que elijan. ¿Más? Compra créditos sueltos.'
     ia_abrir: "Abrir el Retrato vikingo"
-    ia_aceite: 'Tengo 18 años o más, o soy responsable de la persona de la foto, y puedo usarla. La foto se envía a Google para crear el retrato y no la guardamos. El retrato terminado se guarda en tu cuenta.'
+    ia_aceite: 'Tengo 18 años o más, o soy responsable de la persona de la foto, y puedo usarla. No guardamos la foto. El retrato terminado se guarda en tu cuenta.'
     ia_gerar: 'Crear retrato'
     ia_gerando: 'Creando el retrato... tarda hasta un minuto.'
     ia_pronto: '¡Listo! Tu retrato vikingo:'

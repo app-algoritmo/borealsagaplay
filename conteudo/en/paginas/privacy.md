@@ -36,7 +36,7 @@ We do not process sensitive data and we do not sell personal data.
 
 **Boreal Club and credits.** If you subscribe to the Club or buy credits, Stripe processes the payment as its own controller, under Stripe's privacy policy; we do not see or store your card. In our database, tied to your album account, we keep the Stripe customer and subscription identifiers, the plan, the subscription status, the period dates, the credit balance and the record of purchases.
 
-**Viking Portrait.** To create the portrait, the photo you choose is shrunk on your device and sent to Google, our image-processing service provider, only to generate the result. We do not keep the original photo. Your most recent portraits, up to 8, stay in your account and you can delete them any time; usage records are kept for a few days. The photo is sent because you choose it, and this depends on your consent. Google processes the data under its own terms.
+**Viking Portrait.** To create the portrait, the photo you choose is shrunk on your device and used only to generate the result. We do not keep the original photo. Your most recent portraits, up to 8, stay in your account and you can delete them any time; usage records are kept for a few days.
 
 ## 3. Why we use it and on what legal basis
 
@@ -52,7 +52,7 @@ Google (Analytics and AdSense) acts as an independent controller of the data it 
 
 We do not hand the subscriber list to advertisers or to anyone else.
 
-Stripe (payments) and Google (image processing for the Viking Portrait) process data outside Norway, including in the United States. See the next section.
+Stripe (payments) processes data outside Norway, including in the United States. See the next section.
 
 ## 5. International transfers
 

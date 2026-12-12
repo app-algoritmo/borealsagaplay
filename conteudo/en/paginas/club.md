@@ -95,7 +95,7 @@ cl:
     ia_titulo: 'Viking Portrait'
     ia_txt: 'Club members make portraits with the style, helmet, weapon and realm they choose. Want more? Buy extra credits.'
     ia_abrir: "Open the Viking Portrait"
-    ia_aceite: 'I am 18 or older, or I am responsible for the person in the photo, and I may use it. The photo is sent to Google to create the portrait and is not stored by us. The finished portrait is saved in your account.'
+    ia_aceite: 'I am 18 or older, or I am responsible for the person in the photo, and I may use it. The photo is not stored by us. The finished portrait is saved in your account.'
     ia_gerar: 'Create portrait'
     ia_gerando: 'Creating the portrait... this takes up to a minute.'
     ia_pronto: 'Done! Your Viking portrait:'

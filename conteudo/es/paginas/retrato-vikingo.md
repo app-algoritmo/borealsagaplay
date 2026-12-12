@@ -50,7 +50,7 @@ rt:
     ia_r_niflheim: Niflheim (el mundo de la niebla)
     ia_titulo: 'Retrato vikingo'
     ia_txt: 'Elige una foto, el estilo, el casco, el arma y el reino, y la persona se convierte en un guerrero o una guerrera vikinga.'
-    ia_aceite: Tengo 18 años o más, o soy responsable de la persona de la foto, y puedo usarla. La foto se envía a Google para crear el retrato y no la guardamos. El retrato terminado se guarda en tu cuenta.
+    ia_aceite: Tengo 18 años o más, o soy responsable de la persona de la foto, y puedo usarla. No guardamos la foto. El retrato terminado se guarda en tu cuenta.
     ia_gerar: Crear retrato
     ia_gerando: Creando el retrato... tarda hasta un minuto.
     ia_pronto: '¡Listo! Tu retrato vikingo:'

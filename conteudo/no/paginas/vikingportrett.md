@@ -50,7 +50,7 @@ rt:
     ia_r_niflheim: Niflheim (tåkens verden)
     ia_titulo: 'Vikingportrett'
     ia_txt: 'Velg et bilde, stil, hjelm, våpen og rike, så blir personen en vikingkriger.'
-    ia_aceite: Jeg er 18 år eller eldre, eller har ansvar for personen på bildet, og kan bruke det. Bildet sendes til Google for å lage portrettet og lagres ikke av oss. Det ferdige portrettet lagres på kontoen din.
+    ia_aceite: Jeg er 18 år eller eldre, eller har ansvar for personen på bildet, og kan bruke det. Bildet lagres ikke av oss. Det ferdige portrettet lagres på kontoen din.
     ia_gerar: Lag portrett
     ia_gerando: Lager portrettet ... det tar opptil ett minutt.
     ia_pronto: 'Ferdig! Viking-portrettet ditt:'

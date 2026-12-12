@@ -36,7 +36,7 @@ No tratamos datos sensibles y no vendemos datos personales.
 
 **Club Boreal y créditos.** Si te suscribes al Club o compras créditos, Stripe procesa el pago como responsable propio, según la política de privacidad de Stripe; nosotros no vemos ni guardamos la tarjeta. En nuestra base de datos, ligados a la cuenta del álbum, quedan el identificador de cliente y de suscripción de Stripe, el plan, el estado de la suscripción, las fechas del periodo, el saldo de créditos y el registro de compras.
 
-**Retrato vikingo.** Para crear el retrato, la foto que eliges se reduce en tu dispositivo y se envía a Google, nuestro proveedor de procesamiento de imágenes, solo para generar el resultado. No guardamos la foto original. En tu cuenta quedan los retratos más recientes, hasta 8, y puedes borrarlos cuando quieras; los registros de uso se conservan unos pocos días. La foto se envía porque tú la eliges y depende de tu consentimiento. Google trata los datos según sus propios términos.
+**Retrato vikingo.** Para crear el retrato, la foto que eliges se reduce en tu dispositivo y se usa solo para generar el resultado. No guardamos la foto original. En tu cuenta quedan los retratos más recientes, hasta 8, y puedes borrarlos cuando quieras; los registros de uso se conservan unos pocos días.
 
 ## 3. Para qué los usamos y con qué base jurídica
 
@@ -52,7 +52,7 @@ Google (Analytics y AdSense) actúa como responsable independiente de los datos 
 
 No entregamos la lista de suscriptores a anunciantes ni a nadie más.
 
-Stripe (pagos) y Google (procesamiento de imágenes del Retrato vikingo) tratan datos fuera de Noruega, incluido Estados Unidos. Consulta la sección siguiente.
+Stripe (pagos) trata datos fuera de Noruega, incluido Estados Unidos. Consulta la sección siguiente.
 
 ## 5. Transferencias internacionales
 
