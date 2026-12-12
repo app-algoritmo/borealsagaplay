@@ -263,22 +263,56 @@
     ['saami', 569, 232, '\\bsami|\\bsaami|sapmi|samisk|lapon|laplan|lappland|lapland|noaidi', ['Sápmi', 'Sápmi', 'Sápmi', 'Sápmi']],
     ['finland', 569, 276, 'finl[aâ]nd|finland|suomi|karel|kven|finlandes|finlandesa|finlandesa', ['Finlândia', 'Finland', 'Finland', 'Finlandia']]
   ];
+  /* países: lon, lat, nomes pt/en/no/es, tamanho relativo */
+  var PAISES = [
+    [9.6, 61.6, ['Noruega', 'Norway', 'Norge', 'Noruega'], 1], [15.8, 62.6, ['Suécia', 'Sweden', 'Sverige', 'Suecia'], 1],
+    [26.2, 64.6, ['Finlândia', 'Finland', 'Finland', 'Finlandia'], 1], [8.3, 57.7, ['Dinamarca', 'Denmark', 'Danmark', 'Dinamarca'], .75],
+    [-19, 67.2, ['Islândia', 'Iceland', 'Island', 'Islandia'], 1], [-41, 69, ['Groenlândia', 'Greenland', 'Grønland', 'Groenlandia'], 1.1],
+    [-9.6, 54.6, ['Irlanda', 'Ireland', 'Irland', 'Irlanda'], .7], [-4.4, 57.0, ['Reino Unido', 'United Kingdom', 'Storbritannia', 'Reino Unido'], .8],
+    [2.6, 46.8, ['França', 'France', 'Frankrike', 'Francia'], 1], [10.3, 51.2, ['Alemanha', 'Germany', 'Tyskland', 'Alemania'], 1],
+    [19.6, 52.1, ['Polônia', 'Poland', 'Polen', 'Polonia'], 1], [-3.2, 40.8, ['Espanha', 'Spain', 'Spania', 'España'], 1],
+    [-8.4, 39.4, ['Portugal', 'Portugal', 'Portugal', 'Portugal'], .6], [12.6, 42.6, ['Itália', 'Italy', 'Italia', 'Italia'], .9],
+    [31.5, 49.2, ['Ucrânia', 'Ukraine', 'Ukraina', 'Ucrania'], 1], [40, 60.4, ['Rússia', 'Russia', 'Russland', 'Rusia'], 1.1],
+    [24.6, 57.2, ['Bálticos', 'Baltics', 'Baltikum', 'Bálticos'], .7], [34, 39.2, ['Turquia', 'Türkiye', 'Tyrkia', 'Turquía'], 1],
+    [22, 39.2, ['Grécia', 'Greece', 'Hellas', 'Grecia'], .7], [25, 45.8, ['Romênia', 'Romania', 'Romania', 'Rumanía'], .8]
+  ];
+  var SHIP = '<path class="mastro" d="M0 -16V2"/><path class="vela" d="M-7 -14.500Q0 -12 7 -14.500L5.500 -2Q0 -0.500 -5.500 -2Z"/><path class="listra" d="M-2.300 -13.600V-1.300M2.300 -13.600V-1.300"/>' +
+    '<path class="casco" d="M-13 0.500C-14 -3 -12 -6.500 -9.500 -6.500C-10.500 -3.500 -9.500 -0.800 -8 0.500H8C9.500 -0.800 10.500 -3.500 9.500 -6.500C12 -6.500 14 -3 13 0.500C11 6 6.500 8 0 8C-6.500 8 -11 6 -13 0.500Z"/>' +
+    '<circle class="esc" cx="-6" cy="3" r="1.500"/><circle class="esc" cx="-2" cy="3.400" r="1.500"/><circle class="esc" cx="2" cy="3.400" r="1.500"/><circle class="esc" cx="6" cy="3" r="1.500"/>' +
+    '<path class="onda" d="M-13 10.500q3.250 -3 6.500 0t6.500 0t6.500 0t6.500 0"/>';
+  function projX(lon) { return 500.174 + 2.78157 * lon; }
+  function projY(lat) { return 500.4525 - 159.6604 * Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360)); }
   function ferramentaMapa(box) {
-    box.innerHTML = '<p class="of-ajuda">' + esc(TX.toque) + '</p><div class="of-mapa"><svg id="of-svg" viewBox="0 0 ' + VB.w * VB.k + ' ' + VB.h * VB.k + '" role="img" aria-label="' + esc(TX.hub[3][2]) + '"><g transform="scale(' + VB.k + ') translate(-' + VB.x + ' -' + VB.y + ')"><path class="terra" d=""></path></g><g class="pins"></g></svg></div><div class="of-sel"></div>';
+    var CROP = { y0: 225, h: 180 }, W0 = VB.w * VB.k, H0 = CROP.h * VB.k, Y0 = (CROP.y0 - VB.y) * VB.k;
+    var paises = PAISES.map(function (c) { return '<text class="pais" data-t="' + c[3] + '" x="' + ((projX(c[0]) - VB.x) * VB.k) + '" y="' + ((projY(c[1]) - VB.y) * VB.k) + '">' + esc(c[2][IDX]) + '</text>'; }).join('');
+    box.innerHTML = '<p class="of-ajuda">' + esc(TX.toque) + '</p><div class="of-mapa of-cheio"><svg id="of-svg" viewBox="0 ' + Y0 + ' ' + W0 + ' ' + H0 + '" preserveAspectRatio="xMidYMid slice" role="img" aria-label="' + esc(TX.hub[3][2]) + '"><g transform="scale(' + VB.k + ') translate(-' + VB.x + ' -' + VB.y + ')"><path class="terra" d=""></path></g><g class="paises">' + paises + '</g><g class="pins"></g></svg></div><div class="of-sel"></div>';
+    var mapa = box.querySelector('.of-mapa'), svg = box.querySelector('svg');
+    function ajustar() {
+      var W = document.documentElement.clientWidth, vh = window.innerHeight, pequeno = W < 700, H;
+      mapa.style.marginLeft = '0px'; mapa.style.marginLeft = (-box.getBoundingClientRect().left) + 'px'; mapa.style.width = W + 'px';
+      H = pequeno ? W / (W0 / H0) : Math.max(Math.min(W / (W0 / H0), vh * .92), W / 1.9);
+      svg.style.height = Math.round(H) + 'px'; svg.setAttribute('preserveAspectRatio', pequeno ? 'xMidYMid meet' : 'xMidYMid slice');
+      var u = Math.max(W / W0, H / H0), navio = Math.max(.8, Math.min(38, Math.max(26, W * .023)) / (26 * u)), fonte = Math.max(10, Math.min(16, W * .0115));
+      svg.querySelectorAll('.nav').forEach(function (n) { n.setAttribute('transform', 'scale(' + navio + ')'); });
+      svg.querySelectorAll('.hit').forEach(function (n) { var r = 17 * navio; n.setAttribute('x', -r); n.setAttribute('y', -r); n.setAttribute('width', 2 * r); n.setAttribute('height', 2 * r); });
+      svg.querySelectorAll('.of-pin text').forEach(function (n) { n.style.fontSize = (15 / u) + 'px'; n.style.strokeWidth = (3.500 / u) + 'px'; n.setAttribute('y', 22 * navio); });
+      svg.querySelectorAll('.pais').forEach(function (n) { n.style.fontSize = (fonte * (+n.getAttribute('data-t')) / u) + 'px'; n.style.strokeWidth = (3 / u) + 'px'; });
+    }
     fetch('/g/mapa-terra.txt').then(function (r) { return r.text(); }).then(function (d) { box.querySelector('.terra').setAttribute('d', d); }).catch(function () {});
     catalogo(function (it) {
       var idx = it.map(function (x) { return { x: x, n: norm(x.t + ' ' + (x.r || '')) }; });
       var g = box.querySelector('.pins'), sel = box.querySelector('.of-sel'), h = '';
       var fx = PINS.map(function (p) { var re = new RegExp(p[3]); return { p: p, lista: idx.filter(function (e) { return re.test(e.n); }).map(function (e) { return e.x; }) }; }).filter(function (o) { return o.lista.length; });
-      fx.forEach(function (o, i) { var cx = (o.p[1] - VB.x) * VB.k, cy = (o.p[2] - VB.y) * VB.k; h += '<g class="of-pin" tabindex="0" role="button" data-i="' + i + '" aria-label="' + esc(o.p[4][IDX] + ': ' + TX.hist(o.lista.length)) + '"><circle cx="' + cx + '" cy="' + cy + '" r="8"></circle><text x="' + (cx + 13) + '" y="' + (cy + 5) + '">' + esc(o.p[4][IDX]) + '</text></g>'; });
-      g.innerHTML = h;
+      fx.forEach(function (o, i) { var cx = (o.p[1] - VB.x) * VB.k, cy = (o.p[2] - VB.y) * VB.k; h += '<g class="of-pin" tabindex="0" role="button" data-i="' + i + '" aria-label="' + esc(o.p[4][IDX] + ': ' + TX.hist(o.lista.length)) + '" transform="translate(' + cx + ' ' + cy + ')"><rect class="hit"></rect><g class="barco" style="animation-delay:-' + ((i * 0.7) % 4).toFixed(1) + 's"><g class="nav">' + SHIP + '</g></g><text text-anchor="middle" x="0" y="22">' + esc(o.p[4][IDX]) + '</text></g>'; });
+      g.innerHTML = h; ajustar();
       function abrir(i) {
         var o = fx[i]; g.querySelectorAll('.of-pin').forEach(function (n) { n.classList.toggle('on', +n.getAttribute('data-i') === i); });
-        sel.innerHTML = '<h2 class="of-h">' + esc(o.p[4][IDX]) + ' · ' + esc(TX.hist(o.lista.length)) + '</h2><ul class="of-lista">' + o.lista.slice(0, 14).map(function (x) { return '<li><a href="' + esc(x.u) + '">' + esc(x.t) + '<small>' + esc(x.r || '') + '</small></a></li>'; }).join('') + '</ul>' + (o.lista.length > 14 ? '<p class="of-ajuda">' + esc(TX.mais(o.lista.length - 14)) + '</p>' : '');
+        sel.innerHTML = '<h2 class="of-h">' + esc(o.p[4][IDX]) + ' · ' + esc(TX.hist(o.lista.length)) + '</h2><ul class="of-lista">' + o.lista.slice(0, 14).map(function (x) { return '<li><a href="' + esc(x.u) + '">' + esc(x.t) + '<small>' + esc(x.r || '') + '</small></a></li>'; }).join('') + '</ul>' + (o.lista.length > 14 ? '<p class="of-ajuda">' + esc(TX.mais(o.lista.length - 14)) + '</p>' : '')
         sel.scrollIntoView && sel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       }
       g.querySelectorAll('.of-pin').forEach(function (n) { n.onclick = function () { abrir(+n.getAttribute('data-i')); }; n.onkeydown = function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); abrir(+n.getAttribute('data-i')); } }; });
     });
+    ajustar(); window.addEventListener('resize', ajustar);
   }
 
   /* ---------- linha do tempo ---------- */

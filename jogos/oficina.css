@@ -103,3 +103,21 @@
 .rt-ac{margin-top:18px}
 .rt-ini{text-align:center;margin:10px 0}
 .rt-ini[hidden],.rt-ed[hidden],.rt-erro[hidden]{display:none}
+
+/* mapa em tela cheia, com barcos vikings */
+.of-mapa.of-cheio{border-radius:0;border-left:0;border-right:0;margin-top:14px;max-width:none}
+.of-mapa.of-cheio svg{width:100%;height:auto}
+.of-mapa .pais{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-anchor:middle;fill:#6b4a1b;opacity:.78;paint-order:stroke;stroke:#f1e4b8;pointer-events:none}
+.of-pin .hit{fill:transparent;stroke:none}
+.of-pin .barco{transform-box:fill-box;transform-origin:50% 90%;animation:of-bal 4s ease-in-out infinite}
+@keyframes of-bal{0%,100%{transform:translateY(0) rotate(-2.500deg)}50%{transform:translateY(-1.200px) rotate(2.500deg)}}
+.of-pin .casco{fill:#6b3414;stroke:#fff;stroke-width:1.300;stroke-linejoin:round}
+.of-pin .mastro{fill:none;stroke:#3a1c0a;stroke-width:1.300;stroke-linecap:round}
+.of-pin .vela{fill:#c9302c;stroke:#fff;stroke-width:1.100;stroke-linejoin:round}
+.of-pin .listra{fill:none;stroke:#fff;stroke-width:1.600;opacity:.9}
+.of-pin .esc{fill:#f5a800;stroke:#3a1c0a;stroke-width:.5}
+.of-pin .onda{fill:none;stroke:#fff;stroke-width:1.300;stroke-linecap:round;opacity:.85}
+.of-pin:hover .vela,.of-pin:focus .vela,.of-pin.on .vela{fill:#f5a800}
+.of-pin:hover .barco,.of-pin.on .barco{animation-duration:2s}
+.of-pin .nav{transition:transform .15s}
+@media (prefers-reduced-motion:reduce){.of-pin .barco{animation:none}}
