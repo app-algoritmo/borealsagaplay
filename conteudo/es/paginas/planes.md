@@ -18,7 +18,7 @@ pl:
     - 'Taller vikingo: runas, nombre vikingo, dioses, mapa y línea de tiempo'
     - Desafío del día, racha y marcador semanal
     - Boletín gratuito con nuevas historias
-    - Retrato vikingo con IA con créditos sueltos
+    - Retrato vikingo con créditos sueltos
     - Con anuncios discretos
     botao: Empezar a jugar
   mensal:
@@ -28,7 +28,7 @@ pl:
     sub: 'Todo lo del plan gratis, y además:'
     itens:
     - Sin anuncios
-    - 'Retrato vikingo gratis, 1 al día: tu foto se convierte en un guerrero, con el casco, el arma y el reino que elijas'
+    - 'Retrato vikingo gratis: tu foto se convierte en un guerrero, con el casco, el arma y el reino que elijas'
     - 4 sobres de cromos al día (+1 cada día)
     - Certificado imprimible con tu nombre vikingo
     - Hasta 4 jugadores de la familia, cada uno con su álbum

@@ -48,4 +48,4 @@ Cada correo lleva un enlace de baja al pie. Si lo prefieres, escribe a post@bore
 
 ## ¿Quieres ir más allá del boletín?
 
-El plan gratuito ya es completo, y el Club Boreal añade el sitio sin anuncios, el Retrato vikingo con IA y más. [Compara los planes](/es/planes/).
+El plan gratuito ya es completo, y el Club Boreal añade el sitio sin anuncios, el Retrato vikingo y más. [Compara los planes](/es/planes/).

@@ -48,4 +48,4 @@ Todo e-mail traz no fim um link de cancelamento. Se preferir, escreva para post@
 
 ## Quer ir além da newsletter?
 
-O plano gratuito já é completo, e o Clube Boreal acrescenta o site sem anúncios, o Retrato Viking por IA e mais. [Compare os planos](/pt/planos/).
+O plano gratuito já é completo, e o Clube Boreal acrescenta o site sem anúncios, o Retrato Viking e mais. [Compare os planos](/pt/planos/).

@@ -29,7 +29,7 @@ cl:
   convite: Invitasjonskode
   convite_dica: 'Testen er lukket: bruk koden du har fått.'
   comecar: Start 7 dager gratis
-  nota_teste: Ingenting trekkes de første 7 dagene. Deretter 59 kr i måneden eller 590 kr i året, til du sier opp. Si opp når du vil. Kortbetaling via Stripe.
+  nota_teste: Ingenting trekkes de første 7 dagene. Deretter fornyes abonnementet til du sier opp. Si opp når du vil. Kortbetaling via Stripe.
   membro_titulo: Du er med i Boreal-klubben
   gerenciar: Administrer abonnement
   ok_titulo: Alt klart!
@@ -37,7 +37,7 @@ cl:
   em_preparacao: Under arbeid
   beneficios:
   - icone: ᚠ
-    titulo: Viking-portrett med KI
+    titulo: Vikingportrett
     texto: Bildet ditt blir til en ekte vikingkriger, bare for medlemmer.
   - icone: ᚢ
     titulo: Ekstra kortpakker
@@ -92,8 +92,8 @@ cl:
     ia_r_jotunheim: 'Jotunheim (jotnenes land)'
     ia_r_muspelheim: 'Muspelheim (ildens rike)'
     ia_r_niflheim: 'Niflheim (tåkens verden)'
-    ia_titulo: 'Viking-portrett med KI'
-    ia_txt: "Klubbmedlemmer lager ett portrett om dagen, med stil, hjelm, våpen og rike etter eget valg. Vil du ha flere? Kjøp ekstra kreditter."
+    ia_titulo: 'Vikingportrett'
+    ia_txt: 'Klubbmedlemmer lager portretter med stil, hjelm, våpen og rike etter eget valg. Vil du ha flere? Kjøp ekstra kreditter.'
     ia_abrir: "Åpne Viking-portrettet"
     ia_aceite: 'Jeg er 18 år eller eldre, eller har ansvar for personen på bildet, og kan bruke det. Bildet sendes til Google for å lage portrettet og lagres ikke av oss. Det ferdige portrettet lagres på kontoen din.'
     ia_gerar: 'Lag portrett'
@@ -107,8 +107,8 @@ cl:
     ia_limite: 'Du har allerede laget dagens portrett. Kom tilbake i morgen!'
     ia_global: 'Mange lager portretter akkurat nå. Prøv igjen i morgen.'
     ia_foto_inv: 'Vi kunne ikke bruke det bildet. Prøv et annet (JPG eller PNG).'
-    ia_bloqueado: 'KI-en klarte ikke å lage dette portrettet. Prøv et annet bilde med tydelig ansikt.'
-    ia_indisp: 'KI-portrettet er ikke tilgjengelig ennå.'
+    ia_bloqueado: 'Portrettet kunne ikke lages. Prøv et annet bilde med tydelig ansikt.'
+    ia_indisp: 'Portrettet er ikke tilgjengelig ennå.'
     cert_rotulo: 'Medlemsdiplom: skriv vikingnavnet'
     cert_botao: 'Åpne diplomet'
     cert_popup: 'Nettleseren blokkerte vinduet. Tillat popup-vinduer for denne siden og prøv igjen.'

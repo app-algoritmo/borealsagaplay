@@ -18,7 +18,7 @@ rt:
   enviado_txt: Vi har sendt en innloggingslenke. Åpne meldingen på denne enheten og trykk på lenken. Finner du den ikke, sjekk søppelpostmappen.
   conta: Konto
   sair: Logg ut
-  lead: Ta en selfie eller last opp et bilde for å lage vikingbildet ditt. Klubbmedlemmer får ett om dagen, og alle kan kjøpe ekstra kreditter.
+  lead: Ta en selfie eller last opp et bilde for å lage vikingbildet ditt. Klubbmedlemmer får gratis portretter, og alle kan kjøpe ekstra kreditter.
   js:
     erro_email: Denne e-postadressen ser ikke gyldig ut. Sjekk den og prøv igjen.
     erro_aceite: For å logge inn må du krysse av for samtykke.
@@ -48,8 +48,8 @@ rt:
     ia_r_jotunheim: Jotunheim (jotnenes land)
     ia_r_muspelheim: Muspelheim (ildens rike)
     ia_r_niflheim: Niflheim (tåkens verden)
-    ia_titulo: Viking-portrett med KI
-    ia_txt: Velg et bilde, stil, hjelm, våpen og rike, så gjør KI personen om til en vikingkriger.
+    ia_titulo: 'Vikingportrett'
+    ia_txt: 'Velg et bilde, stil, hjelm, våpen og rike, så blir personen en vikingkriger.'
     ia_aceite: Jeg er 18 år eller eldre, eller har ansvar for personen på bildet, og kan bruke det. Bildet sendes til Google for å lage portrettet og lagres ikke av oss. Det ferdige portrettet lagres på kontoen din.
     ia_gerar: Lag portrett
     ia_gerando: Lager portrettet ... det tar opptil ett minutt.
@@ -62,11 +62,11 @@ rt:
     ia_limite: Du har allerede laget dagens portrett. Kom tilbake i morgen!
     ia_global: Mange lager portretter akkurat nå. Prøv igjen i morgen.
     ia_foto_inv: Vi kunne ikke bruke det bildet. Prøv et annet (JPG eller PNG).
-    ia_bloqueado: KI-en klarte ikke å lage dette portrettet. Prøv et annet bilde med tydelig ansikt.
-    ia_indisp: KI-portrettet er ikke tilgjengelig ennå.
+    ia_bloqueado: 'Portrettet kunne ikke lages. Prøv et annet bilde med tydelig ansikt.'
+    ia_indisp: 'Portrettet er ikke tilgjengelig ennå.'
     saldo_gratis_sim: 'Dagens gratisportrett: tilgjengelig'
     saldo_gratis_nao: 'Dagens gratisportrett: allerede brukt'
-    saldo_nao_membro: Klubbmedlemmer får ett gratis portrett om dagen.
+    saldo_nao_membro: 'Klubbmedlemmer får gratis portretter.'
     saldo_creditos: 'Kreditter:'
     ver_planos: Se planene
     ia_limite_membro: Du har allerede laget dagens gratisportrett. Bruk en kreditt eller kom tilbake i morgen!

@@ -29,7 +29,7 @@ cl:
   convite: Invitation code
   convite_dica: 'The test is closed: use the code you were given.'
   comecar: Start 7 days free
-  nota_teste: Nothing is charged during the first 7 days. After that, 59 NOK a month or 590 NOK a year, until you cancel. Cancel any time. Card payment, through Stripe.
+  nota_teste: Nothing is charged during the first 7 days. After that, the subscription renews until you cancel. Cancel any time. Card payment, through Stripe.
   membro_titulo: You are in the Boreal Club
   gerenciar: Manage subscription
   ok_titulo: All set!
@@ -37,7 +37,7 @@ cl:
   em_preparacao: In preparation
   beneficios:
   - icone: ᚠ
-    titulo: AI Viking Portrait
+    titulo: Viking Portrait
     texto: Your photo turned into a true Viking warrior, for members only.
   - icone: ᚢ
     titulo: Extra card packs
@@ -92,8 +92,8 @@ cl:
     ia_r_jotunheim: 'Jotunheim (land of the giants)'
     ia_r_muspelheim: 'Muspelheim (realm of fire)'
     ia_r_niflheim: 'Niflheim (world of mist)'
-    ia_titulo: 'AI Viking Portrait'
-    ia_txt: "Club members make 1 portrait a day, with the style, helmet, weapon and realm they choose. Want more? Buy extra credits."
+    ia_titulo: 'Viking Portrait'
+    ia_txt: 'Club members make portraits with the style, helmet, weapon and realm they choose. Want more? Buy extra credits.'
     ia_abrir: "Open the Viking Portrait"
     ia_aceite: 'I am 18 or older, or I am responsible for the person in the photo, and I may use it. The photo is sent to Google to create the portrait and is not stored by us. The finished portrait is saved in your account.'
     ia_gerar: 'Create portrait'
@@ -107,8 +107,8 @@ cl:
     ia_limite: 'You already made today’s portrait. Come back tomorrow!'
     ia_global: 'Many people are making portraits right now. Try again tomorrow.'
     ia_foto_inv: 'We could not use that photo. Try another (JPG or PNG).'
-    ia_bloqueado: 'The AI could not create this portrait. Try another photo with a clearly visible face.'
-    ia_indisp: 'The AI portrait is not available yet.'
+    ia_bloqueado: 'This portrait could not be created. Try another photo with a clearly visible face.'
+    ia_indisp: 'The portrait is not available yet.'
     cert_rotulo: 'Member certificate: write the Viking name'
     cert_botao: 'Open certificate'
     cert_popup: 'Your browser blocked the window. Allow pop-ups for this site and try again.'

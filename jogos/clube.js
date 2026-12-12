@@ -109,7 +109,7 @@
     };
   }
 
-  /* Retrato Viking por IA (só membros): a foto é reduzida aqui, vai ao servidor, e o retrato pronto fica guardado na conta */
+  /* Retrato Viking (só membros): a foto é reduzida aqui, vai ao servidor, e o retrato pronto fica guardado na conta */
   function reduzir(arq) {
     return new Promise(function (ok, no) {
       function pronto(src, w, h) {

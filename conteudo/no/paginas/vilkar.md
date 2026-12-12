@@ -56,19 +56,19 @@ Nettbutikken til Boreal Saga Play ligger på [shop.borealsagaplay.com](https://s
 
 Nettstedet tar imot frivillige gaver via siden [Støtt](/no/stott/). En gave har fritt beløp, er ikke et kjøp, låser ikke opp innhold og gir ikke rett til noe tilbake. Betalingen behandles av Stripe, etter Stripes egne vilkår.
 
-## 12. Boreal-klubben, kreditter og KI-vikingportrett
+## 12. Boreal-klubben, kreditter og vikingportrett
 
-**Boreal-klubben.** Boreal-klubben er et valgfritt, betalt abonnement. Det fjerner annonsene og gir deg ett KI-vikingportrett om dagen, fire klistremerkepakker om dagen, medlemsbeviset og opptil 4 spillere på én konto. Å lese historiene og spille spillene er fortsatt gratis. Planene er månedlig (59 kr) og årlig (590 kr), med skatter og avgifter inkludert. Ved betaling kan beløpet vises i euro, dollar eller din lokale valuta. Hvis du ikke har prøvd klubben før, får du 7 dager gratis: ingenting trekkes i den tiden. Hvis du ikke sier opp før de 7 dagene er over, starter abonnementet, kortet belastes, og det fornyes av seg selv hver måned eller hvert år til du sier opp.
+**Boreal-klubben.** Boreal-klubben er et valgfritt, betalt abonnement med ekstra fordeler: side uten annonser, klistremerkepakker hver dag, medlemsbevis og opptil 4 spillere på én konto. Å lese historiene og spille spillene er fortsatt gratis. Planer og priser finner du på siden Planer. Hvis du ikke har prøvd klubben før, får du 7 dager gratis: ingenting trekkes i den tiden. Hvis du ikke sier opp før de 7 dagene er over, starter abonnementet, kortet belastes, og det fornyes av seg selv hver måned eller hvert år til du sier opp.
 
 **Oppsigelse.** Si opp når du vil med «Administrer abonnement» på klubbsiden. Fordelene varer ut perioden du allerede har betalt for, og etter oppsigelsen trekkes det ikke mer.
 
 **Betaling.** Du betaler med kort via Stripe. Boreal Saga Play ser eller lagrer aldri kortopplysningene dine.
 
-**Portrettkreditter.** Vil du ha flere portretter, kan du kjøpe enkeltkreditter (5, 15 eller 40) uten å være medlem. Hver kreditt lager ett portrett og utløper ikke så lenge kontoen finnes. Kreditter har ingen kontantverdi, kan ikke overføres og slettes sammen med kontoen. Hvis en generering mislykkes, får du kreditten tilbake.
+**Portrettkreditter.** Vil du ha flere portretter, kan du kjøpe enkeltkreditter uten å være medlem. Hver kreditt lager ett portrett og utløper ikke så lenge kontoen finnes. Kreditter har ingen kontantverdi, kan ikke overføres og slettes sammen med kontoen. Hvis en generering mislykkes, får du kreditten tilbake.
 
 **Angrerett og refusjon.** Er du forbruker i EØS, Norge eller Storbritannia, kan du angre et fjernsalg innen 14 dager, slik loven bestemmer. Siden klubben og kredittene er digitale tjenester som starter med en gang, ber du ved betalingen om umiddelbar start og godtar at du mister angreretten for det som allerede er brukt. I praksis: ubrukte kreditter kan refunderes innen 14 dager etter kjøpet, brukte kreditter kan ikke det; for abonnementet får du pengene tilbake hvis du ber om det innen 14 dager etter første trekk, fratrukket den delen som tilsvarer tiden du har brukt. Ble du belastet ved en feil, eller gikk noe galt, skriv til post@borealsagaplay.com. Forbrukere i alle land beholder de ufravikelige rettighetene etter lokal lov.
 
-**KI-vikingportrett.** Portrettet lages av en KI-tjeneste fra Google (Gemini) ut fra bildet du velger. Bruk bare bilder av voksne eller av personer du er ansvarlig for, og som du har rett til å bruke. Resultatet er en illustrasjon: det ligner kanskje ikke, og kan ha feil. Du kan bruke det genererte portrettet til personlig bruk. Ikke last opp ulovlig, intimt eller støtende innhold. Det daglige gratisportrettet, antall portretter og bruksgrensene kan endres, og tjenesten kan begrenses per dag for å hindre misbruk.
+**Vikingportrett.** Portrettet lages ut fra bildet du velger. Bruk bare bilder av voksne eller av personer du er ansvarlig for, og som du har rett til å bruke. Resultatet er en illustrasjon: det ligner kanskje ikke, og kan ha feil. Du kan bruke det genererte portrettet til personlig bruk. Ikke last opp ulovlig, intimt eller støtende innhold. Fordelene, antall portretter og bruksgrensene kan endres, og tjenesten kan begrenses per dag for å hindre misbruk.
 
 ## 13. Kontakt
 

@@ -1,5 +1,5 @@
-/* Retrato Viking por IA: qualquer pessoa com conta do Álbum pode gerar retratos com créditos avulsos;
-   membros do Clube ganham 1 retrato grátis por dia. A foto é reduzida aqui, vai ao servidor e não é guardada. */
+/* Retrato Viking: qualquer pessoa com conta do Álbum pode gerar retratos com créditos avulsos;
+   membros do Clube ganham retratos grátis. A foto é reduzida aqui, vai ao servidor e não é guardada. */
 (function () {
   var raiz = document.getElementById('as'); if (!raiz || !raiz.classList.contains('rt')) return;
   var API = (raiz.getAttribute('data-api') || '').replace(/\/$/, ''), L = raiz.getAttribute('data-lang') || 'pt', PLANOS = raiz.getAttribute('data-planos') || '';

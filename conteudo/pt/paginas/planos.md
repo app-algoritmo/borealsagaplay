@@ -19,7 +19,7 @@ pl:
     - 'Oficina Viking: runas, nome viking, deuses, mapa e linha do tempo'
     - Desafio do dia, sequência e placar semanal
     - Newsletter gratuita com novas histórias
-    - Retrato Viking por IA com créditos avulsos
+    - Retrato Viking com créditos avulsos
     - Com anúncios discretos
     botao: Começar a jogar
   mensal:
@@ -29,7 +29,7 @@ pl:
     sub: 'Tudo do plano grátis, e mais:'
     itens:
     - Sem anúncios
-    - 'Retrato Viking grátis, 1 por dia: sua foto vira um guerreiro, com capacete, arma e reino à sua escolha'
+    - 'Retrato Viking grátis: sua foto vira um guerreiro, com capacete, arma e reino à sua escolha'
     - 4 pacotes de figurinhas por dia (+1 todos os dias)
     - Certificado imprimível com o seu nome viking
     - Até 4 jogadores da família, cada um com o seu álbum

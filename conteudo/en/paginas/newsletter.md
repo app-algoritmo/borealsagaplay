@@ -48,4 +48,4 @@ Every email carries an unsubscribe link at the bottom. If you prefer, write to p
 
 ## Want to go beyond the newsletter?
 
-The free plan is already complete, and the Boreal Club adds an ad-free site, the AI Viking Portrait and more. [Compare the plans](/plans/).
+The free plan is already complete, and the Boreal Club adds an ad-free site, the Viking Portrait and more. [Compare the plans](/plans/).

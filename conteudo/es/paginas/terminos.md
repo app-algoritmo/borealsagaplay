@@ -56,19 +56,19 @@ La tienda en línea de Boreal Saga Play está en [shop.borealsagaplay.com](https
 
 El sitio recibe donaciones voluntarias a través de la página [Apoya](/es/apoya/). La donación es de importe libre, no es una compra, no desbloquea contenido y no da derecho a contraprestación. El pago lo procesa Stripe, bajo los términos del propio Stripe.
 
-## 12. Club Boreal, créditos y Retrato vikingo con IA
+## 12. Club Boreal, créditos y Retrato vikingo
 
-**Club Boreal.** El Club Boreal es una suscripción de pago y opcional. Quita los anuncios y te da un Retrato vikingo con IA al día, cuatro sobres de cromos al día, el certificado de miembro y hasta 4 jugadores en una cuenta. Leer las historias y jugar siguen siendo gratis. Los planes son el mensual (59 NOK) y el anual (590 NOK), con los impuestos incluidos. Al pagar, el importe puede aparecer en euros, dólares o en tu moneda local. Si aún no has probado el Club, tienes 7 días gratis: no se cobra nada en ese tiempo. Si no cancelas antes de que terminen los 7 días, la suscripción empieza, se cobra la tarjeta y se renueva sola cada mes o cada año hasta que canceles.
+**Club Boreal.** El Club Boreal es una suscripción de pago y opcional con ventajas extra: sitio sin anuncios, sobres de cromos cada día, certificado de miembro y hasta 4 jugadores en una cuenta. Leer las historias y jugar siguen siendo gratis. Los planes y precios están en la página de Planes. Si aún no has probado el Club, tienes 7 días gratis: no se cobra nada en ese tiempo. Si no cancelas antes de que terminen los 7 días, la suscripción empieza, se cobra la tarjeta y se renueva sola cada mes o cada año hasta que canceles.
 
 **Cancelación.** Cancela cuando quieras en «Gestionar la suscripción», en la página del Club. Los beneficios siguen hasta el final del periodo ya pagado, y después de cancelar no hay más cobros.
 
 **Pago.** El pago se hace con tarjeta, a través de Stripe. Boreal Saga Play nunca ve ni guarda los datos de tu tarjeta.
 
-**Créditos de retrato.** Si quieres más retratos, puedes comprar créditos sueltos (5, 15 o 40), sin ser miembro. Cada crédito genera un retrato y no caduca mientras exista la cuenta. Los créditos no tienen valor en dinero, no se pueden transferir y se borran junto con la cuenta. Si la generación falla, el crédito se te devuelve.
+**Créditos de retrato.** Si quieres más retratos, puedes comprar créditos sueltos, sin ser miembro. Cada crédito genera un retrato y no caduca mientras exista la cuenta. Los créditos no tienen valor en dinero, no se pueden transferir y se borran junto con la cuenta. Si la generación falla, el crédito se te devuelve.
 
 **Derecho de desistimiento y reembolsos.** Si eres consumidor en el Espacio Económico Europeo, Noruega o el Reino Unido, puedes desistir de una compra a distancia en 14 días, según la ley. Como el Club y los créditos son servicios digitales que empiezan al instante, al pagar pides el inicio inmediato y reconoces que pierdes ese derecho sobre lo ya usado. En la práctica: los créditos sin usar se pueden reembolsar en 14 días desde la compra, los ya usados no; en la suscripción, si pides el reembolso en 14 días desde el primer cobro, recibes el importe menos la parte proporcional al tiempo ya usado. Si te cobraron por error o algo salió mal, escribe a post@borealsagaplay.com. Los consumidores de cualquier país conservan los derechos obligatorios de su ley local.
 
-**Retrato vikingo con IA.** El retrato lo crea un servicio de IA de Google (Gemini) a partir de la foto que elijas. Usa solo fotos de adultos o de personas de las que seas responsable, y que tengas derecho a usar. El resultado es una ilustración: puede no parecerse y puede tener fallos. Puedes usar el retrato generado con fines personales. No subas contenido ilegal, íntimo u ofensivo. El retrato diario gratis, el número de retratos y los límites de uso pueden cambiar, y el servicio puede limitarse por día para evitar abusos.
+**Retrato vikingo.** El retrato se crea a partir de la foto que elijas. Usa solo fotos de adultos o de personas de las que seas responsable, y que tengas derecho a usar. El resultado es una ilustración: puede no parecerse y puede tener fallos. Puedes usar el retrato generado con fines personales. No subas contenido ilegal, íntimo u ofensivo. Las ventajas, el número de retratos y los límites de uso pueden cambiar, y el servicio puede limitarse por día para evitar abusos.
 
 ## 13. Contacto
 

@@ -18,7 +18,7 @@ pl:
     - 'Vikingverksted: runer, vikingnavn, guder, kart og tidslinje'
     - Dagens utfordring, rekke og ukentlig poengliste
     - Gratis nyhetsbrev med nye historier
-    - Viking-portrett med KI mot kreditter
+    - Vikingportrett mot kreditter
     - Med diskret reklame
     botao: Begynn å spille
   mensal:
@@ -28,7 +28,7 @@ pl:
     sub: 'Alt i gratisplanen, pluss:'
     itens:
     - Uten reklame
-    - 'Gratis viking-portrett, ett om dagen: bildet ditt blir en kriger, med hjelm, våpen og rike etter eget valg'
+    - 'Gratis vikingportrett: bildet ditt blir en kriger, med hjelm, våpen og rike etter eget valg'
     - 4 klistremerkepakker om dagen (+1 hver dag)
     - Diplom du kan skrive ut, med vikingnavnet ditt
     - Opptil 4 spillere i familien, hver med sitt eget album

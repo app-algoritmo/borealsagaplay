@@ -18,7 +18,7 @@ rt:
   enviado_txt: Hemos enviado un enlace de acceso. Abre el mensaje en este mismo dispositivo y pulsa el enlace. Si no lo encuentras, mira en la carpeta de spam.
   conta: Cuenta
   sair: Salir
-  lead: Haz una selfie o sube una foto para crear tu foto vikinga. Los miembros del Club tienen 1 al día, y cualquiera puede comprar créditos extra.
+  lead: Haz una selfie o sube una foto para crear tu foto vikinga. Los miembros del Club tienen retratos gratis, y cualquiera puede comprar créditos extra.
   js:
     erro_email: Ese correo no parece válido. Revísalo e inténtalo de nuevo.
     erro_aceite: Para entrar, marca la casilla de aceptación.
@@ -48,8 +48,8 @@ rt:
     ia_r_jotunheim: Jotunheim (la tierra de los gigantes)
     ia_r_muspelheim: Muspelheim (el reino del fuego)
     ia_r_niflheim: Niflheim (el mundo de la niebla)
-    ia_titulo: Retrato vikingo con IA
-    ia_txt: Elige una foto, el estilo, el casco, el arma y el reino, y la IA convierte a la persona en un guerrero o una guerrera vikinga.
+    ia_titulo: 'Retrato vikingo'
+    ia_txt: 'Elige una foto, el estilo, el casco, el arma y el reino, y la persona se convierte en un guerrero o una guerrera vikinga.'
     ia_aceite: Tengo 18 años o más, o soy responsable de la persona de la foto, y puedo usarla. La foto se envía a Google para crear el retrato y no la guardamos. El retrato terminado se guarda en tu cuenta.
     ia_gerar: Crear retrato
     ia_gerando: Creando el retrato... tarda hasta un minuto.
@@ -62,11 +62,11 @@ rt:
     ia_limite: Ya creaste el retrato de hoy. ¡Vuelve mañana!
     ia_global: Mucha gente está creando retratos ahora. Inténtalo mañana.
     ia_foto_inv: No pudimos usar esa foto. Prueba otra (JPG o PNG).
-    ia_bloqueado: La IA no pudo crear este retrato. Prueba otra foto con el rostro bien visible.
-    ia_indisp: El retrato con IA aún no está disponible.
+    ia_bloqueado: 'No se pudo crear este retrato. Prueba otra foto con el rostro bien visible.'
+    ia_indisp: 'El retrato aún no está disponible.'
     saldo_gratis_sim: 'Retrato gratis de hoy: disponible'
     saldo_gratis_nao: 'Retrato gratis de hoy: ya usado'
-    saldo_nao_membro: Los miembros del Club tienen 1 retrato gratis al día.
+    saldo_nao_membro: 'Los miembros del Club tienen retratos gratis.'
     saldo_creditos: 'Créditos:'
     ver_planos: Ver los planes
     ia_limite_membro: Ya creaste el retrato gratis de hoy. Usa un crédito o vuelve mañana.

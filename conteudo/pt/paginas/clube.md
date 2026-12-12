@@ -29,7 +29,7 @@ cl:
   convite: Código de convite
   convite_dica: 'O teste é fechado: use o código que você recebeu.'
   comecar: Começar 7 dias grátis
-  nota_teste: Nada é cobrado nos 7 primeiros dias. Depois, 59 kr por mês ou 590 kr por ano, até você cancelar. Cancele quando quiser. Pagamento com cartão, pelo Stripe.
+  nota_teste: Nada é cobrado nos 7 primeiros dias. Depois, a assinatura renova até você cancelar. Cancele quando quiser. Pagamento com cartão, pelo Stripe.
   membro_titulo: Você é do Clube Boreal
   gerenciar: Gerenciar assinatura
   ok_titulo: Tudo certo!
@@ -37,7 +37,7 @@ cl:
   em_preparacao: Em preparação
   beneficios:
   - icone: ᚠ
-    titulo: Retrato Viking por IA
+    titulo: Retrato Viking
     texto: Sua foto transformada em um guerreiro ou uma guerreira viking de verdade, só para membros.
   - icone: ᚢ
     titulo: Pacotes extras de cartas
@@ -92,8 +92,8 @@ cl:
     ia_r_jotunheim: 'Jotunheim (a terra dos gigantes)'
     ia_r_muspelheim: 'Muspelheim (o reino do fogo)'
     ia_r_niflheim: 'Niflheim (o mundo da névoa)'
-    ia_titulo: 'Retrato Viking por IA'
-    ia_txt: "Membros do Clube geram 1 retrato por dia, com o estilo, o capacete, a arma e o reino que quiserem. Mais retratos? Compre créditos avulsos."
+    ia_titulo: 'Retrato Viking'
+    ia_txt: 'Membros do Clube geram retratos com o estilo, o capacete, a arma e o reino que quiserem. Quer mais? Compre créditos avulsos.'
     ia_abrir: "Abrir o Retrato Viking"
     ia_aceite: 'Tenho 18 anos ou mais, ou sou responsável pela pessoa da foto, e posso usá-la. A foto é enviada ao Google para criar o retrato e não é guardada por nós. O retrato pronto fica guardado na sua conta.'
     ia_gerar: 'Gerar retrato'
@@ -107,8 +107,8 @@ cl:
     ia_limite: 'Você já criou o retrato de hoje. Volte amanhã!'
     ia_global: 'Muita gente criando retratos agora. Tente de novo amanhã.'
     ia_foto_inv: 'Não deu para usar essa foto. Tente outra (JPG ou PNG).'
-    ia_bloqueado: 'A IA não conseguiu criar esse retrato. Tente outra foto, com o rosto bem visível.'
-    ia_indisp: 'O retrato por IA ainda não está disponível.'
+    ia_bloqueado: 'Não foi possível criar esse retrato. Tente outra foto, com o rosto bem visível.'
+    ia_indisp: 'O retrato ainda não está disponível.'
     cert_rotulo: 'Certificado de membro: escreva o nome viking'
     cert_botao: 'Abrir certificado'
     cert_popup: 'O navegador bloqueou a janela. Permita pop-ups para este site e tente de novo.'

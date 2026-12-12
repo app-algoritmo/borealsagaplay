@@ -48,4 +48,4 @@ Hver e-post har en avmeldingslenke nederst. Hvis du foretrekker det, skriv til p
 
 ## Vil du gå lenger enn nyhetsbrevet?
 
-Gratisplanen er allerede komplett, og Boreal-klubben gir deg siden uten reklame, Viking-portrett med KI og mer. [Sammenlign planene](/no/planer/).
+Gratisplanen er allerede komplett, og Boreal-klubben gir deg siden uten reklame, vikingportrett og mer. [Sammenlign planene](/no/planer/).

@@ -18,7 +18,7 @@ rt:
   enviado_txt: We sent a sign-in link. Open the message on this same device and click the link. If you cannot find it, check your spam folder.
   conta: Account
   sair: Sign out
-  lead: Take a selfie or upload a photo to create your Viking photo. Club members get 1 a day, and anyone can buy extra credits.
+  lead: Take a selfie or upload a photo to create your Viking photo. Club members get free portraits, and anyone can buy extra credits.
   js:
     erro_email: That e-mail does not look valid. Please check it and try again.
     erro_aceite: To sign in, tick the consent box.
@@ -48,8 +48,8 @@ rt:
     ia_r_jotunheim: Jotunheim (land of the giants)
     ia_r_muspelheim: Muspelheim (realm of fire)
     ia_r_niflheim: Niflheim (world of mist)
-    ia_titulo: AI Viking Portrait
-    ia_txt: Pick a photo, the style, helmet, weapon and realm, and the AI turns the person into a Viking warrior.
+    ia_titulo: 'Viking Portrait'
+    ia_txt: 'Pick a photo, the style, helmet, weapon and realm, and the person becomes a Viking warrior.'
     ia_aceite: I am 18 or older, or I am responsible for the person in the photo, and I may use it. The photo is sent to Google to create the portrait and is not stored by us. The finished portrait is saved in your account.
     ia_gerar: Create portrait
     ia_gerando: Creating the portrait... this takes up to a minute.
@@ -62,11 +62,11 @@ rt:
     ia_limite: You already made today’s portrait. Come back tomorrow!
     ia_global: Many people are making portraits right now. Try again tomorrow.
     ia_foto_inv: We could not use that photo. Try another (JPG or PNG).
-    ia_bloqueado: The AI could not create this portrait. Try another photo with a clearly visible face.
-    ia_indisp: The AI portrait is not available yet.
+    ia_bloqueado: 'This portrait could not be created. Try another photo with a clearly visible face.'
+    ia_indisp: 'The portrait is not available yet.'
     saldo_gratis_sim: 'Today''s free portrait: available'
     saldo_gratis_nao: 'Today''s free portrait: already used'
-    saldo_nao_membro: Club members get 1 free portrait a day.
+    saldo_nao_membro: 'Club members get free portraits.'
     saldo_creditos: 'Credits:'
     ver_planos: See the plans
     ia_limite_membro: You have already made today's free portrait. Use a credit or come back tomorrow!

@@ -18,7 +18,7 @@ pl:
     - 'Viking Workshop: runes, Viking name, gods, map and timeline'
     - Daily challenge, streak and weekly leaderboard
     - Free newsletter with new stories
-    - AI Viking Portrait with pay-as-you-go credits
+    - Viking Portrait with pay-as-you-go credits
     - With discreet ads
     botao: Start playing
   mensal:
@@ -28,7 +28,7 @@ pl:
     sub: 'Everything in Free, plus:'
     itens:
     - No ads
-    - 'Free Viking Portrait, 1 a day: your photo becomes a warrior, with the helmet, weapon and realm you choose'
+    - 'Free Viking Portrait: your photo becomes a warrior, with the helmet, weapon and realm you choose'
     - 4 sticker packs a day (+1 every day)
     - Printable certificate with your Viking name
     - Up to 4 family players, each with their own album
