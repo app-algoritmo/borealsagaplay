@@ -38,6 +38,10 @@ rt:
     ia_a_escudo: Escudo redondo
     ia_a_lanca: Lanza
     ia_estilo: Estilo
+    ia_genero: Quién aparece en el retrato
+    ia_g_auto: Como en la foto
+    ia_g_mulher: Guerrera
+    ia_g_homem: Guerrero
     ia_reino: Reino
     ia_e_classico: Vikingo clásico
     ia_e_guerreiro: Guerrero (cicatrices y tatuajes de guerra)

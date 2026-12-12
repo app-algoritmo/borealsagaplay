@@ -38,6 +38,10 @@ rt:
     ia_a_escudo: Rundt skjold
     ia_a_lanca: Spyd
     ia_estilo: Stil
+    ia_genero: Hvem er på portrettet
+    ia_g_auto: Som på bildet
+    ia_g_mulher: Skjoldmø
+    ia_g_homem: Kriger
     ia_reino: Rike
     ia_e_classico: Klassisk viking
     ia_e_guerreiro: Kriger (arr og krigstatoveringer)

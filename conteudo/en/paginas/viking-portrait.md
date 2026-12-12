@@ -38,6 +38,10 @@ rt:
     ia_a_escudo: Round shield
     ia_a_lanca: Spear
     ia_estilo: Style
+    ia_genero: Who is in the portrait
+    ia_g_auto: As in the photo
+    ia_g_mulher: Shieldmaiden
+    ia_g_homem: Warrior
     ia_reino: Realm
     ia_e_classico: Classic Viking
     ia_e_guerreiro: Warrior (scars and war tattoos)

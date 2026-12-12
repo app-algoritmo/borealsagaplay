@@ -65,15 +65,15 @@
   function montar() {
     var d = $('rt-ferramenta'); if (d.firstChild) return;
     d.innerHTML = '<div class="rt-saldo" id="rt-saldo"></div><div class="cl-ia" id="cl-ia"><h3 class="cl-ia-t"></h3><p class="cl-ia-p"></p><input type="file" accept="image/*" id="cl-ia-foto" class="cl-ia-arq">'
-      + '<div class="cl-ia-o"><label><span class="cl-ia-ol"></span><select id="cl-ia-estilo"></select></label><label><span class="cl-ia-ol"></span><select id="cl-ia-reino"></select></label><label><span class="cl-ia-ol"></span><select id="cl-ia-capacete"></select></label><label><span class="cl-ia-ol"></span><select id="cl-ia-arma"></select></label></div>'
+      + '<div class="cl-ia-o"><label><span class="cl-ia-ol"></span><select id="cl-ia-genero"></select></label><label><span class="cl-ia-ol"></span><select id="cl-ia-estilo"></select></label><label><span class="cl-ia-ol"></span><select id="cl-ia-reino"></select></label><label><span class="cl-ia-ol"></span><select id="cl-ia-capacete"></select></label><label><span class="cl-ia-ol"></span><select id="cl-ia-arma"></select></label></div>'
       + '<label class="cl-ia-c"><input type="checkbox" id="cl-ia-ok"> <span></span></label>'
       + '<button type="button" class="as-botao cl-ia-b"></button><p class="cl-ia-s" aria-live="polite"></p><div class="cl-ia-r"></div><div class="cl-ia-g"></div></div>';
     var ia = d.querySelector('#cl-ia');
     ia.querySelector('.cl-ia-t').textContent = X.ia_titulo; ia.querySelector('.cl-ia-p').textContent = X.ia_txt;
     ia.querySelector('.cl-ia-c span').textContent = X.ia_aceite;
-    var ol = ia.querySelectorAll('.cl-ia-ol'); ol[0].textContent = X.ia_estilo; ol[1].textContent = X.ia_reino; ol[2].textContent = X.ia_capacete; ol[3].textContent = X.ia_arma;
+    var ol = ia.querySelectorAll('.cl-ia-ol'); ol[0].textContent = X.ia_genero; ol[1].textContent = X.ia_estilo; ol[2].textContent = X.ia_reino; ol[3].textContent = X.ia_capacete; ol[4].textContent = X.ia_arma;
     function opcoes(id, chaves, pref) { var sel = ia.querySelector('#' + id); chaves.forEach(function (k) { var o = document.createElement('option'); o.value = k; o.textContent = X[pref + k]; sel.appendChild(o); }); }
-    opcoes('cl-ia-estilo', ['classico', 'guerreiro', 'jarl', 'volva'], 'ia_e_'); opcoes('cl-ia-reino', ['nenhum', 'asgard', 'jotunheim', 'muspelheim', 'niflheim'], 'ia_r_');
+    opcoes('cl-ia-genero', ['auto', 'mulher', 'homem'], 'ia_g_'); opcoes('cl-ia-estilo', ['classico', 'guerreiro', 'jarl', 'volva'], 'ia_e_'); opcoes('cl-ia-reino', ['nenhum', 'asgard', 'jotunheim', 'muspelheim', 'niflheim'], 'ia_r_');
     opcoes('cl-ia-capacete', ['nenhum', 'ferro', 'gjermundbu', 'couro'], 'ia_c_'); opcoes('cl-ia-arma', ['nenhuma', 'machado', 'espada', 'escudo', 'lanca'], 'ia_a_');
     ui = { bt: ia.querySelector('.cl-ia-b'), st: ia.querySelector('.cl-ia-s'), res: ia.querySelector('.cl-ia-r'), gal: ia.querySelector('.cl-ia-g'), saldo: d.querySelector('#rt-saldo') };
     ui.bt.textContent = X.ia_gerar;
@@ -127,7 +127,7 @@
     if (!c) return;
     ui.bt.disabled = true; ui.res.innerHTML = ''; ui.st.setAttribute('data-fixo', '1'); msg(X.ia_gerando);
     reduzir(arq).then(function (url) {
-      return post('clube_retrato_gerar', { sessao: c.s, foto: url, estilo: $('cl-ia-estilo').value, reino: $('cl-ia-reino').value, capacete: $('cl-ia-capacete').value, arma: $('cl-ia-arma').value });
+      return post('clube_retrato_gerar', { sessao: c.s, foto: url, genero: $('cl-ia-genero').value, estilo: $('cl-ia-estilo').value, reino: $('cl-ia-reino').value, capacete: $('cl-ia-capacete').value, arma: $('cl-ia-arma').value });
     }).then(function (r) {
       if (r.ok) { ui.res.appendChild(figura(r.mime, r.imagem, 0)); return carregar().then(function () { msg(X.ia_pronto); ui.st.removeAttribute('data-fixo'); }); }
       ui.st.removeAttribute('data-fixo');
