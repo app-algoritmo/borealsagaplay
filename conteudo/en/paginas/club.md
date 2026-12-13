@@ -52,9 +52,6 @@ cl:
   - icone: ᚱ
     titulo: Up to 4 players
     texto: One adult account with up to 4 family players, each with their own album.
-  - icone: ᚲ
-    titulo: You support the site
-    texto: Your subscription pays for new stories, games and translations, without relying on ads.
   js:
     erro_email: That e-mail does not look valid. Please check it and try again.
     erro_aceite: To sign in, tick the consent box.

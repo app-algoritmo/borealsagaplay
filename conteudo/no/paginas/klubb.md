@@ -52,9 +52,6 @@ cl:
   - icone: ᚱ
     titulo: Opptil 4 spillere
     texto: Én voksenkonto med opptil 4 spillere i familien, hver med sitt eget album.
-  - icone: ᚲ
-    titulo: Du støtter siden
-    texto: Abonnementet ditt betaler for nye historier, spill og oversettelser, uten at vi må leve av reklame.
   js:
     erro_email: Denne e-postadressen ser ikke gyldig ut. Sjekk den og prøv igjen.
     erro_aceite: For å logge inn må du krysse av for samtykke.

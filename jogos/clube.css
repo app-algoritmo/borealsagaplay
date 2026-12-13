@@ -44,3 +44,17 @@
 .cl .cl-ia-o label{flex:1 1 180px;display:flex;flex-direction:column;gap:4px;font-size:13px;color:#bfb6e8}
 .cl .cl-ia-o select{width:100%;padding:10px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font:inherit;font-size:14px}
 .cl .cl-ia-o select option{color:#111}
+
+/* clube: beneficios em pergaminho */
+.cl .as-corpo{background:linear-gradient(180deg,#efe0b4,#e6d4a0);color:#3b2a14}
+.cl .cl-benef{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+.cl .cl-benef li{flex:0 1 calc((100% - 36px) / 3);background:linear-gradient(160deg,#f9f0d6,#f1e3bb);border:1px solid #b8985a;box-shadow:0 2px 8px rgba(90,60,20,.18)}
+.cl .as-runa{color:#8a2a14;text-shadow:none}
+.cl .as-promessas h3{color:#2b1a0a}
+.cl .as-promessas p{color:#4a3520}
+.cl .cl-tag{color:#8a2a14;border-color:rgba(138,42,20,.55)}
+.cl .as-texto,.cl .as-texto p,.cl .as-texto li{color:#3b2a14}
+.cl .as-texto h2{color:#2b1a0a}
+.cl .as-texto b,.cl .as-texto strong{color:#6b2410}
+.cl .as-texto a{color:#8a2a14}
+@media(max-width:760px){.cl .cl-benef li{flex-basis:100%}}

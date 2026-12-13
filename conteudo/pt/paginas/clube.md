@@ -52,9 +52,6 @@ cl:
   - icone: ᚱ
     titulo: Até 4 jogadores
     texto: Uma conta de adulto com até 4 jogadores da família, cada um com o seu álbum.
-  - icone: ᚲ
-    titulo: Você ajuda o site
-    texto: Sua assinatura paga novas histórias, jogos e traduções, sem depender de anúncios.
   js:
     erro_email: Esse e-mail não parece válido. Confira e tente de novo.
     erro_aceite: Para entrar, marque a caixa de aceite.
