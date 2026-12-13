@@ -11,7 +11,7 @@
     {% if pagina.resumo %}<p class="linha-fina">{{ pagina.resumo }}</p>{% endif %}
   </div>
   <div class="bj-slot" data-desafio></div>
-  <div id="minha" class="mp" data-lang="{{ idioma.curto }}" data-album="{{ idioma.prefixo }}/{{ t.paginas.album }}/" data-prog="{{ idioma.prefixo }}/{{ t.paginas.progresso }}/">
+  <div id="minha" class="mp" data-lang="{{ idioma.curto }}" data-album="{{ idioma.prefixo }}/{{ t.paginas.album }}/" data-prog="{{ idioma.prefixo }}/{{ t.paginas.progresso }}/" data-clube="{{ idioma.prefixo }}/{{ t.paginas.clube }}/">
     <noscript><p>{{ conteudo_html|striptags }}</p></noscript>
   </div>
 </article>
@@ -19,5 +19,5 @@
 <link rel="stylesheet" href="/g/oficina.css?v=3">
 <script src="/g/progresso-dados.js?v=1" defer></script>
 <script src="/g/jogador.js?v=1" defer></script>
-<script src="/g/minha.js?v=1" defer></script>
+<script src="/g/minha.js?v=2" defer></script>
 {% endblock %}
