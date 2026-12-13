@@ -43,8 +43,11 @@ cl:
     titulo: Ekstra kortpakker
     texto: Flere klistremerkepakker hver uke, så albumet blir fullt raskere.
   - icone: ᚦ
-    titulo: Uten reklame og med diplom
-    texto: Siden uten reklame og et diplom du kan skrive ut, med vikingnavnet ditt.
+    titulo: Uten reklame
+    texto: Historier og spill uten en eneste annonse, for å lese og spille i fred.
+  - icone: ᛟ
+    titulo: Diplom
+    texto: Et diplom du kan skrive ut, med vikingnavnet ditt.
   - icone: ᚨ
     titulo: Inviter en venn, få et krus
     texto: For hver venn som tar det årlige abonnementet via invitasjonen din, et krus med ekte våpenskjold, etter vennens angrefrist.

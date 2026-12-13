@@ -43,8 +43,11 @@ cl:
     titulo: Extra card packs
     texto: More sticker packs every week to complete the Album faster.
   - icone: ᚦ
-    titulo: No ads and a certificate
-    texto: The site without ads and a printable certificate with your Viking name.
+    titulo: No ads
+    texto: Stories and games without a single ad, to read and play in peace.
+  - icone: ᛟ
+    titulo: Certificate
+    texto: A printable certificate with your Viking name.
   - icone: ᚨ
     titulo: Invite a friend, get a mug
     texto: For every friend who takes the yearly plan through your invitation, a mug with a real coat of arms, after their refund period.

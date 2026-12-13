@@ -43,8 +43,11 @@ cl:
     titulo: Sobres extra de cromos
     texto: Más sobres de cromos cada semana para completar el Álbum más rápido.
   - icone: ᚦ
-    titulo: Sin anuncios y certificado
-    texto: El sitio sin anuncios y un certificado imprimible con tu nombre vikingo.
+    titulo: Sin anuncios
+    texto: Historias y juegos sin ni un solo anuncio, para leer y jugar con tranquilidad.
+  - icone: ᛟ
+    titulo: Certificado
+    texto: Un certificado imprimible con tu nombre vikingo.
   - icone: ᚨ
     titulo: Invita y gana una taza
     texto: Por cada amigo que tome el plan anual con tu invitación, una taza con escudo de armas real, tras su periodo de reembolso.

@@ -43,8 +43,11 @@ cl:
     titulo: Pacotes extras de cartas
     texto: Mais pacotes de figurinhas por semana para completar o Álbum mais depressa.
   - icone: ᚦ
-    titulo: Sem anúncios e certificado
-    texto: O site sem anúncios e um certificado imprimível com o seu nome viking.
+    titulo: Sem anúncios
+    texto: Histórias e jogos sem nenhum anúncio, para ler e jogar com tranquilidade.
+  - icone: ᛟ
+    titulo: Certificado
+    texto: Um certificado imprimível com o seu nome viking.
   - icone: ᚨ
     titulo: Convide e ganhe uma caneca
     texto: Para cada amigo que assinar o plano anual por sua indicação, uma caneca com brasão real, depois do período de reembolso dele.
