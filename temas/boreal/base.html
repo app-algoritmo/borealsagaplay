@@ -182,7 +182,7 @@
       <li><a href="{{ idioma.prefixo }}/{{ t.paginas.personagens }}/">{{ ui.rodape_personagens }}</a></li>
     </ul></div>
     <div><h3>{{ t.rodape.jornal }}</h3><ul>
-      {% for item in t.rodape.links_jornal %}<li><a href="{{ item.url }}">{{ item.rotulo }}</a></li>{% endfor %}
+      {% for item in t.rodape.links_jornal %}<li><a href="{{ item.url }}"{% if item.url.startswith("http") %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ item.rotulo }}</a></li>{% endfor %}
       <li><a href="https://shop.borealsagaplay.com" target="_blank" rel="noopener noreferrer">{{ loja_rotulo }}</a></li>
     </ul></div>
     <div><h3>{{ t.rodape.legal }}</h3><ul>

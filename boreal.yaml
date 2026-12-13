@@ -126,6 +126,7 @@ pt:
       - { rotulo: Oficina Viking, url: /pt/oficina-viking/ }
       - { rotulo: Perguntas frequentes, url: /pt/perguntas-frequentes/ }
       - { rotulo: Apoie o site, url: /pt/apoie/ }
+      - { rotulo: Avalie no Google, url: "https://g.page/r/CQaYnK0Ow2fsEBI/review" }
     links_legal:
       - { rotulo: Planos, url: /pt/planos/ }
       - { rotulo: Newsletter, url: /pt/newsletter/ }
@@ -1262,6 +1263,7 @@ en:
       - { rotulo: Viking Workshop, url: /viking-workshop/ }
       - { rotulo: FAQ, url: /faq/ }
       - { rotulo: Support the site, url: /support/ }
+      - { rotulo: Review us on Google, url: "https://g.page/r/CQaYnK0Ow2fsEBI/review" }
     links_legal:
       - { rotulo: Plans, url: /plans/ }
       - { rotulo: Newsletter, url: /newsletter/ }
@@ -2395,6 +2397,7 @@ en:
       - { rotulo: Vikingverksted, url: /no/vikingverksted/ }
       - { rotulo: Spørsmål og svar, url: /no/sporsmal-og-svar/ }
       - { rotulo: Støtt nettstedet, url: /no/stott/ }
+      - { rotulo: Gi oss en omtale på Google, url: "https://g.page/r/CQaYnK0Ow2fsEBI/review" }
     links_legal:
       - { rotulo: Planer, url: /no/planer/ }
       - { rotulo: Nyhetsbrev, url: /no/nyhetsbrev/ }
@@ -3528,6 +3531,7 @@ es:
       - { rotulo: Taller vikingo, url: /es/taller-vikingo/ }
       - { rotulo: Preguntas frecuentes, url: /es/preguntas-frecuentes/ }
       - { rotulo: Apoya el sitio, url: /es/apoya/ }
+      - { rotulo: Valóranos en Google, url: "https://g.page/r/CQaYnK0Ow2fsEBI/review" }
     links_legal:
       - { rotulo: Planes, url: /es/planes/ }
       - { rotulo: Boletín, url: /es/boletin/ }
