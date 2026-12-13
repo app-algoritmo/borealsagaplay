@@ -38,7 +38,7 @@ cl:
   beneficios:
   - icone: ᚠ
     titulo: Viking Portrait
-    texto: Your photo turned into a true Viking warrior, for members only.
+    texto: 'Your photo turned into a Viking warrior: 5 portraits a month for members.'
   - icone: ᚢ
     titulo: Extra card packs
     texto: More sticker packs every week to complete the Album faster.
@@ -104,7 +104,7 @@ cl:
     ia_apagar_conf: 'Tap again to delete'
     ia_sem_foto: 'Choose a photo first.'
     ia_sem_aceite: 'Tick the box to continue.'
-    ia_limite: 'You already made today’s portrait. Come back tomorrow!'
+    ia_limite: 'You have used this month’s free portraits. Come back next month!'
     ia_global: 'Many people are making portraits right now. Try again tomorrow.'
     ia_foto_inv: 'We could not use that photo. Try another (JPG or PNG).'
     ia_bloqueado: 'This portrait could not be created. Try another photo with a clearly visible face.'

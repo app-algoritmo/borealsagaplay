@@ -63,17 +63,17 @@ rt:
     ia_apagar_conf: Tap again to delete
     ia_sem_foto: Choose a photo first.
     ia_sem_aceite: Tick the box to continue.
-    ia_limite: You already made today’s portrait. Come back tomorrow!
+    ia_limite: 'You have used this month’s free portraits. Come back next month!'
     ia_global: Many people are making portraits right now. Try again tomorrow.
     ia_foto_inv: We could not use that photo. Try another (JPG or PNG).
     ia_bloqueado: 'This portrait could not be created. Try another photo with a clearly visible face.'
     ia_indisp: 'The portrait is not available yet.'
-    saldo_gratis_sim: 'Today''s free portrait: available'
-    saldo_gratis_nao: 'Today''s free portrait: already used'
+    saldo_gratis_sim: 'Free portraits this month: {n}'
+    saldo_gratis_nao: 'Free portraits this month: none left'
     saldo_nao_membro: 'Club members get free portraits.'
     saldo_creditos: 'Credits:'
     ver_planos: See the plans
-    ia_limite_membro: You have already made today's free portrait. Use a credit or come back tomorrow!
+    ia_limite_membro: 'You have used this month’s free portraits. Use a credit or come back next month!'
     ia_sem_creditos: You have no credits. Buy a pack below.
     cred_titulo: Buy credits
     cred_txt: Get more credits to generate new images.

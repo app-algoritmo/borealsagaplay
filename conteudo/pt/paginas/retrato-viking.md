@@ -63,17 +63,17 @@ rt:
     ia_apagar_conf: Toque de novo para apagar
     ia_sem_foto: Escolha uma foto primeiro.
     ia_sem_aceite: Marque a caixa para continuar.
-    ia_limite: Você já criou o retrato de hoje. Volte amanhã!
+    ia_limite: 'Você já usou os retratos grátis deste mês. Volte no mês que vem!'
     ia_global: Muita gente criando retratos agora. Tente de novo amanhã.
     ia_foto_inv: Não deu para usar essa foto. Tente outra (JPG ou PNG).
     ia_bloqueado: 'Não foi possível criar esse retrato. Tente outra foto, com o rosto bem visível.'
     ia_indisp: 'O retrato ainda não está disponível.'
-    saldo_gratis_sim: 'Retrato grátis de hoje: disponível'
-    saldo_gratis_nao: 'Retrato grátis de hoje: já usado'
+    saldo_gratis_sim: 'Retratos grátis deste mês: {n}'
+    saldo_gratis_nao: 'Retratos grátis deste mês: esgotados'
     saldo_nao_membro: 'Membros do Clube ganham retratos grátis.'
     saldo_creditos: 'Créditos:'
     ver_planos: Ver os planos
-    ia_limite_membro: Você já criou o retrato grátis de hoje. Use um crédito ou volte amanhã!
+    ia_limite_membro: 'Você já usou os retratos grátis deste mês. Use um crédito ou volte no mês que vem!'
     ia_sem_creditos: Você não tem créditos. Compre um pacote abaixo.
     cred_titulo: Comprar créditos
     cred_txt: Adquira mais créditos para gerar novas imagens.

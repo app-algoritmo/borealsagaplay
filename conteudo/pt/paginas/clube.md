@@ -38,7 +38,7 @@ cl:
   beneficios:
   - icone: ᚠ
     titulo: Retrato Viking
-    texto: Sua foto transformada em um guerreiro ou uma guerreira viking de verdade, só para membros.
+    texto: 'Sua foto transformada em um guerreiro ou uma guerreira viking: 5 retratos por mês para membros.'
   - icone: ᚢ
     titulo: Pacotes extras de cartas
     texto: Mais pacotes de figurinhas por semana para completar o Álbum mais depressa.
@@ -104,7 +104,7 @@ cl:
     ia_apagar_conf: 'Toque de novo para apagar'
     ia_sem_foto: 'Escolha uma foto primeiro.'
     ia_sem_aceite: 'Marque a caixa para continuar.'
-    ia_limite: 'Você já criou o retrato de hoje. Volte amanhã!'
+    ia_limite: 'Você já usou os retratos grátis deste mês. Volte no mês que vem!'
     ia_global: 'Muita gente criando retratos agora. Tente de novo amanhã.'
     ia_foto_inv: 'Não deu para usar essa foto. Tente outra (JPG ou PNG).'
     ia_bloqueado: 'Não foi possível criar esse retrato. Tente outra foto, com o rosto bem visível.'

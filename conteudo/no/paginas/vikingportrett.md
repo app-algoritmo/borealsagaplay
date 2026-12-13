@@ -63,17 +63,17 @@ rt:
     ia_apagar_conf: Trykk igjen for å slette
     ia_sem_foto: Velg et bilde først.
     ia_sem_aceite: Kryss av for å fortsette.
-    ia_limite: Du har allerede laget dagens portrett. Kom tilbake i morgen!
+    ia_limite: 'Du har brukt månedens gratisportretter. Kom tilbake neste måned!'
     ia_global: Mange lager portretter akkurat nå. Prøv igjen i morgen.
     ia_foto_inv: Vi kunne ikke bruke det bildet. Prøv et annet (JPG eller PNG).
     ia_bloqueado: 'Portrettet kunne ikke lages. Prøv et annet bilde med tydelig ansikt.'
     ia_indisp: 'Portrettet er ikke tilgjengelig ennå.'
-    saldo_gratis_sim: 'Dagens gratisportrett: tilgjengelig'
-    saldo_gratis_nao: 'Dagens gratisportrett: allerede brukt'
+    saldo_gratis_sim: 'Gratisportretter denne måneden: {n}'
+    saldo_gratis_nao: 'Gratisportretter denne måneden: brukt opp'
     saldo_nao_membro: 'Klubbmedlemmer får gratis portretter.'
     saldo_creditos: 'Kreditter:'
     ver_planos: Se planene
-    ia_limite_membro: Du har allerede laget dagens gratisportrett. Bruk en kreditt eller kom tilbake i morgen!
+    ia_limite_membro: 'Du har brukt månedens gratisportretter. Bruk en kreditt eller kom tilbake neste måned!'
     ia_sem_creditos: Du har ingen kreditter. Kjøp en pakke nedenfor.
     cred_titulo: Kjøp kreditter
     cred_txt: Skaff deg flere kreditter for å lage nye bilder.

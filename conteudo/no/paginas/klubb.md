@@ -38,7 +38,7 @@ cl:
   beneficios:
   - icone: ᚠ
     titulo: Vikingportrett
-    texto: Bildet ditt blir til en ekte vikingkriger, bare for medlemmer.
+    texto: 'Bildet ditt blir til en vikingkriger: 5 portretter i måneden for medlemmer.'
   - icone: ᚢ
     titulo: Ekstra kortpakker
     texto: Flere klistremerkepakker hver uke, så albumet blir fullt raskere.
@@ -104,7 +104,7 @@ cl:
     ia_apagar_conf: 'Trykk igjen for å slette'
     ia_sem_foto: 'Velg et bilde først.'
     ia_sem_aceite: 'Kryss av for å fortsette.'
-    ia_limite: 'Du har allerede laget dagens portrett. Kom tilbake i morgen!'
+    ia_limite: 'Du har brukt månedens gratisportretter. Kom tilbake neste måned!'
     ia_global: 'Mange lager portretter akkurat nå. Prøv igjen i morgen.'
     ia_foto_inv: 'Vi kunne ikke bruke det bildet. Prøv et annet (JPG eller PNG).'
     ia_bloqueado: 'Portrettet kunne ikke lages. Prøv et annet bilde med tydelig ansikt.'

@@ -83,7 +83,7 @@
 
   function saldo() {
     var s = ui.saldo, h = '';
-    h += '<span>' + (est.membro ? (est.restante > 0 ? X.saldo_gratis_sim : X.saldo_gratis_nao) : X.saldo_nao_membro) + '</span>';
+    h += '<span>' + (est.membro ? (est.restante > 0 ? String(X.saldo_gratis_sim).replace('{n}', est.restante) : X.saldo_gratis_nao) : X.saldo_nao_membro) + '</span>';
     h += '<span>' + X.saldo_creditos + ' <b>' + est.creditos + '</b></span>';
     s.innerHTML = h;
     if (!est.membro && PLANOS) { var a = document.createElement('a'); a.href = PLANOS; a.className = 'cl-link'; a.textContent = X.ver_planos; s.appendChild(a); }

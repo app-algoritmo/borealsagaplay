@@ -38,7 +38,7 @@ cl:
   beneficios:
   - icone: ᚠ
     titulo: Retrato vikingo
-    texto: Tu foto convertida en un auténtico guerrero vikingo, solo para miembros.
+    texto: 'Tu foto convertida en un guerrero vikingo: 5 retratos al mes para miembros.'
   - icone: ᚢ
     titulo: Sobres extra de cromos
     texto: Más sobres de cromos cada semana para completar el Álbum más rápido.
@@ -104,7 +104,7 @@ cl:
     ia_apagar_conf: 'Toca otra vez para borrar'
     ia_sem_foto: 'Elige una foto primero.'
     ia_sem_aceite: 'Marca la casilla para continuar.'
-    ia_limite: 'Ya creaste el retrato de hoy. ¡Vuelve mañana!'
+    ia_limite: 'Ya usaste los retratos gratis de este mes. ¡Vuelve el mes que viene!'
     ia_global: 'Mucha gente está creando retratos ahora. Inténtalo mañana.'
     ia_foto_inv: 'No pudimos usar esa foto. Prueba otra (JPG o PNG).'
     ia_bloqueado: 'No se pudo crear este retrato. Prueba otra foto con el rostro bien visible.'
