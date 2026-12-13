@@ -3,8 +3,32 @@ titulo: News
 resumo: 'What is new at Boreal Saga Play: games, stories, languages and features. Updated with each piece of news.'
 olho: Boreal Saga Play news
 template: novidades
-atualizado: 08-12-2026
+atualizado: 13-12-2026
 itens:
+- id: mapa-viking-novo
+  iso: '2026-12-13'
+  data: "December 13, 2026"
+  tag: "Feature"
+  titulo: "Viking world map, renewed"
+  texto: "The map now fills the whole screen, with country names and Viking longships in place of dots. Tap a ship and see the stories that sailed there."
+  link: /viking-world-map/
+  rotulo: "Open the map"
+- id: retrato-viking
+  iso: '2026-12-12'
+  data: "December 12, 2026"
+  tag: "Feature"
+  titulo: "Viking portrait from your photo"
+  texto: "Send a photo and get your Viking portrait: choose who appears (shieldmaiden or warrior), the style, the realm, the helmet and the weapon. We do not keep your photo. Club members get 5 portraits a month; everyone else can buy credit packs."
+  link: /viking-portrait/
+  rotulo: "Create my portrait"
+- id: clube-boreal
+  iso: '2026-12-12'
+  data: "December 12, 2026"
+  tag: "Feature"
+  titulo: "Boreal Saga Play Club"
+  texto: "The Club is here: no ads, extra sticker packs, a printable certificate and up to 4 players on the same account, with 5 Viking portraits a month. Try it free for 7 days."
+  link: /club/
+  rotulo: "Discover the Club"
 - id: desafio-do-dia
   iso: '2026-12-08'
   data: December 8, 2026

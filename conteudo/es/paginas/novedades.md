@@ -3,8 +3,32 @@ titulo: Novedades
 resumo: 'Qué hay de nuevo en Boreal Saga Play: juegos, historias, idiomas y funciones. Se actualiza con cada novedad.'
 olho: Novedades de Boreal Saga Play
 template: novidades
-atualizado: 08-12-2026
+atualizado: 13-12-2026
 itens:
+- id: mapa-viking-novo
+  iso: '2026-12-13'
+  data: "13 de diciembre de 2026"
+  tag: "Funci\u00f3n"
+  titulo: "Mapa del mundo vikingo renovado"
+  texto: "El mapa ahora ocupa toda la pantalla, con los nombres de los pa\u00edses y barcos vikingos en lugar de puntos. Toca un barco y descubre las historias que navegaron por all\u00ed."
+  link: /es/mapa-del-mundo-vikingo/
+  rotulo: "Abrir el mapa"
+- id: retrato-viking
+  iso: '2026-12-12'
+  data: "12 de diciembre de 2026"
+  tag: "Funci\u00f3n"
+  titulo: "Retrato vikingo con tu foto"
+  texto: "Env\u00eda una foto y recibe tu retrato vikingo: elige qui\u00e9n aparece (guerrera o guerrero), el estilo, el reino, el casco y el arma. No guardamos tu foto. Los miembros del Club reciben 5 retratos al mes; el resto puede comprar paquetes de cr\u00e9ditos."
+  link: /es/retrato-vikingo/
+  rotulo: "Crear mi retrato"
+- id: clube-boreal
+  iso: '2026-12-12'
+  data: "12 de diciembre de 2026"
+  tag: "Funci\u00f3n"
+  titulo: "Club Boreal Saga Play"
+  texto: "Lleg\u00f3 el Club: sin anuncios, sobres de cromos extra, certificado imprimible y hasta 4 jugadores en la misma cuenta, con 5 retratos vikingos al mes. Pru\u00e9balo 7 d\u00edas gratis."
+  link: /es/club/
+  rotulo: "Conocer el Club"
 - id: desafio-do-dia
   iso: '2026-12-08'
   data: 8 de diciembre de 2026

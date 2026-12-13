@@ -3,8 +3,32 @@ titulo: Novidades
 resumo: 'O que há de novo no Boreal Saga Play: jogos, histórias, idiomas e recursos. Atualizado a cada novidade.'
 olho: Novidades do Boreal Saga Play
 template: novidades
-atualizado: 08-12-2026
+atualizado: 13-12-2026
 itens:
+- id: mapa-viking-novo
+  iso: '2026-12-13'
+  data: "13 de dezembro de 2026"
+  tag: "Recurso"
+  titulo: "Mapa do mundo viking renovado"
+  texto: "O mapa agora ocupa a tela toda, com o nome dos pa\u00edses e barcos vikings no lugar dos pontos. Toque em um barco e veja as hist\u00f3rias que ali passaram."
+  link: /pt/mapa-do-mundo-viking/
+  rotulo: "Abrir o mapa"
+- id: retrato-viking
+  iso: '2026-12-12'
+  data: "12 de dezembro de 2026"
+  tag: "Recurso"
+  titulo: "Retrato Viking com a sua foto"
+  texto: "Envie uma foto e receba o seu retrato viking: escolha quem aparece (guerreira ou guerreiro), o estilo, o reino, o capacete e a arma. A foto n\u00e3o \u00e9 guardada por n\u00f3s. Membros do Clube ganham 5 retratos por m\u00eas; os demais podem comprar pacotes de cr\u00e9ditos."
+  link: /pt/retrato-viking/
+  rotulo: "Criar meu retrato"
+- id: clube-boreal
+  iso: '2026-12-12'
+  data: "12 de dezembro de 2026"
+  tag: "Recurso"
+  titulo: "Clube Boreal Saga Play"
+  texto: "Chegou o Clube: sem an\u00fancios, pacotes de figurinhas extras, certificado imprim\u00edvel e at\u00e9 4 jogadores na mesma conta, com 5 retratos vikings por m\u00eas. Experimente 7 dias gr\u00e1tis."
+  link: /pt/clube/
+  rotulo: "Conhecer o Clube"
 - id: desafio-do-dia
   iso: '2026-12-08'
   data: 8 de dezembro de 2026

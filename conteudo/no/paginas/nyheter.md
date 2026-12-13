@@ -3,8 +3,32 @@ titulo: Nyheter
 resumo: 'Hva som er nytt på Boreal Saga Play: spill, historier, språk og funksjoner. Oppdateres for hver nyhet.'
 olho: Nyheter fra Boreal Saga Play
 template: novidades
-atualizado: 08-12-2026
+atualizado: 13-12-2026
 itens:
+- id: mapa-viking-novo
+  iso: '2026-12-13'
+  data: "13. desember 2026"
+  tag: "Funksjon"
+  titulo: "Vikingverdenens kart er fornyet"
+  texto: "Kartet fyller n\u00e5 hele skjermen, med landnavn og vikingskip i stedet for prikker. Trykk p\u00e5 et skip og se historiene som seilte der."
+  link: /no/vikingverdenens-kart/
+  rotulo: "\u00c5pne kartet"
+- id: retrato-viking
+  iso: '2026-12-12'
+  data: "12. desember 2026"
+  tag: "Funksjon"
+  titulo: "Vikingportrett av bildet ditt"
+  texto: "Send et bilde og f\u00e5 ditt eget vikingportrett: velg hvem som vises (skjoldmo eller kriger), stil, rike, hjelm og v\u00e5pen. Vi lagrer ikke bildet. Klubbmedlemmer f\u00e5r 5 portretter i m\u00e5neden; andre kan kj\u00f8pe kredittpakker."
+  link: /no/vikingportrett/
+  rotulo: "Lag portrettet mitt"
+- id: clube-boreal
+  iso: '2026-12-12'
+  data: "12. desember 2026"
+  tag: "Funksjon"
+  titulo: "Boreal Saga Play-klubben"
+  texto: "Klubben er her: uten annonser, ekstra klistremerkepakker, sertifikat du kan skrive ut og opptil 4 spillere p\u00e5 samme konto, med 5 vikingportretter i m\u00e5neden. Pr\u00f8v gratis i 7 dager."
+  link: /no/klubb/
+  rotulo: "Bli kjent med klubben"
 - id: desafio-do-dia
   iso: '2026-12-08'
   data: 8. desember 2026
