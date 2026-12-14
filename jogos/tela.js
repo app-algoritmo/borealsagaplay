@@ -523,5 +523,5 @@
   }
   window.BTJogo = { registrar: registrar };
   /* Desafio do dia, sequência e meta da semana: um módulo só, carregado junto de qualquer jogo. */
-  (function () { if (window.BTJog || document.querySelector('script[data-jogador]')) return; var s = document.createElement('script'); s.src = '/g/jogador.js?v=1'; s.defer = true; s.setAttribute('data-jogador', '1'); document.head.appendChild(s); })();
+  (function () { if (window.BTJog || document.querySelector('script[data-jogador]')) return; var s = document.createElement('script'); s.src = '/g/jogador.js?v=2'; s.defer = true; s.setAttribute('data-jogador', '1'); document.head.appendChild(s); })();
 })();

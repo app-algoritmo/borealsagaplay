@@ -10,19 +10,19 @@
   var TX = {
     pt: { desafio: 'Desafio do dia', jogar: 'Jogar agora', feito: 'Concluído hoje', seq: 'Sequência', dias: function (n) { return n + (n === 1 ? ' dia' : ' dias'); },
       semana: 'Meta da semana', vencer: function (n, m) { return 'Vença ' + m + ' jogos diferentes (' + n + '/' + m + ')'; }, semOk: 'Meta cumprida',
-      bonus: 'Pacote de bônus a cada 7 dias seguidos', muda: 'Muda à meia-noite da Noruega.', cont: 'Continuar', album: 'Abrir o álbum',
+      bonus: 'Pacote de bônus a cada 7 dias seguidos', muda: 'Muda à meia-noite.', cont: 'Continuar', album: 'Abrir o álbum',
       tDesafio: 'Desafio do dia cumprido: +1 pacote!', tSeq: function (n) { return n + ' dias seguidos: +2 pacotes de bônus!'; }, tSem: 'Meta da semana cumprida: +1 pacote!', pacotes: 'pacote(s) esperando no álbum' },
     en: { desafio: 'Daily challenge', jogar: 'Play now', feito: 'Done today', seq: 'Streak', dias: function (n) { return n + (n === 1 ? ' day' : ' days'); },
       semana: 'Weekly goal', vencer: function (n, m) { return 'Win ' + m + ' different games (' + n + '/' + m + ')'; }, semOk: 'Goal reached',
-      bonus: 'Bonus pack every 7 days in a row', muda: 'Changes at midnight in Norway.', cont: 'Continue', album: 'Open the album',
+      bonus: 'Bonus pack every 7 days in a row', muda: 'Changes at midnight.', cont: 'Continue', album: 'Open the album',
       tDesafio: 'Daily challenge done: +1 pack!', tSeq: function (n) { return n + ' days in a row: +2 bonus packs!'; }, tSem: 'Weekly goal reached: +1 pack!', pacotes: 'pack(s) waiting in the album' },
     no: { desafio: 'Dagens utfordring', jogar: 'Spill nå', feito: 'Fullført i dag', seq: 'Rekke', dias: function (n) { return n + (n === 1 ? ' dag' : ' dager'); },
       semana: 'Ukens mål', vencer: function (n, m) { return 'Vinn ' + m + ' ulike spill (' + n + '/' + m + ')'; }, semOk: 'Målet er nådd',
-      bonus: 'Bonuspakke for hver 7. dag på rad', muda: 'Skifter ved midnatt i Norge.', cont: 'Fortsett', album: 'Åpne albumet',
+      bonus: 'Bonuspakke for hver 7. dag på rad', muda: 'Skifter ved midnatt.', cont: 'Fortsett', album: 'Åpne albumet',
       tDesafio: 'Dagens utfordring fullført: +1 pakke!', tSeq: function (n) { return n + ' dager på rad: +2 bonuspakker!'; }, tSem: 'Ukens mål nådd: +1 pakke!', pacotes: 'pakke(r) venter i albumet' },
     es: { desafio: 'Reto del día', jogar: 'Jugar ahora', feito: 'Hecho hoy', seq: 'Racha', dias: function (n) { return n + (n === 1 ? ' día' : ' días'); },
       semana: 'Meta de la semana', vencer: function (n, m) { return 'Supera ' + m + ' juegos distintos (' + n + '/' + m + ')'; }, semOk: 'Meta cumplida',
-      bonus: 'Sobre de bonificación cada 7 días seguidos', muda: 'Cambia a medianoche en Noruega.', cont: 'Continuar', album: 'Abrir el álbum',
+      bonus: 'Sobre de bonificación cada 7 días seguidos', muda: 'Cambia a medianoche.', cont: 'Continuar', album: 'Abrir el álbum',
       tDesafio: '¡Reto del día cumplido: +1 sobre!', tSeq: function (n) { return '¡' + n + ' días seguidos: +2 sobres de bonificación!'; }, tSem: '¡Meta de la semana cumplida: +1 sobre!', pacotes: 'sobre(s) esperando en el álbum' }
   }[L];
   var ALB = { pt: '/pt/album/', en: '/album/', no: '/no/album/', es: '/es/album/' }[L];

@@ -1,6 +1,6 @@
 ---
 titulo: Minha Página
-resumo: Seu álbum, seu progresso e o que vem por aí, num só lugar.
+resumo: Álbum e progresso num só lugar.
 olho: Sua área
 template: minha
 fundo: papiro

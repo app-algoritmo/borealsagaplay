@@ -1,6 +1,6 @@
 ---
 titulo: Min side
-resumo: Albumet ditt, fremgangen din og det som kommer, på ett sted.
+resumo: Album og fremgang på ett sted.
 olho: Ditt område
 template: minha
 fundo: papiro
