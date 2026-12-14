@@ -2,22 +2,17 @@
 titulo: Apoie o Boreal Saga Play
 resumo: O Boreal Saga Play é gratuito. Se quiser ajudar, doe o quanto desejar.
 olho: O site
-atualizado: novembro de 2026
+atualizado: dezembro de 2026
 fundo: papiro
 ---
 
-O Boreal Saga Play é criado por Paulo Fernando de Barros e publicado pela DS Norge • Digital Solutions. As histórias e os jogos são de leitura e uso livres, e vão continuar assim.
+O Boreal Saga Play é criado para um público de todas as idades. As histórias e os jogos são de leitura e uso livres.
 
-Se o site lhe deu algo que valha uma contribuição, você pode fazer uma doação voluntária, do valor que quiser, pelo botão abaixo.
+Você pode fazer uma doação voluntária, do valor que quiser, pelo botão abaixo.
 
 [Doar pelo Stripe](https://donate.stripe.com/fZuaEY7YndYO28SgiG73G01){.botao}
 
-## O que a doação é
-
-- É voluntária e de valor livre.
-- Não libera nada: todo o conteúdo do site continua aberto para todos, doando ou não.
-- Não é uma compra e não dá direito a produto, serviço ou contrapartida.
-- Ajuda a cobrir a hospedagem, as ferramentas e o tempo de pesquisa e escrita.
+A doação é voluntária e de valor livre. Todo o conteúdo do site continua aberto. Não é uma compra e não dá direito a produto, serviço ou contrapartida. Ajuda a cobrir a hospedagem, as ferramentas e o tempo de pesquisa e escrita.
 
 ## Como o pagamento é feito
 
