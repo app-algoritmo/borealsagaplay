@@ -560,6 +560,7 @@ def construir():
         (SAIDA / "g" / "progresso-dados.js").write_text(
             "window.BT_JOGOS=" + json.dumps(dados, ensure_ascii=False, separators=(",", ":")) + ";",
             encoding="utf-8")
+    gerar_chat_indice(cfg, CAT)
     gerar_catalogo(cfg, CAT)
     if (RAIZ / "admin").exists():
         shutil.copytree(RAIZ / "admin", SAIDA / "admin")
@@ -583,6 +584,26 @@ def construir():
     print(f"✓ Site gerado em {SAIDA}")
     print(f"  {total_materias} matéria(s) · {len(todas_urls)} URLs · "
           f"{len(cfg['idiomas'])} idiomas")
+
+
+def gerar_chat_indice(cfg, CAT):
+    """Escreve /g/chat-<idioma>.json: título, resumo e endereço de cada história e
+    página do site. O servidor do chat (servidor/chat.php) lê este arquivo."""
+    (SAIDA / "g").mkdir(parents=True, exist_ok=True)
+    for idioma in cfg["idiomas"]:
+        curto, pref = idioma["curto"], idioma["prefixo"]
+        itens = []
+        for c in CAT.get(curto, []):
+            itens.append({"t": c["t"], "r": str(c["r"])[:260], "u": c["u"], "k": "h"})
+        for arq in sorted((CONTEUDO / curto / "paginas").glob("*.md")):
+            if arq.stem.startswith(("jogo-", "game-", "spill-", "juego-")):
+                continue
+            meta, html = ler_markdown(arq)
+            texto = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html)).strip()
+            itens.append({"t": str(meta.get("titulo", arq.stem)), "r": str(meta.get("resumo", ""))[:260],
+                          "x": texto[:500], "u": f"{pref}/{arq.stem}/", "k": "p"})
+        (SAIDA / "g" / f"chat-{curto}.json").write_text(
+            json.dumps(itens, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
 def gerar_catalogo(cfg, CAT):

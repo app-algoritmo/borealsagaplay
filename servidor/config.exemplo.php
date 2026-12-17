@@ -31,4 +31,11 @@ return [
 
   // Senha para rodar enviar.php pelo terminal (Unix shell). Troque por algo longo.
   'segredo' => 'TROQUE-ISTO',
+
+  // Ratatoskr (chat do site). Cole aqui a chave da API; nunca a envie ao GitHub nem ao chat.
+  'chat_chave' => '',
+  'chat_modelo' => 'claude-haiku-5-5',
+  'chat_limite_dia' => 10,            // perguntas por dia por visitante
+  'chat_limite_membro_dia' => 100,    // perguntas por dia por membro do Clube
+  'chat_limite_global_dia' => 300,    // teto do dia, somando todos
 ];
