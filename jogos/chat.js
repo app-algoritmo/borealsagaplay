@@ -56,6 +56,7 @@
     + '.rtk-h div{flex:1;min-width:0}.rtk-h button{border:0;background:rgba(255,255,255,.2);color:#fff;border-radius:8px;padding:5px 9px;cursor:pointer;font:600 12px system-ui,sans-serif}'
     + '.rtk-h button:hover{background:rgba(255,255,255,.35)}.rtk-x{font-size:18px!important;line-height:1;padding:3px 9px!important}'
     + '.rtk-m{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px}'
+    + '.rtk-m>*{flex:none}'
     + '.rtk-b{max-width:88%;padding:8px 12px;border-radius:14px;white-space:pre-wrap;word-wrap:break-word}'
     + '.rtk-b.a{align-self:flex-start;background:#fff;border:1px solid #ecd9b8}.rtk-b.u{align-self:flex-end;background:#8b2fc9;color:#fff}'
     + '.rtk-b.p{opacity:.7;font-style:italic}'
