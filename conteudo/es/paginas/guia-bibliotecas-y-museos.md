@@ -41,6 +41,8 @@ Armamos la selección con su equipo y la probamos durante 30 días. Después, el
 
 [Descargar la hoja de seguimiento del piloto (PDF)](/g/guias/es-hoja-seguimiento-piloto.pdf)
 
+[Rellenar la hoja en pantalla](/es/hoja-del-piloto/)
+
 ## Otras guías
 
 [Bienestar y convivencia](/es/guia-bienestar-y-convivencia/) · [Escuelas y docentes](/es/guia-escuelas/) · [Turismo cultural](/es/guia-turismo-cultural/) · [Planes](/es/planes/)

@@ -41,6 +41,8 @@ Montamos a seleção com a equipe e testamos por 30 dias. Depois, formato e valo
 
 [Baixar a folha de acompanhamento do piloto (PDF)](/g/guias/pt-folha-acompanhamento-piloto.pdf)
 
+[Preencher a folha na tela](/pt/folha-do-piloto/)
+
 ## Outros guias
 
 [Bem-estar e convivência](/pt/guia-bem-estar-e-convivencia/) · [Escolas e professores](/pt/guia-escolas/) · [Turismo cultural](/pt/guia-turismo-cultural/) · [Planos](/pt/planos/)

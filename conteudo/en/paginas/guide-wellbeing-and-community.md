@@ -56,6 +56,8 @@ We build a selection of games and stories and a session plan with you, and follo
 
 [Download the pilot tracking sheet (PDF)](/g/guias/en-pilot-tracking-sheet.pdf)
 
+[Fill in the sheet on screen](/pilot-sheet/)
+
 ## Other guides
 
 [Schools and teachers](/guide-schools/) · [Libraries and museums](/guide-libraries-and-museums/) · [Cultural tourism](/guide-cultural-tourism/) · [Plans](/plans/)

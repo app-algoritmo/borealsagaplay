@@ -47,6 +47,8 @@ Una clase o una escuela lo prueba durante 30 días, con una selección de juegos
 
 [Descargar la hoja de seguimiento del piloto (PDF)](/g/guias/es-hoja-seguimiento-piloto.pdf)
 
+[Rellenar la hoja en pantalla](/es/hoja-del-piloto/)
+
 ## Otras guías
 
 [Bienestar y convivencia](/es/guia-bienestar-y-convivencia/) · [Bibliotecas y museos](/es/guia-bibliotecas-y-museos/) · [Turismo cultural](/es/guia-turismo-cultural/) · [Planes](/es/planes/)

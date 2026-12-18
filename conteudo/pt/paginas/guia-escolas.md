@@ -47,6 +47,8 @@ Uma turma ou uma escola testa por 30 dias, com seleção de jogos e roteiro de a
 
 [Baixar a folha de acompanhamento do piloto (PDF)](/g/guias/pt-folha-acompanhamento-piloto.pdf)
 
+[Preencher a folha na tela](/pt/folha-do-piloto/)
+
 ## Outros guias
 
 [Bem-estar e convivência](/pt/guia-bem-estar-e-convivencia/) · [Bibliotecas e museus](/pt/guia-bibliotecas-e-museus/) · [Turismo cultural](/pt/guia-turismo-cultural/) · [Planos](/pt/planos/)

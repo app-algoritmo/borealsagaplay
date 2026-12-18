@@ -162,6 +162,7 @@ pt:
     guia_escolas: guia-escolas
     guia_bibliotecas: guia-bibliotecas-e-museus
     guia_turismo: guia-turismo-cultural
+    folha: folha-do-piloto
     of_hub: oficina-viking
     of_runas: seu-nome-em-runas
     of_nome: seu-nome-viking
@@ -1314,6 +1315,7 @@ en:
     guia_escolas: guide-schools
     guia_bibliotecas: guide-libraries-and-museums
     guia_turismo: guide-cultural-tourism
+    folha: pilot-sheet
     of_hub: viking-workshop
     of_runas: your-name-in-runes
     of_nome: your-viking-name
@@ -2466,6 +2468,7 @@ en:
     guia_escolas: veiledning-skoler
     guia_bibliotecas: veiledning-bibliotek-og-museer
     guia_turismo: veiledning-kulturturisme
+    folha: pilotark
     of_hub: vikingverksted
     of_runas: navnet-ditt-i-runer
     of_nome: vikingnavnet-ditt
@@ -3618,6 +3621,7 @@ es:
     guia_escolas: guia-escuelas
     guia_bibliotecas: guia-bibliotecas-y-museos
     guia_turismo: guia-turismo-cultural
+    folha: hoja-del-piloto
     of_hub: taller-vikingo
     of_runas: tu-nombre-en-runas
     of_nome: tu-nombre-vikingo

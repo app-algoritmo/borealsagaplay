@@ -56,6 +56,8 @@ Montamos com você uma seleção de jogos e histórias e um roteiro de sessões,
 
 [Baixar a folha de acompanhamento do piloto (PDF)](/g/guias/pt-folha-acompanhamento-piloto.pdf)
 
+[Preencher a folha na tela](/pt/folha-do-piloto/)
+
 ## Outros guias
 
 [Escolas e professores](/pt/guia-escolas/) · [Bibliotecas e museus](/pt/guia-bibliotecas-e-museus/) · [Turismo cultural](/pt/guia-turismo-cultural/) · [Planos](/pt/planos/)

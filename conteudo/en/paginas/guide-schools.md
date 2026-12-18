@@ -47,6 +47,8 @@ A class or a school tries it for 30 days, with a selection of games and a lesson
 
 [Download the pilot tracking sheet (PDF)](/g/guias/en-pilot-tracking-sheet.pdf)
 
+[Fill in the sheet on screen](/pilot-sheet/)
+
 ## Other guides
 
 [Wellbeing and community](/guide-wellbeing-and-community/) · [Libraries and museums](/guide-libraries-and-museums/) · [Cultural tourism](/guide-cultural-tourism/) · [Plans](/plans/)

@@ -41,6 +41,8 @@ Armamos una selección para uno de sus destinos o rutas y la probamos durante 30
 
 [Descargar la hoja de seguimiento del piloto (PDF)](/g/guias/es-hoja-seguimiento-piloto.pdf)
 
+[Rellenar la hoja en pantalla](/es/hoja-del-piloto/)
+
 ## Otras guías
 
 [Bienestar y convivencia](/es/guia-bienestar-y-convivencia/) · [Escuelas y docentes](/es/guia-escuelas/) · [Bibliotecas y museos](/es/guia-bibliotecas-y-museos/) · [Planes](/es/planes/)

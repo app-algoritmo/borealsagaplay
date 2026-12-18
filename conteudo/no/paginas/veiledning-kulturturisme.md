@@ -41,6 +41,8 @@ Vi setter sammen et utvalg for en av destinasjonene eller rutene deres og tester
 
 [Last ned oppfølgingsarket for piloten (PDF)](/g/guias/no-oppfolgingsark-pilot.pdf)
 
+[Fyll ut arket på skjermen](/no/pilotark/)
+
 ## Andre veiledninger
 
 [Velvære og fellesskap](/no/veiledning-velvaere-og-fellesskap/) · [Skoler og lærere](/no/veiledning-skoler/) · [Bibliotek og museer](/no/veiledning-bibliotek-og-museer/) · [Planer](/no/planer/)

@@ -56,6 +56,8 @@ Armamos con usted una selección de juegos e historias y un guion de sesiones, y
 
 [Descargar la hoja de seguimiento del piloto (PDF)](/g/guias/es-hoja-seguimiento-piloto.pdf)
 
+[Rellenar la hoja en pantalla](/es/hoja-del-piloto/)
+
 ## Otras guías
 
 [Escuelas y docentes](/es/guia-escuelas/) · [Bibliotecas y museos](/es/guia-bibliotecas-y-museos/) · [Turismo cultural](/es/guia-turismo-cultural/) · [Planes](/es/planes/)

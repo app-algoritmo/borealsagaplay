@@ -41,6 +41,8 @@ We build a selection for one of your destinations or routes and test it for 30 d
 
 [Download the pilot tracking sheet (PDF)](/g/guias/en-pilot-tracking-sheet.pdf)
 
+[Fill in the sheet on screen](/pilot-sheet/)
+
 ## Other guides
 
 [Wellbeing and community](/guide-wellbeing-and-community/) · [Schools and teachers](/guide-schools/) · [Libraries and museums](/guide-libraries-and-museums/) · [Plans](/plans/)

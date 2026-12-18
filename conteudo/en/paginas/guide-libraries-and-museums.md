@@ -41,6 +41,8 @@ We build the selection with your team and test it for 30 days. Afterwards, forma
 
 [Download the pilot tracking sheet (PDF)](/g/guias/en-pilot-tracking-sheet.pdf)
 
+[Fill in the sheet on screen](/pilot-sheet/)
+
 ## Other guides
 
 [Wellbeing and community](/guide-wellbeing-and-community/) · [Schools and teachers](/guide-schools/) · [Cultural tourism](/guide-cultural-tourism/) · [Plans](/plans/)

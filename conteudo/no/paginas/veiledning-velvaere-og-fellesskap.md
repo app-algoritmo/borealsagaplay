@@ -56,6 +56,8 @@ Vi setter sammen et utvalg spill og historier og en plan for øktene sammen med 
 
 [Last ned oppfølgingsarket for piloten (PDF)](/g/guias/no-oppfolgingsark-pilot.pdf)
 
+[Fyll ut arket på skjermen](/no/pilotark/)
+
 ## Andre veiledninger
 
 [Skoler og lærere](/no/veiledning-skoler/) · [Bibliotek og museer](/no/veiledning-bibliotek-og-museer/) · [Kulturturisme](/no/veiledning-kulturturisme/) · [Planer](/no/planer/)

@@ -41,6 +41,8 @@ Montamos uma seleção para um destino ou roteiro seu e testamos por 30 dias. De
 
 [Baixar a folha de acompanhamento do piloto (PDF)](/g/guias/pt-folha-acompanhamento-piloto.pdf)
 
+[Preencher a folha na tela](/pt/folha-do-piloto/)
+
 ## Outros guias
 
 [Bem-estar e convivência](/pt/guia-bem-estar-e-convivencia/) · [Escolas e professores](/pt/guia-escolas/) · [Bibliotecas e museus](/pt/guia-bibliotecas-e-museus/) · [Planos](/pt/planos/)
