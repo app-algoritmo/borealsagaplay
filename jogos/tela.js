@@ -30,6 +30,12 @@
     es: { dif: ['Fácil', 'Normal', 'Difícil', 'Legendario'], pts: 'Puntos', rec: 'Récord', novo: '¡Nuevo récord!', som: 'Sonido', med: ['Bronce', 'Plata', 'Oro'], comp: 'Compartir', cp: 'Enlace copiado', fiz: function (n, t, d, m) { return 'He logrado ' + n + ' puntos en «' + t + '» (' + d + ') ' + m + ' — borealsagaplay.com'; } }
   }[L];
   var MEDAL = ['', '🥉', '🥈', '🥇'];
+  var JT = {
+    pt: { j: 'Jogador', jog: 'Jogadores', rank: 'Resultado final', vez: function (n) { return 'Vez do Jogador ' + n; } },
+    en: { j: 'Player', jog: 'Players', rank: 'Final result', vez: function (n) { return 'Player ' + n + "'s turn"; } },
+    no: { j: 'Spiller', jog: 'Spillere', rank: 'Sluttresultat', vez: function (n) { return 'Spiller ' + n + ' sin tur'; } },
+    es: { j: 'Jugador', jog: 'Jugadores', rank: 'Resultado final', vez: function (n) { return 'Turno del Jugador ' + n; } }
+  }[L];
   var RE_BAD = /erro|falha|ferid|engano|tremor|encost|levado|passaram|pedra|casco|feil|bom$|forbi|stein|skrog|skjelv|sår|tatt|mistake|miss|failure|wound|touch|taken|passed|stone|hull|berøring/i;
   var RE_BOM2 = /acerto|barris|guardado|hit|barrel|kept|beholdt|tønner|treff/i;
   var RE_IGN = /tempo|time|tid\b|dias|days|dager|f[oô]lego|breath|pust|cuidado|care|stell|f[úu]ria|fury|raseri|coragem|courage|\bmot\b|juventude|youth|ungdom|until|até|til det|%/i;
@@ -69,6 +75,8 @@
     var tema = TEMAS[id] || 'mitos';
     var dif = parseInt(lsGet('bt_dif'), 10); if (!(dif >= 0 && dif <= 3)) dif = 1;
     var best = parseInt(lsGet('bt_rec_' + id + '_' + dif), 10) || 0;
+    var nj = parseInt(lsGet('bt_nj'), 10); if (!(nj >= 1 && nj <= 4)) nj = 1;
+    var pts = [];
     var parts = [], aneis = [], flut = [], amb = [], flash = null, shake = 0, shT = 0;
     var mist = 0, medal = 0, est = 'menu', marca = null, linhas = [], prev = {}, grace = 0, score = 0, combo = 0, comboT = 0, tPlay = 0, novo = false, ult = 0, ux = 0, uy = 0, ut = -9;
     var CORES = { mitos: ['#8dffc9', '#9ad7ff', '#d7b8ff'], sagas: ['#ffb36b', '#ff8a3a', '#ffd88a'], viking: ['#ffffff', '#cfe9ff', '#a8d4ff'], contos: ['#e5ff9a', '#b6ffcf', '#fff1a0'] }[tema];
@@ -109,6 +117,7 @@
       SOM.mau();
     }
     function comecar() {
+      if (pts.length >= nj) pts = [];
       score = 0; combo = 0; comboT = 0; tPlay = 0; novo = false; mist = 0; medal = 0; prev = {}; grace = 0.5;
       var h = api.h; burst(api.w / 2, h / 2, 26, CORES.concat(['#ffe9a8']), 220, 40, 0.8, 3); SOM.inicio();
       try { lsSet('bt_ult', JSON.stringify({ id: id, u: location.pathname, t: Date.now() })); } catch (e) {}
@@ -126,6 +135,7 @@
       burst(api.w / 2, api.h / 2, 40, ['#ff6a4a', '#5a2a2a', '#ffb36b'], 260, 200, 1, 3.6); SOM.derrota(); fecharPts();
     }
     function fecharPts() {
+      if (nj > 1 && pts.length < nj) pts.push(score);
       if (score > best) { best = score; novo = score > 0; lsSet('bt_rec_' + id + '_' + dif, String(best)); } else novo = false;
     }
     function parse(s, y) {
@@ -151,10 +161,14 @@
         var n = Math.max(0, Math.min(3, dif + d)); if (n === dif) return;
         dif = n; lsSet('bt_dif', String(dif)); best = parseInt(lsGet('bt_rec_' + id + '_' + dif), 10) || 0; SOM.nivel();
       },
+      jogadores: function (d) { if (est !== 'menu') return; nj = nj % 4 + 1; lsSet('bt_nj', String(nj)); pts = []; SOM.nivel(); },
+      reiniciar: function () { pts = []; },
+      vez: function () { return nj > 1 && pts.length < nj ? pts.length : 0; },
       toque: function (x, y) { audio(); ux = x; uy = y; ut = api.clock; aneis.push({ x: x, y: y, r: 4, l: 0.3, c: 'rgba(255,255,255,.8)' }); if (est === 'play') SOM.tap(); },
       menuClique: function (x, y) {
         if (est !== 'menu') return false;
         var g2 = pills();
+        if (x >= 12 && x <= 152 && y >= 12 && y <= 40) { nj = nj % 4 + 1; lsSet('bt_nj', String(nj)); pts = []; SOM.nivel(); return true; }
         if (y < g2.y0 - 6) return false;
         for (var i = 0; i < 4; i++) { var px = g2.x0 + i * (g2.pw + 8); if (x >= px && x <= px + g2.pw) { dif = i; lsSet('bt_dif', String(i)); best = parseInt(lsGet('bt_rec_' + id + '_' + dif), 10) || 0; SOM.nivel(); aneis.push({ x: px + g2.pw / 2, y: g2.y0 + 15, r: 6, l: 0.35, c: '#ffd88a' }); return true; } }
         return true;
@@ -237,12 +251,14 @@
         var v = g.createRadialGradient(w / 2, h / 2, Math.min(w, h) * 0.45, w / 2, h / 2, Math.max(w, h) * 0.75); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,.30)'); g.fillStyle = v; g.fillRect(0, 0, w, h);
         if (flash) { g.fillStyle = 'rgba(' + flash.c + ',' + Math.max(0, flash.a) + ')'; g.fillRect(0, 0, w, h); }
         /* pontos no topo */
+        var pre = nj > 1 ? JT.j.charAt(0) + (pts.length < nj ? pts.length + 1 : nj) + '  \u00b7  ' : '';
         if (est === 'play') {
           if (w >= 640) {
-            api.txt0('★ ' + score, w / 2, 26, 16, '#ffe9a8', 'center');
+            api.txt0(pre + '★ ' + score, w / 2, 26, 16, '#ffe9a8', 'center');
             if (combo >= 2) api.txt0('×' + combo + (comboT < 1 ? '…' : ''), w / 2, 46, 13, '#ffb86a', 'center');
-          } else api.txt0('★ ' + score + (combo >= 2 ? '   ×' + combo : ''), 16, h - 14, 14, '#ffe9a8', 'left');
+          } else api.txt0(pre + '★ ' + score + (combo >= 2 ? '   ×' + combo : ''), 16, h - 14, 14, '#ffe9a8', 'left');
         }
+        jogadoresUI(w, h);
         /* menu: dificuldade; fim: resumo */
         if (est === 'menu' && (!ativoFn || ativoFn())) {
           var P = pills(), n;
@@ -261,6 +277,27 @@
       }
     };
     function T0() { return api.T.titulo; }
+    function jogadoresUI(w, h) {
+      if (ativoFn && !ativoFn()) return;
+      if (est === 'menu') {
+        g.fillStyle = 'rgba(255,255,255,.14)'; rr(12, 12, 140, 28, 14); g.fill();
+        api.txt0('\uD83D\uDC65 ' + JT.jog + ': ' + nj, 82, 31, 13, nj > 1 ? '#ffd88a' : '#e9e1f7', 'center');
+      }
+      if (nj < 2 || !pts.length) return;
+      if (est !== 'menu' && est !== 'win' && est !== 'lose') return;
+      var ls = [], i, o;
+      if (pts.length < nj) {
+        ls.push([JT.j + ' ' + pts.length + ': ' + pts[pts.length - 1], '#e9e1f7', 14]);
+        ls.push([JT.vez(pts.length + 1), '#ffd88a', 17]);
+      } else {
+        ls.push([JT.rank, '#ffd88a', 16]);
+        o = pts.map(function (v, k) { return { k: k, v: v }; }).sort(function (a, b) { return b.v - a.v; });
+        for (i = 0; i < o.length; i++) ls.push([(i < 3 ? MEDAL[3 - i] + ' ' : '') + JT.j + ' ' + (o[i].k + 1) + ': ' + o[i].v, '#e9e1f7', 14]);
+      }
+      var bw = Math.min(w - 24, 300), bh = 14 + ls.length * 24;
+      g.fillStyle = 'rgba(10,8,25,.72)'; rr((w - bw) / 2, 48, bw, bh, 14); g.fill();
+      for (i = 0; i < ls.length; i++) api.txt0(ls[i][0], w / 2, 48 + 24 + i * 24 - 4, ls[i][2], ls[i][1], 'center');
+    }
     function pills() { var pw = Math.min(104, (api.w - 40) / 4 - 8), tot = pw * 4 + 24; return { pw: pw, x0: (api.w - tot) / 2, y0: api.h - 48 }; }
     function rr(x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
   }
@@ -306,6 +343,7 @@
     }
     function sair() {
       if (!ativo) return;
+      fx.reiniciar();
       ativo = false; pausado = false;
       box.classList.remove('jogo-tela');
       document.documentElement.classList.remove('jogo-aberto');
@@ -383,8 +421,10 @@
     function padAtual() {
       var l = null; try { l = navigator.getGamepads ? navigator.getGamepads() : null; } catch (e) {}
       if (!l) return null;
-      for (var i = 0; i < l.length; i++) if (l[i] && l[i].connected !== false) return l[i];
-      return null;
+      var ps = [];
+      for (var i = 0; i < l.length; i++) if (l[i] && l[i].connected !== false) ps.push(l[i]);
+      if (!ps.length) return null;
+      return ps[fx.vez() % ps.length];
     }
     function teclaVirtual(code, down) {
       if (down) { if (pausado) { pausado = false; return; } if (jogo && jogo.key) jogo.key(code, true); }
@@ -394,6 +434,7 @@
     function lerControle(dt) {
       var p = padAtual();
       if (!p) { if (gp.ligado) { gp.ligado = false; if (gp.down && jogo && jogo.up) jogo.up(); gp.down = false; gp.prev = {}; } return; }
+      if (gp.pi !== p.index) { gp.pi = p.index; if (gp.down && jogo && jogo.up) jogo.up(); gp.down = false; gp.ligado = false; }
       var b = p.buttons || [], ax = p.axes || [], now = {}, k;
       function bt(i) { return !!(b[i] && (b[i].pressed || b[i].value > 0.5)); }
       for (k in BT) now[k] = bt(BT[k]);
@@ -419,7 +460,7 @@
         var D = [['kl', 'ArrowLeft'], ['kr', 'ArrowRight'], ['ku', 'ArrowUp'], ['kd', 'ArrowDown']];
         for (var i = 0; i < 4; i++) { if (now[D[i][0]] && !pr[D[i][0]]) teclaVirtual(D[i][1], true); else if (!now[D[i][0]] && pr[D[i][0]]) teclaVirtual(D[i][1], false); }
       }
-      if (fx.estado() === 'menu') { if (bx('lb')) fx.dificuldade(-1); if (bx('rb')) fx.dificuldade(1); }
+      if (fx.estado() === 'menu') { if (bx('lb')) fx.dificuldade(-1); if (bx('rb')) fx.dificuldade(1); if (bx('y')) fx.jogadores(1); }
       /* cursor: analógico direito (e o esquerdo, nos jogos só de tocar) */
       var mx = rx, my = ry;
       if (soPonteiro && Math.abs(lx) + Math.abs(ly) > Math.abs(rx) + Math.abs(ry)) { mx = lx; my = ly; }
