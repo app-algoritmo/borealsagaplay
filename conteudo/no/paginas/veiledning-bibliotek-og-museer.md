@@ -37,6 +37,8 @@ Vi setter sammen utvalget med teamet deres og tester det i 30 dager. Deretter av
 
 [Be om tilbud](mailto:post@borealsagaplay.com?subject=Institusjonell%20lisens)
 
+[Last ned veiledningen som PDF](/g/guias/no-veiledning-bibliotek-og-museer.pdf)
+
 ## Andre veiledninger
 
 [Kognitiv helse og foreninger](/no/veiledning-kognitiv-helse/) · [Skoler og lærere](/no/veiledning-skoler/) · [Kulturturisme](/no/veiledning-kulturturisme/) · [Planer](/no/planer/)

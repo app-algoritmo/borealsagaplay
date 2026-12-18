@@ -37,6 +37,8 @@ We build a selection for one of your destinations or routes and test it for 30 d
 
 [Request a proposal](mailto:post@borealsagaplay.com?subject=Institutional%20licence)
 
+[Download this guide as a PDF](/g/guias/en-guide-cultural-tourism.pdf)
+
 ## Other guides
 
 [Cognitive wellbeing and associations](/guide-cognitive-wellbeing/) · [Schools and teachers](/guide-schools/) · [Libraries and museums](/guide-libraries-and-museums/) · [Plans](/plans/)

@@ -37,6 +37,8 @@ Vi setter sammen et utvalg for en av destinasjonene eller rutene deres og tester
 
 [Be om tilbud](mailto:post@borealsagaplay.com?subject=Institusjonell%20lisens)
 
+[Last ned veiledningen som PDF](/g/guias/no-veiledning-kulturturisme.pdf)
+
 ## Andre veiledninger
 
 [Kognitiv helse og foreninger](/no/veiledning-kognitiv-helse/) · [Skoler og lærere](/no/veiledning-skoler/) · [Bibliotek og museer](/no/veiledning-bibliotek-og-museer/) · [Planer](/no/planer/)

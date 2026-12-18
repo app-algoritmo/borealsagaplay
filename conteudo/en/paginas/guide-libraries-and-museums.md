@@ -37,6 +37,8 @@ We build the selection with your team and test it for 30 days. Afterwards, forma
 
 [Request a proposal](mailto:post@borealsagaplay.com?subject=Institutional%20licence)
 
+[Download this guide as a PDF](/g/guias/en-guide-libraries-and-museums.pdf)
+
 ## Other guides
 
 [Cognitive wellbeing and associations](/guide-cognitive-wellbeing/) · [Schools and teachers](/guide-schools/) · [Cultural tourism](/guide-cultural-tourism/) · [Plans](/plans/)

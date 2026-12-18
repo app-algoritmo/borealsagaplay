@@ -52,6 +52,8 @@ Vi setter sammen et utvalg spill og historier og en plan for øktene sammen med 
 
 [Be om tilbud](mailto:post@borealsagaplay.com?subject=Institusjonell%20lisens)
 
+[Last ned veiledningen som PDF](/g/guias/no-veiledning-kognitiv-helse.pdf)
+
 ## Andre veiledninger
 
 [Skoler og lærere](/no/veiledning-skoler/) · [Bibliotek og museer](/no/veiledning-bibliotek-og-museer/) · [Kulturturisme](/no/veiledning-kulturturisme/) · [Planer](/no/planer/)

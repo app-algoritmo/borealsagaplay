@@ -37,6 +37,8 @@ Montamos a seleção com a equipe e testamos por 30 dias. Depois, formato e valo
 
 [Solicitar proposta](mailto:post@borealsagaplay.com?subject=Licen%C3%A7a%20institucional)
 
+[Baixar este guia em PDF](/g/guias/pt-guia-bibliotecas-e-museus.pdf)
+
 ## Outros guias
 
 [Saúde cognitiva e associações](/pt/guia-saude-cognitiva/) · [Escolas e professores](/pt/guia-escolas/) · [Turismo cultural](/pt/guia-turismo-cultural/) · [Planos](/pt/planos/)

@@ -43,6 +43,8 @@ Uma turma ou uma escola testa por 30 dias, com seleção de jogos e roteiro de a
 
 [Solicitar proposta](mailto:post@borealsagaplay.com?subject=Licen%C3%A7a%20institucional)
 
+[Baixar este guia em PDF](/g/guias/pt-guia-escolas.pdf)
+
 ## Outros guias
 
 [Saúde cognitiva e associações](/pt/guia-saude-cognitiva/) · [Bibliotecas e museus](/pt/guia-bibliotecas-e-museus/) · [Turismo cultural](/pt/guia-turismo-cultural/) · [Planos](/pt/planos/)

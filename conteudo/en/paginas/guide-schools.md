@@ -43,6 +43,8 @@ A class or a school tries it for 30 days, with a selection of games and a lesson
 
 [Request a proposal](mailto:post@borealsagaplay.com?subject=Institutional%20licence)
 
+[Download this guide as a PDF](/g/guias/en-guide-schools.pdf)
+
 ## Other guides
 
 [Cognitive wellbeing and associations](/guide-cognitive-wellbeing/) · [Libraries and museums](/guide-libraries-and-museums/) · [Cultural tourism](/guide-cultural-tourism/) · [Plans](/plans/)

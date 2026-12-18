@@ -43,6 +43,8 @@ Una clase o una escuela lo prueba durante 30 días, con una selección de juegos
 
 [Solicitar propuesta](mailto:post@borealsagaplay.com?subject=Licencia%20institucional)
 
+[Descargar esta guía en PDF](/g/guias/es-guia-escuelas.pdf)
+
 ## Otras guías
 
 [Salud cognitiva y asociaciones](/es/guia-salud-cognitiva/) · [Bibliotecas y museos](/es/guia-bibliotecas-y-museos/) · [Turismo cultural](/es/guia-turismo-cultural/) · [Planes](/es/planes/)

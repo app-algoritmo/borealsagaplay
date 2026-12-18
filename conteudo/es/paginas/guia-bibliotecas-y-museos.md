@@ -37,6 +37,8 @@ Armamos la selección con su equipo y la probamos durante 30 días. Después, el
 
 [Solicitar propuesta](mailto:post@borealsagaplay.com?subject=Licencia%20institucional)
 
+[Descargar esta guía en PDF](/g/guias/es-guia-bibliotecas-y-museos.pdf)
+
 ## Otras guías
 
 [Salud cognitiva y asociaciones](/es/guia-salud-cognitiva/) · [Escuelas y docentes](/es/guia-escuelas/) · [Turismo cultural](/es/guia-turismo-cultural/) · [Planes](/es/planes/)

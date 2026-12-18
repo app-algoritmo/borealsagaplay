@@ -37,6 +37,8 @@ Armamos una selección para uno de sus destinos o rutas y la probamos durante 30
 
 [Solicitar propuesta](mailto:post@borealsagaplay.com?subject=Licencia%20institucional)
 
+[Descargar esta guía en PDF](/g/guias/es-guia-turismo-cultural.pdf)
+
 ## Otras guías
 
 [Salud cognitiva y asociaciones](/es/guia-salud-cognitiva/) · [Escuelas y docentes](/es/guia-escuelas/) · [Bibliotecas y museos](/es/guia-bibliotecas-y-museos/) · [Planes](/es/planes/)

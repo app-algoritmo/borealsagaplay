@@ -52,6 +52,8 @@ We build a selection of games and stories and a session plan with you, and follo
 
 [Request a proposal](mailto:post@borealsagaplay.com?subject=Institutional%20licence)
 
+[Download this guide as a PDF](/g/guias/en-guide-cognitive-wellbeing.pdf)
+
 ## Other guides
 
 [Schools and teachers](/guide-schools/) · [Libraries and museums](/guide-libraries-and-museums/) · [Cultural tourism](/guide-cultural-tourism/) · [Plans](/plans/)

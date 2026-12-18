@@ -52,6 +52,8 @@ Armamos con usted una selección de juegos e historias y un guion de sesiones, y
 
 [Solicitar propuesta](mailto:post@borealsagaplay.com?subject=Licencia%20institucional)
 
+[Descargar esta guía en PDF](/g/guias/es-guia-salud-cognitiva.pdf)
+
 ## Otras guías
 
 [Escuelas y docentes](/es/guia-escuelas/) · [Bibliotecas y museos](/es/guia-bibliotecas-y-museos/) · [Turismo cultural](/es/guia-turismo-cultural/) · [Planes](/es/planes/)

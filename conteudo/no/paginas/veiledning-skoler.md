@@ -43,6 +43,8 @@ En klasse eller en skole prøver i 30 dager, med et utvalg spill og en timeplan 
 
 [Be om tilbud](mailto:post@borealsagaplay.com?subject=Institusjonell%20lisens)
 
+[Last ned veiledningen som PDF](/g/guias/no-veiledning-skoler.pdf)
+
 ## Andre veiledninger
 
 [Kognitiv helse og foreninger](/no/veiledning-kognitiv-helse/) · [Bibliotek og museer](/no/veiledning-bibliotek-og-museer/) · [Kulturturisme](/no/veiledning-kulturturisme/) · [Planer](/no/planer/)
