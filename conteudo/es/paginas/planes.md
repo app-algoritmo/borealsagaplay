@@ -58,8 +58,8 @@ pl:
     - nome: "Bibliotecas y museos"
       texto: "Selección temática de juegos e historias, en página propia o integrada en su sitio web."
       pagina: guia_bibliotecas
-    - nome: "Salud cognitiva y asociaciones"
-      texto: "Actividades ligeras de memoria y atención, sin instalación, para centros de convivencia, clínicas y asociaciones."
+    - nome: "Bienestar y convivencia"
+      texto: "Actividades culturales ligeras, en grupo o individuales, sin instalación, para centros de convivencia, asociaciones y clínicas."
       pagina: guia_saude
     - nome: "Turismo cultural"
       texto: "Juegos e historias locales para el visitante antes y después de la visita."

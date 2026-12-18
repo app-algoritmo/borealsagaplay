@@ -45,6 +45,8 @@ A class or a school tries it for 30 days, with a selection of games and a lesson
 
 [Download this guide as a PDF](/g/guias/en-guide-schools.pdf)
 
+[Download the pilot tracking sheet (PDF)](/g/guias/en-pilot-tracking-sheet.pdf)
+
 ## Other guides
 
-[Cognitive wellbeing and associations](/guide-cognitive-wellbeing/) · [Libraries and museums](/guide-libraries-and-museums/) · [Cultural tourism](/guide-cultural-tourism/) · [Plans](/plans/)
+[Wellbeing and community](/guide-wellbeing-and-community/) · [Libraries and museums](/guide-libraries-and-museums/) · [Cultural tourism](/guide-cultural-tourism/) · [Plans](/plans/)

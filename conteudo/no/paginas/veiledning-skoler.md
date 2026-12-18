@@ -45,6 +45,8 @@ En klasse eller en skole prøver i 30 dager, med et utvalg spill og en timeplan 
 
 [Last ned veiledningen som PDF](/g/guias/no-veiledning-skoler.pdf)
 
+[Last ned oppfølgingsarket for piloten (PDF)](/g/guias/no-oppfolgingsark-pilot.pdf)
+
 ## Andre veiledninger
 
-[Kognitiv helse og foreninger](/no/veiledning-kognitiv-helse/) · [Bibliotek og museer](/no/veiledning-bibliotek-og-museer/) · [Kulturturisme](/no/veiledning-kulturturisme/) · [Planer](/no/planer/)
+[Velvære og fellesskap](/no/veiledning-velvaere-og-fellesskap/) · [Bibliotek og museer](/no/veiledning-bibliotek-og-museer/) · [Kulturturisme](/no/veiledning-kulturturisme/) · [Planer](/no/planer/)

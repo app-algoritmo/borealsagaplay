@@ -1,6 +1,6 @@
 ---
-titulo: "Guía para salud cognitiva y asociaciones"
-resumo: "Actividades culturales ligeras de memoria, atención y razonamiento para centros de convivencia, asociaciones, clínicas y programas de bienestar, sin promesas clínicas."
+titulo: "Guía para bienestar y convivencia"
+resumo: "Actividades culturales ligeras para centros de convivencia, asociaciones, clínicas y programas de bienestar: historias y juegos para conversar, recordar y divertirse en grupo, sin promesas clínicas."
 olho: Para instituciones
 atualizado: diciembre de 2026
 fundo: papiro
@@ -52,7 +52,9 @@ Armamos con usted una selección de juegos e historias y un guion de sesiones, y
 
 [Solicitar propuesta](mailto:post@borealsagaplay.com?subject=Licencia%20institucional)
 
-[Descargar esta guía en PDF](/g/guias/es-guia-salud-cognitiva.pdf)
+[Descargar esta guía en PDF](/g/guias/es-guia-bienestar-y-convivencia.pdf)
+
+[Descargar la hoja de seguimiento del piloto (PDF)](/g/guias/es-hoja-seguimiento-piloto.pdf)
 
 ## Otras guías
 

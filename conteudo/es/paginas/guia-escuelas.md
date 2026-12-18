@@ -45,6 +45,8 @@ Una clase o una escuela lo prueba durante 30 días, con una selección de juegos
 
 [Descargar esta guía en PDF](/g/guias/es-guia-escuelas.pdf)
 
+[Descargar la hoja de seguimiento del piloto (PDF)](/g/guias/es-hoja-seguimiento-piloto.pdf)
+
 ## Otras guías
 
-[Salud cognitiva y asociaciones](/es/guia-salud-cognitiva/) · [Bibliotecas y museos](/es/guia-bibliotecas-y-museos/) · [Turismo cultural](/es/guia-turismo-cultural/) · [Planes](/es/planes/)
+[Bienestar y convivencia](/es/guia-bienestar-y-convivencia/) · [Bibliotecas y museos](/es/guia-bibliotecas-y-museos/) · [Turismo cultural](/es/guia-turismo-cultural/) · [Planes](/es/planes/)

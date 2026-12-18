@@ -39,6 +39,8 @@ Montamos uma seleção para um destino ou roteiro seu e testamos por 30 dias. De
 
 [Baixar este guia em PDF](/g/guias/pt-guia-turismo-cultural.pdf)
 
+[Baixar a folha de acompanhamento do piloto (PDF)](/g/guias/pt-folha-acompanhamento-piloto.pdf)
+
 ## Outros guias
 
-[Saúde cognitiva e associações](/pt/guia-saude-cognitiva/) · [Escolas e professores](/pt/guia-escolas/) · [Bibliotecas e museus](/pt/guia-bibliotecas-e-museus/) · [Planos](/pt/planos/)
+[Bem-estar e convivência](/pt/guia-bem-estar-e-convivencia/) · [Escolas e professores](/pt/guia-escolas/) · [Bibliotecas e museus](/pt/guia-bibliotecas-e-museus/) · [Planos](/pt/planos/)

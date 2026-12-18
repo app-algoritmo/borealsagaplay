@@ -39,6 +39,8 @@ We build a selection for one of your destinations or routes and test it for 30 d
 
 [Download this guide as a PDF](/g/guias/en-guide-cultural-tourism.pdf)
 
+[Download the pilot tracking sheet (PDF)](/g/guias/en-pilot-tracking-sheet.pdf)
+
 ## Other guides
 
-[Cognitive wellbeing and associations](/guide-cognitive-wellbeing/) · [Schools and teachers](/guide-schools/) · [Libraries and museums](/guide-libraries-and-museums/) · [Plans](/plans/)
+[Wellbeing and community](/guide-wellbeing-and-community/) · [Schools and teachers](/guide-schools/) · [Libraries and museums](/guide-libraries-and-museums/) · [Plans](/plans/)

@@ -58,8 +58,8 @@ pl:
     - nome: "Bibliotek og museer"
       texto: "Et tematisk utvalg av spill og historier, på egen side eller innebygd på nettstedet ditt."
       pagina: guia_bibliotecas
-    - nome: "Kognitiv helse og foreninger"
-      texto: "Lette minne- og oppmerksomhetsaktiviteter uten installasjon, for nærmiljøsentre, klinikker og foreninger."
+    - nome: "Velvære og fellesskap"
+      texto: "Lette kulturelle aktiviteter, i gruppe eller alene, uten installasjon, for nærmiljøsentre, foreninger og klinikker."
       pagina: guia_saude
     - nome: "Kulturturisme"
       texto: "Lokale spill og historier for besøkende før og etter besøket."

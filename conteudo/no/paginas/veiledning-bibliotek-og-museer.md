@@ -39,6 +39,8 @@ Vi setter sammen utvalget med teamet deres og tester det i 30 dager. Deretter av
 
 [Last ned veiledningen som PDF](/g/guias/no-veiledning-bibliotek-og-museer.pdf)
 
+[Last ned oppfølgingsarket for piloten (PDF)](/g/guias/no-oppfolgingsark-pilot.pdf)
+
 ## Andre veiledninger
 
-[Kognitiv helse og foreninger](/no/veiledning-kognitiv-helse/) · [Skoler og lærere](/no/veiledning-skoler/) · [Kulturturisme](/no/veiledning-kulturturisme/) · [Planer](/no/planer/)
+[Velvære og fellesskap](/no/veiledning-velvaere-og-fellesskap/) · [Skoler og lærere](/no/veiledning-skoler/) · [Kulturturisme](/no/veiledning-kulturturisme/) · [Planer](/no/planer/)

@@ -1,6 +1,6 @@
 ---
-titulo: "Guide for cognitive wellbeing and associations"
-resumo: "Light cultural activities for memory, attention and reasoning, for community centres, associations, clinics and wellbeing programmes, with no clinical claims."
+titulo: "Guide for wellbeing and community"
+resumo: "Light cultural activities for community centres, associations, clinics and wellbeing programmes: stories and games to talk, remember and have fun together, with no clinical claims."
 olho: For institutions
 atualizado: December 2026
 fundo: papiro
@@ -52,7 +52,9 @@ We build a selection of games and stories and a session plan with you, and follo
 
 [Request a proposal](mailto:post@borealsagaplay.com?subject=Institutional%20licence)
 
-[Download this guide as a PDF](/g/guias/en-guide-cognitive-wellbeing.pdf)
+[Download this guide as a PDF](/g/guias/en-guide-wellbeing-and-community.pdf)
+
+[Download the pilot tracking sheet (PDF)](/g/guias/en-pilot-tracking-sheet.pdf)
 
 ## Other guides
 

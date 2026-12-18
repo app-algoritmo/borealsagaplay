@@ -158,7 +158,7 @@ pt:
     clube: clube
     planos: planos
     familia: painel-da-familia
-    guia_saude: guia-saude-cognitiva
+    guia_saude: guia-bem-estar-e-convivencia
     guia_escolas: guia-escolas
     guia_bibliotecas: guia-bibliotecas-e-museus
     guia_turismo: guia-turismo-cultural
@@ -1310,7 +1310,7 @@ en:
     clube: club
     planos: plans
     familia: family-panel
-    guia_saude: guide-cognitive-wellbeing
+    guia_saude: guide-wellbeing-and-community
     guia_escolas: guide-schools
     guia_bibliotecas: guide-libraries-and-museums
     guia_turismo: guide-cultural-tourism
@@ -2462,7 +2462,7 @@ en:
     clube: klubb
     planos: planer
     familia: familiepanel
-    guia_saude: veiledning-kognitiv-helse
+    guia_saude: veiledning-velvaere-og-fellesskap
     guia_escolas: veiledning-skoler
     guia_bibliotecas: veiledning-bibliotek-og-museer
     guia_turismo: veiledning-kulturturisme
@@ -3614,7 +3614,7 @@ es:
     clube: club
     planos: planes
     familia: panel-familiar
-    guia_saude: guia-salud-cognitiva
+    guia_saude: guia-bienestar-y-convivencia
     guia_escolas: guia-escuelas
     guia_bibliotecas: guia-bibliotecas-y-museos
     guia_turismo: guia-turismo-cultural

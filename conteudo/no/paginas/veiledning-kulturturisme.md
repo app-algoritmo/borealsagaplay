@@ -39,6 +39,8 @@ Vi setter sammen et utvalg for en av destinasjonene eller rutene deres og tester
 
 [Last ned veiledningen som PDF](/g/guias/no-veiledning-kulturturisme.pdf)
 
+[Last ned oppfølgingsarket for piloten (PDF)](/g/guias/no-oppfolgingsark-pilot.pdf)
+
 ## Andre veiledninger
 
-[Kognitiv helse og foreninger](/no/veiledning-kognitiv-helse/) · [Skoler og lærere](/no/veiledning-skoler/) · [Bibliotek og museer](/no/veiledning-bibliotek-og-museer/) · [Planer](/no/planer/)
+[Velvære og fellesskap](/no/veiledning-velvaere-og-fellesskap/) · [Skoler og lærere](/no/veiledning-skoler/) · [Bibliotek og museer](/no/veiledning-bibliotek-og-museer/) · [Planer](/no/planer/)

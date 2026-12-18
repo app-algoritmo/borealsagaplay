@@ -45,6 +45,8 @@ Uma turma ou uma escola testa por 30 dias, com seleção de jogos e roteiro de a
 
 [Baixar este guia em PDF](/g/guias/pt-guia-escolas.pdf)
 
+[Baixar a folha de acompanhamento do piloto (PDF)](/g/guias/pt-folha-acompanhamento-piloto.pdf)
+
 ## Outros guias
 
-[Saúde cognitiva e associações](/pt/guia-saude-cognitiva/) · [Bibliotecas e museus](/pt/guia-bibliotecas-e-museus/) · [Turismo cultural](/pt/guia-turismo-cultural/) · [Planos](/pt/planos/)
+[Bem-estar e convivência](/pt/guia-bem-estar-e-convivencia/) · [Bibliotecas e museus](/pt/guia-bibliotecas-e-museus/) · [Turismo cultural](/pt/guia-turismo-cultural/) · [Planos](/pt/planos/)

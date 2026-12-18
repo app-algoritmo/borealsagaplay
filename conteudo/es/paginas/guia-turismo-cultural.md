@@ -39,6 +39,8 @@ Armamos una selección para uno de sus destinos o rutas y la probamos durante 30
 
 [Descargar esta guía en PDF](/g/guias/es-guia-turismo-cultural.pdf)
 
+[Descargar la hoja de seguimiento del piloto (PDF)](/g/guias/es-hoja-seguimiento-piloto.pdf)
+
 ## Otras guías
 
-[Salud cognitiva y asociaciones](/es/guia-salud-cognitiva/) · [Escuelas y docentes](/es/guia-escuelas/) · [Bibliotecas y museos](/es/guia-bibliotecas-y-museos/) · [Planes](/es/planes/)
+[Bienestar y convivencia](/es/guia-bienestar-y-convivencia/) · [Escuelas y docentes](/es/guia-escuelas/) · [Bibliotecas y museos](/es/guia-bibliotecas-y-museos/) · [Planes](/es/planes/)

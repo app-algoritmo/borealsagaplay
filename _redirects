@@ -4,6 +4,14 @@
 # www e domínio antigo não podem ficar aqui (URL absoluta não é aceita): são redirecionados no painel do Cloudflare.
 
 # Atalhos e endereços antigos de matérias (com data) e de páginas em português.
+/pt/guia-saude-cognitiva/  /pt/guia-bem-estar-e-convivencia/  301
+/g/guias/pt-guia-saude-cognitiva.pdf  /g/guias/pt-guia-bem-estar-e-convivencia.pdf  301
+/guide-cognitive-wellbeing/  /guide-wellbeing-and-community/  301
+/g/guias/en-guide-cognitive-wellbeing.pdf  /g/guias/en-guide-wellbeing-and-community.pdf  301
+/no/veiledning-kognitiv-helse/  /no/veiledning-velvaere-og-fellesskap/  301
+/g/guias/no-veiledning-kognitiv-helse.pdf  /g/guias/no-veiledning-velvaere-og-fellesskap.pdf  301
+/es/guia-salud-cognitiva/  /es/guia-bienestar-y-convivencia/  301
+/g/guias/es-guia-salud-cognitiva.pdf  /g/guias/es-guia-bienestar-y-convivencia.pdf  301
 /assine  /pt/newsletter/  301
 /circulo  /pt/newsletter/  301
 /pt/assinatura/  /pt/newsletter/  301

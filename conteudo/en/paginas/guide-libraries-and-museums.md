@@ -39,6 +39,8 @@ We build the selection with your team and test it for 30 days. Afterwards, forma
 
 [Download this guide as a PDF](/g/guias/en-guide-libraries-and-museums.pdf)
 
+[Download the pilot tracking sheet (PDF)](/g/guias/en-pilot-tracking-sheet.pdf)
+
 ## Other guides
 
-[Cognitive wellbeing and associations](/guide-cognitive-wellbeing/) · [Schools and teachers](/guide-schools/) · [Cultural tourism](/guide-cultural-tourism/) · [Plans](/plans/)
+[Wellbeing and community](/guide-wellbeing-and-community/) · [Schools and teachers](/guide-schools/) · [Cultural tourism](/guide-cultural-tourism/) · [Plans](/plans/)

@@ -39,6 +39,8 @@ Montamos a seleção com a equipe e testamos por 30 dias. Depois, formato e valo
 
 [Baixar este guia em PDF](/g/guias/pt-guia-bibliotecas-e-museus.pdf)
 
+[Baixar a folha de acompanhamento do piloto (PDF)](/g/guias/pt-folha-acompanhamento-piloto.pdf)
+
 ## Outros guias
 
-[Saúde cognitiva e associações](/pt/guia-saude-cognitiva/) · [Escolas e professores](/pt/guia-escolas/) · [Turismo cultural](/pt/guia-turismo-cultural/) · [Planos](/pt/planos/)
+[Bem-estar e convivência](/pt/guia-bem-estar-e-convivencia/) · [Escolas e professores](/pt/guia-escolas/) · [Turismo cultural](/pt/guia-turismo-cultural/) · [Planos](/pt/planos/)

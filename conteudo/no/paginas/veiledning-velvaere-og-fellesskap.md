@@ -1,6 +1,6 @@
 ---
-titulo: "Veiledning for kognitiv helse og foreninger"
-resumo: "Lette kulturelle aktiviteter for hukommelse, oppmerksomhet og resonnering, for nærmiljøsentre, foreninger, klinikker og velværeprogram, uten kliniske løfter."
+titulo: "Veiledning for velvære og fellesskap"
+resumo: "Lette kulturelle aktiviteter for nærmiljøsentre, foreninger, klinikker og velværeprogram: historier og spill for å snakke, huske og ha det gøy sammen, uten kliniske løfter."
 olho: For institusjoner
 atualizado: desember 2026
 fundo: papiro
@@ -52,7 +52,9 @@ Vi setter sammen et utvalg spill og historier og en plan for øktene sammen med 
 
 [Be om tilbud](mailto:post@borealsagaplay.com?subject=Institusjonell%20lisens)
 
-[Last ned veiledningen som PDF](/g/guias/no-veiledning-kognitiv-helse.pdf)
+[Last ned veiledningen som PDF](/g/guias/no-veiledning-velvaere-og-fellesskap.pdf)
+
+[Last ned oppfølgingsarket for piloten (PDF)](/g/guias/no-oppfolgingsark-pilot.pdf)
 
 ## Andre veiledninger
 

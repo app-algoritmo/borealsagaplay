@@ -1,6 +1,6 @@
 ---
-titulo: "Guia para saúde cognitiva e associações"
-resumo: "Atividades culturais leves de memória, atenção e raciocínio para centros de convivência, associações, clínicas e programas de bem-estar, sem promessa clínica."
+titulo: "Guia para bem-estar e convivência"
+resumo: "Atividades culturais leves para centros de convivência, associações, clínicas e programas de bem-estar: histórias e jogos para conversar, lembrar e se divertir em grupo, sem promessa clínica."
 olho: Para instituições
 atualizado: dezembro de 2026
 fundo: papiro
@@ -52,7 +52,9 @@ Montamos com você uma seleção de jogos e histórias e um roteiro de sessões,
 
 [Solicitar proposta](mailto:post@borealsagaplay.com?subject=Licen%C3%A7a%20institucional)
 
-[Baixar este guia em PDF](/g/guias/pt-guia-saude-cognitiva.pdf)
+[Baixar este guia em PDF](/g/guias/pt-guia-bem-estar-e-convivencia.pdf)
+
+[Baixar a folha de acompanhamento do piloto (PDF)](/g/guias/pt-folha-acompanhamento-piloto.pdf)
 
 ## Outros guias
 

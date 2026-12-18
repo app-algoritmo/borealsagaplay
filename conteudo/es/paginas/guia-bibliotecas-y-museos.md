@@ -39,6 +39,8 @@ Armamos la selección con su equipo y la probamos durante 30 días. Después, el
 
 [Descargar esta guía en PDF](/g/guias/es-guia-bibliotecas-y-museos.pdf)
 
+[Descargar la hoja de seguimiento del piloto (PDF)](/g/guias/es-hoja-seguimiento-piloto.pdf)
+
 ## Otras guías
 
-[Salud cognitiva y asociaciones](/es/guia-salud-cognitiva/) · [Escuelas y docentes](/es/guia-escuelas/) · [Turismo cultural](/es/guia-turismo-cultural/) · [Planes](/es/planes/)
+[Bienestar y convivencia](/es/guia-bienestar-y-convivencia/) · [Escuelas y docentes](/es/guia-escuelas/) · [Turismo cultural](/es/guia-turismo-cultural/) · [Planes](/es/planes/)

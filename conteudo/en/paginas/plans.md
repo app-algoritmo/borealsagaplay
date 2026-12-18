@@ -58,8 +58,8 @@ pl:
     - nome: "Libraries and museums"
       texto: "A themed selection of games and stories, on its own page or embedded in your website."
       pagina: guia_bibliotecas
-    - nome: "Cognitive health and associations"
-      texto: "Light memory and attention activities, no installation, for community centres, clinics and associations."
+    - nome: "Wellbeing and community"
+      texto: "Light cultural activities, in groups or individually, no installation, for community centres, associations and clinics."
       pagina: guia_saude
     - nome: "Cultural tourism"
       texto: "Local games and stories for visitors before and after their visit."
