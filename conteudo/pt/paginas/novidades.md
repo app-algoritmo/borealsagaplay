@@ -3,8 +3,16 @@ titulo: Novidades
 resumo: 'O que há de novo no Boreal Saga Play: jogos, histórias, idiomas e recursos. Atualizado a cada novidade.'
 olho: Novidades do Boreal Saga Play
 template: novidades
-atualizado: 13-12-2026
+atualizado: 18-12-2026
 itens:
+- id: chat-ratatoskr
+  iso: '2026-12-18'
+  data: "18 de dezembro de 2026"
+  tag: "Recurso"
+  titulo: "Converse com o Ratatoskr (beta)"
+  texto: "O esquilo de Yggdrasil agora responde suas perguntas sobre as hist\u00f3rias, os jogos e o site. Ainda estamos ajustando: se ele errar, conte para n\u00f3s."
+  link: /pt/
+  rotulo: "Chamar o Ratatoskr"
 - id: mapa-viking-novo
   iso: '2026-12-13'
   data: "13 de dezembro de 2026"

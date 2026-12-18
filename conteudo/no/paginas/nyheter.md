@@ -3,8 +3,16 @@ titulo: Nyheter
 resumo: 'Hva som er nytt på Boreal Saga Play: spill, historier, språk og funksjoner. Oppdateres for hver nyhet.'
 olho: Nyheter fra Boreal Saga Play
 template: novidades
-atualizado: 13-12-2026
+atualizado: 18-12-2026
 itens:
+- id: chat-ratatoskr
+  iso: '2026-12-18'
+  data: "18. desember 2026"
+  tag: "Funksjon"
+  titulo: "Snakk med Ratatoskr (beta)"
+  texto: "Ikornet i Yggdrasil svarer n\u00e5 p\u00e5 sp\u00f8rsm\u00e5l om historiene, spillene og nettstedet. Vi justerer fortsatt: svarer han feil, si fra."
+  link: /no/
+  rotulo: "Kall p\u00e5 Ratatoskr"
 - id: mapa-viking-novo
   iso: '2026-12-13'
   data: "13. desember 2026"
