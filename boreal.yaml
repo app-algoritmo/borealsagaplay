@@ -559,6 +559,19 @@ pt:
     jogo_sedna: jogo-os-animais-do-mar
     jogo_hrutr: jogo-noruega-laxardalur-e-althing
     jogo_ljotr: jogo-o-circulo-de-pedras
+    jogo_chippenham: jogo-os-caminhos-do-pantano
+    jogo_papey: jogo-as-pedras-da-costa-escura
+    jogo_lihula: jogo-as-tochas-da-fortaleza-de-madeira
+    jogo_rochester: jogo-as-pedras-do-patio
+    jogo_landskrona: jogo-as-toras-das-torres
+    jogo_meretun: jogo-o-escudo-nas-duas-divisoes
+    jogo_wilton: jogo-a-corrida-pela-colina-de-wilton
+    jogo_stourmouth: jogo-o-barco-na-foz-do-stour
+    jogo_otford: jogo-os-cavalos-fugidos
+    jogo_raudabjorg: jogo-o-escudo-no-estreito-de-pentland
+    jogo_bokn: jogo-os-escudos-atras-da-ponta-de-rocha
+    jogo_kungahalla: jogo-as-tres-caixas-da-saga
+    jogo_viborg: jogo-o-ritmo-sobre-o-gelo
     jogo_basing: jogo-as-runas-da-propriedade-real
     jogo_brissarthe: jogo-as-tochas-da-igreja
     jogo_grathe: jogo-as-runas-do-pantano
@@ -1693,6 +1706,19 @@ en:
     jogo_sedna: game-the-animals-of-the-sea
     jogo_hrutr: game-norway-laxardalur-and-the-althing
     jogo_ljotr: game-the-circle-of-stones
+    jogo_chippenham: game-the-paths-of-the-marsh
+    jogo_papey: game-the-stones-of-the-dark-coast
+    jogo_lihula: game-the-torches-of-the-timber-fortress
+    jogo_rochester: game-the-stones-of-the-yard
+    jogo_landskrona: game-the-logs-of-the-towers
+    jogo_meretun: game-the-shield-in-the-two-divisions
+    jogo_wilton: game-the-run-along-the-hill-at-wilton
+    jogo_stourmouth: game-the-boat-at-the-mouth-of-the-stour
+    jogo_otford: game-the-runaway-horses
+    jogo_raudabjorg: game-the-shield-in-the-pentland-firth
+    jogo_bokn: game-the-shields-behind-the-rocky-point
+    jogo_kungahalla: game-the-three-boxes-of-the-saga
+    jogo_viborg: game-the-rhythm-on-the-ice
     jogo_basing: game-the-runes-of-the-royal-estate
     jogo_brissarthe: game-the-torches-of-the-church
     jogo_grathe: game-the-runes-of-the-marsh
@@ -2827,6 +2853,19 @@ en:
     jogo_sedna: spill-havets-dyr
     jogo_hrutr: spill-norge-laxardalur-og-alltinget
     jogo_ljotr: spill-steinringen
+    jogo_chippenham: spill-stiene-i-myra
+    jogo_papey: spill-steinene-pa-den-morke-kysten
+    jogo_lihula: spill-fakkelene-i-trefestningen
+    jogo_rochester: spill-steinene-pa-gardsplassen
+    jogo_landskrona: spill-tommerstokkene-til-tarnene
+    jogo_meretun: spill-skjoldet-i-de-to-avdelingene
+    jogo_wilton: spill-lopet-over-hoyden-ved-wilton
+    jogo_stourmouth: spill-baten-ved-munningen-av-stour
+    jogo_otford: spill-de-romte-hestene
+    jogo_raudabjorg: spill-skjoldet-i-pentland-firth
+    jogo_bokn: spill-skjoldene-bak-bergnesset
+    jogo_kungahalla: spill-de-tre-boksene-i-sagaen
+    jogo_viborg: spill-rytmen-pa-isen
     jogo_basing: spill-runene-pa-kongsgarden
     jogo_brissarthe: spill-faklene-ved-kirken
     jogo_grathe: spill-runene-i-sumpen
@@ -4504,6 +4543,19 @@ es:
     jogo_nordnes: juego-el-ritmo-de-los-remos-en-bergen
     jogo_hova: juego-el-escudo-del-duque-magnus
     jogo_sparrsatra: juego-los-yelmos-de-los-jinetes
+    jogo_chippenham: juego-los-caminos-del-pantano
+    jogo_papey: juego-las-piedras-de-la-costa-oscura
+    jogo_lihula: juego-las-antorchas-de-la-fortaleza-de-madera
+    jogo_rochester: juego-las-piedras-del-patio
+    jogo_landskrona: juego-los-troncos-de-las-torres
+    jogo_meretun: juego-el-escudo-en-las-dos-divisiones
+    jogo_wilton: juego-la-carrera-por-la-colina-de-wilton
+    jogo_stourmouth: juego-el-barco-en-la-desembocadura-del-stour
+    jogo_otford: juego-los-caballos-huidos
+    jogo_raudabjorg: juego-el-escudo-en-el-estrecho-de-pentland
+    jogo_bokn: juego-los-escudos-tras-la-punta-de-roca
+    jogo_kungahalla: juego-las-tres-cajas-de-la-saga
+    jogo_viborg: juego-el-ritmo-sobre-el-hielo
   curiosidades: []
   interface:
     capa: Portada

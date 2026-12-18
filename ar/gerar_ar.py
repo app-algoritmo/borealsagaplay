@@ -56,16 +56,17 @@ def plano(w, h, cy, z, frente=True):
     return P, [n] * 4, UV, [0, 1, 2, 0, 2, 3]
 
 def glb(ap, jpeg, q):
-    W, H, D = 0.32, 0.1888, 0.008
     iw, ih = 0.30, 0.16875
-    base_h = 0.022
-    cy = base_h + H / 2 - 0.004
+    borda = 0.004
+    W, H, D = iw + 2 * borda, ih + 2 * borda, 0.004
+    base_h = 0.012
+    cy = base_h + H / 2 - 0.002
     cor, met, rug, emi = MOLDURA[q]
     prims = [
         (caixa(W, H, D, 0, cy, 0), 0),                       # moldura
         (plano(iw, ih, cy, D / 2 + 0.0004, True), 1),        # arte, frente
         (plano(iw, ih, cy, -D / 2 - 0.0004, False), 2),      # arte, verso (mais escura)
-        (caixa(0.15, base_h, 0.05, 0, base_h / 2, 0), 3),    # base de pedra
+        (caixa(0.09, base_h, 0.04, 0, base_h / 2, 0), 3),    # base de pedra
     ]
     mats = [
         {"name": "moldura", "pbrMetallicRoughness": {"baseColorFactor": cor + [1], "metallicFactor": met, "roughnessFactor": rug}, "emissiveFactor": emi},
