@@ -36,6 +36,8 @@ Não tratamos dados sensíveis e não vendemos dados pessoais.
 
 **Clube Boreal e créditos.** Se você assina o Clube ou compra créditos, o Stripe processa o pagamento como controlador próprio, conforme a política de privacidade do Stripe; nós não vemos nem guardamos o cartão. No nosso banco de dados ficam, ligados à conta do álbum, o identificador de cliente e de assinatura do Stripe, o plano, o estado da assinatura, as datas do período, o saldo de créditos e o registro das compras.
 
+**Jogadores do Clube.** Quem é membro pode dar a cada jogador da conta um apelido (os pais escolhem; não precisa ser o nome real) e um avatar. Guardamos o apelido, o avatar e o histórico de partidas de cada jogador: jogos vencidos e perdidos, medalhas, recordes, os dias em que jogou, as últimas partidas, os duelos do revezamento e a meta da semana. Esses dados ficam ligados à conta do titular, que é adulto, e só ele os vê no painel da família. Quem não é membro não tem apelidos nem histórico guardados no servidor. O titular pode apagar o histórico ou o jogador a qualquer momento, e tudo é apagado junto com a conta.
+
 **Retrato Viking.** Para criar o retrato, a foto que você escolhe é reduzida no seu aparelho e usada apenas para gerar o resultado. Não guardamos a foto original. Na sua conta ficam os retratos mais recentes, até 8, e você pode apagá-los quando quiser; os registros de uso são mantidos por poucos dias.
 
 ## 3. Para que usamos e com que base legal

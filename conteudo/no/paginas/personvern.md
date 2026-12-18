@@ -36,6 +36,8 @@ Vi behandler ikke sensitive opplysninger, og vi selger ikke personopplysninger.
 
 **Boreal-klubben og kreditter.** Hvis du abonnerer på klubben eller kjøper kreditter, behandler Stripe betalingen som egen behandlingsansvarlig, etter Stripes personvernerklæring; vi ser eller lagrer ikke kortet ditt. I databasen vår, knyttet til albumkontoen din, ligger Stripe-kunde- og abonnements-ID, planen, abonnementsstatus, periodedatoer, kredittsaldo og oversikt over kjøp.
 
+**Klubbspillere.** Medlemmer kan gi hver spiller på kontoen et kallenavn (foreldrene velger det; det trenger ikke å være et ekte navn) og en avatar. Vi lagrer kallenavnet, avataren og spillhistorikken til hver spiller: vunne og tapte spill, medaljer, rekorder, dagene man spilte, siste spill, duellene i rekkefølgespill og ukens mål. Disse dataene er knyttet til kontoen til kontoeieren, som er voksen, og bare kontoeieren ser dem i familiepanelet. De som ikke er medlemmer, har ingen kallenavn eller historikk lagret på serveren. Kontoeieren kan slette historikken eller spilleren når som helst, og alt slettes sammen med kontoen.
+
 **Vikingportrett.** For å lage portrettet blir bildet du velger forminsket på enheten din og brukt kun for å lage resultatet. Vi lagrer ikke originalbildet. De nyeste portrettene, opptil 8, blir liggende på kontoen din, og du kan slette dem når du vil; bruksloggen beholdes noen få dager.
 
 ## 3. Hvorfor vi bruker dem og på hvilket rettslig grunnlag

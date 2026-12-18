@@ -70,6 +70,8 @@ Nettstedet tar imot frivillige gaver via siden [Støtt](/no/stott/). En gave har
 
 **Vikingportrett.** Portrettet lages ut fra bildet du velger. Bruk bare bilder av voksne eller av personer du er ansvarlig for, og som du har rett til å bruke. Resultatet er en illustrasjon: det ligner kanskje ikke, og kan ha feil. Du kan bruke det genererte portrettet til personlig bruk. Ikke last opp ulovlig, intimt eller støtende innhold. Fordelene, antall portretter og bruksgrensene kan endres, og tjenesten kan begrenses per dag for å hindre misbruk.
 
+**Klubbspillere.** Kontoeieren, som må være voksen, har ansvar for kallenavnene og for hvordan spillerne på kontoen bruker nettstedet, også barn. Bruk kallenavn, ikke fulle navn eller opplysninger som identifiserer et barn. Historikken, målene og familiepanelet er funksjoner i klubben og kan endres.
+
 ## 13. Kontakt
 
 post@borealsagaplay.com

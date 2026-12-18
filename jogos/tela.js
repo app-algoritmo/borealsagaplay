@@ -36,6 +36,7 @@
     no: { j: 'Spiller', jog: 'Spillere', rank: 'Sluttresultat', vez: function (n) { return 'Spiller ' + n + ' sin tur'; } },
     es: { j: 'Jugador', jog: 'Jugadores', rank: 'Resultado final', vez: function (n) { return 'Turno del Jugador ' + n; } }
   }[L];
+  JT.vez2 = { pt: function (n) { return 'Vez de ' + n; }, en: function (n) { return n + '\u2019s turn'; }, no: function (n) { return n + ' sin tur'; }, es: function (n) { return 'Turno de ' + n; } }[L];
   var RE_BAD = /erro|falha|ferid|engano|tremor|encost|levado|passaram|pedra|casco|feil|bom$|forbi|stein|skrog|skjelv|sår|tatt|mistake|miss|failure|wound|touch|taken|passed|stone|hull|berøring/i;
   var RE_BOM2 = /acerto|barris|guardado|hit|barrel|kept|beholdt|tønner|treff/i;
   var RE_IGN = /tempo|time|tid\b|dias|days|dager|f[oô]lego|breath|pust|cuidado|care|stell|f[úu]ria|fury|raseri|coragem|courage|\bmot\b|juventude|youth|ungdom|until|até|til det|%/i;
@@ -77,6 +78,14 @@
     var best = parseInt(lsGet('bt_rec_' + id + '_' + dif), 10) || 0;
     var nj = parseInt(lsGet('bt_nj'), 10); if (!(nj >= 1 && nj <= 4)) nj = 1;
     var pts = [];
+    var ultSlot = 0;
+    function MJ() { return window.BTJogadores && window.BTJogadores.membro() ? window.BTJogadores : null; }
+    function PS() { var m = MJ(); return m ? m.participantes() : null; }
+    function rot(i) { var m = MJ(), p = PS(); return m && p ? m.rotulo(p[Math.min(i, p.length - 1)]) : JT.j + ' ' + (i + 1); }
+    function curto(i) { var m = MJ(), p = PS(); if (!m || !p) return JT.j.charAt(0) + (i + 1); var s = p[Math.min(i, p.length - 1)], a = m.avatar(s); return (a ? a + ' ' : '') + m.nome(s).slice(0, 9); }
+    function partida(res) { try { document.dispatchEvent(new CustomEvent('bt:partida', { detail: { id: id, dif: dif, res: res, score: score, medal: res === 'v' ? medal : 0, slot: ultSlot } })); } catch (e) {} }
+    function abrirJ() { var m = MJ(); if (!m) return; m.carregar(); m.abrirPainel(g.canvas.parentNode, function () { pts = []; }); }
+    function duelo() { var m = MJ(), p = PS(); if (!m || !p || pts.length !== nj || nj < 2) return; var pl = []; for (var i = 0; i < nj; i++) pl.push({ slot: p[Math.min(i, p.length - 1)], pontos: pts[i] }); try { document.dispatchEvent(new CustomEvent('bt:duelo', { detail: { id: id, dif: dif, placar: pl } })); } catch (e) {} }
     var parts = [], aneis = [], flut = [], amb = [], flash = null, shake = 0, shT = 0;
     var mist = 0, medal = 0, est = 'menu', marca = null, linhas = [], prev = {}, grace = 0, score = 0, combo = 0, comboT = 0, tPlay = 0, novo = false, ult = 0, ux = 0, uy = 0, ut = -9;
     var CORES = { mitos: ['#8dffc9', '#9ad7ff', '#d7b8ff'], sagas: ['#ffb36b', '#ff8a3a', '#ffd88a'], viking: ['#ffffff', '#cfe9ff', '#a8d4ff'], contos: ['#e5ff9a', '#b6ffcf', '#fff1a0'] }[tema];
@@ -129,13 +138,16 @@
       medal = mist === 0 ? (dif >= 1 ? 3 : 2) : mist <= 1 ? 2 : 1;
       if (medal > med(dif)) lsSet('bt_med_' + id + '_' + dif, String(medal));
       try { document.dispatchEvent(new CustomEvent('bt:vitoria', { detail: { id: id, medal: medal, dif: dif, score: score } })); } catch (e) {}
+      partida('v');
     }
     function perder() {
       shake = 0.7; shT = 0.7; flash = { c: '255,50,40', a: 0.4 };
-      burst(api.w / 2, api.h / 2, 40, ['#ff6a4a', '#5a2a2a', '#ffb36b'], 260, 200, 1, 3.6); SOM.derrota(); fecharPts();
+      burst(api.w / 2, api.h / 2, 40, ['#ff6a4a', '#5a2a2a', '#ffb36b'], 260, 200, 1, 3.6); SOM.derrota(); fecharPts(); partida('d');
     }
     function fecharPts() {
+      ultSlot = 0; var pp0 = PS(); if (pp0) ultSlot = pp0[nj > 1 ? Math.min(pts.length, nj - 1) : 0];
       if (nj > 1 && pts.length < nj) pts.push(score);
+      duelo();
       if (score > best) { best = score; novo = score > 0; lsSet('bt_rec_' + id + '_' + dif, String(best)); } else novo = false;
     }
     function parse(s, y) {
@@ -161,19 +173,20 @@
         var n = Math.max(0, Math.min(3, dif + d)); if (n === dif) return;
         dif = n; lsSet('bt_dif', String(dif)); best = parseInt(lsGet('bt_rec_' + id + '_' + dif), 10) || 0; SOM.nivel();
       },
-      jogadores: function (d) { if (est !== 'menu') return; nj = nj % 4 + 1; lsSet('bt_nj', String(nj)); pts = []; SOM.nivel(); },
+      jogadores: function (d) { if (est !== 'menu') return; if (MJ()) { abrirJ(); return; } nj = nj % 4 + 1; lsSet('bt_nj', String(nj)); pts = []; SOM.nivel(); },
       reiniciar: function () { pts = []; },
       vez: function () { return nj > 1 && pts.length < nj ? pts.length : 0; },
       toque: function (x, y) { audio(); ux = x; uy = y; ut = api.clock; aneis.push({ x: x, y: y, r: 4, l: 0.3, c: 'rgba(255,255,255,.8)' }); if (est === 'play') SOM.tap(); },
       menuClique: function (x, y) {
         if (est !== 'menu') return false;
         var g2 = pills();
-        if (x >= 12 && x <= 152 && y >= 12 && y <= 40) { nj = nj % 4 + 1; lsSet('bt_nj', String(nj)); pts = []; SOM.nivel(); return true; }
+        if (x >= 12 && x <= 152 && y >= 12 && y <= 40) { if (MJ()) { abrirJ(); return true; } nj = nj % 4 + 1; lsSet('bt_nj', String(nj)); pts = []; SOM.nivel(); return true; }
         if (y < g2.y0 - 6) return false;
         for (var i = 0; i < 4; i++) { var px = g2.x0 + i * (g2.pw + 8); if (x >= px && x <= px + g2.pw) { dif = i; lsSet('bt_dif', String(i)); best = parseInt(lsGet('bt_rec_' + id + '_' + dif), 10) || 0; SOM.nivel(); aneis.push({ x: px + g2.pw / 2, y: g2.y0 + 15, r: 6, l: 0.35, c: '#ffd88a' }); return true; } }
         return true;
       },
       fim: function (dt) {
+        var pp = PS(); if (pp && pp.length !== nj) { nj = pp.length; pts = []; }
         /* estado a partir do cartaz desenhado neste quadro */
         var novoEst = 'play';
         if (marca && marca.r) novoEst = (marca.c === '#ff9a8d') ? 'lose' : (marca.c === '#ffd88a' || marca.c === '#ffd84a') ? 'win' : 'menu';
@@ -251,7 +264,7 @@
         var v = g.createRadialGradient(w / 2, h / 2, Math.min(w, h) * 0.45, w / 2, h / 2, Math.max(w, h) * 0.75); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,.30)'); g.fillStyle = v; g.fillRect(0, 0, w, h);
         if (flash) { g.fillStyle = 'rgba(' + flash.c + ',' + Math.max(0, flash.a) + ')'; g.fillRect(0, 0, w, h); }
         /* pontos no topo */
-        var pre = nj > 1 ? JT.j.charAt(0) + (pts.length < nj ? pts.length + 1 : nj) + '  \u00b7  ' : '';
+        var pre = nj > 1 || MJ() ? curto(pts.length < nj ? pts.length : nj - 1) + '  \u00b7  ' : '';
         if (est === 'play') {
           if (w >= 640) {
             api.txt0(pre + '★ ' + score, w / 2, 26, 16, '#ffe9a8', 'center');
@@ -281,18 +294,18 @@
       if (ativoFn && !ativoFn()) return;
       if (est === 'menu') {
         g.fillStyle = 'rgba(255,255,255,.14)'; rr(12, 12, 140, 28, 14); g.fill();
-        api.txt0('\uD83D\uDC65 ' + JT.jog + ': ' + nj, 82, 31, 13, nj > 1 ? '#ffd88a' : '#e9e1f7', 'center');
+        api.txt0(MJ() ? curto(0) + (nj > 1 ? ' +' + (nj - 1) : '') : '\uD83D\uDC65 ' + JT.jog + ': ' + nj, 82, 31, 13, nj > 1 ? '#ffd88a' : '#e9e1f7', 'center');
       }
       if (nj < 2 || !pts.length) return;
       if (est !== 'menu' && est !== 'win' && est !== 'lose') return;
       var ls = [], i, o;
       if (pts.length < nj) {
-        ls.push([JT.j + ' ' + pts.length + ': ' + pts[pts.length - 1], '#e9e1f7', 14]);
-        ls.push([JT.vez(pts.length + 1), '#ffd88a', 17]);
+        ls.push([rot(pts.length - 1) + ': ' + pts[pts.length - 1], '#e9e1f7', 14]);
+        ls.push([MJ() ? JT.vez2(rot(pts.length)) : JT.vez(pts.length + 1), '#ffd88a', 17]);
       } else {
         ls.push([JT.rank, '#ffd88a', 16]);
         o = pts.map(function (v, k) { return { k: k, v: v }; }).sort(function (a, b) { return b.v - a.v; });
-        for (i = 0; i < o.length; i++) ls.push([(i < 3 ? MEDAL[3 - i] + ' ' : '') + JT.j + ' ' + (o[i].k + 1) + ': ' + o[i].v, '#e9e1f7', 14]);
+        for (i = 0; i < o.length; i++) ls.push([(i < 3 ? MEDAL[3 - i] + ' ' : '') + rot(o[i].k) + ': ' + o[i].v, '#e9e1f7', 14]);
       }
       var bw = Math.min(w - 24, 300), bh = 14 + ls.length * 24;
       g.fillStyle = 'rgba(10,8,25,.72)'; rr((w - bw) / 2, 48, bw, bh, 14); g.fill();
@@ -401,13 +414,14 @@
     cv.addEventListener('contextmenu', function (e) { e.preventDefault(); });
     window.addEventListener('keydown', function (e) {
       if (!ativo) return;
+      if ((e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) || (window.BTJogadores && window.BTJogadores.painelAberto())) return;
       if (e.code === 'Escape') { sair(); return; }
       if (e.code === 'KeyP') { alternarPausa(); return; }
       if (/^(Space|Enter|Arrow|Key[WASD])/.test(e.code)) e.preventDefault();
       if (pausado) { pausado = false; return; }
       if (!e.repeat && jogo && jogo.key) jogo.key(e.code, true);
     });
-    window.addEventListener('keyup', function (e) { if (ativo && jogo && jogo.key) jogo.key(e.code, false); });
+    window.addEventListener('keyup', function (e) { if (ativo && !(window.BTJogadores && window.BTJogadores.painelAberto()) && jogo && jogo.key) jogo.key(e.code, false); });
 
     /* ---------- controle (gamepad) ----------
        Funciona com qualquer controle que o navegador reconheça (Xbox, PlayStation,
@@ -432,6 +446,7 @@
     }
     function boxVisivel() { var r = box.getBoundingClientRect(); return !document.hidden && r.bottom > 0 && r.top < (window.innerHeight || 800); }
     function lerControle(dt) {
+      if (window.BTJogadores && window.BTJogadores.painelAberto()) { gp.ligado = false; return; }
       var p = padAtual();
       if (!p) { if (gp.ligado) { gp.ligado = false; if (gp.down && jogo && jogo.up) jogo.up(); gp.down = false; gp.prev = {}; } return; }
       if (gp.pi !== p.index) { gp.pi = p.index; if (gp.down && jogo && jogo.up) jogo.up(); gp.down = false; gp.ligado = false; }
@@ -563,6 +578,7 @@
     window['__jogo_' + def.canvas] = { fx: fx, api: api, jogo: jogo, entrar: entrar, sair: sair, estado: function () { var e = fx._dbg(); e.pausa = pausado; return e; } };
   }
   window.BTJogo = { registrar: registrar };
+  (function () { if (window.BTJogadores) return; var f = null; try { f = JSON.parse(localStorage.getItem('bt_clube') || 'null'); } catch (e) {} if (!f || !f.m) return; var s = document.createElement('script'); s.src = '/g/jogadores.js?v=1'; s.defer = true; document.head.appendChild(s); })();
   /* Desafio do dia, sequência e meta da semana: um módulo só, carregado junto de qualquer jogo. */
   (function () { if (window.BTJog || document.querySelector('script[data-jogador]')) return; var s = document.createElement('script'); s.src = '/g/jogador.js?v=2'; s.defer = true; s.setAttribute('data-jogador', '1'); document.head.appendChild(s); })();
 })();

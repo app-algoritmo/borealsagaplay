@@ -70,6 +70,8 @@ O site recebe doações voluntárias pela página [Apoie](/pt/apoie/). A doaçã
 
 **Retrato Viking.** O retrato é criado a partir da foto que você escolhe. Use só fotos de adultos ou de pessoas por quem você é responsável, e que você tenha o direito de usar. O resultado é uma ilustração: pode não ser parecido e pode ter falhas. Você pode usar o retrato gerado para fins pessoais. Não envie conteúdo ilegal, íntimo ou ofensivo. Os benefícios, o número de retratos e os limites de uso podem mudar, e o serviço pode ser limitado por dia para evitar abuso.
 
+**Jogadores do Clube.** O titular da conta, que deve ser adulto, é responsável pelos apelidos e pelo uso dos jogadores da conta, inclusive por crianças. Use apelidos, não nomes completos nem dados que identifiquem a criança. O histórico, as metas e o painel da família são funções do Clube e podem mudar.
+
 ## 13. Contato
 
 post@borealsagaplay.com

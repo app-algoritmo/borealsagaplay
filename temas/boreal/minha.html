@@ -11,6 +11,8 @@
     {% if pagina.resumo %}<p class="linha-fina">{{ pagina.resumo }}</p>{% endif %}
   </div>
   <div class="bj-slot" data-desafio></div>
+  <p class="bj-familia" style="display:none"><a href="{{ idioma.prefixo }}/{{ t.paginas.familia }}/">{{ pagina.familia_link }}</a></p>
+  <script>try{var f=JSON.parse(localStorage.getItem("bt_clube")||"null");if(f&&f.m){var e=document.querySelector(".bj-familia");if(e)e.style.display="";}}catch(e){}</script>
   <div id="minha" class="mp" data-lang="{{ idioma.curto }}" data-album="{{ idioma.prefixo }}/{{ t.paginas.album }}/" data-prog="{{ idioma.prefixo }}/{{ t.paginas.progresso }}/" data-clube="{{ idioma.prefixo }}/{{ t.paginas.clube }}/">
     <noscript><p>{{ conteudo_html|striptags }}</p></noscript>
   </div>

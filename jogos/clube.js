@@ -80,6 +80,17 @@
     d.innerHTML = '<label for="cl-cert-nome" class="cl-cert-r"></label><div class="cl-cert-l"><input type="text" id="cl-cert-nome" maxlength="40" autocomplete="off"><button type="button" class="as-botao cl-cert-b"></button></div><p class="as-erro" id="cl-cert-erro" hidden></p>';
     d.querySelector('label').textContent = X.cert_rotulo;
     var inp = d.querySelector('input'), bt = d.querySelector('button');
+    var BJ = window.BTJogadores, medStr = '', raizF = $('as') && $('as').getAttribute('data-familia'), FAMT = { pt: 'Painel da fam\u00edlia', en: 'Family panel', no: 'Familiepanel', es: 'Panel familiar' }[L];
+    if (BJ) BJ.carregar().then(function (lj) {
+      if (!lj.some(function (p) { return p.apelido; })) return;
+      var sj = document.createElement('select'); sj.className = 'cl-cert-sel'; sj.setAttribute('aria-label', X.cert_rotulo);
+      lj.forEach(function (p) { var o = document.createElement('option'); o.value = p.slot; o.textContent = BJ.rotulo(p.slot); sj.appendChild(o); });
+      var ls0 = d.querySelector('.cl-cert-l'); ls0.insertBefore(sj, ls0.firstChild);
+      function med() { medStr = ''; var s = parseInt(sj.value, 10); BJ.painel().then(function (r) { (r.jogadores || []).forEach(function (j) { if (j.slot === s) medStr = '\uD83E\uDD47 ' + j.ouro + '   \uD83E\uDD48 ' + j.prata + '   \uD83E\uDD49 ' + j.bronze; }); }).catch(function () {}); }
+      sj.onchange = function () { var p = lj.filter(function (x) { return String(x.slot) === sj.value; })[0]; if (p && p.apelido) inp.value = p.apelido; med(); };
+      sj.value = String(BJ.ativo()); sj.onchange();
+    });
+    setTimeout(function () { if (raizF && d.parentNode && !$('cl-fam')) { var pf = document.createElement('p'); pf.id = 'cl-fam'; pf.innerHTML = '<a class="as-botao" href="' + raizF + '">' + esc(FAMT) + '</a>'; d.parentNode.insertBefore(pf, d); } }, 0);
     bt.textContent = X.cert_botao; inp.value = lsGet('bt_cert_nome') || '';
     var g = $('cl-gerenciar'); g.parentNode.insertBefore(d, g);
     bt.onclick = function () {
@@ -104,7 +115,7 @@
         + '</style></head><body><div class="b"><button onclick="window.print()">' + esc(X.cert_imprimir) + '</button></div>'
         + '<div class="p"><div class="m"><div class="r" aria-hidden="true">ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ</div><h1>' + esc(X.cert_tit) + '</h1>'
         + '<div class="t">' + esc(X.cert_t1) + '</div><div class="n" id="n"></div><div class="t">' + esc(X.cert_t2) + '</div>'
-        + '<div class="s">' + esc(X.cert_em) + ' ' + esc(dt) + ' · Boreal Saga Play · borealsagaplay.com</div></div></div></body></html>');
+        + (medStr ? '<div class="t">' + esc(medStr) + '</div>' : '') + '<div class="s">' + esc(X.cert_em) + ' ' + esc(dt) + ' · Boreal Saga Play · borealsagaplay.com</div></div></div></body></html>');
       w.document.close(); w.document.getElementById('n').textContent = nome;
     };
   }

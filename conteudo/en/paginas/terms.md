@@ -70,6 +70,8 @@ The site accepts voluntary donations through the [Support](/support/) page. A do
 
 **Viking Portrait.** The portrait is created from the photo you choose. Use only photos of adults or of people you are responsible for, and that you have the right to use. The result is an illustration: it may not look like you and may have flaws. You may use the generated portrait for personal purposes. Do not upload illegal, intimate or offensive content. The benefits, the number of portraits and the usage limits may change, and the service may be limited per day to prevent abuse.
 
+**Club players.** The account holder, who must be an adult, is responsible for the nicknames and for how the players on the account use the site, including children. Use nicknames, not full names or details that identify a child. The history, goals and family panel are Club features and may change.
+
 ## 13. Contact
 
 post@borealsagaplay.com

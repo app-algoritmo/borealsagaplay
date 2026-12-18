@@ -650,6 +650,9 @@
         if (c2) post('clube_perfil_apagar', { sessao: c2.s, slot: sl }).then(fim, fim); else fim();
       }
     });
+    function jogApi(acao, d) { var c = conta(); if (!API || !c) return Promise.reject(0); var f = new URLSearchParams(); f.set('acao', acao); f.set('sessao', c.s); Object.keys(d || {}).forEach(function (k) { f.set(k, d[k]); }); return fetch(API.replace(/\/$/, '') + '/jogadores.php', { method: 'POST', body: f }).then(function (r) { return r.json(); }); }
+    function apagarJog(s) { var f = new URLSearchParams(); f.set('acao', 'jog_apagar_tudo'); f.set('sessao', s); return fetch(API.replace(/\/$/, '') + '/jogadores.php', { method: 'POST', body: f }).catch(function () {}); }
+    function recolherJog() { if (!window.BT_CLUBE || !API || !conta()) return; jogApi('jog_recolher', { slot: PERFIL }).then(function (r) { if (r && r.ok && r.n > 0) { S.wpk += r.n; salvar(); tudo(); aviso(TX.ganhou(r.n)); } }).catch(function () {}); }
     function iniciarPerfis() {
       var c = conta(); if (!window.BT_CLUBE || !API || !c) return;
       post('clube_perfis', { sessao: c.s }).then(function (r) {
@@ -773,7 +776,7 @@
         var b = q('.sg-c-apagar');
         if (!b.classList.contains('conf')) { b.classList.add('conf'); b.textContent = TX.confirma; return; }
         var c = conta(); lsDel(SK); S.rev = 0; S.dd = {}; salvar();
-        post('apagar', { sessao: c.s }).then(function () { aviso(TX.c_apagou); }).catch(function () { aviso(TX.c_erro); }); tudo();
+        apagarJog(c.s).then(function () { return post('apagar', { sessao: c.s }); }).then(function () { aviso(TX.c_apagou); }).catch(function () { aviso(TX.c_erro); }); tudo();
       };
     }
     function entrarPorLink() {
@@ -1160,6 +1163,7 @@
     tudo();
     if (ganhos) aviso(TX.ganhou(ganhos));
     entrarPorLink(); if (API && conta()) sincronizar();
+    recolherJog();
     iniciarPerfis();
     if (location.hash === '#conta') setTimeout(function () { var c = document.getElementById('conta'); if (c) c.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 500);
   }

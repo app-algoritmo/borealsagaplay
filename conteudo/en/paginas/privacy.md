@@ -36,6 +36,8 @@ We do not process sensitive data and we do not sell personal data.
 
 **Boreal Club and credits.** If you subscribe to the Club or buy credits, Stripe processes the payment as its own controller, under Stripe's privacy policy; we do not see or store your card. In our database, tied to your album account, we keep the Stripe customer and subscription identifiers, the plan, the subscription status, the period dates, the credit balance and the record of purchases.
 
+**Club players.** Members can give each player on the account a nickname (parents choose it; it does not have to be a real name) and an avatar. We store the nickname, the avatar and each player’s game history: games won and lost, medals, best scores, the days they played, their latest games, turn-taking duels and the weekly goal. This data is tied to the account holder’s account, who is an adult, and only the account holder sees it on the family panel. People who are not members have no nicknames or history stored on the server. The account holder can delete a player’s history or the player at any time, and everything is deleted together with the account.
+
 **Viking Portrait.** To create the portrait, the photo you choose is shrunk on your device and used only to generate the result. We do not keep the original photo. Your most recent portraits, up to 8, stay in your account and you can delete them any time; usage records are kept for a few days.
 
 ## 3. Why we use it and on what legal basis

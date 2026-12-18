@@ -157,6 +157,7 @@ pt:
     album: album
     clube: clube
     planos: planos
+    familia: painel-da-familia
     of_hub: oficina-viking
     of_runas: seu-nome-em-runas
     of_nome: seu-nome-viking
@@ -1304,6 +1305,7 @@ en:
     album: album
     clube: club
     planos: plans
+    familia: family-panel
     of_hub: viking-workshop
     of_runas: your-name-in-runes
     of_nome: your-viking-name
@@ -2451,6 +2453,7 @@ en:
     album: album
     clube: klubb
     planos: planer
+    familia: familiepanel
     of_hub: vikingverksted
     of_runas: navnet-ditt-i-runer
     of_nome: vikingnavnet-ditt
@@ -3598,6 +3601,7 @@ es:
     album: album
     clube: club
     planos: planes
+    familia: panel-familiar
     of_hub: taller-vikingo
     of_runas: tu-nombre-en-runas
     of_nome: tu-nombre-vikingo
