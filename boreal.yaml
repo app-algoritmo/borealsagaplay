@@ -158,6 +158,10 @@ pt:
     clube: clube
     planos: planos
     familia: painel-da-familia
+    guia_saude: guia-saude-cognitiva
+    guia_escolas: guia-escolas
+    guia_bibliotecas: guia-bibliotecas-e-museus
+    guia_turismo: guia-turismo-cultural
     of_hub: oficina-viking
     of_runas: seu-nome-em-runas
     of_nome: seu-nome-viking
@@ -1306,6 +1310,10 @@ en:
     clube: club
     planos: plans
     familia: family-panel
+    guia_saude: guide-cognitive-wellbeing
+    guia_escolas: guide-schools
+    guia_bibliotecas: guide-libraries-and-museums
+    guia_turismo: guide-cultural-tourism
     of_hub: viking-workshop
     of_runas: your-name-in-runes
     of_nome: your-viking-name
@@ -2454,6 +2462,10 @@ en:
     clube: klubb
     planos: planer
     familia: familiepanel
+    guia_saude: veiledning-kognitiv-helse
+    guia_escolas: veiledning-skoler
+    guia_bibliotecas: veiledning-bibliotek-og-museer
+    guia_turismo: veiledning-kulturturisme
     of_hub: vikingverksted
     of_runas: navnet-ditt-i-runer
     of_nome: vikingnavnet-ditt
@@ -3602,6 +3614,10 @@ es:
     clube: club
     planos: planes
     familia: panel-familiar
+    guia_saude: guia-salud-cognitiva
+    guia_escolas: guia-escuelas
+    guia_bibliotecas: guia-bibliotecas-y-museos
+    guia_turismo: guia-turismo-cultural
     of_hub: taller-vikingo
     of_runas: tu-nombre-en-runas
     of_nome: tu-nombre-vikingo

@@ -55,14 +55,19 @@ pl:
     itens:
     - nome: "Escolas e professores"
       texto: "Trilhas de história e mitologia nórdica e guias rápidos do professor em norueguês, inglês, português e espanhol."
+      pagina: guia_escolas
     - nome: "Bibliotecas e museus"
       texto: "Seleção temática de jogos e histórias, em página própria ou embutida no seu site."
+      pagina: guia_bibliotecas
     - nome: "Saúde cognitiva e associações"
       texto: "Atividades leves de memória e atenção, sem instalação, para centros de convivência, clínicas e associações."
+      pagina: guia_saude
     - nome: "Turismo cultural"
       texto: "Jogos e histórias locais para o visitante antes e depois da visita."
+      pagina: guia_turismo
     botao: "Solicitar proposta"
     nota: "Respondemos por e-mail."
+    guia: "Ver o guia"
     email: post@borealsagaplay.com
     assunto: "Licença institucional"
   rodape: Pagamento só com cartão. 7 dias grátis para testar.

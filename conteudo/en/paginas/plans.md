@@ -54,14 +54,19 @@ pl:
     itens:
     - nome: "Schools and teachers"
       texto: "Norse history and mythology learning paths and quick teacher guides in Norwegian, English, Portuguese and Spanish."
+      pagina: guia_escolas
     - nome: "Libraries and museums"
       texto: "A themed selection of games and stories, on its own page or embedded in your website."
+      pagina: guia_bibliotecas
     - nome: "Cognitive health and associations"
       texto: "Light memory and attention activities, no installation, for community centres, clinics and associations."
+      pagina: guia_saude
     - nome: "Cultural tourism"
       texto: "Local games and stories for visitors before and after their visit."
+      pagina: guia_turismo
     botao: "Request a proposal"
     nota: "We reply by e-mail."
+    guia: "See the guide"
     email: post@borealsagaplay.com
     assunto: "Institutional licence"
   rodape: Card payment only. 7 days free to try.

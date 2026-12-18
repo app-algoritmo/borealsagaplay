@@ -54,14 +54,19 @@ pl:
     itens:
     - nome: "Skoler og lærere"
       texto: "Læringsløyper i norrøn historie og mytologi og raske lærerveiledninger på norsk, engelsk, portugisisk og spansk."
+      pagina: guia_escolas
     - nome: "Bibliotek og museer"
       texto: "Et tematisk utvalg av spill og historier, på egen side eller innebygd på nettstedet ditt."
+      pagina: guia_bibliotecas
     - nome: "Kognitiv helse og foreninger"
       texto: "Lette minne- og oppmerksomhetsaktiviteter uten installasjon, for nærmiljøsentre, klinikker og foreninger."
+      pagina: guia_saude
     - nome: "Kulturturisme"
       texto: "Lokale spill og historier for besøkende før og etter besøket."
+      pagina: guia_turismo
     botao: "Be om tilbud"
     nota: "Vi svarer på e-post."
+    guia: "Se veiledningen"
     email: post@borealsagaplay.com
     assunto: "Institusjonell lisens"
   rodape: Kun kortbetaling. 7 dager gratis å prøve.

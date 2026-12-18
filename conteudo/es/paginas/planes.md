@@ -54,14 +54,19 @@ pl:
     itens:
     - nome: "Escuelas y docentes"
       texto: "Rutas de historia y mitología nórdica y guías rápidas para el docente en noruego, inglés, portugués y español."
+      pagina: guia_escolas
     - nome: "Bibliotecas y museos"
       texto: "Selección temática de juegos e historias, en página propia o integrada en su sitio web."
+      pagina: guia_bibliotecas
     - nome: "Salud cognitiva y asociaciones"
       texto: "Actividades ligeras de memoria y atención, sin instalación, para centros de convivencia, clínicas y asociaciones."
+      pagina: guia_saude
     - nome: "Turismo cultural"
       texto: "Juegos e historias locales para el visitante antes y después de la visita."
+      pagina: guia_turismo
     botao: "Solicitar propuesta"
     nota: "Respondemos por correo electrónico."
+    guia: "Ver la guía"
     email: post@borealsagaplay.com
     assunto: "Licencia institucional"
   rodape: Pago solo con tarjeta. 7 días gratis para probar.

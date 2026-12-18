@@ -47,3 +47,8 @@
 .pl-inst .pl-btn:hover,.pl-inst .pl-btn:focus-visible{background:#eab94f;border-color:#eab94f}
 @media (max-width:900px){.pl-inst-grade{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.pl-inst-grade{grid-template-columns:1fr}.pl-inst{padding:24px 16px 20px}}
+.pl-inst-grade li{padding:0}
+.pl-inst-link{display:flex;flex-direction:column;height:100%;padding:14px 14px 16px;text-decoration:none;color:inherit;border-radius:14px}
+.pl-inst-link span{display:block;flex:1}
+.pl-inst-link em{display:block;margin-top:10px;font-style:normal;font-weight:700;font-size:.9rem;color:#7a5314}
+.pl-inst-link:hover,.pl-inst-link:focus-visible{background:#ffecc2}
