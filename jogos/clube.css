@@ -58,3 +58,4 @@
 .cl .as-texto b,.cl .as-texto strong{color:#6b2410}
 .cl .as-texto a{color:#8a2a14}
 @media(max-width:760px){.cl .cl-benef li{flex-basis:100%}}
+.cl .cl-fam{display:inline-block;margin-top:12px;font-size:14px;color:#ffd27a;text-decoration:underline}

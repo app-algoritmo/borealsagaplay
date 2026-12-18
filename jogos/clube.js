@@ -90,7 +90,7 @@
       sj.onchange = function () { var p = lj.filter(function (x) { return String(x.slot) === sj.value; })[0]; if (p && p.apelido) inp.value = p.apelido; med(); };
       sj.value = String(BJ.ativo()); sj.onchange();
     });
-    setTimeout(function () { if (raizF && d.parentNode && !$('cl-fam')) { var pf = document.createElement('p'); pf.id = 'cl-fam'; pf.innerHTML = '<a class="as-botao" href="' + raizF + '">' + esc(FAMT) + '</a>'; d.parentNode.insertBefore(pf, d); } }, 0);
+    if (raizF && !$('cl-fam')) { var pf = document.createElement('a'); pf.id = 'cl-fam'; pf.className = 'cl-fam'; pf.href = raizF; pf.textContent = FAMT; d.appendChild(pf); }
     bt.textContent = X.cert_botao; inp.value = lsGet('bt_cert_nome') || '';
     var g = $('cl-gerenciar'); g.parentNode.insertBefore(d, g);
     bt.onclick = function () {
