@@ -49,6 +49,22 @@ pl:
     botao: Começar 7 dias grátis
     nota: Cancele quando quiser.
   breve_tag: Em breve
+  inst:
+    titulo: "Para escolas, bibliotecas e instituições"
+    sub: "Licença para turmas, acervos e programas, sob consulta. Piloto gratuito de 30 dias."
+    itens:
+    - nome: "Escolas e professores"
+      texto: "Trilhas de história e mitologia nórdica e guias rápidos do professor em norueguês, inglês, português e espanhol."
+    - nome: "Bibliotecas e museus"
+      texto: "Seleção temática de jogos e histórias, em página própria ou embutida no seu site."
+    - nome: "Saúde cognitiva e associações"
+      texto: "Atividades leves de memória e atenção, sem instalação, para centros de convivência, clínicas e associações."
+    - nome: "Turismo cultural"
+      texto: "Jogos e histórias locais para o visitante antes e depois da visita."
+    botao: "Solicitar proposta"
+    nota: "Respondemos por e-mail."
+    email: post@borealsagaplay.com
+    assunto: "Licença institucional"
   rodape: Pagamento só com cartão. 7 dias grátis para testar.
   ver_clube: Já é membro? Gerenciar a assinatura
   sub_nl: Quer só as histórias por e-mail? A newsletter é gratuita.

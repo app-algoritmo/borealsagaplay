@@ -48,6 +48,22 @@ pl:
     botao: Start 7 days free
     nota: Cancel any time.
   breve_tag: Coming soon
+  inst:
+    titulo: "For schools, libraries and institutions"
+    sub: "Licences for classes, collections and programmes, on request. Free 30-day pilot."
+    itens:
+    - nome: "Schools and teachers"
+      texto: "Norse history and mythology learning paths and quick teacher guides in Norwegian, English, Portuguese and Spanish."
+    - nome: "Libraries and museums"
+      texto: "A themed selection of games and stories, on its own page or embedded in your website."
+    - nome: "Cognitive health and associations"
+      texto: "Light memory and attention activities, no installation, for community centres, clinics and associations."
+    - nome: "Cultural tourism"
+      texto: "Local games and stories for visitors before and after their visit."
+    botao: "Request a proposal"
+    nota: "We reply by e-mail."
+    email: post@borealsagaplay.com
+    assunto: "Institutional licence"
   rodape: Card payment only. 7 days free to try.
   ver_clube: Already a member? Manage your subscription
   sub_nl: Just want the stories by e-mail? The newsletter is free.

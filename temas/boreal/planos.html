@@ -7,7 +7,7 @@
 {% set pre = idioma.prefixo %}
 <link rel="stylesheet" href="/g/arcade.css?v=11">
 <link rel="stylesheet" href="/g/assine.css?v=2">
-<link rel="stylesheet" href="/g/planos.css?v=1">
+<link rel="stylesheet" href="/g/planos.css?v=2">
 <div class="ax as pl" id="as">
 
 <section class="ax-hero as-hero">
@@ -54,6 +54,16 @@
     </article>
 
   </div>
+
+  {% if p.inst %}
+  <section class="pl-inst">
+    <h2 class="pl-nome">{{ p.inst.titulo }}</h2>
+    <p class="pl-sub">{{ p.inst.sub }}</p>
+    <ul class="pl-inst-grade">{% for i in p.inst.itens %}<li><b>{{ i.nome }}</b><span>{{ i.texto }}</span></li>{% endfor %}</ul>
+    <a class="pl-btn" href="mailto:{{ p.inst.email }}?subject={{ p.inst.assunto|urlencode }}">{{ p.inst.botao }}</a>
+    <p class="pl-nota">{{ p.inst.nota }}</p>
+  </section>
+  {% endif %}
 
   <p class="pl-rodape">{{ p.rodape }}</p>
   <p class="pl-links">

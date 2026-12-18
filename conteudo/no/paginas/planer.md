@@ -48,6 +48,22 @@ pl:
     botao: Prøv 7 dager gratis
     nota: Avslutt når du vil.
   breve_tag: Kommer snart
+  inst:
+    titulo: "For skoler, bibliotek og institusjoner"
+    sub: "Lisens for klasser, samlinger og program, på forespørsel. Gratis pilot i 30 dager."
+    itens:
+    - nome: "Skoler og lærere"
+      texto: "Læringsløyper i norrøn historie og mytologi og raske lærerveiledninger på norsk, engelsk, portugisisk og spansk."
+    - nome: "Bibliotek og museer"
+      texto: "Et tematisk utvalg av spill og historier, på egen side eller innebygd på nettstedet ditt."
+    - nome: "Kognitiv helse og foreninger"
+      texto: "Lette minne- og oppmerksomhetsaktiviteter uten installasjon, for nærmiljøsentre, klinikker og foreninger."
+    - nome: "Kulturturisme"
+      texto: "Lokale spill og historier for besøkende før og etter besøket."
+    botao: "Be om tilbud"
+    nota: "Vi svarer på e-post."
+    email: post@borealsagaplay.com
+    assunto: "Institusjonell lisens"
   rodape: Kun kortbetaling. 7 dager gratis å prøve.
   ver_clube: Allerede medlem? Administrer abonnementet
   sub_nl: Vil du bare ha historiene på e-post? Nyhetsbrevet er gratis.

@@ -35,3 +35,15 @@
 .pl a.pl-btn{color:#fff}
 .pl .pl-destaque a.pl-btn{color:#2a1a47}
 .pl a.pl-btn.pl-btn-sec{color:#4B2A7B}
+/* faixa para instituicoes */
+.pl-inst{max-width:1120px;margin:34px auto 0;background:#fffaf0;border:1px solid rgba(184,134,47,.35);border-radius:20px;padding:28px 26px 24px;box-shadow:0 8px 26px rgba(20,8,48,.28);text-align:center}
+.pl-inst .pl-sub{max-width:640px;margin:0 auto 18px}
+.pl-inst-grade{list-style:none;margin:0 0 22px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;text-align:left}
+.pl-inst-grade li{background:#fff4d9;border:1px solid rgba(184,134,47,.3);border-radius:14px;padding:14px 14px 16px}
+.pl-inst-grade b{display:block;margin:0 0 6px;color:#3a1f66;font-size:1rem}
+.pl-inst-grade span{font-size:.92rem;line-height:1.45;color:#2a1a47}
+.pl-inst .pl-btn{display:inline-block;padding:13px 30px;background:#e0a93a;border-color:#e0a93a}
+.pl .pl-inst a.pl-btn{color:#2a1a47}
+.pl-inst .pl-btn:hover,.pl-inst .pl-btn:focus-visible{background:#eab94f;border-color:#eab94f}
+@media (max-width:900px){.pl-inst-grade{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.pl-inst-grade{grid-template-columns:1fr}.pl-inst{padding:24px 16px 20px}}
