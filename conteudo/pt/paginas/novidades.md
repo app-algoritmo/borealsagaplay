@@ -5,6 +5,30 @@ olho: Novidades do Boreal Saga Play
 template: novidades
 atualizado: 18-12-2026
 itens:
+- id: revezamento
+  iso: '2026-12-18'
+  data: "18 de dezembro de 2026"
+  tag: "Recurso"
+  titulo: "Revezamento de at\u00e9 4 jogadores"
+  texto: "Jogue em turnos com at\u00e9 4 pessoas, no mesmo aparelho ou com controles diferentes. No menu do jogo, toque no bot\u00e3o de jogadores, ou aperte Y no controle."
+  link: /pt/jogos/
+  rotulo: "Escolher um jogo"
+- id: jogadores-clube
+  iso: '2026-12-18'
+  data: "18 de dezembro de 2026"
+  tag: "Recurso"
+  titulo: "Jogadores do Clube: apelido, avatar e hist\u00f3rico"
+  texto: "Membros d\u00e3o apelido e avatar a cada jogador, com teclado na tela para TV e controle. Vit\u00f3rias, medalhas, metas da semana e duelos ficam no novo Painel da fam\u00edlia."
+  link: /pt/clube/
+  rotulo: "Conhecer o Clube"
+- id: guias-instituicoes
+  iso: '2026-12-18'
+  data: "18 de dezembro de 2026"
+  tag: "Recurso"
+  titulo: "Guias para escolas, bibliotecas e institui\u00e7\u00f5es"
+  texto: "Quatro guias, para escolas, bibliotecas e museus, turismo cultural e centros de bem-estar e conviv\u00eancia, com jogos para come\u00e7ar e piloto gratuito de 30 dias. Em PDF e nos 4 idiomas."
+  link: /pt/planos/
+  rotulo: "Ver os planos"
 - id: chat-ratatoskr
   iso: '2026-12-18'
   data: "18 de dezembro de 2026"

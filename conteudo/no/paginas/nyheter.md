@@ -5,6 +5,30 @@ olho: Nyheter fra Boreal Saga Play
 template: novidades
 atualizado: 18-12-2026
 itens:
+- id: revezamento
+  iso: '2026-12-18'
+  data: "18. desember 2026"
+  tag: "Funksjon"
+  titulo: "Bytt p\u00e5 med opptil 4 spillere"
+  texto: "Spill p\u00e5 omgang med opptil 4 personer, p\u00e5 samme enhet eller med ulike kontroller. I spillmenyen trykker du p\u00e5 spillerknappen, eller Y p\u00e5 spillkontrollen."
+  link: /no/spill/
+  rotulo: "Velg et spill"
+- id: jogadores-clube
+  iso: '2026-12-18'
+  data: "18. desember 2026"
+  tag: "Funksjon"
+  titulo: "Klubbspillere: kallenavn, avatar og historikk"
+  texto: "Medlemmer gir hver spiller et kallenavn og en avatar, med tastatur p\u00e5 skjermen for TV og spillkontroll. Seiere, medaljer, ukem\u00e5l og dueller finnes i det nye Familiepanelet."
+  link: /no/klubb/
+  rotulo: "Bli kjent med klubben"
+- id: guias-instituicoes
+  iso: '2026-12-18'
+  data: "18. desember 2026"
+  tag: "Funksjon"
+  titulo: "Veiledninger for skoler, bibliotek og institusjoner"
+  texto: "Fire veiledninger, for skoler, bibliotek og museer, kulturturisme og sentre for velv\u00e6re og fellesskap, med spill \u00e5 begynne med og gratis pilot i 30 dager. Som PDF og p\u00e5 4 spr\u00e5k."
+  link: /no/planer/
+  rotulo: "Se planene"
 - id: chat-ratatoskr
   iso: '2026-12-18'
   data: "18. desember 2026"

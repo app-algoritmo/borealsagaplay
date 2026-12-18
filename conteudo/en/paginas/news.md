@@ -5,6 +5,30 @@ olho: Boreal Saga Play news
 template: novidades
 atualizado: 18-12-2026
 itens:
+- id: revezamento
+  iso: '2026-12-18'
+  data: "December 18, 2026"
+  tag: "Feature"
+  titulo: "Take turns with up to 4 players"
+  texto: "Play in turns with up to 4 people, on the same device or with different controllers. In the game menu, tap the players button, or press Y on the gamepad."
+  link: /games/
+  rotulo: "Pick a game"
+- id: jogadores-clube
+  iso: '2026-12-18'
+  data: "December 18, 2026"
+  tag: "Feature"
+  titulo: "Club players: nickname, avatar and history"
+  texto: "Members give each player a nickname and an avatar, with an on-screen keyboard for TV and gamepad. Wins, medals, weekly goals and duels live in the new Family panel."
+  link: /club/
+  rotulo: "Discover the Club"
+- id: guias-instituicoes
+  iso: '2026-12-18'
+  data: "December 18, 2026"
+  tag: "Feature"
+  titulo: "Guides for schools, libraries and institutions"
+  texto: "Four guides, for schools, libraries and museums, cultural tourism and wellbeing and community centres, with games to start and a free 30-day pilot. In PDF and in 4 languages."
+  link: /plans/
+  rotulo: "See the plans"
 - id: chat-ratatoskr
   iso: '2026-12-18'
   data: "December 18, 2026"
