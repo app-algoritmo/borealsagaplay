@@ -1,6 +1,6 @@
 ---
 titulo: Hoja del piloto
-resumo: "Rellene en pantalla la asistencia, la satisfacción y las observaciones del piloto de 30 días. No se guarda nada: descargue el archivo al final."
+resumo: "Rellene en pantalla la asistencia, la satisfacción y las observaciones del piloto de 30 días. Descargue el archivo al final: nuestro sistema no retiene ni guarda ningún dato sin el consentimiento previo del usuario."
 olho: Para instituciones
 template: folha
 fundo: papiro

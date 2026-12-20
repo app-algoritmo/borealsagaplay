@@ -1,6 +1,6 @@
 ---
 titulo: Folha do piloto
-resumo: "Preencha na tela a presença, a satisfação e as observações do piloto de 30 dias. Nada fica guardado: baixe o arquivo ao final."
+resumo: "Preencha na tela a presença, a satisfação e as observações do piloto de 30 dias. Baixe o arquivo ao final: nosso sistema não retém ou guarda dado algum sem consentimento prévio do usuário."
 olho: Para instituições
 template: folha
 fundo: papiro

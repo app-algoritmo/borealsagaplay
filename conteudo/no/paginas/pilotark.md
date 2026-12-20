@@ -1,6 +1,6 @@
 ---
 titulo: Pilotark
-resumo: "Fyll ut oppmøte, tilfredshet og observasjoner for piloten på 30 dager på skjermen. Ingenting lagres: last ned filen til slutt."
+resumo: "Fyll ut oppmøte, tilfredshet og observasjoner for piloten på 30 dager på skjermen. Last ned filen til slutt: systemet vårt beholder eller lagrer ingen data uten brukerens forhåndssamtykke."
 olho: For institusjoner
 template: folha
 fundo: papiro
