@@ -3,8 +3,24 @@ titulo: Novedades
 resumo: 'Qué hay de nuevo en Boreal Saga Play: juegos, historias, idiomas y funciones. Se actualiza con cada novedad.'
 olho: Novedades de Boreal Saga Play
 template: novidades
-atualizado: 18-12-2026
+atualizado: 21-12-2026
 itens:
+- id: planos-instituicoes
+  iso: '2026-12-21'
+  data: "21 de diciembre de 2026"
+  tag: "Funci\u00f3n"
+  titulo: "Planes para escuelas, bibliotecas e instituciones"
+  texto: "Profesor, Escuela, Biblioteca, museo o centro y Destino tur\u00edstico: suscripci\u00f3n anual con 30 d\u00edas gratis, en reales, euros, d\u00f3lares o coronas. Compre directamente en el sitio."
+  link: /es/planes/
+  rotulo: "Ver los planes"
+- id: diario-sessoes
+  iso: '2026-12-21'
+  data: "21 de diciembre de 2026"
+  tag: "Funci\u00f3n"
+  titulo: "Diario de sesiones para grupos y clases"
+  texto: "Anote asistencia, satisfacci\u00f3n y observaciones de cada sesi\u00f3n, en pantalla. Con un plan para instituciones, el diario queda guardado en su cuenta, por grupo."
+  link: /es/diario-de-sesiones/
+  rotulo: "Abrir el diario"
 - id: revezamento
   iso: '2026-12-18'
   data: "18 de diciembre de 2026"
@@ -26,7 +42,7 @@ itens:
   data: "18 de diciembre de 2026"
   tag: "Funci\u00f3n"
   titulo: "Gu\u00edas para escuelas, bibliotecas e instituciones"
-  texto: "Cuatro gu\u00edas, para escuelas, bibliotecas y museos, turismo cultural y centros de bienestar y convivencia, con juegos para empezar y piloto gratuito de 30 d\u00edas. En PDF y en 4 idiomas."
+  texto: "Cuatro gu\u00edas, para escuelas, bibliotecas y museos, turismo cultural y centros de bienestar y convivencia, con juegos para empezar y 30 d\u00edas gratis. En PDF y en 4 idiomas."
   link: /es/planes/
   rotulo: "Ver los planes"
 - id: chat-ratatoskr

@@ -37,17 +37,21 @@ Les historien på ett språk og spill på et annet, eller la elevene sammenligne
 - Ingen grafisk vold, og tekstene sier hva historien ikke bekrefter.
 - Boreal-klubben er rettet mot familier og trengs ikke i undervisningen.
 
-## Gratis pilot i 30 dager
+## 30 dager gratis å prøve
 
-En klasse eller en skole prøver i 30 dager, med et utvalg spill og en timeplan satt sammen sammen med deg. Etter piloten avtales lisensen på forespørsel.
+En klasse eller en skole prøver i 30 dager, med et utvalg spill og en timeplan satt sammen med deg. Etterpå er abonnementet årlig, per lærer eller per skole (opptil 15 lærere), med priser på [planer-siden](/no/planer/). Si opp innen 30 dager, så belastes ingenting.
 
-[Be om tilbud](mailto:post@borealsagaplay.com?subject=Institusjonell%20lisens)
+[Start 30 dager gratis: Lærer](/no/klubb/?plano=prof)
+
+[Start 30 dager gratis: Skole](/no/klubb/?plano=escola)
+
+Trenger du faktura? [Skriv til oss](mailto:post@borealsagaplay.com?subject=Faktura%20for%20institusjon).
 
 [Last ned veiledningen som PDF](/g/guias/no-veiledning-skoler.pdf)
 
-[Last ned oppfølgingsarket for piloten (PDF)](/g/guias/no-oppfolgingsark-pilot.pdf)
+[Last ned øktloggen (PDF)](/g/guias/no-oktlogg.pdf)
 
-[Fyll ut arket på skjermen](/no/pilotark/)
+[Fyll ut loggen på skjermen](/no/oktlogg/)
 
 ## Andre veiledninger
 

@@ -46,17 +46,19 @@ There are hundreds more on the [games page](/games/).
 - Do not record health data on the site or in proposal e-mails.
 - For anyone with a diagnosis, guidance always comes from the responsible professional.
 
-## Free 30-day pilot
+## 30 days free to try
 
-We build a selection of games and stories and a session plan with you, and follow up by e-mail. In return, we ask for feedback from the people who took part and, if you wish, a short testimonial. Prices and format after the pilot are agreed with the institution.
+We build a selection of games and stories and a session plan with you, and follow up by e-mail. In return, we ask for feedback from the people who took part and, if you wish, a short testimonial. Try it 30 days free; after that, the subscription is annual, per site, with prices on the [plans page](/plans/). Cancel within the 30 days and nothing is charged.
 
-[Request a proposal](mailto:post@borealsagaplay.com?subject=Institutional%20licence)
+[Start 30 days free: Library, museum or centre](/club/?plano=centro)
+
+Need an invoice? [Write to us](mailto:post@borealsagaplay.com?subject=Institutional%20invoice).
 
 [Download this guide as a PDF](/g/guias/en-guide-wellbeing-and-community.pdf)
 
-[Download the pilot tracking sheet (PDF)](/g/guias/en-pilot-tracking-sheet.pdf)
+[Download the session log (PDF)](/g/guias/en-session-log.pdf)
 
-[Fill in the sheet on screen](/pilot-sheet/)
+[Fill in the log on screen](/session-log/)
 
 ## Other guides
 

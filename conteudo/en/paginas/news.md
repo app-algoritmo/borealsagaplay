@@ -3,8 +3,24 @@ titulo: News
 resumo: 'What is new at Boreal Saga Play: games, stories, languages and features. Updated with each piece of news.'
 olho: Boreal Saga Play news
 template: novidades
-atualizado: 18-12-2026
+atualizado: 21-12-2026
 itens:
+- id: planos-instituicoes
+  iso: '2026-12-21'
+  data: "December 21, 2026"
+  tag: "Feature"
+  titulo: "Plans for schools, libraries and institutions"
+  texto: "Teacher, School, Library, museum or centre and Tourist destination: annual subscription with 30 days free, in your local currency (BRL, EUR, USD or NOK). Buy directly on the site."
+  link: /plans/
+  rotulo: "See the plans"
+- id: diario-sessoes
+  iso: '2026-12-21'
+  data: "December 21, 2026"
+  tag: "Feature"
+  titulo: "Session log for groups and classes"
+  texto: "Record attendance, satisfaction and notes for each session, right on screen. With a plan for institutions, the log is kept in your account, by group."
+  link: /session-log/
+  rotulo: "Open the log"
 - id: revezamento
   iso: '2026-12-18'
   data: "December 18, 2026"
@@ -26,7 +42,7 @@ itens:
   data: "December 18, 2026"
   tag: "Feature"
   titulo: "Guides for schools, libraries and institutions"
-  texto: "Four guides, for schools, libraries and museums, cultural tourism and wellbeing and community centres, with games to start and a free 30-day pilot. In PDF and in 4 languages."
+  texto: "Four guides, for schools, libraries and museums, cultural tourism and wellbeing and community centres, with games to start and 30 days free. In PDF and in 4 languages."
   link: /plans/
   rotulo: "See the plans"
 - id: chat-ratatoskr

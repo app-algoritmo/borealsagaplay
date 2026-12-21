@@ -31,17 +31,19 @@ For tour operators, destinations, visitor centres, hotels and cultural routes in
 - The stories say what the sources support and what remains uncertain.
 - Nothing to install, and visitors need no account.
 
-## Free 30-day pilot
+## 30 days free to try
 
-We build a selection for one of your destinations or routes and test it for 30 days. Afterwards, format and price are agreed on request.
+We build a selection for one of your destinations or routes and test it for 30 days. After that, the subscription is annual, per destination, with prices on the [plans page](/plans/). Cancel within the 30 days and nothing is charged.
 
-[Request a proposal](mailto:post@borealsagaplay.com?subject=Institutional%20licence)
+[Start 30 days free: Tourist destination](/club/?plano=destino)
+
+Need an invoice? [Write to us](mailto:post@borealsagaplay.com?subject=Institutional%20invoice).
 
 [Download this guide as a PDF](/g/guias/en-guide-cultural-tourism.pdf)
 
-[Download the pilot tracking sheet (PDF)](/g/guias/en-pilot-tracking-sheet.pdf)
+[Download the session log (PDF)](/g/guias/en-session-log.pdf)
 
-[Fill in the sheet on screen](/pilot-sheet/)
+[Fill in the log on screen](/session-log/)
 
 ## Other guides
 

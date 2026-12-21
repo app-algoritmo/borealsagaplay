@@ -50,25 +50,60 @@ pl:
   breve_tag: Coming soon
   inst:
     titulo: "For schools, libraries and institutions"
-    sub: "Licences for classes, collections and programmes, on request. Free 30-day pilot."
+    moeda_rot: "Currency"
+    sub: "Annual subscription per institution, with 30 days free. Cancel any time. Prices include tax, in your local currency."
+    botao: "Start 30 days free"
+    fatura: "Need an invoice instead of a card? Write to post@borealsagaplay.com."
+    email: post@borealsagaplay.com
+    assunto: "Institutional invoice"
+    guia: "See the guide"
+    guias_rot: "Guides for each sector"
+    planos:
+    - chave: prof
+      nome: "Teacher"
+      preco: "690 kr"
+      per: "per year, tax included"
+      itens:
+      - "For 1 teacher and all their classes"
+      - "No ads on devices signed in to the account"
+      - "Session log stored in your account"
+      - "Teacher guide as PDF"
+    - chave: escola
+      nome: "School"
+      preco: "3 490 kr"
+      per: "per year, tax included"
+      itens:
+      - "One account for up to 15 teachers"
+      - "No ads on devices signed in to the account"
+      - "Session log per class, up to 12 groups"
+      - "Teacher guide as PDF"
+    - chave: centro
+      nome: "Library, museum or centre"
+      preco: "2 990 kr"
+      per: "per year, tax included"
+      itens:
+      - "For 1 library, museum or centre"
+      - "Selection of games and stories built with your team"
+      - "No ads on devices signed in to the account"
+      - "Session log per group, up to 12 groups"
+    - chave: destino
+      nome: "Tourist destination"
+      preco: "9 900 kr"
+      per: "per year, tax included"
+      itens:
+      - "For 1 destination or route"
+      - "Selection of local games and stories, built with you"
+      - "A page dedicated to your destination"
+      - "Session log and e-mail support"
     itens:
     - nome: "Schools and teachers"
-      texto: "Norse history and mythology learning paths and quick teacher guides in Norwegian, English, Portuguese and Spanish."
       pagina: guia_escolas
     - nome: "Libraries and museums"
-      texto: "A themed selection of games and stories, on its own page or embedded in your website."
       pagina: guia_bibliotecas
     - nome: "Wellbeing and community"
-      texto: "Light cultural activities, in groups or individually, no installation, for community centres, associations and clinics."
       pagina: guia_saude
     - nome: "Cultural tourism"
-      texto: "Local games and stories for visitors before and after their visit."
       pagina: guia_turismo
-    botao: "Request a proposal"
-    nota: "We reply by e-mail."
-    guia: "See the guide"
-    email: post@borealsagaplay.com
-    assunto: "Institutional licence"
   rodape: Card payment only. 7 days free to try.
   ver_clube: Already a member? Manage your subscription
   sub_nl: Just want the stories by e-mail? The newsletter is free.

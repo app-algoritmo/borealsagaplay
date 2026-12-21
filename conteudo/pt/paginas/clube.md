@@ -64,6 +64,11 @@ cl:
     link_invalido: Esse link já foi usado ou expirou. Peça um novo.
     plano_anual: Plano anual
     plano_mensal: Plano mensal
+    inst_prof: 'Plano Professor'
+    inst_escola: 'Plano Escola'
+    inst_centro: 'Plano Biblioteca, museu ou centro'
+    inst_destino: 'Plano Destino turístico'
+    inst_txt: '{n}: {v} por ano, imposto incluído. 30 dias grátis; cancele antes e nada é cobrado.'
     teste_ate: Teste grátis até
     cancela_em: 'Cancelamento marcado: o acesso vai até'
     proxima: Próxima cobrança em

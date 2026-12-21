@@ -37,17 +37,21 @@ Leia a história em um idioma e jogue em outro, ou peça aos alunos que comparem
 - Não há violência gráfica, e os textos indicam o que a história não confirma.
 - O Clube Boreal é voltado às famílias e não é necessário para a aula.
 
-## Piloto gratuito de 30 dias
+## 30 dias grátis para testar
 
-Uma turma ou uma escola testa por 30 dias, com seleção de jogos e roteiro de aulas montados junto com você. Depois do piloto, a licença é combinada sob consulta.
+Uma turma ou uma escola testa por 30 dias, com seleção de jogos e roteiro de aulas montados junto com você. Depois, a assinatura é anual, por professor ou por escola (até 15 professores), com os valores na [página de planos](/pt/planos/). Cancele antes dos 30 dias e nada é cobrado.
 
-[Solicitar proposta](mailto:post@borealsagaplay.com?subject=Licen%C3%A7a%20institucional)
+[Começar 30 dias grátis: Professor](/pt/clube/?plano=prof)
+
+[Começar 30 dias grátis: Escola](/pt/clube/?plano=escola)
+
+Precisa de fatura? [Escreva para nós](mailto:post@borealsagaplay.com?subject=Fatura%20institucional).
 
 [Baixar este guia em PDF](/g/guias/pt-guia-escolas.pdf)
 
-[Baixar a folha de acompanhamento do piloto (PDF)](/g/guias/pt-folha-acompanhamento-piloto.pdf)
+[Baixar o diário de sessões (PDF)](/g/guias/pt-diario-de-sessoes.pdf)
 
-[Preencher a folha na tela](/pt/folha-do-piloto/)
+[Preencher o diário na tela](/pt/diario-de-sessoes/)
 
 ## Outros guias
 

@@ -31,17 +31,19 @@ For libraries, museums and cultural centres that want to offer visitors somethin
 - The stories say what the sources support and what remains uncertain, which fits the rigour of a collection.
 - Nothing to install, and visitors need no account.
 
-## Free 30-day pilot
+## 30 days free to try
 
-We build the selection with your team and test it for 30 days. Afterwards, format and price are agreed on request.
+We build the selection with your team and test it for 30 days. After that, the subscription is annual, per site, with prices on the [plans page](/plans/). Cancel within the 30 days and nothing is charged.
 
-[Request a proposal](mailto:post@borealsagaplay.com?subject=Institutional%20licence)
+[Start 30 days free: Library, museum or centre](/club/?plano=centro)
+
+Need an invoice? [Write to us](mailto:post@borealsagaplay.com?subject=Institutional%20invoice).
 
 [Download this guide as a PDF](/g/guias/en-guide-libraries-and-museums.pdf)
 
-[Download the pilot tracking sheet (PDF)](/g/guias/en-pilot-tracking-sheet.pdf)
+[Download the session log (PDF)](/g/guias/en-session-log.pdf)
 
-[Fill in the sheet on screen](/pilot-sheet/)
+[Fill in the log on screen](/session-log/)
 
 ## Other guides
 

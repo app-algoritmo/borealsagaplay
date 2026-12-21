@@ -51,25 +51,60 @@ pl:
   breve_tag: Em breve
   inst:
     titulo: "Para escolas, bibliotecas e instituições"
-    sub: "Licença para turmas, acervos e programas, sob consulta. Piloto gratuito de 30 dias."
+    moeda_rot: "Moeda"
+    sub: "Assinatura anual por instituição, com 30 dias grátis. Cancele quando quiser. Preços com imposto incluído, na moeda do seu país."
+    botao: "Começar 30 dias grátis"
+    fatura: "Precisa de fatura em vez de cartão? Escreva para post@borealsagaplay.com."
+    email: post@borealsagaplay.com
+    assunto: "Fatura institucional"
+    guia: "Ver o guia"
+    guias_rot: "Guias para cada setor"
+    planos:
+    - chave: prof
+      nome: "Professor"
+      preco: "690 kr"
+      per: "por ano, imposto incluído"
+      itens:
+      - "Para 1 professor e todas as suas turmas"
+      - "Sem anúncios nos aparelhos conectados à conta"
+      - "Diário de sessões guardado na conta"
+      - "Guia do professor em PDF"
+    - chave: escola
+      nome: "Escola"
+      preco: "3 490 kr"
+      per: "por ano, imposto incluído"
+      itens:
+      - "Uma conta para até 15 professores"
+      - "Sem anúncios nos aparelhos conectados à conta"
+      - "Diário de sessões por turma, até 12 grupos"
+      - "Guia do professor em PDF"
+    - chave: centro
+      nome: "Biblioteca, museu ou centro"
+      preco: "2 990 kr"
+      per: "por ano, imposto incluído"
+      itens:
+      - "Para 1 biblioteca, museu ou centro"
+      - "Seleção de jogos e histórias montada com sua equipe"
+      - "Sem anúncios nos aparelhos conectados à conta"
+      - "Diário de sessões por grupo, até 12 grupos"
+    - chave: destino
+      nome: "Destino turístico"
+      preco: "9 900 kr"
+      per: "por ano, imposto incluído"
+      itens:
+      - "Para 1 destino ou rota"
+      - "Seleção de jogos e histórias locais, montada com você"
+      - "Página dedicada ao seu destino"
+      - "Diário de sessões e apoio por e-mail"
     itens:
     - nome: "Escolas e professores"
-      texto: "Trilhas de história e mitologia nórdica e guias rápidos do professor em norueguês, inglês, português e espanhol."
       pagina: guia_escolas
     - nome: "Bibliotecas e museus"
-      texto: "Seleção temática de jogos e histórias, em página própria ou embutida no seu site."
       pagina: guia_bibliotecas
     - nome: "Bem-estar e convivência"
-      texto: "Atividades culturais leves, em grupo ou individuais, sem instalação, para centros de convivência, associações e clínicas."
       pagina: guia_saude
     - nome: "Turismo cultural"
-      texto: "Jogos e histórias locais para o visitante antes e depois da visita."
       pagina: guia_turismo
-    botao: "Solicitar proposta"
-    nota: "Respondemos por e-mail."
-    guia: "Ver o guia"
-    email: post@borealsagaplay.com
-    assunto: "Licença institucional"
   rodape: Pagamento só com cartão. 7 dias grátis para testar.
   ver_clube: Já é membro? Gerenciar a assinatura
   sub_nl: Quer só as histórias por e-mail? A newsletter é gratuita.

@@ -31,17 +31,19 @@ Para operadores turísticos, destinos, centros de visitantes, hoteles y rutas cu
 - Las historias indican lo que respaldan las fuentes y lo que sigue incierto.
 - Sin instalación, y el visitante no necesita cuenta.
 
-## Piloto gratuito de 30 días
+## 30 días gratis para probar
 
-Armamos una selección para uno de sus destinos o rutas y la probamos durante 30 días. Después, el formato y el precio se acuerdan bajo consulta.
+Armamos una selección para uno de sus destinos o rutas y la probamos durante 30 días. Después, la suscripción es anual, por destino, con los precios en la [página de planes](/es/planes/). Cancele dentro de los 30 días y no se cobra nada.
 
-[Solicitar propuesta](mailto:post@borealsagaplay.com?subject=Licencia%20institucional)
+[Empezar 30 días gratis: Destino turístico](/es/club/?plano=destino)
+
+¿Necesita factura? [Escríbanos](mailto:post@borealsagaplay.com?subject=Factura%20institucional).
 
 [Descargar esta guía en PDF](/g/guias/es-guia-turismo-cultural.pdf)
 
-[Descargar la hoja de seguimiento del piloto (PDF)](/g/guias/es-hoja-seguimiento-piloto.pdf)
+[Descargar el diario de sesiones (PDF)](/g/guias/es-diario-de-sesiones.pdf)
 
-[Rellenar la hoja en pantalla](/es/hoja-del-piloto/)
+[Rellenar el diario en pantalla](/es/diario-de-sesiones/)
 
 ## Otras guías
 

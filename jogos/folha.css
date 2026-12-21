@@ -33,3 +33,11 @@
 .fp-k b{display:block;font:700 26px Georgia,serif;color:#4B2A7B}.fp-k span{font-size:13px;color:#5a4a7a}
 .fp-o{margin:0 0 10px}.fp-o textarea{margin-top:4px;resize:vertical}
 @media print{.masthead,.nav,.rodape,.fp-barra,.fp-aviso,.fp-col,.fp-np,.fp-msg,.cabeca-materia .linha-fina{display:none !important}.fp-t{min-width:0}.fp input,.fp textarea{border:0 !important;background:transparent !important}.fp-rolar{overflow:visible}}
+
+.fp-conta{background:#eefaf0;border-color:#5bb36d;box-shadow:0 3px 0 #3f9552}
+.fp-grupos{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px;margin:6px 0 10px}
+.fp-grupos label{display:flex;flex-direction:column;gap:3px;font:700 13px system-ui,sans-serif;color:#2a1a47}
+.fp-grupos select{min-width:200px;padding:8px 10px;border:2px solid #b9a8d8;border-radius:10px;font:600 14px system-ui,sans-serif;background:#fff;color:#2a1a47}
+.fp-ac{display:flex;gap:10px;align-items:flex-start;margin:8px 0;font-size:14px;line-height:1.4}
+.fp-ac input{margin-top:3px;width:18px;height:18px;flex:none}
+.fp-st{font-size:14px;color:#1d6b3a;margin-left:6px}.fp-st.fp-err{color:#a3243a}

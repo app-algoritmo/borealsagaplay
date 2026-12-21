@@ -7,7 +7,7 @@
 {% set pre = idioma.prefixo %}
 <link rel="stylesheet" href="/g/arcade.css?v=11">
 <link rel="stylesheet" href="/g/assine.css?v=2">
-<link rel="stylesheet" href="/g/planos.css?v=3">
+<link rel="stylesheet" href="/g/planos.css?v=4">
 <div class="ax as pl" id="as">
 
 <section class="ax-hero as-hero">
@@ -56,12 +56,20 @@
   </div>
 
   {% if p.inst %}
-  <section class="pl-inst">
+  <section class="pl-inst" id="instituicoes">
     <h2 class="pl-nome">{{ p.inst.titulo }}</h2>
     <p class="pl-sub">{{ p.inst.sub }}</p>
-    <ul class="pl-inst-grade">{% for i in p.inst.itens %}<li>{% if i.pagina %}<a class="pl-inst-link" href="{{ pre }}/{{ t.paginas[i.pagina] }}/"><b>{{ i.nome }}</b><span>{{ i.texto }}</span><em>{{ p.inst.guia }} &rarr;</em></a>{% else %}<b>{{ i.nome }}</b><span>{{ i.texto }}</span>{% endif %}</li>{% endfor %}</ul>
-    <a class="pl-btn" href="mailto:{{ p.inst.email }}?subject={{ p.inst.assunto|urlencode }}">{{ p.inst.botao }}</a>
-    <p class="pl-nota">{{ p.inst.nota }}</p>
+    <div class="pl-moeda" role="group" aria-label="{{ p.inst.moeda_rot }}"><span>{{ p.inst.moeda_rot }}</span> <button type="button" data-m="nok" aria-pressed="true">NOK</button><button type="button" data-m="eur" aria-pressed="false">EUR</button><button type="button" data-m="usd" aria-pressed="false">USD</button><button type="button" data-m="brl" aria-pressed="false">BRL</button></div>
+    <div class="pl-inst-planos">{% for c in p.inst.planos %}
+      <article class="pl-inst-card">
+        <h3>{{ c.nome }}</h3>
+        <p class="pl-preco"><b data-pl="{{ c.chave }}">{{ c.preco }}</b> <span>{{ c.per }}</span></p>
+        <ul class="pl-lista">{% for i in c.itens %}<li>{{ i }}</li>{% endfor %}</ul>
+        <a class="pl-btn" href="{{ pre }}/{{ t.paginas.clube }}/?plano={{ c.chave }}">{{ p.inst.botao }}</a>
+      </article>{% endfor %}
+    </div>
+    <p class="pl-nota">{{ p.inst.fatura }}</p>
+    <p class="pl-inst-guias"><b>{{ p.inst.guias_rot }}:</b> {% for i in p.inst.itens %}<a href="{{ pre }}/{{ t.paginas[i.pagina] }}/">{{ i.nome }}</a>{% if not loop.last %} <span aria-hidden="true">·</span> {% endif %}{% endfor %}</p>
   </section>
   {% endif %}
 
@@ -74,4 +82,5 @@
 </section>
 
 </div>
+<script src="/g/moeda.js?v=1" defer></script>
 {% endblock %}

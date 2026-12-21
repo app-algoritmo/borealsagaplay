@@ -38,4 +38,14 @@ return [
   'chat_limite_dia' => 10,            // perguntas por dia por visitante
   'chat_limite_membro_dia' => 100,    // perguntas por dia por membro do Clube
   'chat_limite_global_dia' => 300,    // teto do dia, somando todos
+
+  // Planos para instituições (Stripe): um id de preço por plano e por moeda. Só os IDs, nunca chaves.
+  // Moeda: nok (Noruega), eur (Europa), usd (resto do mundo), brl (Brasil). Se só houver 'nok', todos pagam em NOK.
+  'stripe_preco_inst' => [
+    'prof'    => ['nok' => '', 'eur' => '', 'usd' => '', 'brl' => ''],
+    'escola'  => ['nok' => '', 'eur' => '', 'usd' => '', 'brl' => ''],
+    'centro'  => ['nok' => '', 'eur' => '', 'usd' => '', 'brl' => ''],
+    'destino' => ['nok' => '', 'eur' => '', 'usd' => '', 'brl' => ''],
+  ],
+  'inst_teste_dias' => 30,
 ];

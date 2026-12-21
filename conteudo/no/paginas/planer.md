@@ -50,25 +50,60 @@ pl:
   breve_tag: Kommer snart
   inst:
     titulo: "For skoler, bibliotek og institusjoner"
-    sub: "Lisens for klasser, samlinger og program, på forespørsel. Gratis pilot i 30 dager."
+    moeda_rot: "Valuta"
+    sub: "Årsabonnement per institusjon, med 30 dager gratis. Si opp når du vil. Prisene inkluderer MVA."
+    botao: "Start 30 dager gratis"
+    fatura: "Trenger du faktura i stedet for kort? Skriv til post@borealsagaplay.com."
+    email: post@borealsagaplay.com
+    assunto: "Faktura for institusjon"
+    guia: "Se veiledningen"
+    guias_rot: "Veiledninger for hver sektor"
+    planos:
+    - chave: prof
+      nome: "Lærer"
+      preco: "690 kr"
+      per: "per år, MVA inkludert"
+      itens:
+      - "For 1 lærer og alle klassene"
+      - "Uten reklame på enheter som er logget inn på kontoen"
+      - "Øktlogg lagret på kontoen"
+      - "Lærerveiledning som PDF"
+    - chave: escola
+      nome: "Skole"
+      preco: "3 490 kr"
+      per: "per år, MVA inkludert"
+      itens:
+      - "Én konto for opptil 15 lærere"
+      - "Uten reklame på enheter som er logget inn på kontoen"
+      - "Øktlogg per klasse, opptil 12 grupper"
+      - "Lærerveiledning som PDF"
+    - chave: centro
+      nome: "Bibliotek, museum eller senter"
+      preco: "2 990 kr"
+      per: "per år, MVA inkludert"
+      itens:
+      - "For 1 bibliotek, museum eller senter"
+      - "Utvalg av spill og historier satt sammen med teamet ditt"
+      - "Uten reklame på enheter som er logget inn på kontoen"
+      - "Øktlogg per gruppe, opptil 12 grupper"
+    - chave: destino
+      nome: "Reisemål"
+      preco: "9 900 kr"
+      per: "per år, MVA inkludert"
+      itens:
+      - "For 1 reisemål eller rute"
+      - "Utvalg av lokale spill og historier, satt sammen med deg"
+      - "En egen side for reisemålet ditt"
+      - "Øktlogg og støtte på e-post"
     itens:
     - nome: "Skoler og lærere"
-      texto: "Læringsløyper i norrøn historie og mytologi og raske lærerveiledninger på norsk, engelsk, portugisisk og spansk."
       pagina: guia_escolas
     - nome: "Bibliotek og museer"
-      texto: "Et tematisk utvalg av spill og historier, på egen side eller innebygd på nettstedet ditt."
       pagina: guia_bibliotecas
     - nome: "Velvære og fellesskap"
-      texto: "Lette kulturelle aktiviteter, i gruppe eller alene, uten installasjon, for nærmiljøsentre, foreninger og klinikker."
       pagina: guia_saude
     - nome: "Kulturturisme"
-      texto: "Lokale spill og historier for besøkende før og etter besøket."
       pagina: guia_turismo
-    botao: "Be om tilbud"
-    nota: "Vi svarer på e-post."
-    guia: "Se veiledningen"
-    email: post@borealsagaplay.com
-    assunto: "Institusjonell lisens"
   rodape: Kun kortbetaling. 7 dager gratis å prøve.
   ver_clube: Allerede medlem? Administrer abonnementet
   sub_nl: Vil du bare ha historiene på e-post? Nyhetsbrevet er gratis.

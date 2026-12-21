@@ -31,17 +31,19 @@ For bibliotek, museer og kultursentre som vil gi besøkende noe interaktivt, ute
 - Historiene sier hva kildene viser og hva som er usikkert, noe som passer med strengheten i en samling.
 - Ingenting å installere, og besøkende trenger ingen konto.
 
-## Gratis pilot i 30 dager
+## 30 dager gratis å prøve
 
-Vi setter sammen utvalget med teamet deres og tester det i 30 dager. Deretter avtales opplegg og pris på forespørsel.
+Vi setter sammen utvalget med teamet deres og tester det i 30 dager. Etterpå er abonnementet årlig, per enhet, med priser på [planer-siden](/no/planer/). Si opp innen 30 dager, så belastes ingenting.
 
-[Be om tilbud](mailto:post@borealsagaplay.com?subject=Institusjonell%20lisens)
+[Start 30 dager gratis: Bibliotek, museum eller senter](/no/klubb/?plano=centro)
+
+Trenger du faktura? [Skriv til oss](mailto:post@borealsagaplay.com?subject=Faktura%20for%20institusjon).
 
 [Last ned veiledningen som PDF](/g/guias/no-veiledning-bibliotek-og-museer.pdf)
 
-[Last ned oppfølgingsarket for piloten (PDF)](/g/guias/no-oppfolgingsark-pilot.pdf)
+[Last ned øktloggen (PDF)](/g/guias/no-oktlogg.pdf)
 
-[Fyll ut arket på skjermen](/no/pilotark/)
+[Fyll ut loggen på skjermen](/no/oktlogg/)
 
 ## Andre veiledninger
 

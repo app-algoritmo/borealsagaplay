@@ -46,17 +46,19 @@ Hay cientos más en la [página de juegos](/es/juegos/).
 - No registre datos de salud en el sitio ni en los correos de la propuesta.
 - Para quien tiene un diagnóstico, la orientación siempre es del profesional responsable.
 
-## Piloto gratuito de 30 días
+## 30 días gratis para probar
 
-Armamos con usted una selección de juegos e historias y un guion de sesiones, y damos seguimiento por correo. A cambio, pedimos la opinión de quienes participaron y, si lo desean, un breve testimonio. Los valores y el formato después del piloto se acuerdan con la institución.
+Armamos con usted una selección de juegos e historias y un guion de sesiones, y damos seguimiento por correo. A cambio, pedimos la opinión de quienes participaron y, si lo desean, un breve testimonio. Pruebe 30 días gratis; después, la suscripción es anual, por unidad, con los precios en la [página de planes](/es/planes/). Cancele antes y no se cobra nada.
 
-[Solicitar propuesta](mailto:post@borealsagaplay.com?subject=Licencia%20institucional)
+[Empezar 30 días gratis: Biblioteca, museo o centro](/es/club/?plano=centro)
+
+¿Necesita factura? [Escríbanos](mailto:post@borealsagaplay.com?subject=Factura%20institucional).
 
 [Descargar esta guía en PDF](/g/guias/es-guia-bienestar-y-convivencia.pdf)
 
-[Descargar la hoja de seguimiento del piloto (PDF)](/g/guias/es-hoja-seguimiento-piloto.pdf)
+[Descargar el diario de sesiones (PDF)](/g/guias/es-diario-de-sesiones.pdf)
 
-[Rellenar la hoja en pantalla](/es/hoja-del-piloto/)
+[Rellenar el diario en pantalla](/es/diario-de-sesiones/)
 
 ## Otras guías
 

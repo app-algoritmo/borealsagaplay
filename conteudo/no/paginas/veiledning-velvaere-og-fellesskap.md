@@ -46,17 +46,19 @@ Det finnes hundrevis til på [spillsiden](/no/spill/).
 - Ikke registrer helseopplysninger på nettstedet eller i e-post om tilbudet.
 - For personer med en diagnose kommer veiledningen alltid fra ansvarlig fagperson.
 
-## Gratis pilot i 30 dager
+## 30 dager gratis å prøve
 
-Vi setter sammen et utvalg spill og historier og en plan for øktene sammen med dere, og følger opp på e-post. Til gjengjeld ber vi om tilbakemelding fra deltakerne og, om dere vil, en kort anbefaling. Pris og opplegg etter piloten avtales med institusjonen.
+Vi setter sammen et utvalg spill og historier og en plan for øktene sammen med dere, og følger opp på e-post. Til gjengjeld ber vi om tilbakemelding fra deltakerne og, om dere vil, en kort anbefaling. Prøv gratis i 30 dager; etterpå er abonnementet årlig, per enhet, med priser på [planer-siden](/no/planer/). Si opp innen 30 dager, så belastes ingenting.
 
-[Be om tilbud](mailto:post@borealsagaplay.com?subject=Institusjonell%20lisens)
+[Start 30 dager gratis: Bibliotek, museum eller senter](/no/klubb/?plano=centro)
+
+Trenger du faktura? [Skriv til oss](mailto:post@borealsagaplay.com?subject=Faktura%20for%20institusjon).
 
 [Last ned veiledningen som PDF](/g/guias/no-veiledning-velvaere-og-fellesskap.pdf)
 
-[Last ned oppfølgingsarket for piloten (PDF)](/g/guias/no-oppfolgingsark-pilot.pdf)
+[Last ned øktloggen (PDF)](/g/guias/no-oktlogg.pdf)
 
-[Fyll ut arket på skjermen](/no/pilotark/)
+[Fyll ut loggen på skjermen](/no/oktlogg/)
 
 ## Andre veiledninger
 

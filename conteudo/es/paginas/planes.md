@@ -50,25 +50,60 @@ pl:
   breve_tag: Próximamente
   inst:
     titulo: "Para escuelas, bibliotecas e instituciones"
-    sub: "Licencia para clases, colecciones y programas, bajo consulta. Piloto gratuito de 30 días."
+    moeda_rot: "Moneda"
+    sub: "Suscripción anual por institución, con 30 días gratis. Cancele cuando quiera. Precios con impuesto incluido, en la moneda de su país."
+    botao: "Empezar 30 días gratis"
+    fatura: "¿Necesita factura en lugar de tarjeta? Escriba a post@borealsagaplay.com."
+    email: post@borealsagaplay.com
+    assunto: "Factura institucional"
+    guia: "Ver la guía"
+    guias_rot: "Guías para cada sector"
+    planos:
+    - chave: prof
+      nome: "Profesor"
+      preco: "690 kr"
+      per: "al año, impuesto incluido"
+      itens:
+      - "Para 1 profesor y todas sus clases"
+      - "Sin anuncios en los dispositivos conectados a la cuenta"
+      - "Diario de sesiones guardado en la cuenta"
+      - "Guía del profesor en PDF"
+    - chave: escola
+      nome: "Escuela"
+      preco: "3 490 kr"
+      per: "al año, impuesto incluido"
+      itens:
+      - "Una cuenta para hasta 15 profesores"
+      - "Sin anuncios en los dispositivos conectados a la cuenta"
+      - "Diario de sesiones por clase, hasta 12 grupos"
+      - "Guía del profesor en PDF"
+    - chave: centro
+      nome: "Biblioteca, museo o centro"
+      preco: "2 990 kr"
+      per: "al año, impuesto incluido"
+      itens:
+      - "Para 1 biblioteca, museo o centro"
+      - "Selección de juegos e historias armada con su equipo"
+      - "Sin anuncios en los dispositivos conectados a la cuenta"
+      - "Diario de sesiones por grupo, hasta 12 grupos"
+    - chave: destino
+      nome: "Destino turístico"
+      preco: "9 900 kr"
+      per: "al año, impuesto incluido"
+      itens:
+      - "Para 1 destino o ruta"
+      - "Selección de juegos e historias locales, armada con usted"
+      - "Una página dedicada a su destino"
+      - "Diario de sesiones y apoyo por correo"
     itens:
-    - nome: "Escuelas y docentes"
-      texto: "Rutas de historia y mitología nórdica y guías rápidas para el docente en noruego, inglés, portugués y español."
+    - nome: "Escuelas y profesores"
       pagina: guia_escolas
     - nome: "Bibliotecas y museos"
-      texto: "Selección temática de juegos e historias, en página propia o integrada en su sitio web."
       pagina: guia_bibliotecas
     - nome: "Bienestar y convivencia"
-      texto: "Actividades culturales ligeras, en grupo o individuales, sin instalación, para centros de convivencia, asociaciones y clínicas."
       pagina: guia_saude
     - nome: "Turismo cultural"
-      texto: "Juegos e historias locales para el visitante antes y después de la visita."
       pagina: guia_turismo
-    botao: "Solicitar propuesta"
-    nota: "Respondemos por correo electrónico."
-    guia: "Ver la guía"
-    email: post@borealsagaplay.com
-    assunto: "Licencia institucional"
   rodape: Pago solo con tarjeta. 7 días gratis para probar.
   ver_clube: ¿Ya eres miembro? Gestionar la suscripción
   sub_nl: ¿Solo quieres las historias por correo? El boletín es gratuito.

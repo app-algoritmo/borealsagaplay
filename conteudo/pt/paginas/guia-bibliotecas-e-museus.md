@@ -31,17 +31,19 @@ Para bibliotecas, museus e centros culturais que querem oferecer algo interativo
 - As histórias indicam o que as fontes sustentam e o que fica incerto, o que combina com o rigor de um acervo.
 - Não é preciso instalar nada, nem o visitante criar conta.
 
-## Piloto gratuito de 30 dias
+## 30 dias grátis para testar
 
-Montamos a seleção com a equipe e testamos por 30 dias. Depois, formato e valor são combinados sob consulta.
+Montamos a seleção com a equipe e testamos por 30 dias. Depois, a assinatura é anual, por unidade, com os valores na [página de planos](/pt/planos/). Cancele antes dos 30 dias e nada é cobrado.
 
-[Solicitar proposta](mailto:post@borealsagaplay.com?subject=Licen%C3%A7a%20institucional)
+[Começar 30 dias grátis: Biblioteca, museu ou centro](/pt/clube/?plano=centro)
+
+Precisa de fatura? [Escreva para nós](mailto:post@borealsagaplay.com?subject=Fatura%20institucional).
 
 [Baixar este guia em PDF](/g/guias/pt-guia-bibliotecas-e-museus.pdf)
 
-[Baixar a folha de acompanhamento do piloto (PDF)](/g/guias/pt-folha-acompanhamento-piloto.pdf)
+[Baixar o diário de sessões (PDF)](/g/guias/pt-diario-de-sessoes.pdf)
 
-[Preencher a folha na tela](/pt/folha-do-piloto/)
+[Preencher o diário na tela](/pt/diario-de-sessoes/)
 
 ## Outros guias
 

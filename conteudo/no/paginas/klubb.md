@@ -64,6 +64,11 @@ cl:
     link_invalido: Lenken er allerede brukt eller utløpt. Be om en ny.
     plano_anual: Årlig abonnement
     plano_mensal: Månedlig abonnement
+    inst_prof: 'Lærerplan'
+    inst_escola: 'Skoleplan'
+    inst_centro: 'Plan for bibliotek, museum eller senter'
+    inst_destino: 'Plan for reisemål'
+    inst_txt: '{n}: {v} per år, MVA inkludert. 30 dager gratis; si opp før det, så belastes ingenting.'
     teste_ate: Gratis prøveperiode til
     cancela_em: 'Oppsigelse registrert: tilgangen varer til'
     proxima: Neste trekk

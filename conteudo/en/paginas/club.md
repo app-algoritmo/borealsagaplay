@@ -64,6 +64,11 @@ cl:
     link_invalido: That link has already been used or has expired. Ask for a new one.
     plano_anual: Yearly plan
     plano_mensal: Monthly plan
+    inst_prof: 'Teacher plan'
+    inst_escola: 'School plan'
+    inst_centro: 'Library, museum or centre plan'
+    inst_destino: 'Tourist destination plan'
+    inst_txt: '{n}: {v} per year, tax included. 30 days free; cancel before then and nothing is charged.'
     teste_ate: Free trial until
     cancela_em: 'Cancellation scheduled: access lasts until'
     proxima: Next charge on

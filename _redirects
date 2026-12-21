@@ -3,6 +3,14 @@
 # Se uma regra dinâmica vier antes, o Cloudflare passa a contar as seguintes como dinâmicas e descarta tudo acima de 100.
 # www e domínio antigo não podem ficar aqui (URL absoluta não é aceita): são redirecionados no painel do Cloudflare.
 
+/pt/folha-do-piloto/  /pt/diario-de-sessoes/  301
+/g/guias/pt-folha-acompanhamento-piloto.pdf  /g/guias/pt-diario-de-sessoes.pdf  301
+/pilot-sheet/  /session-log/  301
+/g/guias/en-pilot-tracking-sheet.pdf  /g/guias/en-session-log.pdf  301
+/no/pilotark/  /no/oktlogg/  301
+/g/guias/no-oppfolgingsark-pilot.pdf  /g/guias/no-oktlogg.pdf  301
+/es/hoja-del-piloto/  /es/diario-de-sesiones/  301
+/g/guias/es-hoja-seguimiento-piloto.pdf  /g/guias/es-diario-de-sesiones.pdf  301
 # Atalhos e endereços antigos de matérias (com data) e de páginas em português.
 /pt/guia-saude-cognitiva/  /pt/guia-bem-estar-e-convivencia/  301
 /g/guias/pt-guia-saude-cognitiva.pdf  /g/guias/pt-guia-bem-estar-e-convivencia.pdf  301

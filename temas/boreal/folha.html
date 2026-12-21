@@ -11,10 +11,10 @@
     <h1>{{ pagina.titulo }}</h1>
     {% if pagina.resumo %}<p class="linha-fina">{{ pagina.resumo }}</p>{% endif %}
   </div>
-  <div id="folha" class="fp" data-lang="{{ idioma.curto }}" data-planos="{{ idioma.prefixo }}/{{ t.paginas.planos }}/" data-mail="mailto:post@borealsagaplay.com?subject={{ pagina.mail_assunto|urlencode }}">
+  <div id="folha" class="fp" data-lang="{{ idioma.curto }}" data-planos="{{ idioma.prefixo }}/{{ t.paginas.planos }}/" data-api="{{ (cfg.album or {}).api }}" data-mail="mailto:post@borealsagaplay.com?subject={{ pagina.mail_assunto|urlencode }}">
     <noscript><p>{{ conteudo_html|striptags }}</p></noscript>
   </div>
 </article>
-<link rel="stylesheet" href="/g/folha.css?v=1">
-<script src="/g/folha.js?v=1" defer></script>
+<link rel="stylesheet" href="/g/folha.css?v=2">
+<script src="/g/folha.js?v=2" defer></script>
 {% endblock %}

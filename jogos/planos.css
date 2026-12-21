@@ -52,3 +52,20 @@
 .pl-inst-link span{display:block;flex:1}
 .pl-inst-link em{display:block;margin-top:10px;font-style:normal;font-weight:700;font-size:.9rem;color:#7a5314}
 .pl-inst-link:hover,.pl-inst-link:focus-visible{background:#ffecc2}
+
+/* planos para instituicoes: 4 cartoes com preco */
+.pl-inst-planos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:4px 0 18px;text-align:left}
+.pl-inst-card{background:#fff;border:1px solid rgba(184,134,47,.4);border-radius:16px;padding:18px 16px 18px;display:flex;flex-direction:column;box-shadow:0 4px 14px rgba(20,8,48,.12)}
+.pl-inst-card h3{margin:0 0 6px;font:700 1.15rem Georgia,serif;color:#3a1f66}
+.pl-inst-card .pl-preco{margin:0 0 10px}
+.pl-inst-card .pl-lista{flex:1;margin:0 0 14px}
+.pl-inst-card .pl-btn{display:block;text-align:center;padding:12px 14px;background:#e0a93a;border-color:#e0a93a}
+.pl .pl-inst-card a.pl-btn{color:#2a1a47}
+.pl-inst-guias{margin:14px 0 0;font-size:.95rem;color:#2a1a47}
+.pl-inst-guias a{color:#7a2fa0;font-weight:600}
+@media (max-width:1000px){.pl-inst-planos{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.pl-inst-planos{grid-template-columns:1fr}}
+
+.pl-moeda{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;margin:0 0 16px;color:#2a1a47;font-weight:600}
+.pl-moeda button{padding:6px 14px;border:2px solid #b9a8d8;border-radius:999px;background:#fff;color:#2a1a47;font:700 .85rem system-ui,sans-serif;cursor:pointer}
+.pl-moeda button[aria-pressed="true"]{background:#3a1f66;border-color:#3a1f66;color:#fff}

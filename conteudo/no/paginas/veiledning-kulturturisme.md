@@ -31,17 +31,19 @@ For turoperatører, destinasjoner, besøkssentre, hoteller og kulturruter i Skan
 - Historiene sier hva kildene viser og hva som er usikkert.
 - Ingenting å installere, og de besøkende trenger ingen konto.
 
-## Gratis pilot i 30 dager
+## 30 dager gratis å prøve
 
-Vi setter sammen et utvalg for en av destinasjonene eller rutene deres og tester det i 30 dager. Deretter avtales opplegg og pris på forespørsel.
+Vi setter sammen et utvalg for en av destinasjonene eller rutene deres og tester det i 30 dager. Etterpå er abonnementet årlig, per reisemål, med priser på [planer-siden](/no/planer/). Si opp innen 30 dager, så belastes ingenting.
 
-[Be om tilbud](mailto:post@borealsagaplay.com?subject=Institusjonell%20lisens)
+[Start 30 dager gratis: Reisemål](/no/klubb/?plano=destino)
+
+Trenger du faktura? [Skriv til oss](mailto:post@borealsagaplay.com?subject=Faktura%20for%20institusjon).
 
 [Last ned veiledningen som PDF](/g/guias/no-veiledning-kulturturisme.pdf)
 
-[Last ned oppfølgingsarket for piloten (PDF)](/g/guias/no-oppfolgingsark-pilot.pdf)
+[Last ned øktloggen (PDF)](/g/guias/no-oktlogg.pdf)
 
-[Fyll ut arket på skjermen](/no/pilotark/)
+[Fyll ut loggen på skjermen](/no/oktlogg/)
 
 ## Andre veiledninger
 

@@ -37,17 +37,21 @@ Read the story in one language and play in another, or ask students to compare t
 - There is no graphic violence, and the texts say what the story does not confirm.
 - Boreal Club is aimed at families and is not needed for the lesson.
 
-## Free 30-day pilot
+## 30 days free to try
 
-A class or a school tries it for 30 days, with a selection of games and a lesson plan built together with you. After the pilot, the licence is agreed on request.
+A class or a school tries it for 30 days, with a selection of games and a lesson plan built together with you. After that, the subscription is annual, per teacher or per school (up to 15 teachers), with prices on the [plans page](/plans/). Cancel within the 30 days and nothing is charged.
 
-[Request a proposal](mailto:post@borealsagaplay.com?subject=Institutional%20licence)
+[Start 30 days free: Teacher](/club/?plano=prof)
+
+[Start 30 days free: School](/club/?plano=escola)
+
+Need an invoice? [Write to us](mailto:post@borealsagaplay.com?subject=Institutional%20invoice).
 
 [Download this guide as a PDF](/g/guias/en-guide-schools.pdf)
 
-[Download the pilot tracking sheet (PDF)](/g/guias/en-pilot-tracking-sheet.pdf)
+[Download the session log (PDF)](/g/guias/en-session-log.pdf)
 
-[Fill in the sheet on screen](/pilot-sheet/)
+[Fill in the log on screen](/session-log/)
 
 ## Other guides
 

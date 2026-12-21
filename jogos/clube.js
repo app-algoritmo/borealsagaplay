@@ -6,6 +6,13 @@
   var PEDE_CONVITE = raiz.getAttribute('data-convite') === '1', X = window.CL_TX || {}, SK = 'bt_alb_conta';
   var $ = function (i) { return document.getElementById(i); };
   var telas = ['cl-carregando', 'cl-entrar', 'cl-enviado', 'cl-planos', 'cl-membro', 'cl-ok'];
+  /* Planos para instituições: ?plano=prof|escola|centro|destino. Guardado por 24 h para sobreviver ao link de entrada do e-mail. */
+  var INSTS = ['prof', 'escola', 'centro', 'destino'], INST = '';
+  try {
+    var qpl = new URLSearchParams(location.search).get('plano');
+    if (qpl !== null) { if (INSTS.indexOf(qpl) >= 0) { INST = qpl; localStorage.setItem('bt_clube_plano', JSON.stringify({ p: qpl, t: Date.now() })); } else localStorage.removeItem('bt_clube_plano'); }
+    else { var sv = JSON.parse(localStorage.getItem('bt_clube_plano') || 'null'); if (sv && INSTS.indexOf(sv.p) >= 0 && Date.now() - sv.t < 864e5) INST = sv.p; }
+  } catch (e) {}
 
   function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
@@ -58,13 +65,20 @@
       $('cl-conta-email').textContent = c.email; $('cl-membro-email').textContent = c.email;
       if (r.membro) lsSet('bt_clube', JSON.stringify({ m: 1, t: Date.now() })); else lsDel('bt_clube');
       if (r.membro) {
-        var t = (r.plano === 'anual' ? X.plano_anual : X.plano_mensal) + '. ';
+        try { localStorage.removeItem('bt_clube_plano'); } catch (e) {}
+        var t = (X['inst_' + r.plano] || (r.plano === 'anual' ? X.plano_anual : X.plano_mensal)) + '. ';
         if (r.cancela && r.ate) t += X.cancela_em + ' ' + data(r.ate) + '.';
         else if (r.status === 'trialing' && r.teste_ate) t += X.teste_ate + ' ' + data(r.teste_ate) + '.';
         else if (r.ate) t += X.proxima + ' ' + data(r.ate) + '.';
         $('cl-membro-txt').textContent = t; certificado(); retratoIA(); mostrar('cl-membro');
       } else {
-        $('cl-convite-campo').hidden = !PEDE_CONVITE; mostrar('cl-planos');
+        $('cl-convite-campo').hidden = !PEDE_CONVITE || !!INST; mostrar('cl-planos');
+        if (INST) {
+          var rg = raiz.querySelector('.cl-planos'), tp = $('cl-inst-txt');
+          if (rg) rg.hidden = true;
+          if (!tp && rg) { tp = document.createElement('p'); tp.id = 'cl-inst-txt'; tp.className = 'cl-inst-txt'; rg.parentNode.insertBefore(tp, rg); }
+          if (tp) { var pintaI = function () { var M = window.BTMoeda; tp.textContent = (X.inst_txt || '').replace('{n}', X['inst_' + INST] || '').replace('{v}', M ? M.fmt(INST) : ''); }; pintaI(); if (window.BTMoeda) window.BTMoeda.onChange(pintaI); }
+        }
         try { var pl = new URLSearchParams(location.search).get('plano'), rd = pl && document.querySelector('input[name=cl-plano][value=' + pl + ']'); if (rd) rd.checked = true; } catch (e) {}
       }
       return r;
@@ -151,12 +165,12 @@
   $('cl-comecar').onclick = function () {
     var c = conta(); if (!c) { mostrar('cl-entrar'); return; }
     erro('cl-erro-planos', '');
-    var plano = (document.querySelector('input[name="cl-plano"]:checked') || {}).value || 'anual';
-    var conv = PEDE_CONVITE ? $('cl-convite').value.trim() : '';
-    if (PEDE_CONVITE && !conv) { erro('cl-erro-planos', X.erro_convite); $('cl-convite').focus(); return; }
+    var plano = INST || (document.querySelector('input[name="cl-plano"]:checked') || {}).value || 'anual';
+    var conv = PEDE_CONVITE && !INST ? $('cl-convite').value.trim() : '';
+    if (PEDE_CONVITE && !INST && !conv) { erro('cl-erro-planos', X.erro_convite); $('cl-convite').focus(); return; }
     var b = $('cl-comecar'), rot = b.textContent; b.disabled = true; b.textContent = X.aguarde;
     var ref = ''; try { ref = new URLSearchParams(location.search).get('ref') || ''; } catch (e) {}
-    post('clube_checkout', { sessao: c.s, plano: plano, idioma: L, convite: conv, ref: ref }).then(function (r) {
+    post('clube_checkout', { sessao: c.s, plano: plano, idioma: L, convite: conv, ref: ref, moeda: window.BTMoeda ? window.BTMoeda.get() : 'nok' }).then(function (r) {
       if (r.ok && r.url) { location.href = r.url; return; }
       b.disabled = false; b.textContent = rot;
       if (r.erro === 'convite') erro('cl-erro-planos', X.erro_convite);

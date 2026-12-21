@@ -3,8 +3,24 @@ titulo: Nyheter
 resumo: 'Hva som er nytt på Boreal Saga Play: spill, historier, språk og funksjoner. Oppdateres for hver nyhet.'
 olho: Nyheter fra Boreal Saga Play
 template: novidades
-atualizado: 18-12-2026
+atualizado: 21-12-2026
 itens:
+- id: planos-instituicoes
+  iso: '2026-12-21'
+  data: "21. desember 2026"
+  tag: "Funksjon"
+  titulo: "Planer for skoler, bibliotek og institusjoner"
+  texto: "L\u00e6rer, Skole, Bibliotek, museum eller senter og Reisem\u00e5l: \u00e5rsabonnement med 30 dager gratis, i norske kroner, euro, dollar eller real. Kj\u00f8p direkte p\u00e5 nettstedet."
+  link: /no/planer/
+  rotulo: "Se planene"
+- id: diario-sessoes
+  iso: '2026-12-21'
+  data: "21. desember 2026"
+  tag: "Funksjon"
+  titulo: "\u00d8ktlogg for grupper og klasser"
+  texto: "F\u00f8r opp oppm\u00f8te, tilfredshet og notater for hver \u00f8kt, rett p\u00e5 skjermen. Med en plan for institusjoner lagres loggen p\u00e5 kontoen din, per gruppe."
+  link: /no/oktlogg/
+  rotulo: "\u00c5pne loggen"
 - id: revezamento
   iso: '2026-12-18'
   data: "18. desember 2026"
@@ -26,7 +42,7 @@ itens:
   data: "18. desember 2026"
   tag: "Funksjon"
   titulo: "Veiledninger for skoler, bibliotek og institusjoner"
-  texto: "Fire veiledninger, for skoler, bibliotek og museer, kulturturisme og sentre for velv\u00e6re og fellesskap, med spill \u00e5 begynne med og gratis pilot i 30 dager. Som PDF og p\u00e5 4 spr\u00e5k."
+  texto: "Fire veiledninger, for skoler, bibliotek og museer, kulturturisme og sentre for velv\u00e6re og fellesskap, med spill \u00e5 begynne med og 30 dager gratis. Som PDF og p\u00e5 4 spr\u00e5k."
   link: /no/planer/
   rotulo: "Se planene"
 - id: chat-ratatoskr
