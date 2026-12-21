@@ -8,7 +8,7 @@
             centro: { nok: 2990, eur: 279, usd: 299, brl: 1690 }, destino: { nok: 9900, eur: 929, usd: 990, brl: 5610 } };
   var cbs = [];
   function porPais(c) { c = (c || '').toUpperCase(); if (c === 'NO' || c === 'SJ') return 'nok'; if (c === 'BR') return 'brl'; return EUR.indexOf(c) >= 0 ? 'eur' : 'usd'; }
-  function guardada() { try { var v = localStorage.getItem('bt_moeda'); return MOEDAS.indexOf(v) >= 0 ? v : null; } catch (e) { return null; } }
+  function guardada() { try { localStorage.removeItem('bt_moeda'); } catch (e) {} return null; } /* sem troca manual: vale sempre o pais */
   function porLocale() {
     var m = String(navigator.language || 'en').toLowerCase().replace('_', '-').split('-');
     if (m[1]) return porPais(m[1]);
@@ -25,7 +25,7 @@
   }
   var API = {
     get: function () { return atual; }, lista: MOEDAS,
-    set: function (m) { if (MOEDAS.indexOf(m) < 0) return; atual = m; try { localStorage.setItem('bt_moeda', m); } catch (e) {} avisar(); },
+    set: function (m) { if (MOEDAS.indexOf(m) < 0) return; atual = m; avisar(); },
     preco: function (plano) { return P[plano] ? P[plano][atual] : null; },
     fmt: function (plano) { var v = API.preco(plano); return v == null ? '' : fmt(v, atual); },
     onChange: function (f) { cbs.push(f); try { f(atual); } catch (e) {} }
