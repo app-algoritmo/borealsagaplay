@@ -565,6 +565,19 @@ pt:
     jogo_sedna: jogo-os-animais-do-mar
     jogo_hrutr: jogo-noruega-laxardalur-e-althing
     jogo_ljotr: jogo-o-circulo-de-pedras
+    jogo_solvendene: jogo-os-tesouros-do-troll
+    jogo_vaerskjegg: jogo-as-tres-penas-do-mestre
+    jogo_hedalsskogen: jogo-as-luzes-do-caminho
+    jogo_fugldam: jogo-as-coroas-de-ouro
+    jogo_hjelperne: jogo-os-barris-do-celeiro
+    jogo_gamleerik: jogo-o-balde-na-bomba-do-diabo
+    jogo_buskebrura: jogo-a-cesta-no-lago
+    jogo_gullslottet: jogo-o-novelo-na-estrada
+    jogo_enkesonnen: jogo-a-fuga-com-a-vara-e-a-jarra
+    jogo_tyrihans: jogo-as-lascas-de-pinho
+    jogo_fanden: jogo-a-noz-furada-do-diabo
+    jogo_dukken: jogo-fiar-tecer-e-costurar
+    jogo_harpens: jogo-o-ritmo-da-harpa
     jogo_chippenham: jogo-os-caminhos-do-pantano
     jogo_papey: jogo-as-pedras-da-costa-escura
     jogo_lihula: jogo-as-tochas-da-fortaleza-de-madeira
@@ -1718,6 +1731,19 @@ en:
     jogo_sedna: game-the-animals-of-the-sea
     jogo_hrutr: game-norway-laxardalur-and-the-althing
     jogo_ljotr: game-the-circle-of-stones
+    jogo_solvendene: game-the-troll-s-treasures
+    jogo_vaerskjegg: game-the-master-s-three-feathers
+    jogo_hedalsskogen: game-the-lights-on-the-path
+    jogo_fugldam: game-the-gold-crowns
+    jogo_hjelperne: game-the-casks-of-the-barn
+    jogo_gamleerik: game-the-bucket-at-the-devil-s-pump
+    jogo_buskebrura: game-the-basket-at-the-lake
+    jogo_gullslottet: game-the-ball-of-wool-on-the-road
+    jogo_enkesonnen: game-the-flight-with-the-rod-and-the-pitcher
+    jogo_tyrihans: game-the-pine-tapers
+    jogo_fanden: game-the-devil-s-holed-nut
+    jogo_dukken: game-spinning-weaving-and-sewing
+    jogo_harpens: game-the-rhythm-of-the-harp
     jogo_chippenham: game-the-paths-of-the-marsh
     jogo_papey: game-the-stones-of-the-dark-coast
     jogo_lihula: game-the-torches-of-the-timber-fortress
@@ -2871,6 +2897,19 @@ en:
     jogo_sedna: spill-havets-dyr
     jogo_hrutr: spill-norge-laxardalur-og-alltinget
     jogo_ljotr: spill-steinringen
+    jogo_solvendene: spill-trollets-skatter
+    jogo_vaerskjegg: spill-mesterens-tre-fjaer
+    jogo_hedalsskogen: spill-lysene-pa-stien
+    jogo_fugldam: spill-gullkronene
+    jogo_hjelperne: spill-tonnene-i-laven
+    jogo_gamleerik: spill-botta-ved-fandens-pumpe
+    jogo_buskebrura: spill-kurven-ved-vannet
+    jogo_gullslottet: spill-nostet-pa-veien
+    jogo_enkesonnen: spill-flukten-med-kvisten-og-krukka
+    jogo_tyrihans: spill-tyrisponene
+    jogo_fanden: spill-fandens-hullete-nott
+    jogo_dukken: spill-spinne-veve-og-sy
+    jogo_harpens: spill-harpens-rytme
     jogo_chippenham: spill-stiene-i-myra
     jogo_papey: spill-steinene-pa-den-morke-kysten
     jogo_lihula: spill-fakkelene-i-trefestningen
@@ -4580,6 +4619,19 @@ es:
     jogo_bokn: juego-los-escudos-tras-la-punta-de-roca
     jogo_kungahalla: juego-las-tres-cajas-de-la-saga
     jogo_viborg: juego-el-ritmo-sobre-el-hielo
+    jogo_solvendene: juego-los-tesoros-del-troll
+    jogo_vaerskjegg: juego-las-tres-plumas-del-maestro
+    jogo_hedalsskogen: juego-las-luces-del-camino
+    jogo_fugldam: juego-las-coronas-de-oro
+    jogo_hjelperne: juego-los-barriles-del-granero
+    jogo_gamleerik: juego-el-balde-en-la-bomba-del-diablo
+    jogo_buskebrura: juego-la-cesta-en-el-lago
+    jogo_gullslottet: juego-el-ovillo-en-el-camino
+    jogo_enkesonnen: juego-la-huida-con-la-vara-y-la-jarra
+    jogo_tyrihans: juego-las-astillas-de-pino
+    jogo_fanden: juego-la-nuez-agujereada-del-diablo
+    jogo_dukken: juego-hilar-tejer-y-coser
+    jogo_harpens: juego-el-ritmo-del-arpa
   curiosidades: []
   interface:
     capa: Portada
