@@ -60,3 +60,5 @@
 @media(max-width:760px){.cl .cl-benef li{flex-basis:100%}}
 .cl .cl-fam{display:inline-block;margin-top:12px;font-size:14px;color:#ffd27a;text-decoration:underline}
 .cl .cl-inst-txt{margin:0 0 16px;padding:14px 16px;border-radius:14px;background:#fff4d9;border:1px solid #e0c27a;font-weight:600;line-height:1.45;color:#2a1a47}
+
+.cl [hidden]{display:none!important}

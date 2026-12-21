@@ -6,13 +6,25 @@
   var PEDE_CONVITE = raiz.getAttribute('data-convite') === '1', X = window.CL_TX || {}, SK = 'bt_alb_conta';
   var $ = function (i) { return document.getElementById(i); };
   var telas = ['cl-carregando', 'cl-entrar', 'cl-enviado', 'cl-planos', 'cl-membro', 'cl-ok'];
-  /* Planos para instituições: ?plano=prof|escola|centro|destino. Guardado por 24 h para sobreviver ao link de entrada do e-mail. */
-  var INSTS = ['prof', 'escola', 'centro', 'destino'], INST = '';
+  /* Planos para instituições: cada plano tem a sua página (data-plano). O plano fica guardado por 24 h só para o link de entrada do e-mail,
+     que volta para a página do Clube e daqui segue para a página do plano. */
+  var INSTS = ['prof', 'escola', 'centro', 'destino'], INST = '', DP = raiz.getAttribute('data-plano') || '', AS = {};
+  try { AS = JSON.parse(raiz.getAttribute('data-assinar') || '{}'); } catch (e) {}
   try {
-    var qpl = new URLSearchParams(location.search).get('plano');
-    if (qpl !== null) { if (INSTS.indexOf(qpl) >= 0) { INST = qpl; localStorage.setItem('bt_clube_plano', JSON.stringify({ p: qpl, t: Date.now() })); } else localStorage.removeItem('bt_clube_plano'); }
-    else { var sv = JSON.parse(localStorage.getItem('bt_clube_plano') || 'null'); if (sv && INSTS.indexOf(sv.p) >= 0 && Date.now() - sv.t < 864e5) INST = sv.p; }
+    var qpl = new URLSearchParams(location.search).get('plano'), sv = JSON.parse(localStorage.getItem('bt_clube_plano') || 'null');
+    if (INSTS.indexOf(DP) >= 0) { INST = DP; localStorage.setItem('bt_clube_plano', JSON.stringify({ p: DP, t: Date.now() })); }
+    else {
+      var alvo = INSTS.indexOf(qpl) >= 0 ? qpl : (/#entrar=/.test(location.hash) && sv && INSTS.indexOf(sv.p) >= 0 && Date.now() - sv.t < 864e5 ? sv.p : '');
+      if (alvo && AS[alvo]) { location.replace(AS[alvo] + (/#entrar=/.test(location.hash) ? location.hash : '')); return; }
+      localStorage.removeItem('bt_clube_plano');
+    }
   } catch (e) {}
+  function pintaInst() {
+    var tp = $('cl-inst-txt'), M = window.BTMoeda; if (!tp || !INST) return;
+    var f = function () { tp.textContent = (X.inst_txt || '').replace('{n}', X['inst_' + INST] || '').replace('{v}', M ? M.fmt(INST) : ''); };
+    f(); if (M) M.onChange(f);
+  }
+  pintaInst();
 
   function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }

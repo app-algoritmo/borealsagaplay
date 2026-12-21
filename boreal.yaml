@@ -157,6 +157,10 @@ pt:
     album: album
     clube: clube
     planos: planos
+    assinar_prof: assinar-plano-professor
+    assinar_escola: assinar-plano-escola
+    assinar_centro: assinar-plano-biblioteca-museu-centro
+    assinar_destino: assinar-plano-destino-turistico
     familia: painel-da-familia
     guia_saude: guia-bem-estar-e-convivencia
     guia_escolas: guia-escolas
@@ -1323,6 +1327,10 @@ en:
     album: album
     clube: club
     planos: plans
+    assinar_prof: subscribe-teacher-plan
+    assinar_escola: subscribe-school-plan
+    assinar_centro: subscribe-library-museum-centre-plan
+    assinar_destino: subscribe-tourist-destination-plan
     familia: family-panel
     guia_saude: guide-wellbeing-and-community
     guia_escolas: guide-schools
@@ -2489,6 +2497,10 @@ en:
     album: album
     clube: klubb
     planos: planer
+    assinar_prof: abonner-laererplan
+    assinar_escola: abonner-skoleplan
+    assinar_centro: abonner-bibliotek-museum-senterplan
+    assinar_destino: abonner-destinasjonsplan
     familia: familiepanel
     guia_saude: veiledning-velvaere-og-fellesskap
     guia_escolas: veiledning-skoler
@@ -3655,6 +3667,10 @@ es:
     album: album
     clube: club
     planos: planes
+    assinar_prof: suscribir-plan-profesor
+    assinar_escola: suscribir-plan-escuela
+    assinar_centro: suscribir-plan-biblioteca-museo-centro
+    assinar_destino: suscribir-plan-destino-turistico
     familia: panel-familiar
     guia_saude: guia-bienestar-y-convivencia
     guia_escolas: guia-escuelas

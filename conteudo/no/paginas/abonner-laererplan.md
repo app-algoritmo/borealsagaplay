@@ -1,0 +1,120 @@
+---
+titulo: Abonner på lærerplanen
+resumo: 'Abonner på Lærer hos Boreal Saga Play: årsabonnement med 30 dager gratis, kortbetaling via Stripe.'
+olho: Plan for institusjoner
+template: assinar
+plano: prof
+atualizado: dezembro de 2026
+cl:
+  lead: Årsabonnement med 30 dager gratis. Si opp før det, så belastes ingenting.
+  sem_js: Denne siden trenger JavaScript for å fungere.
+  carregando: Laster...
+  entrar_titulo: Logg inn på kontoen din
+  entrar_txt: 'Det er den samme kontoen som i klistremerkealbumet. Uten passord: vi sender en lenke til e-posten din.'
+  email: E-postadressen din
+  consent: Jeg godtar å motta innloggingslenken og behandlingen av e-posten min, i henhold til
+  consent_link: personvernerklæringen
+  entrar_botao: Send lenken
+  enviado_titulo: Sjekk e-posten din
+  enviado_txt: Vi har sendt en innloggingslenke. Åpne meldingen på denne enheten og trykk på lenken. Finner du den ikke, sjekk søppelpostmappen.
+  conta: Konto
+  sair: Logg ut
+  planos_titulo: Velg abonnement
+  anual_nome: Årlig
+  anual_preco: 590 kr
+  anual_per: per år
+  anual_nota: 2 måneder gratis
+  mensal_nome: Månedlig
+  mensal_preco: 59 kr
+  mensal_per: per måned
+  convite: Invitasjonskode
+  convite_dica: 'Testen er lukket: bruk koden du har fått.'
+  comecar: Start 7 dager gratis
+  nota_teste: Ingenting trekkes de første 7 dagene. Deretter fornyes abonnementet til du sier opp. Si opp når du vil. Kortbetaling via Stripe.
+  membro_titulo: Du er med i Boreal-klubben
+  gerenciar: Administrer abonnement
+  ok_titulo: Alt klart!
+  ok_txt: Vi bekrefter abonnementet ditt. Det tar noen sekunder...
+  em_preparacao: Under arbeid
+  js:
+    erro_email: Denne e-postadressen ser ikke gyldig ut. Sjekk den og prøv igjen.
+    erro_aceite: For å logge inn må du krysse av for samtykke.
+    erro_geral: Vi klarte det ikke akkurat nå. Prøv igjen om noen minutter eller skriv til post@borealsagaplay.com.
+    enviando: Sender...
+    aguarde: Vent litt...
+    link_invalido: Lenken er allerede brukt eller utløpt. Be om en ny.
+    plano_anual: Årlig abonnement
+    plano_mensal: Månedlig abonnement
+    inst_prof: Lærerplan
+    inst_escola: Skoleplan
+    inst_centro: Plan for bibliotek, museum eller senter
+    inst_destino: Plan for reisemål
+    inst_txt: '{n}: {v} per år, MVA inkludert. 30 dager gratis; si opp før det, så belastes ingenting.'
+    teste_ate: Gratis prøveperiode til
+    cancela_em: 'Oppsigelse registrert: tilgangen varer til'
+    proxima: Neste trekk
+    erro_convite: Ugyldig invitasjonskode. Sjekk den og prøv igjen.
+    ok_demora: Dette tar lenger tid enn vanlig. Last inn siden på nytt om et minutt; hvis det fortsetter, skriv til post@borealsagaplay.com.
+    cancelado: Ingenting ble trukket. Når du vil, velger du bare abonnement på nytt.
+    ia_capacete: Hjelm
+    ia_arma: Våpen
+    ia_c_nenhum: Uten hjelm
+    ia_c_ferro: Jernhjelm med nesebeskytter
+    ia_c_gjermundbu: Gjermundbu-hjelm (øyebeskyttelse)
+    ia_c_couro: Skinnlue med pels
+    ia_a_nenhuma: Uten våpen
+    ia_a_machado: Øks
+    ia_a_espada: Sverd
+    ia_a_escudo: Rundt skjold
+    ia_a_lanca: Spyd
+    ia_estilo: Stil
+    ia_reino: Rike
+    ia_e_classico: Klassisk viking
+    ia_e_guerreiro: Kriger (arr og krigstatoveringer)
+    ia_e_jarl: Høvding (jarl)
+    ia_e_volva: Runeseer
+    ia_r_nenhum: Uten rike
+    ia_r_asgard: Asgard (gudenes hjem)
+    ia_r_jotunheim: Jotunheim (jotnenes land)
+    ia_r_muspelheim: Muspelheim (ildens rike)
+    ia_r_niflheim: Niflheim (tåkens verden)
+    ia_titulo: Vikingportrett
+    ia_txt: Klubbmedlemmer lager portretter med stil, hjelm, våpen og rike etter eget valg. Vil du ha flere? Kjøp ekstra kreditter.
+    ia_abrir: Åpne Viking-portrettet
+    ia_aceite: Jeg er 18 år eller eldre, eller har ansvar for personen på bildet, og kan bruke det. Bildet lagres ikke av oss. Det ferdige portrettet lagres på kontoen din.
+    ia_gerar: Lag portrett
+    ia_gerando: Lager portrettet ... det tar opptil ett minutt.
+    ia_pronto: 'Ferdig! Viking-portrettet ditt:'
+    ia_baixar: Last ned
+    ia_apagar: Slett
+    ia_apagar_conf: Trykk igjen for å slette
+    ia_sem_foto: Velg et bilde først.
+    ia_sem_aceite: Kryss av for å fortsette.
+    ia_limite: Du har brukt månedens gratisportretter. Kom tilbake neste måned!
+    ia_global: Mange lager portretter akkurat nå. Prøv igjen i morgen.
+    ia_foto_inv: Vi kunne ikke bruke det bildet. Prøv et annet (JPG eller PNG).
+    ia_bloqueado: Portrettet kunne ikke lages. Prøv et annet bilde med tydelig ansikt.
+    ia_indisp: Portrettet er ikke tilgjengelig ennå.
+    cert_rotulo: 'Medlemsdiplom: skriv vikingnavnet'
+    cert_botao: Åpne diplomet
+    cert_popup: Nettleseren blokkerte vinduet. Tillat popup-vinduer for denne siden og prøv igjen.
+    cert_tit: Diplom
+    cert_t1: Herved bekreftes det at
+    cert_t2: er medlem av Boreal-klubben og hjelper Boreal Saga Play å vokse.
+    cert_em: Utstedt
+    cert_imprimir: Skriv ut eller lagre som PDF
+  inst_titulo: Din plan
+  inst_comecar: Start 30 dager gratis
+  inst_nota: Ingenting trekkes de første 30 dagene. Deretter fornyes årsabonnementet til du sier opp. Kortbetaling via Stripe.
+---
+
+## Dette er inkludert
+
+- For 1 lærer og alle klassene
+- Uten reklame på enheter som er logget inn på kontoen
+- Øktlogg lagret på kontoen
+- Lærerveiledning som PDF
+
+Trenger du faktura i stedet for kort? Skriv til post@borealsagaplay.com.
+
+[Se alle planene](/no/planer/#instituicoes)
