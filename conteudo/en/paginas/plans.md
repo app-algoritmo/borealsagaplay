@@ -51,13 +51,13 @@ pl:
   inst:
     titulo: "For schools, libraries and institutions"
     moeda_rot: "Currency"
-    sub: "Annual subscription per institution, with 30 days free. Cancel any time. Prices include tax, in your local currency."
+    sub: "Annual subscription per institution, with 30 days free. Cancel any time. Prices include tax."
     botao: "Start 30 days free"
-    fatura: "Need an invoice instead of a card? Write to post@borealsagaplay.com."
+    fatura: "An invoice is sent by email through Stripe with every payment."
     email: post@borealsagaplay.com
     assunto: "Institutional invoice"
     guia: "See the guide"
-    guias_rot: "Guides for each sector"
+    guias_rot: "See also the practical guide"
     planos:
     - chave: prof
       nome: "Teacher"

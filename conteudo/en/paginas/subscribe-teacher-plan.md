@@ -6,11 +6,11 @@ template: assinar
 plano: prof
 atualizado: dezembro de 2026
 cl:
-  lead: Annual subscription with 30 days free. Cancel before then and nothing is charged.
+  lead: Annual subscription with 30 days free.
   sem_js: This page needs JavaScript to work.
   carregando: Loading...
   entrar_titulo: Sign in to your account
-  entrar_txt: 'It is the same account as the Sticker Album. No password: we send a link to your e-mail.'
+  entrar_txt: 'Sign up: we send a link to your email.'
   email: Your e-mail
   consent: I agree to receive the sign-in link and to the processing of my e-mail, under the
   consent_link: privacy policy
@@ -49,7 +49,7 @@ cl:
     inst_escola: School plan
     inst_centro: Library, museum or centre plan
     inst_destino: Tourist destination plan
-    inst_txt: '{n}: {v} per year, tax included. 30 days free; cancel before then and nothing is charged.'
+    inst_txt: '{n}: {v} per year, tax included. 30 days free.'
     teste_ate: Free trial until
     cancela_em: 'Cancellation scheduled: access lasts until'
     proxima: Next charge on
@@ -115,6 +115,6 @@ cl:
 - Session log stored in your account
 - Teacher guide as PDF
 
-Need an invoice instead of a card? Write to post@borealsagaplay.com.
+An invoice is sent by email through Stripe with every payment.
 
 [See all plans](/plans/#instituicoes)

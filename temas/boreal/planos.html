@@ -59,11 +59,9 @@
   <section class="pl-inst" id="instituicoes">
     <h2 class="pl-nome">{{ p.inst.titulo }}</h2>
     <p class="pl-sub">{{ p.inst.sub }}</p>
-    <div class="pl-moeda" role="group" aria-label="{{ p.inst.moeda_rot }}"><span>{{ p.inst.moeda_rot }}</span> <button type="button" data-m="nok" aria-pressed="true">NOK</button><button type="button" data-m="eur" aria-pressed="false">EUR</button><button type="button" data-m="usd" aria-pressed="false">USD</button><button type="button" data-m="brl" aria-pressed="false">BRL</button></div>
     <div class="pl-inst-planos">{% for c in p.inst.planos %}
       <article class="pl-inst-card">
         <h3>{{ c.nome }}</h3>
-        <p class="pl-preco"><b data-pl="{{ c.chave }}">{{ c.preco }}</b> <span>{{ c.per }}</span></p>
         <ul class="pl-lista">{% for i in c.itens %}<li>{{ i }}</li>{% endfor %}</ul>
         <a class="pl-btn" href="{{ pre }}/{{ t.paginas['assinar_' ~ c.chave] }}/">{{ p.inst.botao }}</a>
       </article>{% endfor %}

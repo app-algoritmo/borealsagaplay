@@ -6,11 +6,11 @@ template: assinar
 plano: centro
 atualizado: dezembro de 2026
 cl:
-  lead: Assinatura anual com 30 dias grátis. Cancele antes e nada é cobrado.
+  lead: Assinatura anual com 30 dias grátis.
   sem_js: Esta página precisa de JavaScript para funcionar.
   carregando: Carregando...
   entrar_titulo: Entre com a sua conta
-  entrar_txt: 'É a mesma conta do Álbum de Figurinhas. Sem senha: enviamos um link para o seu e-mail.'
+  entrar_txt: 'Registre-se: enviamos um link para o seu e-mail.'
   email: Seu e-mail
   consent: Aceito receber o link de entrada e concordo com o tratamento do meu e-mail, nos termos da
   consent_link: política de privacidade
@@ -49,7 +49,7 @@ cl:
     inst_escola: Plano Escola
     inst_centro: Plano Biblioteca, museu ou centro
     inst_destino: Plano Destino turístico
-    inst_txt: '{n}: {v} por ano, imposto incluído. 30 dias grátis; cancele antes e nada é cobrado.'
+    inst_txt: '{n}: {v} por ano, imposto incluído. 30 dias grátis.'
     teste_ate: Teste grátis até
     cancela_em: 'Cancelamento marcado: o acesso vai até'
     proxima: Próxima cobrança em
@@ -115,6 +115,6 @@ cl:
 - Sem anúncios nos aparelhos conectados à conta
 - Diário de sessões por grupo, até 12 grupos
 
-Precisa de fatura em vez de cartão? Escreva para post@borealsagaplay.com.
+A fatura é enviada por e-mail pelo Stripe a cada pagamento.
 
 [Ver todos os planos](/pt/planos/#instituicoes)

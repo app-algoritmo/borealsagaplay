@@ -6,11 +6,11 @@ template: assinar
 plano: prof
 atualizado: dezembro de 2026
 cl:
-  lead: Årsabonnement med 30 dager gratis. Si opp før det, så belastes ingenting.
+  lead: Årsabonnement med 30 dager gratis.
   sem_js: Denne siden trenger JavaScript for å fungere.
   carregando: Laster...
   entrar_titulo: Logg inn på kontoen din
-  entrar_txt: 'Det er den samme kontoen som i klistremerkealbumet. Uten passord: vi sender en lenke til e-posten din.'
+  entrar_txt: 'Registrer deg: vi sender en lenke til e-posten din.'
   email: E-postadressen din
   consent: Jeg godtar å motta innloggingslenken og behandlingen av e-posten min, i henhold til
   consent_link: personvernerklæringen
@@ -49,7 +49,7 @@ cl:
     inst_escola: Skoleplan
     inst_centro: Plan for bibliotek, museum eller senter
     inst_destino: Plan for reisemål
-    inst_txt: '{n}: {v} per år, MVA inkludert. 30 dager gratis; si opp før det, så belastes ingenting.'
+    inst_txt: '{n}: {v} per år, MVA inkludert. 30 dager gratis.'
     teste_ate: Gratis prøveperiode til
     cancela_em: 'Oppsigelse registrert: tilgangen varer til'
     proxima: Neste trekk
@@ -115,6 +115,6 @@ cl:
 - Øktlogg lagret på kontoen
 - Lærerveiledning som PDF
 
-Trenger du faktura i stedet for kort? Skriv til post@borealsagaplay.com.
+Faktura sendes på e-post fra Stripe ved hver betaling.
 
 [Se alle planene](/no/planer/#instituicoes)

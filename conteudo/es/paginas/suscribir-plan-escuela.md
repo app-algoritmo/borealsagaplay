@@ -6,11 +6,11 @@ template: assinar
 plano: escola
 atualizado: dezembro de 2026
 cl:
-  lead: Suscripción anual con 30 días gratis. Cancele antes y no se cobra nada.
+  lead: Suscripción anual con 30 días gratis.
   sem_js: Esta página necesita JavaScript para funcionar.
   carregando: Cargando...
   entrar_titulo: Entra en tu cuenta
-  entrar_txt: 'Es la misma cuenta del Álbum de cromos. Sin contraseña: te enviamos un enlace por correo.'
+  entrar_txt: 'Regístrese: le enviamos un enlace a su correo electrónico.'
   email: Tu correo electrónico
   consent: Acepto recibir el enlace de acceso y el tratamiento de mi correo, según la
   consent_link: política de privacidad
@@ -49,7 +49,7 @@ cl:
     inst_escola: Plan Escuela
     inst_centro: Plan Biblioteca, museo o centro
     inst_destino: Plan Destino turístico
-    inst_txt: '{n}: {v} al año, impuesto incluido. 30 días gratis; cancele antes y no se cobra nada.'
+    inst_txt: '{n}: {v} al año, impuesto incluido. 30 días gratis.'
     teste_ate: Prueba gratis hasta
     cancela_em: 'Cancelación programada: el acceso dura hasta'
     proxima: Próximo cobro el
@@ -115,6 +115,6 @@ cl:
 - Diario de sesiones por clase, hasta 12 grupos
 - Guía del profesor en PDF
 
-¿Necesita factura en lugar de tarjeta? Escriba a post@borealsagaplay.com.
+La factura se envía por correo electrónico desde Stripe con cada pago.
 
 [Ver todos los planes](/es/planes/#instituicoes)

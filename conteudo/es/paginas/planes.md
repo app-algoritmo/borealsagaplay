@@ -51,13 +51,13 @@ pl:
   inst:
     titulo: "Para escuelas, bibliotecas e instituciones"
     moeda_rot: "Moneda"
-    sub: "Suscripción anual por institución, con 30 días gratis. Cancele cuando quiera. Precios con impuesto incluido, en la moneda de su país."
+    sub: "Suscripción anual por institución, con 30 días gratis. Cancele cuando quiera. Precios con impuesto incluido."
     botao: "Empezar 30 días gratis"
-    fatura: "¿Necesita factura en lugar de tarjeta? Escriba a post@borealsagaplay.com."
+    fatura: "La factura se envía por correo electrónico desde Stripe con cada pago."
     email: post@borealsagaplay.com
     assunto: "Factura institucional"
     guia: "Ver la guía"
-    guias_rot: "Guías para cada sector"
+    guias_rot: "Vea también la guía práctica"
     planos:
     - chave: prof
       nome: "Profesor"

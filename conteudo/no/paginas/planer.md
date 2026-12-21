@@ -53,11 +53,11 @@ pl:
     moeda_rot: "Valuta"
     sub: "Årsabonnement per institusjon, med 30 dager gratis. Si opp når du vil. Prisene inkluderer MVA."
     botao: "Start 30 dager gratis"
-    fatura: "Trenger du faktura i stedet for kort? Skriv til post@borealsagaplay.com."
+    fatura: "Faktura sendes på e-post fra Stripe ved hver betaling."
     email: post@borealsagaplay.com
     assunto: "Faktura for institusjon"
     guia: "Se veiledningen"
-    guias_rot: "Veiledninger for hver sektor"
+    guias_rot: "Se også den praktiske veiledningen"
     planos:
     - chave: prof
       nome: "Lærer"
