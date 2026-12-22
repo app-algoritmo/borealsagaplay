@@ -186,14 +186,7 @@ function botao(txt, wm, hm) {
   });
   return m;
 }
-function botaoSair(txt) {
-  var pw = 256, ph = 96, m = painel(0.42, 0.158, pw, ph, function (g, w, h) {
-    g.strokeStyle = 'rgba(239,233,255,.55)'; g.lineWidth = 3; g.setLineDash([10, 8]);
-    g.beginPath(); g.arc(h / 2, h / 2, h / 2 - 4, Math.PI / 2, Math.PI * 1.5); g.lineTo(w - h / 2, 4); g.arc(w - h / 2, h / 2, h / 2 - 4, -Math.PI / 2, Math.PI / 2); g.closePath(); g.stroke();
-    g.setLineDash([]); g.fillStyle = 'rgba(239,233,255,.8)'; g.font = Math.round(h * 0.38) + 'px system-ui,sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('\u2715  ' + txt, w / 2, h / 2 + 2);
-  });
-  return m;
-}
+function botaoSair(txt) { return botao(txt, 0.9, 0.3); } /* igual aos botoes Reinos e Pausar */
 function sair() { location.href = TX.gal; }
 function legenda(txt, wm, hm, tam) {
   var pw = 1024, ph = Math.round(1024 * hm / wm);
@@ -282,7 +275,7 @@ function cinema() {
   var bp = botao(TX.pausar, 0.9, 0.3); dyn.add(colocar(bp, 14, 0.3, 1.8));
   acao(bp, function () { mudo = !mudo; if (mudo) pausarVoz(); else tocarVoz(); atualizaPausa(bp); });
   var bm = botao(TX.menu, 0.9, 0.3); dyn.add(colocar(bm, -14, 0.3, 1.8)); acao(bm, menu);
-  var bs = botaoSair(TX.sair); dyn.add(colocar(bs, -36, 0.3, 1.8)); acao(bs, sair);
+  var bs = botaoSair(TX.sair); dyn.add(colocar(bs, -43, 0.3, 1.8)); acao(bs, sair);
   falar(x);
 }
 function atualizaPausa(b) {
