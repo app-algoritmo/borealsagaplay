@@ -54,9 +54,9 @@
         <h2 class="cl-h">{{ a.planos_titulo }}</h2>
         <div class="cl-planos" role="radiogroup" aria-label="{{ a.planos_titulo }}">
           <label class="cl-plano"><input type="radio" name="cl-plano" value="anual" checked>
-            <span class="cl-plano-in"><b>{{ a.anual_nome }}</b><i class="cl-preco">{{ a.anual_preco }}</i><small>{{ a.anual_per }}</small><em>{{ a.anual_nota }}</em></span></label>
+            <span class="cl-plano-in"><b>{{ a.anual_nome }}</b><i class="cl-preco" data-pl="anual">{{ a.anual_preco }}</i><small>{{ a.anual_per }}</small><em>{{ a.anual_nota }}</em></span></label>
           <label class="cl-plano"><input type="radio" name="cl-plano" value="mensal">
-            <span class="cl-plano-in"><b>{{ a.mensal_nome }}</b><i class="cl-preco">{{ a.mensal_preco }}</i><small>{{ a.mensal_per }}</small></span></label>
+            <span class="cl-plano-in"><b>{{ a.mensal_nome }}</b><i class="cl-preco" data-pl="mensal">{{ a.mensal_preco }}</i><small>{{ a.mensal_per }}</small></span></label>
         </div>
         <label class="as-campo" id="cl-convite-campo" hidden>
           <span class="as-rotulo">{{ a.convite }}</span>
@@ -100,6 +100,6 @@
 window.CL_TX = {{ a.js|tojson }};
 </script>
 <script src="/g/jogadores.js?v=1" defer></script>
-<script src="/g/moeda.js?v=2" defer></script>
+<script src="/g/moeda.js?v=3" defer></script>
 <script src="/g/clube.js?v=12" defer></script>
 {% endblock %}

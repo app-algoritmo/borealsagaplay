@@ -37,7 +37,7 @@
     <article class="pl-card pl-destaque">
       <span class="pl-selo">{{ p.mais }}</span>
       <h2 class="pl-nome">{{ p.mensal.nome }}</h2>
-      <p class="pl-preco"><b>{{ p.mensal.preco }}</b> <span>{{ p.mensal.per }}</span></p>
+      <p class="pl-preco"><b data-pl="mensal">{{ p.mensal.preco }}</b> <span>{{ p.mensal.per }}</span></p>
       <p class="pl-sub">{{ p.mensal.sub }}</p>
       <ul class="pl-lista">{% for i in p.mensal.itens %}<li>{{ i }}</li>{% endfor %}</ul>
       <a class="pl-btn" href="{{ pre }}/{{ t.paginas.clube }}/?plano=mensal">{{ p.mensal.botao }}</a>
@@ -46,9 +46,9 @@
 
     <article class="pl-card">
       <h2 class="pl-nome">{{ p.anual.nome }}</h2>
-      <p class="pl-preco"><b>{{ p.anual.preco }}</b> <span>{{ p.anual.per }}</span></p>
+      <p class="pl-preco"><b data-pl="anual">{{ p.anual.preco }}</b> <span>{{ p.anual.per }}</span></p>
       <p class="pl-sub">{{ p.anual.sub }}</p>
-      <ul class="pl-lista">{% for i in p.anual.itens %}<li>{{ i }}{% if i in p.anual.breve %} <span class="pl-tag">{{ p.breve_tag }}</span>{% endif %}</li>{% endfor %}</ul>
+      <ul class="pl-lista">{% for i in p.anual.itens %}<li>{% set k = '118 kr' %}{% if k in i %}{{ i.split(k)[0] }}<span data-pl="eco">{{ k }}</span>{{ i.split(k)[1] }}{% else %}{{ i }}{% endif %}{% if i in p.anual.breve %} <span class="pl-tag">{{ p.breve_tag }}</span>{% endif %}</li>{% endfor %}</ul>
       <a class="pl-btn" href="{{ pre }}/{{ t.paginas.clube }}/?plano=anual">{{ p.anual.botao }}</a>
       <p class="pl-nota">{{ p.anual.nota }}</p>
     </article>
@@ -80,5 +80,5 @@
 </section>
 
 </div>
-<script src="/g/moeda.js?v=2" defer></script>
+<script src="/g/moeda.js?v=3" defer></script>
 {% endblock %}

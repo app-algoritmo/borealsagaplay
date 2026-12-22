@@ -6,6 +6,9 @@
   var MOEDAS = ['nok', 'eur', 'usd', 'brl'];
   var P = { prof: { nok: 690, eur: 65, usd: 69, brl: 390 }, escola: { nok: 3490, eur: 329, usd: 349, brl: 1980 },
             centro: { nok: 2990, eur: 279, usd: 299, brl: 1690 }, destino: { nok: 9900, eur: 929, usd: 990, brl: 5610 } };
+  P.mensal = { nok: 59, eur: 5.5, usd: 5.99, brl: 32 }; P.anual = { nok: 590, eur: 55, usd: 59, brl: 320 };
+  P.eco = { nok: 118, eur: 11, usd: 12.88, brl: 64 }; /* 12 x mensal - anual */
+  P.cr5 = { nok: 19, eur: 1.99, usd: 1.99, brl: 10.9 }; P.cr15 = { nok: 49, eur: 4.99, usd: 4.99, brl: 27.9 }; P.cr40 = { nok: 99, eur: 9.99, usd: 9.99, brl: 56.9 };
   var cbs = [];
   function porPais(c) { c = (c || '').toUpperCase(); if (c === 'NO' || c === 'SJ') return 'nok'; if (c === 'BR') return 'brl'; return EUR.indexOf(c) >= 0 ? 'eur' : 'usd'; }
   function guardada() { try { localStorage.removeItem('bt_moeda'); } catch (e) {} return null; } /* sem troca manual: vale sempre o pais */
@@ -19,8 +22,9 @@
   function fmt(v, m) {
     var l = document.documentElement.lang || 'en';
     try {
-      if (m === 'nok') return v.toLocaleString(l) + ' kr';
-      return new Intl.NumberFormat(l, { style: 'currency', currency: m.toUpperCase(), maximumFractionDigits: 0 }).format(v);
+      var f = v % 1 ? 2 : 0;
+      if (m === 'nok') return v.toLocaleString(l, { minimumFractionDigits: f, maximumFractionDigits: 2 }) + ' kr';
+      return new Intl.NumberFormat(l, { style: 'currency', currency: m.toUpperCase(), minimumFractionDigits: f, maximumFractionDigits: 2 }).format(v);
     } catch (e) { return v + ' ' + m.toUpperCase(); }
   }
   var API = {
