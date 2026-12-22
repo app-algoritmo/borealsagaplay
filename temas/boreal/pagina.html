@@ -5,7 +5,7 @@
 {% block corpo_classe %}{% if (pagina.olho|default('')) in ['Jogo','Game','Spill','Juego'] or (pagina.fundo|default('')) == 'papiro' %}pergaminho{% elif (pagina.fundo|default('')) == 'cinema' %}pergaminho pergaminho-cinema{% endif %}{% endblock %}
 
 {% block conteudo %}
-{% if materia_do_jogo %}<link rel="stylesheet" href="/g/ouvir.css?v=4">{% endif %}
+{% if materia_do_jogo %}<link rel="stylesheet" href="/g/ouvir.css?v=5">{% endif %}
 <article class="materia">
   <div class="cabeca-materia">
     {% if pagina.olho %}<span class="chapeu">{{ pagina.olho }}</span>{% endif %}
@@ -24,7 +24,7 @@
   <div class="texto texto-editorial">{{ conteudo_html|safe }}</div>
 </article>
 {% if materia_do_jogo %}
-{% if materia_do_jogo.ar %}<script src="/g/materia-3d.js?v=1" defer></script>{% endif %}
+{% if materia_do_jogo.ar %}<script src="/g/materia-3d.js?v=2" defer></script>{% endif %}
 <script src="/g/compartilhar.js?v=1" defer></script>
 <script src="/g/jogo-barra.js?v=1" defer></script>
 {% endif %}

@@ -16,7 +16,7 @@
       ['ar', 'camera-controls', 'auto-rotate'].forEach(function (a) { mv.setAttribute(a, ''); });
       mv.setAttribute('ar-modes', 'scene-viewer quick-look'); mv.setAttribute('ar-placement', 'floor'); mv.setAttribute('ar-scale', 'fixed');
       mv.setAttribute('touch-action', 'pan-y'); mv.setAttribute('shadow-intensity', '1.2'); mv.setAttribute('exposure', '1.1');
-      mv.setAttribute('interaction-prompt', 'none'); mv.setAttribute('camera-orbit', '0deg 78deg auto');
+      mv.setAttribute('interaction-prompt', 'none'); mv.setAttribute('camera-orbit', '0deg 78deg ' + (window.innerHeight > window.innerWidth ? '95%' : '62%')); mv.setAttribute('min-camera-orbit', 'auto auto 30%');
       var ar = document.createElement('button'); ar.type = 'button'; ar.slot = 'ar-button'; ar.className = 'm3d-ar'; ar.textContent = bt.getAttribute('data-mesa');
       mv.appendChild(ar);
       var x = document.createElement('button'); x.type = 'button'; x.className = 'm3d-x'; x.textContent = '\u00d7'; x.setAttribute('aria-label', bt.getAttribute('data-fechar'));

@@ -44,6 +44,6 @@ a.btn-ico:hover,button.btn-ico:hover,.compartilhar:hover{background:var(--marca)
 .barra-ler .barra-tempo .tp{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border:2px solid var(--marca);border-radius:50%;box-sizing:border-box}
 .barra-ler .barra-tempo b{font-size:16px;color:var(--tinta)}
 .m3d{position:fixed;inset:0;z-index:300;background:rgba(10,8,6,.88);display:flex;align-items:center;justify-content:center}
-.m3d model-viewer{width:min(92vw,720px);height:min(78vh,640px);background:transparent;--poster-color:transparent}
+.m3d model-viewer{width:100vw;height:100vh;height:100dvh;background:transparent;--poster-color:transparent}
 .m3d .m3d-x{position:absolute;top:14px;right:16px;width:44px;height:44px;border-radius:50%;border:2px solid #fff;background:transparent;color:#fff;font-size:26px;line-height:1;cursor:pointer}
 .m3d .m3d-ar{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);padding:12px 22px;border-radius:8px;border:0;background:var(--marca);color:#fff;font-weight:800;font-size:14px;cursor:pointer}

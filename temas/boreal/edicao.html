@@ -6,7 +6,7 @@
 {% block ogimagem %}{{ pagina.imagem|default(site.url ~ '/estatico/img/boreal-social.png?v=3') }}{% endblock %}
 
 {% block conteudo %}
-<link rel="stylesheet" href="/g/ouvir.css?v=4">
+<link rel="stylesheet" href="/g/ouvir.css?v=5">
 <article>
   <div class="trilha">
     <a href="{{ idioma.prefixo }}/{{ pagina.secao_slug }}/">{{ pagina.secao }}</a>
@@ -59,6 +59,6 @@
   </div>
 </article>
 <script src="/g/ouvir.js?v=4" defer></script>
-{% if pagina.ar %}<script src="/g/materia-3d.js?v=1" defer></script>{% endif %}
+{% if pagina.ar %}<script src="/g/materia-3d.js?v=2" defer></script>{% endif %}
 <script src="/g/compartilhar.js?v=1" defer></script>
 {% endblock %}
