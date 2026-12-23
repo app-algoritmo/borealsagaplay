@@ -3,8 +3,16 @@ titulo: Novidades
 resumo: 'O que há de novo no Boreal Saga Play: jogos, histórias, idiomas e recursos. Atualizado a cada novidade.'
 olho: Novidades do Boreal Saga Play
 template: novidades
-atualizado: 21-12-2026
+atualizado: 23-12-2026
 itens:
+- id: 3d-ar-vr-clube
+  iso: '2026-12-23'
+  data: "23 de dezembro de 2026"
+  tag: "Recurso"
+  titulo: "3D, realidade aumentada e VR no Clube"
+  texto: "Imagens 3D, realidade aumentada e modo VR das mat\u00e9rias agora fazem parte do Clube, com 7 dias gr\u00e1tis. A imagem 3D tamb\u00e9m ficou bem maior."
+  link: /pt/clube/
+  rotulo: "Conhecer o Clube"
 - id: planos-instituicoes
   iso: '2026-12-21'
   data: "21 de dezembro de 2026"

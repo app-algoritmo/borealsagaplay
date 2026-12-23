@@ -3,8 +3,16 @@ titulo: Nyheter
 resumo: 'Hva som er nytt på Boreal Saga Play: spill, historier, språk og funksjoner. Oppdateres for hver nyhet.'
 olho: Nyheter fra Boreal Saga Play
 template: novidades
-atualizado: 21-12-2026
+atualizado: 23-12-2026
 itens:
+- id: 3d-ar-vr-clube
+  iso: '2026-12-23'
+  data: "23. desember 2026"
+  tag: "Funksjon"
+  titulo: "3D, utvidet virkelighet og VR i klubben"
+  texto: "3D-bilder, utvidet virkelighet og VR-modus i historiene er n\u00e5 en del av klubben, med 7 dager gratis. 3D-bildet er ogs\u00e5 mye st\u00f8rre."
+  link: /no/klubb/
+  rotulo: "Bli kjent med klubben"
 - id: planos-instituicoes
   iso: '2026-12-21'
   data: "21. desember 2026"

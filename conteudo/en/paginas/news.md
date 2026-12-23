@@ -3,8 +3,16 @@ titulo: News
 resumo: 'What is new at Boreal Saga Play: games, stories, languages and features. Updated with each piece of news.'
 olho: Boreal Saga Play news
 template: novidades
-atualizado: 21-12-2026
+atualizado: 23-12-2026
 itens:
+- id: 3d-ar-vr-clube
+  iso: '2026-12-23'
+  data: "December 23, 2026"
+  tag: "Feature"
+  titulo: "3D, augmented reality and VR in the Club"
+  texto: "3D images, augmented reality and VR mode in the stories are now part of the Club, with 7 days free. The 3D image is also much larger."
+  link: /club/
+  rotulo: "Discover the Club"
 - id: planos-instituicoes
   iso: '2026-12-21'
   data: "December 21, 2026"
