@@ -4,12 +4,12 @@
   var tag = document.querySelector('script[data-api][data-lang]');
   var API = tag ? tag.getAttribute('data-api') : '', L = tag ? tag.getAttribute('data-lang') : 'en';
   var TX = {
-    pt: { t: 'Recurso do Clube Boreal', p: 'O 3D, a realidade aumentada e o modo VR s\u00e3o para membros do Clube Boreal Saga Play. Crie a sua conta e experimente 7 dias gr\u00e1tis.', b: 'Conhecer o Clube', f: 'Agora n\u00e3o', u: '/pt/clube/' },
-    en: { t: 'Boreal Club feature', p: '3D, augmented reality and VR mode are for members of the Boreal Saga Play Club. Create your account and try it free for 7 days.', b: 'See the Club', f: 'Not now', u: '/club/' },
-    no: { t: 'Funksjon i Boreal-klubben', p: '3D, utvidet virkelighet og VR er for medlemmer av Boreal Saga Play-klubben. Opprett konto og pr\u00f8v gratis i 7 dager.', b: 'Se klubben', f: 'Ikke n\u00e5', u: '/no/klubb/' },
-    es: { t: 'Funci\u00f3n del Club Boreal', p: 'El 3D, la realidad aumentada y el modo VR son para miembros del Club Boreal Saga Play. Cree su cuenta y pru\u00e9belo 7 d\u00edas gratis.', b: 'Conocer el Club', f: 'Ahora no', u: '/es/club/' }
+    pt: { t: 'Recurso do Clube Boreal', p: 'Divirta-se com imagens 3D, realidade aumentada ou modo VR no Clube Boreal Saga Play. Crie a sua conta e experimente 7 dias gr\u00e1tis.', b: 'Conhecer o Clube', f: 'Agora n\u00e3o', u: '/pt/clube/' },
+    en: { t: 'Boreal Club feature', p: 'Have fun with 3D images, augmented reality or VR mode in the Boreal Saga Play Club. Create your account and try it free for 7 days.', b: 'See the Club', f: 'Not now', u: '/club/' },
+    no: { t: 'Funksjon i Boreal-klubben', p: 'Ha det g\u00f8y med 3D-bilder, utvidet virkelighet eller VR-modus i Boreal Saga Play-klubben. Opprett konto og pr\u00f8v gratis i 7 dager.', b: 'Se klubben', f: 'Ikke n\u00e5', u: '/no/klubb/' },
+    es: { t: 'Funci\u00f3n del Club Boreal', p: 'Divi\u00e9rtase con im\u00e1genes 3D, realidad aumentada o modo VR en el Club Boreal Saga Play. Cree su cuenta y pru\u00e9belo 7 d\u00edas gratis.', b: 'Conocer el Club', f: 'Ahora no', u: '/es/club/' }
   }[L] || null;
-  if (!TX) TX = { t: 'Boreal Club feature', p: '3D, augmented reality and VR mode are for members of the Boreal Saga Play Club. Create your account and try it free for 7 days.', b: 'See the Club', f: 'Not now', u: '/club/' };
+  if (!TX) TX = { t: 'Boreal Club feature', p: 'Have fun with 3D images, augmented reality or VR mode in the Boreal Saga Play Club. Create your account and try it free for 7 days.', b: 'See the Club', f: 'Not now', u: '/club/' };
 
   function ls(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function acesso() {
