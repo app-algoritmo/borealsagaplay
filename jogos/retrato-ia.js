@@ -147,17 +147,21 @@
     var box = d.querySelector('.rt-pacs');
     (X.pacotes || []).forEach(function (p) {
       var b = document.createElement('button'); b.type = 'button'; b.className = 'rt-pac';
-      b.innerHTML = '<b></b><span></span>'; b.querySelector('b').textContent = p.n + ' ' + X.cred_retratos; b.querySelector('span').textContent = p.preco;
+      b.innerHTML = '<b></b><span></span>'; b.querySelector('b').textContent = p.n + ' ' + X.cred_retratos; b.querySelector('span').setAttribute('data-n', p.n); b.querySelector('span').textContent = precoDe(p);
       b.onclick = function () { comprar(p.n, b); };
       box.appendChild(b);
     });
+    if (window.BTMoeda) window.BTMoeda.onChange(function () {
+      (X.pacotes || []).forEach(function (p) { var s = box.querySelector('span[data-n="' + p.n + '"]'); if (s && !s.parentNode.disabled) s.textContent = precoDe(p); });
+    });
   }
+  function precoDe(p) { var v = window.BTMoeda ? window.BTMoeda.fmt('cr' + p.n) : ''; return v || p.preco; }
   function comprar(n, b) {
     var c = conta(); if (!c) { mostrar('rt-entrar'); return; }
     erro('rt-erro-pag', '');
     var rot = b.querySelector('span').textContent; b.disabled = true; b.querySelector('span').textContent = X.aguarde;
     try { sessionStorage.setItem('rt_antes', String(est.creditos)); } catch (e) {}
-    post('clube_creditos_checkout', { sessao: c.s, pacote: String(n), aceite: '1', idioma: L }).then(function (r) {
+    post('clube_creditos_checkout', { sessao: c.s, pacote: String(n), aceite: '1', idioma: L, moeda: window.BTMoeda ? window.BTMoeda.get() : 'nok' }).then(function (r) {
       if (r.ok && r.url) { location.href = r.url; return; }
       b.disabled = false; b.querySelector('span').textContent = rot;
       erro('rt-erro-pag', r.erro === 'sessao' ? X.erro_geral : X.erro_geral);
