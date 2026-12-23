@@ -3,8 +3,16 @@ titulo: News
 resumo: 'What is new at Boreal Saga Play: games, stories, languages and features. Updated with each piece of news.'
 olho: Boreal Saga Play news
 template: novidades
-atualizado: 23-12-2026
+atualizado: 24-12-2026
 itens:
+- id: twitter-x
+  iso: '2026-12-24'
+  data: "December 24, 2026"
+  tag: "Social"
+  titulo: "Now on X too"
+  texto: "Boreal Saga Play is now on X, formerly Twitter. Follow @borealsagaplay for stories, images and news from the Viking world."
+  link: https://x.com/borealsagaplay
+  rotulo: "Follow on X"
 - id: 3d-ar-vr-clube
   iso: '2026-12-23'
   data: "December 23, 2026"

@@ -3,8 +3,16 @@ titulo: Novedades
 resumo: 'Qué hay de nuevo en Boreal Saga Play: juegos, historias, idiomas y funciones. Se actualiza con cada novedad.'
 olho: Novedades de Boreal Saga Play
 template: novidades
-atualizado: 23-12-2026
+atualizado: 24-12-2026
 itens:
+- id: twitter-x
+  iso: '2026-12-24'
+  data: "24 de diciembre de 2026"
+  tag: "Redes sociales"
+  titulo: "Ahora tambi\u00e9n en X"
+  texto: "Boreal Saga Play ahora tambi\u00e9n est\u00e1 en X, el antiguo Twitter. Siga a @borealsagaplay para ver historias, im\u00e1genes y novedades del mundo vikingo."
+  link: https://x.com/borealsagaplay
+  rotulo: "Seguir en X"
 - id: 3d-ar-vr-clube
   iso: '2026-12-23'
   data: "23 de diciembre de 2026"
