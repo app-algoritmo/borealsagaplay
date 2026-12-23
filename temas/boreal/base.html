@@ -190,7 +190,7 @@
     </ul></div>
     <div><h3>{{ t.rodape.redes }}</h3><ul class="rodape-redes">
       {% for nome, endereco in site.redes.items() %}
-      {% if endereco %}<li><a href="{{ endereco }}" rel="me noopener" target="_blank">{{ {'youtube': 'YouTube', 'tiktok': 'TikTok'}.get(nome, nome|capitalize) }}</a></li>{% endif %}
+      {% if endereco %}<li><a href="{{ endereco }}" rel="me noopener" target="_blank">{{ {'youtube': 'YouTube', 'tiktok': 'TikTok', 'twitter': 'Twitter (X)'}.get(nome, nome|capitalize) }}</a></li>{% endif %}
       {% endfor %}
     </ul></div>
   </div>
