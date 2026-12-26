@@ -168,6 +168,7 @@ pt:
     guia_bibliotecas: guia-bibliotecas-e-museus
     guia_turismo: guia-turismo-cultural
     folha: diario-de-sessoes
+    atelie: atelie-de-pintura
     of_hub: oficina-viking
     of_runas: seu-nome-em-runas
     of_nome: seu-nome-viking
@@ -1338,6 +1339,7 @@ en:
     guia_bibliotecas: guide-libraries-and-museums
     guia_turismo: guide-cultural-tourism
     folha: session-log
+    atelie: painting-studio
     of_hub: viking-workshop
     of_runas: your-name-in-runes
     of_nome: your-viking-name
@@ -2508,6 +2510,7 @@ en:
     guia_bibliotecas: veiledning-bibliotek-og-museer
     guia_turismo: veiledning-kulturturisme
     folha: oktlogg
+    atelie: malerverksted
     of_hub: vikingverksted
     of_runas: navnet-ditt-i-runer
     of_nome: vikingnavnet-ditt
@@ -3678,6 +3681,7 @@ es:
     guia_bibliotecas: guia-bibliotecas-y-museos
     guia_turismo: guia-turismo-cultural
     folha: diario-de-sesiones
+    atelie: taller-de-pintura
     of_hub: taller-vikingo
     of_runas: tu-nombre-en-runas
     of_nome: tu-nombre-vikingo

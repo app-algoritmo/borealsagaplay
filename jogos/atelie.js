@@ -1,0 +1,303 @@
+/* Atelie de pintura (Clube): pintar livre, colorir por areas e pintar pelos numeros.
+   Tudo roda no aparelho; nada e enviado. So a checagem de membro fala com o servidor. */
+(function () {
+  'use strict';
+  var raiz = document.getElementById('atelie'); if (!raiz) return;
+  var API = (raiz.getAttribute('data-api') || '').replace(/\/$/, ''), L = raiz.getAttribute('data-lang') || 'en', CLUBE = raiz.getAttribute('data-clube') || '/club/';
+  var TXL = {
+    pt: { carregando: 'Carregando...', gt: 'Recurso do Clube Boreal', gp: 'Pinte com o dedo, a caneta ou o mouse no Clube Boreal Saga Play. Crie a sua conta e experimente 7 dias gr\u00e1tis.', gb: 'Conhecer o Clube',
+      modos: ['Pintar livre', 'Colorir por \u00e1reas', 'Pintar pelos n\u00fameros'], dicas: ['Escolha a cor e o pincel e pinte com o dedo, a caneta ou o mouse.', 'Escolha uma cor e toque numa \u00e1rea para preench\u00ea-la.', 'Escolha um n\u00famero e toque nas \u00e1reas com o mesmo n\u00famero.'],
+      desenho: 'Desenho', cores: 'Cores', pincel: ['Fino', 'M\u00e9dio', 'Grosso'], borracha: 'Borracha', desfazer: 'Desfazer', limpar: 'Limpar', certeza: 'Limpar tudo?', salvar: 'Salvar imagem',
+      errou: 'Essa \u00e1rea \u00e9 o n\u00famero {n}.', pronto: 'Pronto! Que obra de arte!', progresso: '{a} de {b} \u00e1reas',
+      des: { navio: 'Navio viking', corvo: 'Corvo de Odin', runa: 'Pedra de runa', capacete: 'Capacete viking', arvore: '\u00c1rvore Yggdrasil', casa: 'Casa comprida na aurora' },
+      cor: ['Vermelho', 'Laranja', 'Amarelo', 'Verde', 'Azul', 'Azul-claro', 'Roxo', 'Rosa', 'Marrom', 'Cinza', 'Creme', 'Azul-noite'], area: '\u00c1rea' },
+    en: { carregando: 'Loading...', gt: 'Boreal Club feature', gp: 'Paint with your finger, a pencil or a mouse in the Boreal Saga Play Club. Create your account and try it free for 7 days.', gb: 'See the Club',
+      modos: ['Free painting', 'Color by areas', 'Paint by numbers'], dicas: ['Pick a color and a brush, then paint with your finger, a pencil or a mouse.', 'Pick a color and tap an area to fill it.', 'Pick a number and tap the areas with the same number.'],
+      desenho: 'Picture', cores: 'Colors', pincel: ['Thin', 'Medium', 'Thick'], borracha: 'Eraser', desfazer: 'Undo', limpar: 'Clear', certeza: 'Clear all?', salvar: 'Save image',
+      errou: 'That area is number {n}.', pronto: 'Done! What a masterpiece!', progresso: '{a} of {b} areas',
+      des: { navio: 'Viking ship', corvo: "Odin's raven", runa: 'Rune stone', capacete: 'Viking helmet', arvore: 'Yggdrasil tree', casa: 'Longhouse under the aurora' },
+      cor: ['Red', 'Orange', 'Yellow', 'Green', 'Blue', 'Light blue', 'Purple', 'Pink', 'Brown', 'Gray', 'Cream', 'Night blue'], area: 'Area' },
+    no: { carregando: 'Laster...', gt: 'Funksjon i Boreal-klubben', gp: 'Mal med fingeren, en penn eller musen i Boreal Saga Play-klubben. Opprett konto og pr\u00f8v gratis i 7 dager.', gb: 'Se klubben',
+      modos: ['Fri maling', 'Farg omr\u00e5der', 'Mal etter tall'], dicas: ['Velg farge og pensel, og mal med fingeren, en penn eller musen.', 'Velg en farge og trykk p\u00e5 et omr\u00e5de for \u00e5 fylle det.', 'Velg et tall og trykk p\u00e5 omr\u00e5dene med samme tall.'],
+      desenho: 'Bilde', cores: 'Farger', pincel: ['Tynn', 'Middels', 'Tykk'], borracha: 'Viskel\u00e6r', desfazer: 'Angre', limpar: 'T\u00f8m', certeza: 'T\u00f8mme alt?', salvar: 'Lagre bilde',
+      errou: 'Dette omr\u00e5det er tall {n}.', pronto: 'Ferdig! For et kunstverk!', progresso: '{a} av {b} omr\u00e5der',
+      des: { navio: 'Vikingskip', corvo: 'Odins ravn', runa: 'Runestein', capacete: 'Vikinghjelm', arvore: 'Yggdrasil-treet', casa: 'Langhus under nordlyset' },
+      cor: ['R\u00f8d', 'Oransje', 'Gul', 'Gr\u00f8nn', 'Bl\u00e5', 'Lyseblå', 'Lilla', 'Rosa', 'Brun', 'Gr\u00e5', 'Krem', 'Nattbl\u00e5'], area: 'Omr\u00e5de' },
+    es: { carregando: 'Cargando...', gt: 'Funci\u00f3n del Club Boreal', gp: 'Pinte con el dedo, un l\u00e1piz o el rat\u00f3n en el Club Boreal Saga Play. Cree su cuenta y pru\u00e9belo 7 d\u00edas gratis.', gb: 'Conocer el Club',
+      modos: ['Pintar libre', 'Colorear por \u00e1reas', 'Pintar por n\u00fameros'], dicas: ['Elija el color y el pincel y pinte con el dedo, un l\u00e1piz o el rat\u00f3n.', 'Elija un color y toque un \u00e1rea para rellenarla.', 'Elija un n\u00famero y toque las \u00e1reas con el mismo n\u00famero.'],
+      desenho: 'Dibujo', cores: 'Colores', pincel: ['Fino', 'Medio', 'Grueso'], borracha: 'Goma', desfazer: 'Deshacer', limpar: 'Borrar', certeza: '\u00bfBorrar todo?', salvar: 'Guardar imagen',
+      errou: 'Esa \u00e1rea es el n\u00famero {n}.', pronto: '\u00a1Listo! \u00a1Qu\u00e9 obra de arte!', progresso: '{a} de {b} \u00e1reas',
+      des: { navio: 'Barco vikingo', corvo: 'Cuervo de Od\u00edn', runa: 'Piedra de runas', capacete: 'Casco vikingo', arvore: '\u00c1rbol Yggdrasil', casa: 'Casa larga bajo la aurora' },
+      cor: ['Rojo', 'Naranja', 'Amarillo', 'Verde', 'Azul', 'Celeste', 'Morado', 'Rosa', 'Marr\u00f3n', 'Gris', 'Crema', 'Azul noche'], area: '\u00c1rea' }
+  };
+  var T = TXL[L] || TXL.en;
+  var COR = ['#E53935', '#FB8C00', '#FDD835', '#43A047', '#1E88E5', '#4FC3F7', '#8E24AA', '#EC407A', '#8D5A3C', '#90A4AE', '#FFF3D6', '#2D2A6E'];
+
+  /* Desenhos: cada area = [numero da cor, forma SVG, (x, y do numero, opcional)]; "dec" = enfeites fixos */
+  var DES = [
+    { id: 'navio', a: [
+      [6, '<rect x="0" y="0" width="800" height="390"/>', 130, 110],
+      [3, '<circle cx="660" cy="115" r="58"/>'],
+      [5, '<path d="M0 390H800V600H0Z"/>', 130, 440],
+      [1, '<path d="M410 158L487 178V366L410 350Z"/>'],
+      [11, '<path d="M487 178L563 190V360L487 366Z"/>'],
+      [1, '<path d="M563 190L640 176V330Q600 352 563 360Z"/>'],
+      [9, '<rect x="396" y="150" width="14" height="250"/>', 403, 380],
+      [8, '<path d="M410 152L478 132L410 116Z"/>', 428, 134],
+      [9, '<path d="M110 395H690Q652 485 565 506H238Q150 485 110 395Z"/>', 400, 470],
+      [2, '<path d="M690 398Q756 384 750 296Q728 336 698 340Z"/>', 722, 360],
+      [3, '<circle cx="225" cy="440" r="27"/>'], [1, '<circle cx="335" cy="448" r="27"/>'], [3, '<circle cx="445" cy="452" r="27"/>'], [1, '<circle cx="555" cy="446" r="27"/>'],
+      [12, '<path d="M0 520Q50 492 100 520T200 520T300 520T400 520T500 520T600 520T700 520T800 520V600H0Z"/>', 90, 565]
+    ], d: [] },
+    { id: 'corvo', a: [
+      [12, '<rect x="0" y="0" width="800" height="600"/>', 70, 60],
+      [11, '<circle cx="610" cy="140" r="78"/>'],
+      [11, '<path d="M0 480Q200 440 400 470T800 460V600H0Z"/>', 400, 550],
+      [9, '<path d="M30 388Q300 340 770 352L770 386Q300 382 30 420Z"/>', 120, 392],
+      [8, '<path d="M318 290L196 350L222 300L178 276L318 258Z"/>', 240, 306],
+      [7, '<path d="M296 300Q282 220 376 198Q470 186 506 254Q528 308 470 338Q380 358 296 300Z"/>', 400, 300],
+      [7, '<circle cx="498" cy="214" r="48"/>', 490, 236],
+      [5, '<path d="M338 252Q402 214 456 270Q424 326 350 306Z"/>', 395, 276],
+      [3, '<path d="M535 204L620 226L537 244Z"/>', 560, 226],
+      [11, '<circle cx="508" cy="202" r="11"/>', 508, 202]
+    ], d: ['<circle cx="90" cy="110" r="7" fill="#FFE082"/>', '<circle cx="230" cy="70" r="6" fill="#FFE082"/>', '<circle cx="380" cy="120" r="5" fill="#FFE082"/>', '<circle cx="740" cy="60" r="6" fill="#FFE082"/>', '<circle cx="150" cy="200" r="5" fill="#FFE082"/>'] },
+    { id: 'runa', a: [
+      [6, '<rect x="0" y="0" width="800" height="440"/>', 60, 40],
+      [4, '<path d="M0 440Q250 400 520 432T800 420V600H0Z"/>', 120, 560],
+      [3, '<circle cx="150" cy="112" r="52"/>'],
+      [11, '<path d="M520 96Q540 62 575 84Q608 62 632 94Q668 100 656 130H516Q490 118 520 96Z"/>', 580, 112],
+      [10, '<path d="M270 140Q400 96 530 140L562 470Q400 504 240 470Z"/>', 300, 420],
+      [3, '<path d="M366 196H398V238L464 196L484 220L398 276V324L464 282L484 306L398 360V424H366Z"/>', 384, 400],
+      [8, '<circle cx="140" cy="510" r="22"/>'], [1, '<circle cx="660" cy="520" r="22"/>'], [2, '<circle cx="720" cy="470" r="22"/>']
+    ], d: [] },
+    { id: 'capacete', a: [
+      [11, '<rect x="0" y="0" width="800" height="600"/>', 50, 50],
+      [1, '<circle cx="400" cy="310" r="250"/>', 200, 130],
+      [3, '<circle cx="400" cy="310" r="205" style="fill-opacity:1"/>'],
+      [10, '<path d="M250 340Q246 150 400 126Q554 150 550 340Z"/>', 330, 250],
+      [4, '<path d="M392 128H408V340H392Z"/>', 400, 230],
+      [2, '<path d="M240 330H560V368H240Z"/>', 300, 350],
+      [2, '<path d="M386 368H414V476H386Z"/>', 400, 430],
+      [7, '<path d="M240 368H330V412Q286 436 240 412Z"/>', 285, 396],
+      [7, '<path d="M470 368H560V412Q514 436 470 412Z"/>', 515, 396]
+    ], d: ['<circle cx="300" cy="349" r="8" fill="#FFF3D6"/>', '<circle cx="500" cy="349" r="8" fill="#FFF3D6"/>', '<circle cx="400" cy="349" r="8" fill="#FFF3D6"/>'] },
+    { id: 'arvore', a: [
+      [12, '<rect x="0" y="0" width="800" height="600"/>', 60, 60],
+      [3, '<circle cx="110" cy="100" r="46"/>'],
+      [4, '<path d="M0 490Q200 452 400 486T800 474V600H0Z"/>', 130, 560],
+      [9, '<path d="M350 494Q372 380 346 290L454 290Q428 380 450 494Z"/>', 400, 430],
+      [9, '<path d="M356 492Q290 520 212 504Q290 482 338 440Z"/>', 280, 498],
+      [9, '<path d="M444 492Q510 520 588 504Q510 482 462 440Z"/>', 520, 498],
+      [4, '<circle cx="400" cy="190" r="150"/>', 400, 90],
+      [3, '<circle cx="272" cy="248" r="92"/>', 250, 250],
+      [2, '<circle cx="528" cy="248" r="92"/>', 550, 250],
+      [8, '<circle cx="400" cy="262" r="84"/>', 400, 280],
+      [1, '<circle cx="360" cy="150" r="19"/>'], [1, '<circle cx="450" cy="190" r="19"/>'], [1, '<circle cx="190" cy="270" r="19"/>'], [1, '<circle cx="620" cy="276" r="19"/>'],
+      [2, '<path d="M660 478Q742 440 716 360Q664 384 648 430Z"/>', 692, 424],
+      [2, '<ellipse cx="624" cy="448" rx="38" ry="44"/>', 620, 458],
+      [2, '<circle cx="602" cy="396" r="28"/>', 602, 396]
+    ], d: ['<circle cx="640" cy="80" r="5" fill="#FFE082"/>', '<circle cx="520" cy="50" r="5" fill="#FFE082"/>', '<circle cx="250" cy="40" r="5" fill="#FFE082"/>', '<circle cx="740" cy="170" r="5" fill="#FFE082"/>', '<circle cx="60" cy="220" r="5" fill="#FFE082"/>', '<circle cx="596" cy="388" r="4" fill="#2D2A6E"/>'] },
+    { id: 'casa', a: [
+      [12, '<rect x="0" y="0" width="800" height="600"/>', 40, 40],
+      [4, '<path d="M0 150Q200 56 400 136T800 98V176Q600 224 400 192T0 226Z"/>', 130, 160],
+      [7, '<path d="M0 238Q200 156 400 226T800 196V246Q600 296 400 274T0 306Z"/>', 130, 268],
+      [10, '<path d="M0 430L150 296L262 382L400 262L560 402L680 314L800 414V470H0Z"/>', 400, 400],
+      [11, '<path d="M0 450Q250 416 520 448T800 436V600H0Z"/>', 100, 560],
+      [9, '<path d="M236 500V412H564V500Z"/>', 400, 470],
+      [4, '<path d="M196 418L400 306L604 418Z"/>', 400, 380],
+      [1, '<path d="M372 500V448Q400 424 428 448V500Z"/>', 400, 480],
+      [3, '<rect x="268" y="436" width="46" height="36"/>'], [3, '<rect x="486" y="436" width="46" height="36"/>']
+    ], d: ['<circle cx="110" cy="70" r="6" fill="#FFE082"/>', '<circle cx="700" cy="50" r="6" fill="#FFE082"/>', '<circle cx="560" cy="86" r="5" fill="#FFE082"/>', '<circle cx="300" cy="50" r="5" fill="#FFE082"/>'] }
+  ];
+  window.AT_DES = DES;
+
+  function ls(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function $(s, r) { return (r || raiz).querySelector(s); }
+  function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
+
+  /* ---------- porta do Clube ---------- */
+  function membro() {
+    var c = null, ch = null;
+    try { c = JSON.parse(ls('bt_alb_conta') || 'null'); ch = JSON.parse(ls('bt_clube') || 'null'); } catch (e) {}
+    if (!c || !c.s || !API) return Promise.resolve(false);
+    if (ch && ch.m && Date.now() - ch.t < 6e5) return Promise.resolve(true);
+    var f = new URLSearchParams(); f.set('acao', 'clube_estado'); f.set('sessao', c.s);
+    return fetch(API + '/album.php', { method: 'POST', body: f }).then(function (r) { return r.json(); }).then(function (r) {
+      try { if (r && r.membro) localStorage.setItem('bt_clube', JSON.stringify({ m: 1, t: Date.now() })); else localStorage.removeItem('bt_clube'); } catch (e) {}
+      return !!(r && r.membro);
+    }).catch(function () { return !!(ch && ch.m); }); /* servidor fora do ar: vale a ultima confirmacao */
+  }
+  function trancado() {
+    raiz.innerHTML = '';
+    var b = el('div', 'at-gate'); b.appendChild(el('h2', '', '')); b.firstChild.textContent = T.gt;
+    var p = el('p'); p.textContent = T.gp; var a = el('a', 'at-btn at-ouro'); a.href = CLUBE; a.textContent = T.gb;
+    b.appendChild(p); b.appendChild(a); raiz.appendChild(b);
+  }
+
+  /* ---------- o ateli\u00ea ---------- */
+  var modo = 0, did = 0, cor = 0, pincel = 1, borracha = false, S = {}, ctx = null, cv = null, svg = null, stage = null, msgEl = null, progEl = null, ultimaCaneta = 0, confLimpar = 0;
+  var TAM = [6, 16, 34], CW = 1600, CH = 1200;
+  function chave() { return modo + ':' + did; }
+  function estado() { var k = chave(); if (!S[k]) S[k] = modo === 0 ? { tr: [] } : { f: {}, p: [] }; return S[k]; }
+  function msg(t) { msgEl.textContent = t || ''; }
+
+  function marcacao(d, com) {
+    var h = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" class="at-svg" role="img" aria-label="' + T.des[d.id] + '">';
+    d.a.forEach(function (a, i) { h += '<g class="ar" data-i="' + i + '" data-n="' + a[0] + '"' + (com ? ' tabindex="0" role="button" aria-label="' + T.area + ' ' + (i + 1) + '"' : '') + '>' + a[1] + '</g>'; });
+    d.d.forEach(function (x) { h += '<g class="dec">' + x + '</g>'; });
+    return h + '</svg>';
+  }
+
+  function montar() {
+    raiz.innerHTML = '';
+    var topo = el('div', 'at-modos'); topo.setAttribute('role', 'tablist');
+    T.modos.forEach(function (n, i) { var b = el('button', 'at-modo'); b.type = 'button'; b.textContent = n; b.setAttribute('role', 'tab'); b.onclick = function () { modo = i; abrir(); }; topo.appendChild(b); });
+    raiz.appendChild(topo);
+    msgEl = el('p', 'at-dica'); msgEl.setAttribute('aria-live', 'polite'); raiz.appendChild(msgEl);
+    stage = el('div', 'at-stage'); raiz.appendChild(stage);
+    progEl = el('p', 'at-prog'); raiz.appendChild(progEl);
+    var pal = el('div', 'at-pal'); pal.setAttribute('role', 'group'); pal.setAttribute('aria-label', T.cores); raiz.appendChild(pal);
+    var pin = el('div', 'at-pin'); raiz.appendChild(pin);
+    T.pincel.forEach(function (n, i) { var b = el('button', 'at-btn at-p' + i); b.type = 'button'; b.setAttribute('aria-label', n); b.innerHTML = '<i></i>'; b.onclick = function () { pincel = i; borracha = false; atualizaBarra(); }; pin.appendChild(b); });
+    var bo = el('button', 'at-btn at-bor'); bo.type = 'button'; bo.textContent = T.borracha; bo.onclick = function () { borracha = !borracha; atualizaBarra(); }; pin.appendChild(bo);
+    var acoes = el('div', 'at-acoes'); raiz.appendChild(acoes);
+    var bd = el('button', 'at-btn'); bd.type = 'button'; bd.textContent = T.desfazer; bd.onclick = desfazer; acoes.appendChild(bd);
+    var bl = el('button', 'at-btn at-limpar'); bl.type = 'button'; bl.textContent = T.limpar; bl.onclick = limpar; acoes.appendChild(bl);
+    var bs = el('button', 'at-btn at-ouro at-salvar'); bs.type = 'button'; bs.textContent = T.salvar; bs.onclick = salvar; acoes.appendChild(bs);
+    var ds = el('div', 'at-des'); ds.setAttribute('role', 'group'); ds.setAttribute('aria-label', T.desenho); raiz.appendChild(ds);
+    DES.forEach(function (d, i) { var b = el('button', 'at-th'); b.type = 'button'; b.setAttribute('aria-label', T.des[d.id]); b.innerHTML = marcacao(d, false) + '<span></span>'; b.lastChild.textContent = T.des[d.id]; b.onclick = function () { did = i; abrir(); }; ds.appendChild(b); });
+    abrir();
+  }
+
+  function usadas() { var u = {}; DES[did].a.forEach(function (a) { u[a[0]] = 1; }); return u; }
+  function paleta() {
+    var pal = $('.at-pal'); pal.innerHTML = ''; var u = usadas();
+    COR.forEach(function (c, i) {
+      if (modo === 2 && !u[i + 1]) return;
+      var b = el('button', 'at-sw'); b.type = 'button'; b.style.background = c; b.setAttribute('aria-label', (i + 1) + ' ' + T.cor[i]); b.setAttribute('title', T.cor[i]);
+      b.innerHTML = '<b>' + (i + 1) + '</b>'; b.onclick = function () { cor = i; borracha = false; atualizaBarra(); if (modo === 2) dica(i + 1); }; pal.appendChild(b);
+    });
+    if (modo === 2 && !u[cor + 1]) cor = parseInt(Object.keys(u)[0], 10) - 1;
+  }
+  function atualizaBarra() {
+    var i, b;
+    b = raiz.querySelectorAll('.at-modo'); for (i = 0; i < b.length; i++) b[i].setAttribute('aria-selected', i === modo ? 'true' : 'false');
+    b = raiz.querySelectorAll('.at-sw'); for (i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', (!borracha && parseInt(b[i].textContent, 10) - 1 === cor) ? 'true' : 'false');
+    b = raiz.querySelectorAll('.at-pin .at-btn'); for (i = 0; i < 3; i++) b[i].setAttribute('aria-pressed', (!borracha && i === pincel) ? 'true' : 'false');
+    $('.at-bor').setAttribute('aria-pressed', borracha ? 'true' : 'false');
+    b = raiz.querySelectorAll('.at-th'); for (i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', i === did ? 'true' : 'false');
+    $('.at-pin').hidden = modo !== 0;
+    raiz.className = 'at at-modo' + modo;
+  }
+
+  function abrir() {
+    confLimpar = 0; $('.at-limpar').textContent = T.limpar;
+    stage.innerHTML = '';
+    cv = el('canvas', 'at-cv'); cv.width = CW; cv.height = CH; ctx = cv.getContext('2d'); stage.appendChild(cv);
+    var w = el('div', 'at-sv', marcacao(DES[did], modo > 0)); stage.appendChild(w); svg = w.firstChild;
+    paleta(); atualizaBarra(); msg(T.dicas[modo]);
+    if (modo === 0) { redesenhar(); ligaLivre(); } else { ligaAreas(); }
+  }
+
+  /* --- pintar livre --- */
+  function traco(t) {
+    var p = t.p; if (!p.length) return;
+    ctx.save(); ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.globalCompositeOperation = t.e ? 'destination-out' : 'source-over'; ctx.strokeStyle = t.c; ctx.fillStyle = t.c;
+    if (p.length === 1) { ctx.beginPath(); ctx.arc(p[0][0], p[0][1], t.w * (p[0][2] || 1) / 2, 0, 6.2832); ctx.fill(); }
+    for (var i = 1; i < p.length; i++) { ctx.lineWidth = t.w * (p[i][2] || 1); ctx.beginPath(); ctx.moveTo(p[i - 1][0], p[i - 1][1]); ctx.lineTo(p[i][0], p[i][1]); ctx.stroke(); }
+    ctx.restore();
+  }
+  function redesenhar() { ctx.clearRect(0, 0, CW, CH); estado().tr.forEach(traco); }
+  function ligaLivre() {
+    var ativo = null, cur = null;
+    function pt(e) { var r = cv.getBoundingClientRect(), p = e.pointerType === 'pen' && e.pressure > 0 ? Math.max(0.35, Math.min(1.5, 0.35 + e.pressure * 1.3)) : 1; return [(e.clientX - r.left) * CW / r.width, (e.clientY - r.top) * CH / r.height, p]; }
+    cv.addEventListener('pointerdown', function (e) {
+      if (e.pointerType === 'pen') ultimaCaneta = Date.now(); else if (e.pointerType === 'touch' && Date.now() - ultimaCaneta < 1500) return;
+      if (ativo !== null) return; if (e.button > 0) return; ativo = e.pointerId; try { cv.setPointerCapture(e.pointerId); } catch (x) {}
+      e.preventDefault(); cur = { c: COR[cor], w: TAM[pincel], e: borracha ? 1 : 0, p: [pt(e)] }; estado().tr.push(cur); traco(cur);
+    });
+    cv.addEventListener('pointermove', function (e) {
+      if (e.pointerId !== ativo || !cur) return; if (e.pointerType === 'pen') ultimaCaneta = Date.now();
+      var ev = e.getCoalescedEvents ? e.getCoalescedEvents() : [e]; if (!ev.length) ev = [e];
+      for (var i = 0; i < ev.length; i++) { var q = pt(ev[i]), n = cur.p.length; cur.p.push(q); var s = { c: cur.c, w: cur.w, e: cur.e, p: [cur.p[n - 1], q] }; traco(s); }
+    });
+    function fim(e) { if (e.pointerId === ativo) { ativo = null; cur = null; } }
+    cv.addEventListener('pointerup', fim); cv.addEventListener('pointercancel', fim); cv.addEventListener('lostpointercapture', fim);
+  }
+
+  /* --- por areas e pelos numeros --- */
+  function rotulos() {
+    var g = svg.querySelectorAll('.ar'), i;
+    for (i = 0; i < g.length; i++) {
+      var a = DES[did].a[i], bb = g[i].getBBox(); if (Math.min(bb.width, bb.height) < 26) continue;
+      var t = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+      t.setAttribute('class', 'num'); t.setAttribute('data-i', i); t.setAttribute('x', a[2] != null ? a[2] : bb.x + bb.width / 2); t.setAttribute('y', a[3] != null ? a[3] : bb.y + bb.height / 2);
+      t.setAttribute('font-size', Math.max(16, Math.min(34, Math.min(bb.width, bb.height) * 0.4))); t.textContent = a[0]; svg.appendChild(t);
+    }
+  }
+  function aplica() {
+    var s = estado(), g = svg.querySelectorAll('.ar'), i;
+    for (i = 0; i < g.length; i++) { var c = s.f[i]; if (c != null) g[i].style.fill = COR[c]; }
+    var ts = svg.querySelectorAll('.num'); for (i = 0; i < ts.length; i++) { if (s.f[ts[i].getAttribute('data-i')] != null) ts[i].style.display = 'none'; }
+    progresso();
+  }
+  function total() { return DES[did].a.length; }
+  function progresso() {
+    if (modo !== 2) { progEl.textContent = ''; return; }
+    var s = estado(), n = 0, k; for (k in s.f) n++;
+    progEl.textContent = T.progresso.replace('{a}', n).replace('{b}', total());
+    if (n === total()) msg(T.pronto);
+  }
+  function dica(n) {
+    var g = svg.querySelectorAll('.ar'), s = estado(), i;
+    for (i = 0; i < g.length; i++) if (+g[i].getAttribute('data-n') === n && s.f[i] == null) { g[i].classList.add('dica'); (function (x) { setTimeout(function () { x.classList.remove('dica'); }, 1600); })(g[i]); }
+  }
+  function toque(g) {
+    var i = +g.getAttribute('data-i'), n = +g.getAttribute('data-n'), s = estado();
+    if (modo === 2) {
+      if (s.f[i] != null) return;
+      if (n !== cor + 1) { g.classList.remove('err'); void g.getBoundingClientRect(); g.classList.add('err'); msg(T.errou.replace('{n}', n)); return; }
+      msg(T.dicas[2]);
+    }
+    s.p.push([i, s.f[i] == null ? null : s.f[i]]); s.f[i] = cor; g.style.fill = COR[cor];
+    var t = svg.querySelector('.num[data-i="' + i + '"]'); if (t) t.style.display = 'none';
+    progresso();
+  }
+  function ligaAreas() {
+    if (modo === 2) rotulos();
+    aplica();
+    svg.addEventListener('click', function (e) { var g = e.target.closest ? e.target.closest('.ar') : null; if (g) toque(g); });
+    svg.addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('ar')) { e.preventDefault(); toque(e.target); } });
+  }
+
+  function desfazer() {
+    var s = estado();
+    if (modo === 0) { s.tr.pop(); redesenhar(); return; }
+    var u = s.p.pop(); if (!u) return; var g = svg.querySelector('.ar[data-i="' + u[0] + '"]'), t = svg.querySelector('.num[data-i="' + u[0] + '"]');
+    if (u[1] == null) { delete s.f[u[0]]; g.style.fill = ''; if (t) t.style.display = ''; } else { s.f[u[0]] = u[1]; g.style.fill = COR[u[1]]; }
+    progresso(); if (modo === 2) msg(T.dicas[2]);
+  }
+  function limpar() {
+    var b = $('.at-limpar'), t = Date.now();
+    if (!confLimpar || t - confLimpar > 3500) { confLimpar = t; b.textContent = T.certeza; setTimeout(function () { if (confLimpar === t) { confLimpar = 0; b.textContent = T.limpar; } }, 3500); return; }
+    confLimpar = 0; b.textContent = T.limpar; delete S[chave()]; abrir();
+  }
+
+  /* --- salvar a imagem --- */
+  function salvar() {
+    var c = document.createElement('canvas'); c.width = CW; c.height = CH; var x = c.getContext('2d');
+    x.fillStyle = '#fff'; x.fillRect(0, 0, CW, CH); if (modo === 0) x.drawImage(cv, 0, 0);
+    var cl = svg.cloneNode(true); cl.setAttribute('width', CW); cl.setAttribute('height', CH);
+    var css = '.ar{fill:#fff;stroke:#2D2A6E;stroke-width:4;stroke-linejoin:round}.dec{stroke:none}.num{font-family:sans-serif;font-weight:700;fill:#2D2A6E;text-anchor:middle;dominant-baseline:central;stroke:#fff;stroke-width:3px;paint-order:stroke}' + (modo === 0 ? '.ar{fill:transparent}' : '');
+    var st = document.createElementNS('http://www.w3.org/2000/svg', 'style'); st.textContent = css; cl.insertBefore(st, cl.firstChild);
+    var img = new Image(), url = URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(cl)], { type: 'image/svg+xml;charset=utf-8' }));
+    img.onload = function () {
+      x.drawImage(img, 0, 0, CW, CH); URL.revokeObjectURL(url);
+      c.toBlob(function (b) { var u = URL.createObjectURL(b), a = document.createElement('a'); a.href = u; a.download = 'boreal-' + DES[did].id + '.png'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 4000); }, 'image/png');
+    };
+    img.src = url;
+  }
+
+  raiz.textContent = T.carregando;
+  membro().then(function (ok) { if (ok) montar(); else trancado(); });
+})();

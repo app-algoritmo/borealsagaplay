@@ -5,6 +5,14 @@ olho: Boreal Saga Play news
 template: novidades
 atualizado: 26-12-2026
 itens:
+- id: atelie-pintura
+  iso: '2026-12-26'
+  data: "December 26, 2026"
+  tag: "Feature"
+  titulo: "Painting studio for the Club"
+  texto: "Paint with your finger, a pencil or a mouse: free painting, color by areas or paint by numbers, with Viking-world pictures and an image to save. For Club members."
+  link: /painting-studio/
+  rotulo: "Open the studio"
 - id: linkedin
   iso: '2026-12-26'
   data: "December 26, 2026"

@@ -5,6 +5,14 @@ olho: Novidades do Boreal Saga Play
 template: novidades
 atualizado: 26-12-2026
 itens:
+- id: atelie-pintura
+  iso: '2026-12-26'
+  data: "26 de dezembro de 2026"
+  tag: "Recurso"
+  titulo: "Ateli\u00ea de pintura para o Clube"
+  texto: "Pinte com o dedo, a caneta ou o mouse: pintura livre, colorir por \u00e1reas ou pintar pelos n\u00fameros, com desenhos do mundo viking e imagem para salvar. Para membros do Clube."
+  link: /pt/atelie-de-pintura/
+  rotulo: "Abrir o ateli\u00ea"
 - id: linkedin
   iso: '2026-12-26'
   data: "26 de dezembro de 2026"

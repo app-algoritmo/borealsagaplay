@@ -5,6 +5,14 @@ olho: Nyheter fra Boreal Saga Play
 template: novidades
 atualizado: 26-12-2026
 itens:
+- id: atelie-pintura
+  iso: '2026-12-26'
+  data: "26. desember 2026"
+  tag: "Funksjon"
+  titulo: "Malerverksted for klubben"
+  texto: "Mal med fingeren, en penn eller musen: fri maling, farg omr\u00e5der eller mal etter tall, med bilder fra vikingverdenen og et bilde \u00e5 lagre. For klubbmedlemmer."
+  link: /no/malerverksted/
+  rotulo: "\u00c5pne verkstedet"
 - id: linkedin
   iso: '2026-12-26'
   data: "26. desember 2026"
