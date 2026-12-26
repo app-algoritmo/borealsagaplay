@@ -33,10 +33,10 @@
   var T = TXL[L] || TXL.en;
 
   var TXF = {
-    pt: { foto: 'Esta hist\u00f3ria', niveis: ['Calmo', 'F\u00e1cil', 'M\u00e9dio', 'Dif\u00edcil'], nivel: 'N\u00edvel', preparando: 'Preparando o desenho...', fotoerro: 'N\u00e3o consegui abrir a imagem desta hist\u00f3ria.', cn: 'Cor', resp: 'Respirar', rt: ['Inspire devagar','Segure','Solte o ar devagar'], volt: 'Voltar a pintar', pals: ['Vivas','Aurora','Fiorde','Entardecer'], hq: 'Como voc\u00ea se sente agora?', hs: 'Opcional. Fica s\u00f3 neste aparelho.', hd: 'E agora, como voc\u00ea se sente?', ho: 'Obrigado por contar.', ha: 'Apagar meu registro', gal: 'Minhas pinturas', gv: 'Suas pinturas salvas aparecem aqui, s\u00f3 neste aparelho.', bx: 'Baixar', ex: 'Excluir', rp: 'Pausa para respirar' },
-    en: { foto: 'This story', niveis: ['Calm', 'Easy', 'Medium', 'Hard'], nivel: 'Level', preparando: 'Preparing the picture...', fotoerro: 'I could not open this story\u2019s picture.', cn: 'Color', resp: 'Breathe', rt: ['Breathe in slowly','Hold','Breathe out slowly'], volt: 'Back to painting', pals: ['Bright','Aurora','Fjord','Dusk'], hq: 'How do you feel right now?', hs: 'Optional. Stays only on this device.', hd: 'And now, how do you feel?', ho: 'Thank you for sharing.', ha: 'Delete my log', gal: 'My paintings', gv: 'Your saved paintings appear here, on this device only.', bx: 'Download', ex: 'Delete', rp: 'A pause to breathe' },
-    no: { foto: 'Denne historien', niveis: ['Rolig', 'Lett', 'Middels', 'Vanskelig'], nivel: 'Niv\u00e5', preparando: 'Klargj\u00f8r bildet...', fotoerro: 'Jeg kunne ikke \u00e5pne bildet til denne historien.', cn: 'Farge', resp: 'Pust', rt: ['Pust sakte inn','Hold','Pust sakte ut'], volt: 'Tilbake til maling', pals: ['Livlige','Nordlys','Fjord','Skumring'], hq: 'Hvordan har du det n\u00e5?', hs: 'Valgfritt. Blir kun p\u00e5 denne enheten.', hd: 'Og n\u00e5, hvordan har du det?', ho: 'Takk for at du delte.', ha: 'Slett loggen min', gal: 'Mine malerier', gv: 'Lagrede malerier vises her, bare p\u00e5 denne enheten.', bx: 'Last ned', ex: 'Slett', rp: 'En pause for \u00e5 puste' },
-    es: { foto: 'Esta historia', niveis: ['Calmo', 'F\u00e1cil', 'Medio', 'Dif\u00edcil'], nivel: 'Nivel', preparando: 'Preparando el dibujo...', fotoerro: 'No pude abrir la imagen de esta historia.', cn: 'Color', resp: 'Respirar', rt: ['Inspira despacio','Sost\u00e9n','Suelta el aire despacio'], volt: 'Volver a pintar', pals: ['Vivas','Aurora','Fiordo','Atardecer'], hq: '\u00bfC\u00f3mo te sientes ahora?', hs: 'Opcional. Se queda solo en este dispositivo.', hd: 'Y ahora, \u00bfc\u00f3mo te sientes?', ho: 'Gracias por contarlo.', ha: 'Borrar mi registro', gal: 'Mis pinturas', gv: 'Tus pinturas guardadas aparecen aqu\u00ed, solo en este dispositivo.', bx: 'Descargar', ex: 'Eliminar', rp: 'Una pausa para respirar' }
+    pt: { foto: 'Esta hist\u00f3ria', niveis: ['Calmo', 'F\u00e1cil', 'M\u00e9dio', 'Dif\u00edcil'], nivel: 'N\u00edvel', preparando: 'Preparando o desenho...', fotoerro: 'N\u00e3o consegui abrir a imagem desta hist\u00f3ria.', cn: 'Cor', resp: 'Respirar', rt: ['Inspire devagar','Segure','Solte o ar devagar'], volt: 'Voltar a pintar', pals: ['Vivas','Aurora','Fiorde','Entardecer'], hq: 'Como voc\u00ea se sente agora?', hs: 'Opcional. Fica s\u00f3 neste aparelho.', hd: 'E agora, como voc\u00ea se sente?', ho: 'Obrigado por contar.', ha: 'Apagar meu registro', gal: 'Minhas pinturas', gv: 'Suas pinturas salvas aparecem aqui e ficam na sua conta do Clube.', bx: 'Baixar', ex: 'Excluir', rp: 'Pausa para respirar' },
+    en: { foto: 'This story', niveis: ['Calm', 'Easy', 'Medium', 'Hard'], nivel: 'Level', preparando: 'Preparing the picture...', fotoerro: 'I could not open this story\u2019s picture.', cn: 'Color', resp: 'Breathe', rt: ['Breathe in slowly','Hold','Breathe out slowly'], volt: 'Back to painting', pals: ['Bright','Aurora','Fjord','Dusk'], hq: 'How do you feel right now?', hs: 'Optional. Stays only on this device.', hd: 'And now, how do you feel?', ho: 'Thank you for sharing.', ha: 'Delete my log', gal: 'My paintings', gv: 'Your saved paintings appear here and stay in your Club account.', bx: 'Download', ex: 'Delete', rp: 'A pause to breathe' },
+    no: { foto: 'Denne historien', niveis: ['Rolig', 'Lett', 'Middels', 'Vanskelig'], nivel: 'Niv\u00e5', preparando: 'Klargj\u00f8r bildet...', fotoerro: 'Jeg kunne ikke \u00e5pne bildet til denne historien.', cn: 'Farge', resp: 'Pust', rt: ['Pust sakte inn','Hold','Pust sakte ut'], volt: 'Tilbake til maling', pals: ['Livlige','Nordlys','Fjord','Skumring'], hq: 'Hvordan har du det n\u00e5?', hs: 'Valgfritt. Blir kun p\u00e5 denne enheten.', hd: 'Og n\u00e5, hvordan har du det?', ho: 'Takk for at du delte.', ha: 'Slett loggen min', gal: 'Mine malerier', gv: 'Lagrede malerier vises her og ligger i klubbkontoen din.', bx: 'Last ned', ex: 'Slett', rp: 'En pause for \u00e5 puste' },
+    es: { foto: 'Esta historia', niveis: ['Calmo', 'F\u00e1cil', 'Medio', 'Dif\u00edcil'], nivel: 'Nivel', preparando: 'Preparando el dibujo...', fotoerro: 'No pude abrir la imagen de esta historia.', cn: 'Color', resp: 'Respirar', rt: ['Inspira despacio','Sost\u00e9n','Suelta el aire despacio'], volt: 'Volver a pintar', pals: ['Vivas','Aurora','Fiordo','Atardecer'], hq: '\u00bfC\u00f3mo te sientes ahora?', hs: 'Opcional. Se queda solo en este dispositivo.', hd: 'Y ahora, \u00bfc\u00f3mo te sientes?', ho: 'Gracias por contarlo.', ha: 'Borrar mi registro', gal: 'Mis pinturas', gv: 'Tus pinturas guardadas aparecen aqu\u00ed y quedan en tu cuenta del Club.', bx: 'Descargar', ex: 'Eliminar', rp: 'Una pausa para respirar' }
   };
   (function () { var x = TXF[L] || TXF.en, k; for (k in x) T[k] = x[k]; })();
   var COR = ['#E53935', '#FB8C00', '#FDD835', '#43A047', '#1E88E5', '#4FC3F7', '#8E24AA', '#EC407A', '#8D5A3C', '#90A4AE', '#FFF3D6', '#2D2A6E'];
@@ -546,31 +546,60 @@
   function bdb(cb) {
     try { var r = indexedDB.open('bt_atelie', 1); r.onupgradeneeded = function () { r.result.createObjectStore('p', { keyPath: 'id' }); }; r.onsuccess = function () { cb(r.result); }; r.onerror = function () { cb(null); }; } catch (e) { cb(null); }
   }
+  function srv(acao, ex) {
+    var c = null; try { c = JSON.parse(ls('bt_alb_conta') || 'null'); } catch (e) { }
+    if (!c || !c.s || !API) return Promise.resolve(null);
+    var f = new URLSearchParams(); f.set('acao', acao); f.set('sessao', c.s); for (var k in (ex || {})) f.set(k, ex[k]);
+    return fetch(API + '/album.php', { method: 'POST', body: f }).then(function (r) { return r.json(); }).catch(function () { return null; });
+  }
+  function reduz(c, w, q) { var t = document.createElement('canvas'); t.width = w; t.height = Math.round(w * c.height / c.width); t.getContext('2d').drawImage(c, 0, 0, t.width, t.height); return t.toDataURL('image/jpeg', q).split(',')[1]; }
+  function baixaUrl(u, nome) { var k = document.createElement('a'); k.href = u; k.download = nome; document.body.appendChild(k); k.click(); k.remove(); }
   function guardar(c, nome) {
     try {
-      var t = document.createElement('canvas'); t.width = 480; t.height = Math.round(480 * c.height / c.width); t.getContext('2d').drawImage(c, 0, 0, t.width, t.height);
+      var key = Date.now(), t = document.createElement('canvas'); t.width = 480; t.height = Math.round(480 * c.height / c.width); t.getContext('2d').drawImage(c, 0, 0, t.width, t.height);
+      var mini = reduz(c, 240, 0.7), img = reduz(c, 1200, 0.82);
       t.toBlob(function (th) { c.toBlob(function (fl) { bdb(function (db) {
-        if (!db) return; var st = db.transaction('p', 'readwrite').objectStore('p'); st.put({ id: Date.now(), nome: nome, th: th, fl: fl });
-        st.getAllKeys().onsuccess = function (e) { var ks = e.target.result.sort(function (a, b) { return a - b; }); while (ks.length > 40) st.delete(ks.shift()); };
-        var gp = $('.at-gal'); if (gp && !gp.hidden) setTimeout(lista, 300);
+        if (db) {
+          var st = db.transaction('p', 'readwrite').objectStore('p'); st.put({ id: key, nome: nome, th: th, fl: fl, srv: 0 });
+          st.getAllKeys().onsuccess = function (e) { var ks = e.target.result.sort(function (a, b) { return a - b; }); while (ks.length > 40) st.delete(ks.shift()); };
+        }
+        srv('pintura_salvar', { nome: nome, mini: mini, img: img }).then(function (r) {
+          if (r && r.ok && db) { var s2 = db.transaction('p', 'readwrite').objectStore('p'); s2.get(key).onsuccess = function (e) { var it = e.target.result; if (it) { it.srv = r.id; s2.put(it); } }; }
+          var gp = $('.at-gal'); if (gp && !gp.hidden) setTimeout(lista, 300);
+        });
       }); }, 'image/png'); }, 'image/jpeg', 0.8);
     } catch (e) { }
   }
+  function cartao(g, src, data, baixar, excluir) {
+    var d = el('div', 'at-gi'), im = document.createElement('img'), cp = el('span'), bb = el('button', 'at-btn'), bx = el('button', 'at-btn');
+    im.src = src; im.alt = ''; cp.textContent = data; bb.type = 'button'; bb.textContent = T.bx; bb.onclick = baixar; bx.type = 'button'; bx.textContent = T.ex; bx.onclick = excluir;
+    d.appendChild(im); d.appendChild(cp); d.appendChild(bb); d.appendChild(bx); g.appendChild(d);
+  }
   function lista() {
-    var gp = $('.at-gal'); gp.innerHTML = '';
+    var gp = $('.at-gal'); gp.innerHTML = ''; var g = el('div', 'at-gg'), tem = {}, nl = 0;
+    function vazio() { if (!g.children.length) { gp.innerHTML = ''; var v = el('p', 'at-hs'); v.textContent = T.gv; gp.appendChild(v); } }
+    gp.appendChild(g);
     bdb(function (db) {
-      if (!db) { gp.textContent = T.gv; return; }
-      db.transaction('p').objectStore('p').getAll().onsuccess = function (e) {
-        var a = e.target.result.sort(function (x, y) { return y.id - x.id; }); gp.innerHTML = '';
-        if (!a.length) { var v = el('p', 'at-hs'); v.textContent = T.gv; gp.appendChild(v); return; }
-        var g = el('div', 'at-gg'); gp.appendChild(g);
-        a.forEach(function (it) {
-          var d = el('div', 'at-gi'), im = document.createElement('img'), cp = el('span'), bb = el('button', 'at-btn'), bx = el('button', 'at-btn');
-          im.src = URL.createObjectURL(it.th); im.alt = ''; cp.textContent = new Date(it.id).toLocaleDateString(L);
-          bb.type = 'button'; bb.textContent = T.bx; bb.onclick = function () { var u = URL.createObjectURL(it.fl), k = document.createElement('a'); k.href = u; k.download = it.nome; document.body.appendChild(k); k.click(); k.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 4000); };
-          bx.type = 'button'; bx.textContent = T.ex; bx.onclick = function () { bdb(function (d2) { if (d2) d2.transaction('p', 'readwrite').objectStore('p').delete(it.id).onsuccess = lista; }); };
-          d.appendChild(im); d.appendChild(cp); d.appendChild(bb); d.appendChild(bx); g.appendChild(d);
+      function servidor() {
+        srv('pintura_lista').then(function (r) {
+          if (r && r.ok) r.itens.forEach(function (it) {
+            if (tem[it.id]) return;
+            cartao(g, 'data:image/jpeg;base64,' + it.mini, new Date(it.criado_em.replace(' ', 'T') + 'Z').toLocaleDateString(L),
+              function () { srv('pintura_ver', { id: it.id }).then(function (v) { if (v && v.ok) baixaUrl('data:image/jpeg;base64,' + v.img, (v.nome || 'boreal-pintura').replace(/\.png$/, '') + '.jpg'); }); },
+              function () { srv('pintura_apagar', { id: it.id }).then(lista); });
+          });
+          vazio();
         });
+      }
+      if (!db) { servidor(); return; }
+      db.transaction('p').objectStore('p').getAll().onsuccess = function (e) {
+        e.target.result.sort(function (x, y) { return y.id - x.id; }).forEach(function (it) {
+          if (it.srv) tem[it.srv] = 1;
+          cartao(g, URL.createObjectURL(it.th), new Date(it.id).toLocaleDateString(L),
+            function () { var u = URL.createObjectURL(it.fl); baixaUrl(u, it.nome); setTimeout(function () { URL.revokeObjectURL(u); }, 4000); },
+            function () { bdb(function (d2) { if (d2) d2.transaction('p', 'readwrite').objectStore('p').delete(it.id).onsuccess = function () { if (it.srv) srv('pintura_apagar', { id: it.srv }).then(lista); else lista(); }; }); });
+        });
+        servidor();
       };
     });
   }
