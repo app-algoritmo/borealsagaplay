@@ -33,13 +33,16 @@
   var T = TXL[L] || TXL.en;
 
   var TXF = {
-    pt: { foto: 'Esta hist\u00f3ria', niveis: ['F\u00e1cil', 'M\u00e9dio', 'Dif\u00edcil'], nivel: 'N\u00edvel', preparando: 'Preparando o desenho...', fotoerro: 'N\u00e3o consegui abrir a imagem desta hist\u00f3ria.', cn: 'Cor' },
-    en: { foto: 'This story', niveis: ['Easy', 'Medium', 'Hard'], nivel: 'Level', preparando: 'Preparing the picture...', fotoerro: 'I could not open this story\u2019s picture.', cn: 'Color' },
-    no: { foto: 'Denne historien', niveis: ['Lett', 'Middels', 'Vanskelig'], nivel: 'Niv\u00e5', preparando: 'Klargj\u00f8r bildet...', fotoerro: 'Jeg kunne ikke \u00e5pne bildet til denne historien.', cn: 'Farge' },
-    es: { foto: 'Esta historia', niveis: ['F\u00e1cil', 'Medio', 'Dif\u00edcil'], nivel: 'Nivel', preparando: 'Preparando el dibujo...', fotoerro: 'No pude abrir la imagen de esta historia.', cn: 'Color' }
+    pt: { foto: 'Esta hist\u00f3ria', niveis: ['Calmo', 'F\u00e1cil', 'M\u00e9dio', 'Dif\u00edcil'], nivel: 'N\u00edvel', preparando: 'Preparando o desenho...', fotoerro: 'N\u00e3o consegui abrir a imagem desta hist\u00f3ria.', cn: 'Cor', resp: 'Respirar', rt: ['Inspire devagar','Segure','Solte o ar devagar'], volt: 'Voltar a pintar', pals: ['Vivas','Aurora','Fiorde','Entardecer'], hq: 'Como voc\u00ea se sente agora?', hs: 'Opcional. Fica s\u00f3 neste aparelho.', hd: 'E agora, como voc\u00ea se sente?', ho: 'Obrigado por contar.', ha: 'Apagar meu registro', gal: 'Minhas pinturas', gv: 'Suas pinturas salvas aparecem aqui, s\u00f3 neste aparelho.', bx: 'Baixar', ex: 'Excluir', rp: 'Pausa para respirar' },
+    en: { foto: 'This story', niveis: ['Calm', 'Easy', 'Medium', 'Hard'], nivel: 'Level', preparando: 'Preparing the picture...', fotoerro: 'I could not open this story\u2019s picture.', cn: 'Color', resp: 'Breathe', rt: ['Breathe in slowly','Hold','Breathe out slowly'], volt: 'Back to painting', pals: ['Bright','Aurora','Fjord','Dusk'], hq: 'How do you feel right now?', hs: 'Optional. Stays only on this device.', hd: 'And now, how do you feel?', ho: 'Thank you for sharing.', ha: 'Delete my log', gal: 'My paintings', gv: 'Your saved paintings appear here, on this device only.', bx: 'Download', ex: 'Delete', rp: 'A pause to breathe' },
+    no: { foto: 'Denne historien', niveis: ['Rolig', 'Lett', 'Middels', 'Vanskelig'], nivel: 'Niv\u00e5', preparando: 'Klargj\u00f8r bildet...', fotoerro: 'Jeg kunne ikke \u00e5pne bildet til denne historien.', cn: 'Farge', resp: 'Pust', rt: ['Pust sakte inn','Hold','Pust sakte ut'], volt: 'Tilbake til maling', pals: ['Livlige','Nordlys','Fjord','Skumring'], hq: 'Hvordan har du det n\u00e5?', hs: 'Valgfritt. Blir kun p\u00e5 denne enheten.', hd: 'Og n\u00e5, hvordan har du det?', ho: 'Takk for at du delte.', ha: 'Slett loggen min', gal: 'Mine malerier', gv: 'Lagrede malerier vises her, bare p\u00e5 denne enheten.', bx: 'Last ned', ex: 'Slett', rp: 'En pause for \u00e5 puste' },
+    es: { foto: 'Esta historia', niveis: ['Calmo', 'F\u00e1cil', 'Medio', 'Dif\u00edcil'], nivel: 'Nivel', preparando: 'Preparando el dibujo...', fotoerro: 'No pude abrir la imagen de esta historia.', cn: 'Color', resp: 'Respirar', rt: ['Inspira despacio','Sost\u00e9n','Suelta el aire despacio'], volt: 'Volver a pintar', pals: ['Vivas','Aurora','Fiordo','Atardecer'], hq: '\u00bfC\u00f3mo te sientes ahora?', hs: 'Opcional. Se queda solo en este dispositivo.', hd: 'Y ahora, \u00bfc\u00f3mo te sientes?', ho: 'Gracias por contarlo.', ha: 'Borrar mi registro', gal: 'Mis pinturas', gv: 'Tus pinturas guardadas aparecen aqu\u00ed, solo en este dispositivo.', bx: 'Descargar', ex: 'Eliminar', rp: 'Una pausa para respirar' }
   };
   (function () { var x = TXF[L] || TXF.en, k; for (k in x) T[k] = x[k]; })();
   var COR = ['#E53935', '#FB8C00', '#FDD835', '#43A047', '#1E88E5', '#4FC3F7', '#8E24AA', '#EC407A', '#8D5A3C', '#90A4AE', '#FFF3D6', '#2D2A6E'];
+  var PALS = [COR.slice(), ['#7FD6B5', '#4FB3A5', '#8FE3F0', '#6FA8DC', '#9C8CE6', '#C7A8F0', '#F2A6D2', '#B8F0C8', '#D9F2A8', '#F7F3C2', '#FFFFFF', '#3B4A7A'], ['#A9D6E5', '#6BAED6', '#3E7CB1', '#2F5D8A', '#9DC3A6', '#5E8C7B', '#D8E2DC', '#EDE6D6', '#C9B79C', '#8A9BA8', '#F4F1EA', '#2E3A4A'], ['#F7B7A3', '#F4978E', '#F28482', '#F6BD60', '#F7D08A', '#EAC4D5', '#C8A2C8', '#9A8C98', '#FFE5D9', '#E8B4B8', '#FFF8EC', '#4A4E69']];
+  var PAL = 0;
+  function usaPal(i) { var k; PAL = i; for (k = 0; k < 12; k++) COR[k] = PALS[i][k]; }
 
   /* Desenhos: cada area = [numero da cor, forma SVG, (x, y do numero, opcional)]; "dec" = enfeites fixos */
   var DES = [
@@ -161,7 +164,7 @@
       FOTO = { url: a.href, nome: (q.get('n') || '').slice(0, 120), seg: {} }; did = -1;
     } catch (e) {}
   }
-  var NIV = [{ k: 7, min: 6500, rad: 3, esp: 1 }, { k: 10, min: 2800, rad: 2, esp: 1 }, { k: 14, min: 1100, rad: 2, esp: 0 }];
+  var NIV = [{ k: 5, min: 16000, rad: 4, esp: 1 }, { k: 7, min: 6500, rad: 3, esp: 1 }, { k: 10, min: 2800, rad: 2, esp: 1 }, { k: 14, min: 1100, rad: 2, esp: 0 }];
 
   function segmenta(img, nv) {
     var P = NIV[nv], W = 640, H = Math.max(160, Math.round(W * img.naturalHeight / img.naturalWidth)), n = W * H, k = P.k, i, j, it, x, y;
@@ -281,7 +284,8 @@
   }
 
   function montar() {
-    raiz.innerHTML = '';
+    raiz.innerHTML = ''; var pp = parseInt(ls('bt_at_pal'), 10); if (pp >= 0 && pp < PALS.length) usaPal(pp);
+    var hum = el('div', 'at-hum'); raiz.appendChild(hum); humorRender();
     var topo = el('div', 'at-modos'); topo.setAttribute('role', 'tablist');
     T.modos.forEach(function (n, i) { var b = el('button', 'at-modo'); b.type = 'button'; b.textContent = n; b.setAttribute('role', 'tab'); b.onclick = function () { modo = i; abrir(); }; topo.appendChild(b); });
     raiz.appendChild(topo);
@@ -292,6 +296,8 @@
     stage = el('div', 'at-stage'); raiz.appendChild(stage);
     progEl = el('p', 'at-prog'); raiz.appendChild(progEl);
     var pal = el('div', 'at-pal'); pal.setAttribute('role', 'group'); pal.setAttribute('aria-label', T.cores); raiz.appendChild(pal);
+    var pls = el('div', 'at-pals'); pls.setAttribute('role', 'group'); pls.setAttribute('aria-label', T.cores); raiz.appendChild(pls);
+    T.pals.forEach(function (n, i) { var b = el('button', 'at-btn'); b.type = 'button'; b.textContent = n; b.onclick = function () { usaPal(i); ls2('bt_at_pal', i); abrir(); }; pls.appendChild(b); });
     var pin = el('div', 'at-pin'); raiz.appendChild(pin);
     T.pincel.forEach(function (n, i) { var b = el('button', 'at-btn at-p' + i); b.type = 'button'; b.setAttribute('aria-label', n); b.innerHTML = '<i></i>'; b.onclick = function () { pincel = i; borracha = false; atualizaBarra(); }; pin.appendChild(b); });
     var bo = el('button', 'at-btn at-bor'); bo.type = 'button'; bo.textContent = T.borracha; bo.onclick = function () { borracha = !borracha; atualizaBarra(); }; pin.appendChild(bo);
@@ -299,6 +305,9 @@
     var bd = el('button', 'at-btn'); bd.type = 'button'; bd.textContent = T.desfazer; bd.onclick = desfazer; acoes.appendChild(bd);
     var bl = el('button', 'at-btn at-limpar'); bl.type = 'button'; bl.textContent = T.limpar; bl.onclick = limpar; acoes.appendChild(bl);
     var bs = el('button', 'at-btn at-ouro at-salvar'); bs.type = 'button'; bs.textContent = T.salvar; bs.onclick = salvar; acoes.appendChild(bs);
+    var br = el('button', 'at-btn at-resp-b'); br.type = 'button'; br.textContent = T.resp; br.onclick = respirar; acoes.appendChild(br);
+    var bg = el('button', 'at-btn at-gal-b'); bg.type = 'button'; bg.textContent = T.gal; bg.onclick = galeria; acoes.appendChild(bg);
+    var gp = el('div', 'at-gal'); gp.hidden = true; raiz.appendChild(gp);
     var ds = el('div', 'at-des'); ds.setAttribute('role', 'group'); ds.setAttribute('aria-label', T.desenho); raiz.appendChild(ds);
     if (FOTO) {
       var bf = el('button', 'at-th at-thf'); bf.type = 'button'; bf.setAttribute('aria-label', T.foto); bf.setAttribute('data-d', '-1');
@@ -314,7 +323,7 @@
     var pal = $('.at-pal'); pal.innerHTML = ''; var u = usadas(), cs = cores();
     cs.forEach(function (c, i) {
       if (modo === 2 && !u[i + 1]) return;
-      var b = el('button', 'at-sw'); b.type = 'button'; b.style.background = c; var nome = (foto() && modo === 2) ? T.cn + ' ' + (i + 1) : T.cor[i];
+      var b = el('button', 'at-sw'); b.type = 'button'; b.style.background = c; var nome = ((foto() && modo === 2) || PAL) ? T.cn + ' ' + (i + 1) : T.cor[i];
       b.setAttribute('aria-label', (i + 1) + ' ' + nome); b.setAttribute('title', nome);
       b.innerHTML = '<b>' + (i + 1) + '</b>'; b.onclick = function () { cor = i; borracha = false; atualizaBarra(); if (modo === 2) dica(i + 1); }; pal.appendChild(b);
     });
@@ -328,7 +337,8 @@
     $('.at-bor').setAttribute('aria-pressed', borracha ? 'true' : 'false');
     b = raiz.querySelectorAll('.at-th'); for (i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', (+b[i].getAttribute('data-d') === did) ? 'true' : 'false');
     b = raiz.querySelectorAll('.at-niv .at-btn'); for (i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', i === nivel ? 'true' : 'false');
-    $('.at-pin').hidden = modo !== 0; $('.at-niv').hidden = !foto();
+    $('.at-pin').hidden = modo !== 0; $('.at-niv').hidden = !foto(); $('.at-pals').hidden = (foto() && modo === 2);
+    b = raiz.querySelectorAll('.at-pals .at-btn'); for (i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', i === PAL ? 'true' : 'false');
     raiz.className = 'at at-modo' + modo;
   }
 
@@ -408,7 +418,7 @@
     if (modo !== 2) { progEl.textContent = ''; return; }
     var s = estado(), n = 0, k; for (k in s.f) { if (foto() && !SEG.rot[+k]) continue; n++; }
     progEl.textContent = T.progresso.replace('{a}', n).replace('{b}', total());
-    if (n === total()) msg(T.pronto);
+    if (n === total()) { msg(T.pronto); humorDepois(); }
   }
   function dica(n) {
     if (foto()) {
@@ -487,8 +497,88 @@
     confLimpar = 0; b.textContent = T.limpar; delete S[chave()]; abrir();
   }
 
+
+  /* --- bem-estar: humor (so neste aparelho), respiracao, galeria --- */
+  function ls2(k, v) { try { localStorage.setItem(k, String(v)); } catch (e) { } }
+  var HF = ['\uD83D\uDE1E', '\uD83D\uDE15', '\uD83D\uDE10', '\uD83D\uDE42', '\uD83D\uDE0A'], hfase = 0, hant = 0, hdep = 0;
+  function humorLog(v, f) {
+    var a = []; try { a = JSON.parse(localStorage.getItem('bt_at_humor') || '[]'); } catch (e) { }
+    a.push({ t: Date.now(), v: v, f: f }); if (a.length > 60) a = a.slice(-60); try { localStorage.setItem('bt_at_humor', JSON.stringify(a)); } catch (e) { }
+  }
+  function humorRender() {
+    var b = $('.at-hum'); if (!b) return; b.innerHTML = '';
+    var q = el('p', 'at-hq'), sub = el('p', 'at-hs'), fa = el('div', 'at-hf');
+    if (hfase === 2) { q.textContent = T.ho + '  ' + HF[hant - 1] + ' \u2192 ' + HF[hdep - 1]; b.appendChild(q); }
+    else if (hfase === 0 && hant) { q.textContent = T.ho; b.appendChild(q); }
+    else {
+      q.textContent = hfase === 1 ? T.hd : T.hq; b.appendChild(q); if (hfase === 0) { sub.textContent = T.hs; b.appendChild(sub); }
+      fa.setAttribute('role', 'group'); fa.setAttribute('aria-label', q.textContent);
+      HF.forEach(function (f, k) {
+        var x = el('button', 'at-hb'); x.type = 'button'; x.textContent = f; x.setAttribute('aria-label', String(k + 1) + '/5');
+        x.onclick = function () { humorLog(k + 1, hfase); if (hfase === 0) hant = k + 1; else { hdep = k + 1; hfase = 2; } humorRender(); }; fa.appendChild(x);
+      });
+      b.appendChild(fa);
+    }
+    var ap = el('button', 'at-link'); ap.type = 'button'; ap.textContent = T.ha; ap.onclick = function () { try { localStorage.removeItem('bt_at_humor'); } catch (e) { } hfase = 0; hant = 0; hdep = 0; humorRender(); }; b.appendChild(ap);
+  }
+  function humorDepois() { if (hant && hfase === 0) { hfase = 1; humorRender(); } }
+
+  var respT = [];
+  function respirar() {
+    var o = el('div', 'at-resp'), c = el('div', 'at-resp-c'), t = el('p', 'at-resp-t'), v = el('button', 'at-btn at-ouro at-resp-v'), cic = 0, red = false;
+    o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-label', T.rp);
+    try { red = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { }
+    v.type = 'button'; v.textContent = T.volt; o.appendChild(c); o.appendChild(t); o.appendChild(v); raiz.appendChild(o);
+    function fecha() { respT.forEach(clearTimeout); respT = []; o.remove(); document.removeEventListener('keydown', esc); }
+    function esc(e) { if (e.key === 'Escape') fecha(); }
+    document.addEventListener('keydown', esc); v.onclick = fecha; v.focus();
+    function agenda(f, ms) { respT.push(setTimeout(f, ms)); }
+    function ciclo() {
+      if (cic++ >= 5) { t.textContent = T.volt; return; }
+      t.textContent = T.rt[0]; if (!red) { c.style.transition = 'transform 4s ease-in-out'; c.style.transform = 'scale(1.7)'; }
+      agenda(function () { t.textContent = T.rt[1]; }, 4000);
+      agenda(function () { t.textContent = T.rt[2]; if (!red) { c.style.transition = 'transform 6s ease-in-out'; c.style.transform = 'scale(1)'; } }, 6000);
+      agenda(ciclo, 12000);
+    }
+    agenda(ciclo, 300);
+  }
+
+  function bdb(cb) {
+    try { var r = indexedDB.open('bt_atelie', 1); r.onupgradeneeded = function () { r.result.createObjectStore('p', { keyPath: 'id' }); }; r.onsuccess = function () { cb(r.result); }; r.onerror = function () { cb(null); }; } catch (e) { cb(null); }
+  }
+  function guardar(c, nome) {
+    try {
+      var t = document.createElement('canvas'); t.width = 480; t.height = Math.round(480 * c.height / c.width); t.getContext('2d').drawImage(c, 0, 0, t.width, t.height);
+      t.toBlob(function (th) { c.toBlob(function (fl) { bdb(function (db) {
+        if (!db) return; var st = db.transaction('p', 'readwrite').objectStore('p'); st.put({ id: Date.now(), nome: nome, th: th, fl: fl });
+        st.getAllKeys().onsuccess = function (e) { var ks = e.target.result.sort(function (a, b) { return a - b; }); while (ks.length > 40) st.delete(ks.shift()); };
+        var gp = $('.at-gal'); if (gp && !gp.hidden) setTimeout(lista, 300);
+      }); }, 'image/png'); }, 'image/jpeg', 0.8);
+    } catch (e) { }
+  }
+  function lista() {
+    var gp = $('.at-gal'); gp.innerHTML = '';
+    bdb(function (db) {
+      if (!db) { gp.textContent = T.gv; return; }
+      db.transaction('p').objectStore('p').getAll().onsuccess = function (e) {
+        var a = e.target.result.sort(function (x, y) { return y.id - x.id; }); gp.innerHTML = '';
+        if (!a.length) { var v = el('p', 'at-hs'); v.textContent = T.gv; gp.appendChild(v); return; }
+        var g = el('div', 'at-gg'); gp.appendChild(g);
+        a.forEach(function (it) {
+          var d = el('div', 'at-gi'), im = document.createElement('img'), cp = el('span'), bb = el('button', 'at-btn'), bx = el('button', 'at-btn');
+          im.src = URL.createObjectURL(it.th); im.alt = ''; cp.textContent = new Date(it.id).toLocaleDateString(L);
+          bb.type = 'button'; bb.textContent = T.bx; bb.onclick = function () { var u = URL.createObjectURL(it.fl), k = document.createElement('a'); k.href = u; k.download = it.nome; document.body.appendChild(k); k.click(); k.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 4000); };
+          bx.type = 'button'; bx.textContent = T.ex; bx.onclick = function () { bdb(function (d2) { if (d2) d2.transaction('p', 'readwrite').objectStore('p').delete(it.id).onsuccess = lista; }); };
+          d.appendChild(im); d.appendChild(cp); d.appendChild(bb); d.appendChild(bx); g.appendChild(d);
+        });
+      };
+    });
+  }
+  function galeria() { var gp = $('.at-gal'); gp.hidden = !gp.hidden; if (!gp.hidden) lista(); }
+
   /* --- salvar a imagem --- */
   function baixar(c, nome) {
+    guardar(c, nome); humorDepois();
     c.toBlob(function (b) { var u = URL.createObjectURL(b), a = document.createElement('a'); a.href = u; a.download = nome; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 4000); }, 'image/png');
   }
   function salvar() {
