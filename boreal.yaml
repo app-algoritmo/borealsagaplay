@@ -1200,6 +1200,7 @@ pt:
     ouvir_continuar: Continuar
     ouvir_parar: Parar
     compartilhar: Compartilhar
+    pintar: Pintar esta história
     abrir_historia: Ler a história
     jogar_cheia: Jogar em tela cheia
     ver_ar: Ver em 3D e AR
@@ -2371,6 +2372,7 @@ en:
     ouvir_continuar: Resume
     ouvir_parar: Stop
     compartilhar: Share
+    pintar: Paint this story
     abrir_historia: Read the story
     jogar_cheia: Play fullscreen
     ver_ar: View in 3D and AR
@@ -3542,6 +3544,7 @@ en:
     ouvir_continuar: Fortsett
     ouvir_parar: Stopp
     compartilhar: Del
+    pintar: Mal denne historien
     abrir_historia: Les historien
     jogar_cheia: Spill på hel skjerm
     ver_ar: Se i 3D og AR
@@ -4706,6 +4709,7 @@ es:
     ouvir_continuar: Continuar
     ouvir_parar: Detener
     compartilhar: Compartir
+    pintar: Pintar esta historia
     abrir_historia: Leer la historia
     jogar_cheia: Jugar a pantalla completa
     ver_ar: Ver en 3D y RA
