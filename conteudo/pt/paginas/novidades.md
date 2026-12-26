@@ -3,8 +3,16 @@ titulo: Novidades
 resumo: 'O que há de novo no Boreal Saga Play: jogos, histórias, idiomas e recursos. Atualizado a cada novidade.'
 olho: Novidades do Boreal Saga Play
 template: novidades
-atualizado: 24-12-2026
+atualizado: 26-12-2026
 itens:
+- id: linkedin
+  iso: '2026-12-26'
+  data: "26 de dezembro de 2026"
+  tag: "Redes sociais"
+  titulo: "Agora tamb\u00e9m no LinkedIn"
+  texto: "O Boreal Saga Play agora tamb\u00e9m tem p\u00e1gina no LinkedIn. Siga para acompanhar as novidades do site, do Clube e dos planos para escolas, bibliotecas e museus."
+  link: https://www.linkedin.com/showcase/borealsagaplay/
+  rotulo: "Seguir no LinkedIn"
 - id: twitter-x
   iso: '2026-12-24'
   data: "24 de dezembro de 2026"
