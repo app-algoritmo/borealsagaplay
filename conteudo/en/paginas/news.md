@@ -81,10 +81,10 @@ itens:
   iso: '2026-12-18'
   data: "December 18, 2026"
   tag: "Feature"
-  titulo: "Chat with Ratatoskr (beta)"
+  titulo: "Chat with the Squirrel (beta)"
   texto: "The squirrel of Yggdrasil now answers your questions about the stories, the games and the site. We are still fine-tuning: if he gets something wrong, let us know."
   link: /
-  rotulo: "Call Ratatoskr"
+  rotulo: "Call the Squirrel"
 - id: mapa-viking-novo
   iso: '2026-12-13'
   data: "December 13, 2026"

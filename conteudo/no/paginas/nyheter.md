@@ -81,10 +81,10 @@ itens:
   iso: '2026-12-18'
   data: "18. desember 2026"
   tag: "Funksjon"
-  titulo: "Snakk med Ratatoskr (beta)"
-  texto: "Ikornet i Yggdrasil svarer n\u00e5 p\u00e5 sp\u00f8rsm\u00e5l om historiene, spillene og nettstedet. Vi justerer fortsatt: svarer han feil, si fra."
+  titulo: "Snakk med Ekornet (beta)"
+  texto: "Ekornet i Yggdrasil svarer n\u00e5 p\u00e5 sp\u00f8rsm\u00e5l om historiene, spillene og nettstedet. Vi justerer fortsatt: svarer han feil, si fra."
   link: /no/
-  rotulo: "Kall p\u00e5 Ratatoskr"
+  rotulo: "Kall p\u00e5 Ekornet"
 - id: mapa-viking-novo
   iso: '2026-12-13'
   data: "13. desember 2026"

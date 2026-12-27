@@ -1,4 +1,4 @@
-/* Ratatoskr, o esquilo assistente do Boreal Saga Play.
+/* Esquilo, o assistente do Boreal Saga Play.
    Uso: <script src="/g/chat.js" defer data-api="..." data-lang="pt" data-planos="/pt/planos/"></script>
    As respostas entram como texto puro (textContent), nunca como HTML. */
 (function () {
@@ -12,30 +12,30 @@
   var SK = 'bt_alb_conta', HK = 'bt-chat-' + L;
 
   var T = {
-    pt: { abrir: 'Pergunte ao Ratatoskr', titulo: 'Ratatoskr', sub: 'O esquilo de Yggdrasil', fechar: 'Fechar', enviar: 'Enviar', novo: 'Nova conversa',
-      plac: 'Escreva a sua pergunta …', oi: 'Oi! Eu sou o Ratatoskr, o esquilo que corre pela árvore Yggdrasil. Pergunte sobre as histórias, os mitos e a Era Viking do site!',
+    pt: { abrir: 'Pergunte ao Esquilo', titulo: 'Esquilo', sub: 'O esquilo de Yggdrasil', fechar: 'Fechar', enviar: 'Enviar', novo: 'Nova conversa',
+      plac: 'Escreva a sua pergunta …', oi: 'Oi! Eu sou o Esquilo, que corre pela árvore Yggdrasil. Pergunte sobre as histórias, os mitos e a Era Viking do site!',
       sug: ['Quais histórias falam de Thor?', 'O que é o Clube Boreal?', 'Como faço o meu retrato viking?'],
       info: 'Assistente virtual do site. Pode errar. Não escreva dados pessoais.', pens: 'Procurando nas histórias …',
       resta: 'Perguntas de hoje: {r} de {l}', fim: 'Você usou as {l} perguntas de hoje. Membros do Clube Boreal têm até 100 por dia.', fimm: 'Você usou as perguntas de hoje. Volte amanhã!',
-      clube: 'Conhecer o Clube', ler: 'Leia também', erro: 'Desculpe, algo deu errado. Tente de novo daqui a pouco.', off: 'O Ratatoskr está descansando agora. Tente mais tarde.', global: 'O Ratatoskr recebeu muitas perguntas hoje. Volte amanhã!' },
-    en: { abrir: 'Ask Ratatoskr', titulo: 'Ratatoskr', sub: 'The squirrel of Yggdrasil', fechar: 'Close', enviar: 'Send', novo: 'New chat',
-      plac: 'Type your question …', oi: 'Hi! I am Ratatoskr, the squirrel who runs up and down the tree Yggdrasil. Ask about the stories, myths and Viking Age on this site!',
+      clube: 'Conhecer o Clube', ler: 'Leia também', erro: 'Desculpe, algo deu errado. Tente de novo daqui a pouco.', off: 'O Esquilo está descansando agora. Tente mais tarde.', global: 'O Esquilo recebeu muitas perguntas hoje. Volte amanhã!' },
+    en: { abrir: 'Ask the Squirrel', titulo: 'Squirrel', sub: 'The squirrel of Yggdrasil', fechar: 'Close', enviar: 'Send', novo: 'New chat',
+      plac: 'Type your question …', oi: 'Hi! I am the Squirrel, who runs up and down the tree Yggdrasil. Ask about the stories, myths and Viking Age on this site!',
       sug: ['Which stories are about Thor?', 'What is the Boreal Club?', 'How do I make my Viking portrait?'],
       info: 'Virtual assistant of the site. It can make mistakes. Do not type personal data.', pens: 'Searching the stories …',
       resta: 'Questions today: {r} of {l}', fim: 'You have used your {l} questions for today. Boreal Club members get up to 100 a day.', fimm: 'You have used today\'s questions. Come back tomorrow!',
-      clube: 'Discover the Club', ler: 'Read also', erro: 'Sorry, something went wrong. Please try again in a moment.', off: 'Ratatoskr is resting right now. Try again later.', global: 'Ratatoskr got a lot of questions today. Come back tomorrow!' },
-    no: { abrir: 'Spør Ratatoskr', titulo: 'Ratatoskr', sub: 'Ekornet i Yggdrasil', fechar: 'Lukk', enviar: 'Send', novo: 'Ny samtale',
-      plac: 'Skriv spørsmålet ditt …', oi: 'Hei! Jeg er Ratatoskr, ekornet som løper opp og ned verdenstreet Yggdrasil. Spør om historiene, mytene og vikingtiden på nettstedet!',
+      clube: 'Discover the Club', ler: 'Read also', erro: 'Sorry, something went wrong. Please try again in a moment.', off: 'The Squirrel is resting right now. Try again later.', global: 'The Squirrel got a lot of questions today. Come back tomorrow!' },
+    no: { abrir: 'Spør Ekornet', titulo: 'Ekornet', sub: 'Ekornet i Yggdrasil', fechar: 'Lukk', enviar: 'Send', novo: 'Ny samtale',
+      plac: 'Skriv spørsmålet ditt …', oi: 'Hei! Jeg er Ekornet, som løper opp og ned verdenstreet Yggdrasil. Spør om historiene, mytene og vikingtiden på nettstedet!',
       sug: ['Hvilke historier handler om Thor?', 'Hva er Boreal-klubben?', 'Hvordan lager jeg vikingportrettet mitt?'],
       info: 'Virtuell assistent for nettstedet. Den kan ta feil. Ikke skriv personopplysninger.', pens: 'Leter i historiene …',
       resta: 'Spørsmål i dag: {r} av {l}', fim: 'Du har brukt de {l} spørsmålene dine i dag. Medlemmer av Boreal-klubben får opptil 100 om dagen.', fimm: 'Du har brukt dagens spørsmål. Kom tilbake i morgen!',
-      clube: 'Bli kjent med klubben', ler: 'Les også', erro: 'Beklager, noe gikk galt. Prøv igjen om litt.', off: 'Ratatoskr hviler akkurat nå. Prøv igjen senere.', global: 'Ratatoskr har fått mange spørsmål i dag. Kom tilbake i morgen!' },
-    es: { abrir: 'Pregunta a Ratatoskr', titulo: 'Ratatoskr', sub: 'La ardilla de Yggdrasil', fechar: 'Cerrar', enviar: 'Enviar', novo: 'Nueva conversación',
-      plac: 'Escribe tu pregunta …', oi: '¡Hola! Soy Ratatoskr, la ardilla que corre por el árbol Yggdrasil. ¡Pregunta por las historias, los mitos y la Era Vikinga del sitio!',
+      clube: 'Bli kjent med klubben', ler: 'Les også', erro: 'Beklager, noe gikk galt. Prøv igjen om litt.', off: 'Ekornet hviler akkurat nå. Prøv igjen senere.', global: 'Ekornet har fått mange spørsmål i dag. Kom tilbake i morgen!' },
+    es: { abrir: 'Pregunta a la Ardilla', titulo: 'Ardilla', sub: 'La ardilla de Yggdrasil', fechar: 'Cerrar', enviar: 'Enviar', novo: 'Nueva conversación',
+      plac: 'Escribe tu pregunta …', oi: '¡Hola! Soy la Ardilla, que corre por el árbol Yggdrasil. ¡Pregunta por las historias, los mitos y la Era Vikinga del sitio!',
       sug: ['¿Qué historias hablan de Thor?', '¿Qué es el Club Boreal?', '¿Cómo hago mi retrato vikingo?'],
       info: 'Asistente virtual del sitio. Puede equivocarse. No escribas datos personales.', pens: 'Buscando en las historias …',
       resta: 'Preguntas de hoy: {r} de {l}', fim: 'Has usado tus {l} preguntas de hoy. Los miembros del Club Boreal tienen hasta 100 al día.', fimm: 'Has usado las preguntas de hoy. ¡Vuelve mañana!',
-      clube: 'Conocer el Club', ler: 'Lee también', erro: 'Perdona, algo salió mal. Inténtalo de nuevo en un momento.', off: 'Ratatoskr está descansando ahora. Inténtalo más tarde.', global: 'Ratatoskr ha recibido muchas preguntas hoy. ¡Vuelve mañana!' }
+      clube: 'Conocer el Club', ler: 'Lee también', erro: 'Perdona, algo salió mal. Inténtalo de nuevo en un momento.', off: 'La Ardilla está descansando ahora. Inténtalo más tarde.', global: 'La Ardilla ha recibido muchas preguntas hoy. ¡Vuelve mañana!' }
   };
   var X = T[L] || T.pt;
 

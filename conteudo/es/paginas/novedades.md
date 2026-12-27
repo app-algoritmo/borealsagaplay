@@ -81,10 +81,10 @@ itens:
   iso: '2026-12-18'
   data: "18 de diciembre de 2026"
   tag: "Funci\u00f3n"
-  titulo: "Habla con Ratatoskr (beta)"
+  titulo: "Habla con la Ardilla (beta)"
   texto: "La ardilla de Yggdrasil ya responde tus preguntas sobre las historias, los juegos y el sitio. Seguimos ajustando: si se equivoca, av\u00edsanos."
   link: /es/
-  rotulo: "Llamar a Ratatoskr"
+  rotulo: "Llamar a la Ardilla"
 - id: mapa-viking-novo
   iso: '2026-12-13'
   data: "13 de diciembre de 2026"

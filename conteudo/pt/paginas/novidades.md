@@ -81,10 +81,10 @@ itens:
   iso: '2026-12-18'
   data: "18 de dezembro de 2026"
   tag: "Recurso"
-  titulo: "Converse com o Ratatoskr (beta)"
+  titulo: "Converse com o Esquilo (beta)"
   texto: "O esquilo de Yggdrasil agora responde suas perguntas sobre as hist\u00f3rias, os jogos e o site. Ainda estamos ajustando: se ele errar, conte para n\u00f3s."
   link: /pt/
-  rotulo: "Chamar o Ratatoskr"
+  rotulo: "Chamar o Esquilo"
 - id: mapa-viking-novo
   iso: '2026-12-13'
   data: "13 de dezembro de 2026"
