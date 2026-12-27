@@ -33,12 +33,12 @@
   var T = TXL[L] || TXL.en;
 
   var TXF = {
-    pt: { foto: 'Esta hist\u00f3ria', niveis: ['Calmo', 'F\u00e1cil', 'M\u00e9dio', 'Dif\u00edcil'], nivel: 'N\u00edvel', preparando: 'Preparando o desenho...', fotoerro: 'N\u00e3o consegui abrir a imagem desta hist\u00f3ria.', cn: 'Cor', resp: 'Respirar', rt: ['Inspire devagar','Segure','Solte o ar devagar'], volt: 'Voltar a pintar', pals: ['Vivas','Aurora','Fiorde','Entardecer'], hq: 'Como voc\u00ea se sente agora?', hs: 'Opcional. Fica s\u00f3 neste aparelho.', hd: 'E agora, como voc\u00ea se sente?', ho: 'Obrigado por contar.', ha: 'Apagar meu registro', gal: 'Minhas pinturas', gv: 'Suas pinturas salvas aparecem aqui e ficam na sua conta do Clube.', bx: 'Baixar', ex: 'Excluir', rp: 'Pausa para respirar', ver: 'Ver ilustra\u00e7\u00e3o', verp: 'Ver minha pintura' },
-    en: { foto: 'This story', niveis: ['Calm', 'Easy', 'Medium', 'Hard'], nivel: 'Level', preparando: 'Preparing the picture...', fotoerro: 'I could not open this story\u2019s picture.', cn: 'Color', resp: 'Breathe', rt: ['Breathe in slowly','Hold','Breathe out slowly'], volt: 'Back to painting', pals: ['Bright','Aurora','Fjord','Dusk'], hq: 'How do you feel right now?', hs: 'Optional. Stays only on this device.', hd: 'And now, how do you feel?', ho: 'Thank you for sharing.', ha: 'Delete my log', gal: 'My paintings', gv: 'Your saved paintings appear here and stay in your Club account.', bx: 'Download', ex: 'Delete', rp: 'A pause to breathe', ver: 'View illustration', verp: 'View my painting' },
-    no: { foto: 'Denne historien', niveis: ['Rolig', 'Lett', 'Middels', 'Vanskelig'], nivel: 'Niv\u00e5', preparando: 'Klargj\u00f8r bildet...', fotoerro: 'Jeg kunne ikke \u00e5pne bildet til denne historien.', cn: 'Farge', resp: 'Pust', rt: ['Pust sakte inn','Hold','Pust sakte ut'], volt: 'Tilbake til maling', pals: ['Livlige','Nordlys','Fjord','Skumring'], hq: 'Hvordan har du det n\u00e5?', hs: 'Valgfritt. Blir kun p\u00e5 denne enheten.', hd: 'Og n\u00e5, hvordan har du det?', ho: 'Takk for at du delte.', ha: 'Slett loggen min', gal: 'Mine malerier', gv: 'Lagrede malerier vises her og ligger i klubbkontoen din.', bx: 'Last ned', ex: 'Slett', rp: 'En pause for \u00e5 puste', ver: 'Se illustrasjonen', verp: 'Se maleriet mitt' },
-    es: { foto: 'Esta historia', niveis: ['Calmo', 'F\u00e1cil', 'Medio', 'Dif\u00edcil'], nivel: 'Nivel', preparando: 'Preparando el dibujo...', fotoerro: 'No pude abrir la imagen de esta historia.', cn: 'Color', resp: 'Respirar', rt: ['Inspira despacio','Sost\u00e9n','Suelta el aire despacio'], volt: 'Volver a pintar', pals: ['Vivas','Aurora','Fiordo','Atardecer'], hq: '\u00bfC\u00f3mo te sientes ahora?', hs: 'Opcional. Se queda solo en este dispositivo.', hd: 'Y ahora, \u00bfc\u00f3mo te sientes?', ho: 'Gracias por contarlo.', ha: 'Borrar mi registro', gal: 'Mis pinturas', gv: 'Tus pinturas guardadas aparecen aqu\u00ed y quedan en tu cuenta del Club.', bx: 'Descargar', ex: 'Eliminar', rp: 'Una pausa para respirar', ver: 'Ver ilustraci\u00f3n', verp: 'Ver mi pintura' }
+    pt: { foto: 'Esta hist\u00f3ria', niveis: ['Calmo', 'F\u00e1cil', 'M\u00e9dio', 'Dif\u00edcil'], nivel: 'N\u00edvel', preparando: 'Preparando o desenho...', fotoerro: 'N\u00e3o consegui abrir a imagem desta hist\u00f3ria.', cn: 'Cor', resp: 'Respirar', rt: ['Inspire devagar','Segure','Solte o ar devagar'], volt: 'Voltar a pintar', pals: ['Vivas','Aurora','Fiorde','Entardecer'], hq: 'Como voc\u00ea se sente agora?', hs: 'Opcional. Fica s\u00f3 neste aparelho.', hd: 'E agora, como voc\u00ea se sente?', ho: 'Obrigado por contar.', ha: 'Apagar meu registro', gal: 'Minhas pinturas', gv: 'Suas pinturas salvas aparecem aqui e ficam na sua conta do Clube.', bx: 'Baixar', ex: 'Excluir', rp: 'Pausa para respirar', ver: 'Ver ilustra\u00e7\u00e3o', verp: 'Ver minha pintura', gh: 'Galeria de hist\u00f3rias', gtd: 'Todas', gbusca: 'Buscar hist\u00f3ria', gsurp: 'Surpreenda-me', gdia: 'Desenho do dia', gmais: 'Ver mais', gvazio: 'Nenhuma hist\u00f3ria encontrada.', reinos: ['Mitos e Deuses','Sagas e Reis','Era Viking','Contos e Folclore'], espl: 'Espelho', esp0: 'Sem', mand: 'Mandala' },
+    en: { foto: 'This story', niveis: ['Calm', 'Easy', 'Medium', 'Hard'], nivel: 'Level', preparando: 'Preparing the picture...', fotoerro: 'I could not open this story\u2019s picture.', cn: 'Color', resp: 'Breathe', rt: ['Breathe in slowly','Hold','Breathe out slowly'], volt: 'Back to painting', pals: ['Bright','Aurora','Fjord','Dusk'], hq: 'How do you feel right now?', hs: 'Optional. Stays only on this device.', hd: 'And now, how do you feel?', ho: 'Thank you for sharing.', ha: 'Delete my log', gal: 'My paintings', gv: 'Your saved paintings appear here and stay in your Club account.', bx: 'Download', ex: 'Delete', rp: 'A pause to breathe', ver: 'View illustration', verp: 'View my painting', gh: 'Story gallery', gtd: 'All', gbusca: 'Search a story', gsurp: 'Surprise me', gdia: 'Drawing of the day', gmais: 'Show more', gvazio: 'No story found.', reinos: ['Myths and Gods','Sagas and Kings','Viking Age','Tales and Folklore'], espl: 'Mirror', esp0: 'Off', mand: 'Mandala' },
+    no: { foto: 'Denne historien', niveis: ['Rolig', 'Lett', 'Middels', 'Vanskelig'], nivel: 'Niv\u00e5', preparando: 'Klargj\u00f8r bildet...', fotoerro: 'Jeg kunne ikke \u00e5pne bildet til denne historien.', cn: 'Farge', resp: 'Pust', rt: ['Pust sakte inn','Hold','Pust sakte ut'], volt: 'Tilbake til maling', pals: ['Livlige','Nordlys','Fjord','Skumring'], hq: 'Hvordan har du det n\u00e5?', hs: 'Valgfritt. Blir kun p\u00e5 denne enheten.', hd: 'Og n\u00e5, hvordan har du det?', ho: 'Takk for at du delte.', ha: 'Slett loggen min', gal: 'Mine malerier', gv: 'Lagrede malerier vises her og ligger i klubbkontoen din.', bx: 'Last ned', ex: 'Slett', rp: 'En pause for \u00e5 puste', ver: 'Se illustrasjonen', verp: 'Se maleriet mitt', gh: 'Historiegalleri', gtd: 'Alle', gbusca: 'S\u00f8k etter en historie', gsurp: 'Overrask meg', gdia: 'Dagens tegning', gmais: 'Vis flere', gvazio: 'Fant ingen historie.', reinos: ['Myter og guder','Sagaer og konger','Vikingtiden','Eventyr og folketro'], espl: 'Speil', esp0: 'Av', mand: 'Mandala' },
+    es: { foto: 'Esta historia', niveis: ['Calmo', 'F\u00e1cil', 'Medio', 'Dif\u00edcil'], nivel: 'Nivel', preparando: 'Preparando el dibujo...', fotoerro: 'No pude abrir la imagen de esta historia.', cn: 'Color', resp: 'Respirar', rt: ['Inspira despacio','Sost\u00e9n','Suelta el aire despacio'], volt: 'Volver a pintar', pals: ['Vivas','Aurora','Fiordo','Atardecer'], hq: '\u00bfC\u00f3mo te sientes ahora?', hs: 'Opcional. Se queda solo en este dispositivo.', hd: 'Y ahora, \u00bfc\u00f3mo te sientes?', ho: 'Gracias por contarlo.', ha: 'Borrar mi registro', gal: 'Mis pinturas', gv: 'Tus pinturas guardadas aparecen aqu\u00ed y quedan en tu cuenta del Club.', bx: 'Descargar', ex: 'Eliminar', rp: 'Una pausa para respirar', ver: 'Ver ilustraci\u00f3n', verp: 'Ver mi pintura', gh: 'Galer\u00eda de historias', gtd: 'Todas', gbusca: 'Buscar una historia', gsurp: 'Sorpr\u00e9ndeme', gdia: 'Dibujo del d\u00eda', gmais: 'Ver m\u00e1s', gvazio: 'No se encontr\u00f3 ninguna historia.', reinos: ['Mitos y dioses','Sagas y reyes','Era vikinga','Cuentos y folclore'], espl: 'Espejo', esp0: 'No', mand: 'Mandala' }
   };
-  (function () { var x = TXF[L] || TXF.en, k; for (k in x) T[k] = x[k]; })();
+  (function () { var x = TXF[L] || TXF.en, k; for (k in x) T[k] = x[k]; T.des.mandala = T.mand; })();
   var COR = ['#E53935', '#FB8C00', '#FDD835', '#43A047', '#1E88E5', '#4FC3F7', '#8E24AA', '#EC407A', '#8D5A3C', '#90A4AE', '#FFF3D6', '#2D2A6E'];
   var PALS = [COR.slice(), ['#7FD6B5', '#4FB3A5', '#8FE3F0', '#6FA8DC', '#9C8CE6', '#C7A8F0', '#F2A6D2', '#B8F0C8', '#D9F2A8', '#F7F3C2', '#FFFFFF', '#3B4A7A'], ['#A9D6E5', '#6BAED6', '#3E7CB1', '#2F5D8A', '#9DC3A6', '#5E8C7B', '#D8E2DC', '#EDE6D6', '#C9B79C', '#8A9BA8', '#F4F1EA', '#2E3A4A'], ['#F7B7A3', '#F4978E', '#F28482', '#F6BD60', '#F7D08A', '#EAC4D5', '#C8A2C8', '#9A8C98', '#FFE5D9', '#E8B4B8', '#FFF8EC', '#4A4E69']];
   var PAL = 0;
@@ -350,6 +350,9 @@
     var pal = el('div', 'at-pal'); pal.setAttribute('role', 'group'); pal.setAttribute('aria-label', T.cores); raiz.appendChild(pal);
     var pls = el('div', 'at-pals'); pls.setAttribute('role', 'group'); pls.setAttribute('aria-label', T.cores); raiz.appendChild(pls);
     T.pals.forEach(function (n, i) { var b = el('button', 'at-btn'); b.type = 'button'; b.textContent = n; b.onclick = function () { usaPal(i); ls2('bt_at_pal', i); abrir(); }; pls.appendChild(b); });
+    var es = el('div', 'at-esp'); es.setAttribute('role', 'group'); es.setAttribute('aria-label', T.espl); raiz.appendChild(es);
+    var el0 = el('span', 'at-esp-l'); el0.textContent = T.espl; es.appendChild(el0);
+    [0, 4, 6, 8].forEach(function (v) { var b = el('button', 'at-btn'); b.type = 'button'; b.setAttribute('data-v', v); b.textContent = v ? String(v) : T.esp0; b.onclick = function () { esp = v; ls2('bt_at_esp', v); atualizaBarra(); }; es.appendChild(b); });
     var pin = el('div', 'at-pin'); raiz.appendChild(pin);
     T.pincel.forEach(function (n, i) { var b = el('button', 'at-btn at-p' + i); b.type = 'button'; b.setAttribute('aria-label', n); b.innerHTML = '<i></i>'; b.onclick = function () { pincel = i; borracha = false; atualizaBarra(); }; pin.appendChild(b); });
     var bo = el('button', 'at-btn at-bor'); bo.type = 'button'; bo.textContent = T.borracha; bo.onclick = function () { borracha = !borracha; atualizaBarra(); }; pin.appendChild(bo);
@@ -360,14 +363,16 @@
     var bm = el('button', 'at-btn at-mod'); bm.type = 'button'; bm.textContent = T.ver; bm.onclick = function () { var r = stage.querySelector('.at-rev'); if (r) revelar(!r.classList.contains('on')); }; acoes.appendChild(bm);
     var br = el('button', 'at-btn at-resp-b'); br.type = 'button'; br.textContent = T.resp; br.onclick = respirar; acoes.appendChild(br);
     var bg = el('button', 'at-btn at-gal-b'); bg.type = 'button'; bg.textContent = T.gal; bg.onclick = galeria; acoes.appendChild(bg);
+    var bh = el('button', 'at-btn at-gh-btn'); bh.type = 'button'; bh.textContent = T.gh; bh.onclick = galeriaH; acoes.appendChild(bh);
     var gp = el('div', 'at-gal'); gp.hidden = true; raiz.appendChild(gp);
+    var hp = el('div', 'at-gal at-gh'); hp.hidden = true; raiz.appendChild(hp);
     var ds = el('div', 'at-des'); ds.setAttribute('role', 'group'); ds.setAttribute('aria-label', T.desenho); raiz.appendChild(ds);
     if (FOTO) {
       var bf = el('button', 'at-th at-thf'); bf.type = 'button'; bf.setAttribute('aria-label', T.foto); bf.setAttribute('data-d', '-1');
       var fi = document.createElement('img'); fi.src = FOTO.url; fi.alt = ''; bf.appendChild(fi); var fs = el('span'); fs.textContent = FOTO.nome || T.foto; bf.appendChild(fs);
       bf.onclick = function () { did = -1; abrir(); }; ds.appendChild(bf);
     }
-    DES.forEach(function (d, i) { var b = el('button', 'at-th'); b.type = 'button'; b.setAttribute('aria-label', T.des[d.id]); b.setAttribute('data-d', i); b.innerHTML = marcacao(d, false) + '<span></span>'; b.lastChild.textContent = T.des[d.id]; b.onclick = function () { did = i; abrir(); }; ds.appendChild(b); });
+    DES.forEach(function (d, i) { var b = el('button', 'at-th'); b.type = 'button'; b.setAttribute('aria-label', T.des[d.id]); b.setAttribute('data-d', i); b.innerHTML = marcacao(d, false) + '<span></span>'; b.lastChild.textContent = T.des[d.id]; b.onclick = function () { if (d.id === 'mandala' && did === i) { MSEED += 7; DES[i] = gerarMandala(MSEED); delete S['0:' + i]; delete S['1:' + i]; delete S['2:' + i]; b.innerHTML = marcacao(DES[i], false) + '<span></span>'; b.lastChild.textContent = T.des.mandala; } did = i; abrir(); }; ds.appendChild(b); });
     abrir();
   }
 
@@ -390,7 +395,8 @@
     $('.at-bor').setAttribute('aria-pressed', borracha ? 'true' : 'false');
     b = raiz.querySelectorAll('.at-th'); for (i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', (+b[i].getAttribute('data-d') === did) ? 'true' : 'false');
     b = raiz.querySelectorAll('.at-niv .at-btn'); for (i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', i === nivel ? 'true' : 'false');
-    $('.at-pin').hidden = modo !== 0; $('.at-niv').hidden = !foto(); $('.at-mod').hidden = !foto(); $('.at-pals').hidden = (foto() && modo === 2);
+    $('.at-pin').hidden = modo !== 0; $('.at-esp').hidden = modo !== 0;
+    b = raiz.querySelectorAll('.at-esp .at-btn'); for (i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', +b[i].getAttribute('data-v') === esp ? 'true' : 'false'); $('.at-niv').hidden = !foto(); $('.at-mod').hidden = !foto(); $('.at-pals').hidden = (foto() && modo === 2);
     b = raiz.querySelectorAll('.at-pals .at-btn'); for (i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', i === PAL ? 'true' : 'false');
     raiz.className = 'at at-modo' + modo;
   }
@@ -427,6 +433,14 @@
 
   /* --- pintar livre --- */
   function traco(t) {
+    if (!t.m || t.m < 2) { tracoBase(t); return; }
+    var k, mi;
+    for (k = 0; k < t.m; k++) for (mi = 0; mi < 2; mi++) {
+      ctx.save(); if (mi) { ctx.translate(CW, 0); ctx.scale(-1, 1); }
+      ctx.translate(CW / 2, CH / 2); ctx.rotate(2 * Math.PI * k / t.m); ctx.translate(-CW / 2, -CH / 2); tracoBase(t); ctx.restore();
+    }
+  }
+  function tracoBase(t) {
     var p = t.p; if (!p.length) return;
     ctx.save(); ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.globalCompositeOperation = t.e ? 'destination-out' : 'source-over'; ctx.strokeStyle = t.c; ctx.fillStyle = t.c;
     if (p.length === 1) { ctx.beginPath(); ctx.arc(p[0][0], p[0][1], t.w * (p[0][2] || 1) / 2, 0, 6.2832); ctx.fill(); }
@@ -440,12 +454,12 @@
     cv.addEventListener('pointerdown', function (e) {
       if (e.pointerType === 'pen') ultimaCaneta = Date.now(); else if (e.pointerType === 'touch' && Date.now() - ultimaCaneta < 1500) return;
       if (ativo !== null) return; if (e.button > 0) return; ativo = e.pointerId; try { cv.setPointerCapture(e.pointerId); } catch (x) {}
-      e.preventDefault(); cur = { c: COR[cor], w: TAM[pincel], e: borracha ? 1 : 0, p: [pt(e)] }; estado().tr.push(cur); traco(cur);
+      e.preventDefault(); cur = { c: COR[cor], w: TAM[pincel], e: borracha ? 1 : 0, m: esp, p: [pt(e)] }; estado().tr.push(cur); traco(cur);
     });
     cv.addEventListener('pointermove', function (e) {
       if (e.pointerId !== ativo || !cur) return; if (e.pointerType === 'pen') ultimaCaneta = Date.now();
       var ev = e.getCoalescedEvents ? e.getCoalescedEvents() : [e]; if (!ev.length) ev = [e];
-      for (var i = 0; i < ev.length; i++) { var q = pt(ev[i]), n = cur.p.length; cur.p.push(q); var s = { c: cur.c, w: cur.w, e: cur.e, p: [cur.p[n - 1], q] }; traco(s); }
+      for (var i = 0; i < ev.length; i++) { var q = pt(ev[i]), n = cur.p.length; cur.p.push(q); var s = { c: cur.c, w: cur.w, e: cur.e, m: cur.m, p: [cur.p[n - 1], q] }; traco(s); }
     });
     function fim(e) { if (e.pointerId === ativo) { ativo = null; cur = null; } }
     cv.addEventListener('pointerup', fim); cv.addEventListener('pointercancel', fim); cv.addEventListener('lostpointercapture', fim);
@@ -551,6 +565,73 @@
     confLimpar = 0; b.textContent = T.limpar; delete S[chave()]; abrir();
   }
 
+
+  /* --- mandalas (geradas na hora) --- */
+  function rng(seed) { return function () { seed = (seed * 1103515245 + 12345) & 0x7fffffff; return seed / 0x7fffffff; }; }
+  function pP(r, a) { return (400 + r * Math.cos(a)).toFixed(1) + ' ' + (300 + r * Math.sin(a)).toFixed(1); }
+  function setorP(r0, r1, a0, a1) { return '<path d="M' + pP(r0, a0) + 'L' + pP(r1, a0) + 'A' + r1 + ' ' + r1 + ' 0 0 1 ' + pP(r1, a1) + 'L' + pP(r0, a1) + 'A' + r0 + ' ' + r0 + ' 0 0 0 ' + pP(r0, a0) + 'Z"/>'; }
+  function petalaP(r0, r1, am, hw) { var rc = (r0 + r1) / 2; return '<path d="M' + pP(r0, am) + 'Q' + pP(rc * 1.12, am - hw) + ' ' + pP(r1, am) + 'Q' + pP(rc * 1.12, am + hw) + ' ' + pP(r0, am) + 'Z"/>'; }
+  function gerarMandala(seed) {
+    var R = rng(seed), N = [6, 8, 10][Math.floor(R() * 3)], base = Math.floor(R() * 12), passo = 1 + Math.floor(R() * 5), fa = 2 * Math.PI / N, A = [], i, k;
+    function cn(k2, i2) { return ((base + k2 * passo + (i2 % 2) * 3) % 12) + 1; }
+    A.push([cn(0, 0), '<circle cx="400" cy="300" r="48"/>', 400, 300]);
+    var an = [[48, 108, 0], [108, 168, 1], [168, 228, 0], [228, 288, 1]];
+    for (k = 0; k < an.length; k++) {
+      var r0 = an[k][0], r1 = an[k][1], rm = (r0 + r1) / 2;
+      for (i = 0; i < N; i++) { var a0 = i * fa - Math.PI / 2, a1 = a0 + fa, am = (a0 + a1) / 2; A.push([cn(k + 1, i), setorP(r0, r1, a0, a1), +(400 + rm * Math.cos(am)).toFixed(1), +(300 + rm * Math.sin(am)).toFixed(1)]); }
+      if (an[k][2]) for (i = 0; i < N; i++) { var b0 = i * fa - Math.PI / 2, bm = b0 + fa / 2; A.push([cn(k + 5, i + 1), petalaP(r0 + 6, r1 - 6, bm, fa * 0.42), +(400 + rm * Math.cos(bm)).toFixed(1), +(300 + rm * Math.sin(bm)).toFixed(1)]); }
+    }
+    return { id: 'mandala', a: A, d: [] };
+  }
+  var MSEED = 3;
+  DES.push(gerarMandala(MSEED));
+
+  /* --- galeria de historias (as ilustracoes do site) --- */
+  var CATAL = null;
+  function catalogo(cb) {
+    if (CATAL) { cb(CATAL); return; }
+    function pronto() { var c = window.BT_CAT; CATAL = (c && c.itens ? c.itens : []).filter(function (x) { return x.m && x.t; }); cb(CATAL); }
+    if (window.BT_CAT) { pronto(); return; }
+    var sc = document.createElement('script'); sc.src = '/g/catalogo-' + L + '.js?v=1'; sc.onload = pronto; sc.onerror = function () { CATAL = []; cb(CATAL); };
+    document.head.appendChild(sc);
+  }
+  function abrirFoto(url, nome) {
+    try { var a = new URL(url, location.href); if (a.origin !== location.origin) return; FOTO = { url: a.href, nome: String(nome || '').slice(0, 120), seg: {} }; } catch (e) { return; }
+    did = -1; if (modo === 0) modo = 1; montar(); try { stage.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) { }
+  }
+  var GREINO = 0, GBUSCA = '', GMAX = 24;
+  function galeriaH() {
+    var p = $('.at-gh'); p.hidden = !p.hidden; if (p.hidden) return;
+    p.innerHTML = ''; var msgc = el('p', 'at-hs'); msgc.textContent = '\u2026'; p.appendChild(msgc);
+    catalogo(function (cat) { msgc.remove(); desenhaH(p, cat); });
+  }
+  function desenhaH(p, cat) {
+    var topo = el('div', 'at-gh-t'), tabs = el('div', 'at-gh-tabs'), grade = el('div', 'at-gg at-gh-g'), mais = el('button', 'at-btn at-gh-m');
+    var nomes = [T.gtd].concat(T.reinos);
+    nomes.forEach(function (n, i) { var b = el('button', 'at-btn'); b.type = 'button'; b.textContent = n; b.setAttribute('aria-pressed', i === GREINO ? 'true' : 'false'); b.onclick = function () { GREINO = i; GMAX = 24; desenha2(); var bs = tabs.children; for (var z = 0; z < bs.length; z++) bs[z].setAttribute('aria-pressed', z === GREINO ? 'true' : 'false'); }; tabs.appendChild(b); });
+    var bu = document.createElement('input'); bu.type = 'search'; bu.className = 'at-gh-b'; bu.placeholder = T.gbusca; bu.setAttribute('aria-label', T.gbusca); bu.value = GBUSCA;
+    bu.oninput = function () { GBUSCA = bu.value; GMAX = 24; desenha2(); };
+    var bs1 = el('button', 'at-btn at-ouro'); bs1.type = 'button'; bs1.textContent = T.gsurp; bs1.onclick = function () { var it = cat[Math.floor(Math.random() * cat.length)]; if (it) abrirFoto(it.m, it.t); };
+    var bd = el('button', 'at-btn at-ouro'); bd.type = 'button'; bd.textContent = T.gdia; bd.onclick = function () { var dt = new Date(), h = (dt.getFullYear() * 372 + dt.getMonth() * 31 + dt.getDate()) % cat.length, it = cat[h]; if (it) abrirFoto(it.m, it.t); };
+    topo.appendChild(bu); topo.appendChild(bs1); topo.appendChild(bd);
+    mais.type = 'button'; mais.textContent = T.gmais; mais.onclick = function () { GMAX += 24; desenha2(); };
+    p.appendChild(topo); p.appendChild(tabs); p.appendChild(grade); p.appendChild(mais);
+    function norm(t) { return String(t).toLowerCase().normalize ? String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '') : String(t).toLowerCase(); }
+    function desenha2() {
+      var q = norm(GBUSCA).trim(), lista = cat.filter(function (x) { return (GREINO === 0 || x.s === GREINO - 1) && (!q || norm(x.t).indexOf(q) >= 0); });
+      grade.innerHTML = '';
+      lista.slice(0, GMAX).forEach(function (it) {
+        var b = el('button', 'at-gi at-gh-i'), im = document.createElement('img'), cp = el('span'); b.type = 'button';
+        im.src = it.m; im.alt = ''; im.loading = 'lazy'; cp.textContent = it.t; b.appendChild(im); b.appendChild(cp); b.onclick = function () { abrirFoto(it.m, it.t); }; grade.appendChild(b);
+      });
+      if (!lista.length) { var v = el('p', 'at-hs'); v.textContent = T.gvazio; grade.appendChild(v); }
+      mais.hidden = lista.length <= GMAX;
+    }
+    desenha2();
+  }
+
+  /* --- espelho (pincel simetrico) --- */
+  var esp = parseInt(ls('bt_at_esp'), 10) || 0;
 
   function revBtn(on) { var b = $('.at-mod'); if (b) b.textContent = on ? T.verp : T.ver; }
   function revelar(on) { var r = stage.querySelector('.at-rev'); if (!r) return; r.classList.toggle('on', on); revBtn(on); }
