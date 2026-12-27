@@ -9,25 +9,25 @@
       modos: ['Pintar livre', 'Colorir por \u00e1reas', 'Pintar pelos n\u00fameros'], dicas: ['Escolha a cor e o pincel e pinte com o dedo, a caneta ou o mouse.', 'Escolha uma cor e toque numa \u00e1rea para preench\u00ea-la.', 'Escolha um n\u00famero e toque nas \u00e1reas com o mesmo n\u00famero.'],
       desenho: 'Desenho', cores: 'Cores', pincel: ['Fino', 'M\u00e9dio', 'Grosso'], borracha: 'Borracha', desfazer: 'Desfazer', limpar: 'Limpar', certeza: 'Limpar tudo?', salvar: 'Salvar imagem',
       errou: 'Essa \u00e1rea \u00e9 o n\u00famero {n}.', pronto: 'Pronto! Que obra de arte!', progresso: '{a} de {b} \u00e1reas',
-      des: { navio: 'Navio viking', corvo: 'Corvo de Odin', runa: 'Pedra de runa', capacete: 'Capacete viking', arvore: '\u00c1rvore Yggdrasil', casa: 'Casa comprida na aurora' },
+      des: { navio: 'Navio viking', sierpinski: 'Tri\u00e2ngulo de Sierpinski', koch: 'Floco de neve de Koch', arvorefractal: '\u00c1rvore fractal', girassol: 'Girassol de Fibonacci', corvo: 'Corvo de Odin', runa: 'Pedra de runa', capacete: 'Capacete viking', arvore: '\u00c1rvore Yggdrasil', casa: 'Casa comprida na aurora' },
       cor: ['Vermelho', 'Laranja', 'Amarelo', 'Verde', 'Azul', 'Azul-claro', 'Roxo', 'Rosa', 'Marrom', 'Cinza', 'Creme', 'Azul-noite'], area: '\u00c1rea' },
     en: { carregando: 'Loading...', gt: 'Boreal Club feature', gp: 'Paint by numbers: trains pattern recognition.\nColor by areas: works on spatial planning.\nFree painting: stimulates creativity.\nCreate your account to access the Boreal Saga Play Club!', gb: 'See the Club',
       modos: ['Free painting', 'Color by areas', 'Paint by numbers'], dicas: ['Pick a color and a brush, then paint with your finger, a pencil or a mouse.', 'Pick a color and tap an area to fill it.', 'Pick a number and tap the areas with the same number.'],
       desenho: 'Picture', cores: 'Colors', pincel: ['Thin', 'Medium', 'Thick'], borracha: 'Eraser', desfazer: 'Undo', limpar: 'Clear', certeza: 'Clear all?', salvar: 'Save image',
       errou: 'That area is number {n}.', pronto: 'Done! What a masterpiece!', progresso: '{a} of {b} areas',
-      des: { navio: 'Viking ship', corvo: "Odin's raven", runa: 'Rune stone', capacete: 'Viking helmet', arvore: 'Yggdrasil tree', casa: 'Longhouse under the aurora' },
+      des: { navio: 'Viking ship', sierpinski: 'Sierpinski triangle', koch: 'Koch snowflake', arvorefractal: 'Fractal tree', girassol: 'Fibonacci sunflower', corvo: "Odin's raven", runa: 'Rune stone', capacete: 'Viking helmet', arvore: 'Yggdrasil tree', casa: 'Longhouse under the aurora' },
       cor: ['Red', 'Orange', 'Yellow', 'Green', 'Blue', 'Light blue', 'Purple', 'Pink', 'Brown', 'Gray', 'Cream', 'Night blue'], area: 'Area' },
     no: { carregando: 'Laster...', gt: 'Funksjon i Boreal-klubben', gp: 'Male etter tall: trener m\u00f8nstergjenkjenning.\nFargelegge omr\u00e5der: trener romlig planlegging.\nFri maling: stimulerer kreativiteten.\nOpprett kontoen din for \u00e5 f\u00e5 tilgang til Boreal Saga Play-klubben!', gb: 'Se klubben',
       modos: ['Fri maling', 'Farg omr\u00e5der', 'Mal etter tall'], dicas: ['Velg farge og pensel, og mal med fingeren, en penn eller musen.', 'Velg en farge og trykk p\u00e5 et omr\u00e5de for \u00e5 fylle det.', 'Velg et tall og trykk p\u00e5 omr\u00e5dene med samme tall.'],
       desenho: 'Bilde', cores: 'Farger', pincel: ['Tynn', 'Middels', 'Tykk'], borracha: 'Viskel\u00e6r', desfazer: 'Angre', limpar: 'T\u00f8m', certeza: 'T\u00f8mme alt?', salvar: 'Lagre bilde',
       errou: 'Dette omr\u00e5det er tall {n}.', pronto: 'Ferdig! For et kunstverk!', progresso: '{a} av {b} omr\u00e5der',
-      des: { navio: 'Vikingskip', corvo: 'Odins ravn', runa: 'Runestein', capacete: 'Vikinghjelm', arvore: 'Yggdrasil-treet', casa: 'Langhus under nordlyset' },
+      des: { navio: 'Vikingskip', sierpinski: 'Sierpinski-trekant', koch: 'Koch-sn\u00f8krystall', arvorefractal: 'Fraktaltre', girassol: 'Fibonacci-solsikke', corvo: 'Odins ravn', runa: 'Runestein', capacete: 'Vikinghjelm', arvore: 'Yggdrasil-treet', casa: 'Langhus under nordlyset' },
       cor: ['R\u00f8d', 'Oransje', 'Gul', 'Gr\u00f8nn', 'Bl\u00e5', 'Lyseblå', 'Lilla', 'Rosa', 'Brun', 'Gr\u00e5', 'Krem', 'Nattbl\u00e5'], area: 'Omr\u00e5de' },
     es: { carregando: 'Cargando...', gt: 'Funci\u00f3n del Club Boreal', gp: 'Pintar por n\u00fameros: entrena el reconocimiento de patrones.\nColorear por \u00e1reas: trabaja la planificaci\u00f3n espacial.\nPintura libre: estimula la creatividad.\n\u00a1Crea tu cuenta para acceder al Club Boreal Saga Play!', gb: 'Conocer el Club',
       modos: ['Pintar libre', 'Colorear por \u00e1reas', 'Pintar por n\u00fameros'], dicas: ['Elija el color y el pincel y pinte con el dedo, un l\u00e1piz o el rat\u00f3n.', 'Elija un color y toque un \u00e1rea para rellenarla.', 'Elija un n\u00famero y toque las \u00e1reas con el mismo n\u00famero.'],
       desenho: 'Dibujo', cores: 'Colores', pincel: ['Fino', 'Medio', 'Grueso'], borracha: 'Goma', desfazer: 'Deshacer', limpar: 'Borrar', certeza: '\u00bfBorrar todo?', salvar: 'Guardar imagen',
       errou: 'Esa \u00e1rea es el n\u00famero {n}.', pronto: '\u00a1Listo! \u00a1Qu\u00e9 obra de arte!', progresso: '{a} de {b} \u00e1reas',
-      des: { navio: 'Barco vikingo', corvo: 'Cuervo de Od\u00edn', runa: 'Piedra de runas', capacete: 'Casco vikingo', arvore: '\u00c1rbol Yggdrasil', casa: 'Casa larga bajo la aurora' },
+      des: { navio: 'Barco vikingo', sierpinski: 'Tri\u00e1ngulo de Sierpinski', koch: 'Copo de nieve de Koch', arvorefractal: '\u00c1rbol fractal', girassol: 'Girasol de Fibonacci', corvo: 'Cuervo de Od\u00edn', runa: 'Piedra de runas', capacete: 'Casco vikingo', arvore: '\u00c1rbol Yggdrasil', casa: 'Casa larga bajo la aurora' },
       cor: ['Rojo', 'Naranja', 'Amarillo', 'Verde', 'Azul', 'Celeste', 'Morado', 'Rosa', 'Marr\u00f3n', 'Gris', 'Crema', 'Azul noche'], area: '\u00c1rea' }
   };
   var T = TXL[L] || TXL.en;
@@ -583,6 +583,71 @@
     }
     return { id: 'mandala', a: A, d: [] };
   }
+
+  /* --- fractais geometricos (gerados por codigo) --- */
+  function f1(n) { return (Math.round(n * 10) / 10).toString(); }
+  function poli(P) { return '<path d="M' + P.map(function (q) { return f1(q[0]) + ' ' + f1(q[1]); }).join('L') + 'Z"/>'; }
+  function cen(P) { var x = 0, y = 0; P.forEach(function (q) { x += q[0]; y += q[1]; }); return [f1(x / P.length), f1(y / P.length)]; }
+  function fa(P, c) { var m = cen(P); return [c, poli(P), +m[0], +m[1]]; }
+  function sierpinski() {
+    var A = [], H = 520, W = H / Math.sin(Math.PI / 3) * 0.999, h = 520, x0 = 400 - W / 2, y0 = 560;
+    A.push(fa([[x0, y0], [x0 + W, y0], [400, y0 - h]], 10));
+    function tri(x, y, w, hh, nv) {
+      if (nv === 0) { A.push(fa([[x, y], [x + w, y], [x + w / 2, y - hh]], 0)); return; }
+      var w2 = w / 2, h2 = hh / 2;
+      A.push(fa([[x + w2, y], [x + w, y - h2], [x, y - h2]].map(function (q, i) { return i === 0 ? [x + w / 4, y - h2] : i === 1 ? [x + 3 * w / 4, y - h2] : [x + w2, y]; }), 11));
+      tri(x, y, w2, h2, nv - 1); tri(x + w2, y, w2, h2, nv - 1); tri(x + w / 4, y - h2, w2, h2, nv - 1);
+    }
+    A.length = 1; tri(x0, y0, W, h, 3);
+    var n = 0; A.forEach(function (a) { a[0] = a[0] || 0; });
+    var cs = [1, 2, 3, 4, 5, 7]; A.forEach(function (a, i) { if (i) { a[0] = a[0] === 11 ? 5 : cs[i % cs.length]; } });
+    A.shift(); A.unshift([10, '<rect x="0" y="0" width="800" height="600"/>', 70, 60]);
+    return { id: 'sierpinski', a: A, d: [] };
+  }
+  function koch() {
+    var A = [], i, cx = 400, cy = 310, R = 235, V = [];
+    for (i = 0; i < 6; i++) { var an = (i * 60 - 90) * Math.PI / 180; A.push([ (i % 3) + 5, '<path d="M400 310L' + f1(cx + 285 * Math.cos(an)) + ' ' + f1(cy + 285 * Math.sin(an)) + 'A285 285 0 0 1 ' + f1(cx + 285 * Math.cos(an + Math.PI / 3)) + ' ' + f1(cy + 285 * Math.sin(an + Math.PI / 3)) + 'Z"/>', f1(cx + 262 * Math.cos(an + Math.PI / 6)), f1(cy + 262 * Math.sin(an + Math.PI / 6)) ]); }
+    A.forEach(function (a) { a[2] = +a[2]; a[3] = +a[3]; });
+    for (i = 0; i < 3; i++) { var b = (i * 120 - 90) * Math.PI / 180; V.push([cx + R * Math.cos(b), cy + R * Math.sin(b)]); }
+    var mid = cen(V), tg = [];
+    for (i = 0; i < 3; i++) A.push(fa([[cx, cy], V[i], V[(i + 1) % 3]], [1, 2, 7][i]));
+    var E = [[V[0], V[1]], [V[1], V[2]], [V[2], V[0]]], nv, k;
+    function bump(p, q) {
+      var dx = q[0] - p[0], dy = q[1] - p[1], a = [p[0] + dx / 3, p[1] + dy / 3], b = [p[0] + 2 * dx / 3, p[1] + 2 * dy / 3], m = [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2];
+      var nx = dy, ny = -dx, l = Math.sqrt(nx * nx + ny * ny); nx /= l; ny /= l;
+      if ((m[0] + nx - cx) * (m[0] - cx) + (m[1] + ny - cy) * (m[1] - cy) < 0) { nx = -nx; ny = -ny; }
+      var hh = l / 3 * Math.sqrt(3) / 2, ap = [m[0] + nx * hh, m[1] + ny * hh];
+      return { t: [a, ap, b], e: [[p, a], [a, ap], [ap, b], [b, q]] };
+    }
+    var cor = [[3, 4, 6, 8], [12 - 3, 4, 1, 2]];
+    for (nv = 0; nv < 2; nv++) {
+      var NE = [];
+      E.forEach(function (e, j) { var r = bump(e[0], e[1]); A.push(fa(r.t, nv ? [3, 4, 8, 12][j % 4] : [3, 4, 8][j % 3])); r.e.forEach(function (x) { NE.push(x); }); });
+      E = NE;
+    }
+    return { id: 'koch', a: A, d: [] };
+  }
+  function arvoreF() {
+    var A = [[5, '<rect x="0" y="0" width="800" height="600"/>', 70, 60], [4, '<path d="M0 520H800V600H0Z"/>', 90, 565]], F = [];
+    function gal(x, y, ang, len, w, d) {
+      var x2 = x + len * Math.cos(ang), y2 = y + len * Math.sin(ang), nx = -Math.sin(ang), ny = Math.cos(ang), w2 = w * 0.72;
+      A.push(fa([[x + nx * w / 2, y + ny * w / 2], [x - nx * w / 2, y - ny * w / 2], [x2 - nx * w2 / 2, y2 - ny * w2 / 2], [x2 + nx * w2 / 2, y2 + ny * w2 / 2]], 9));
+      if (d === 0) { F.push([x2, y2]); return; }
+      gal(x2, y2, ang - 0.62, len * 0.76, w2, d - 1); gal(x2, y2, ang + 0.62, len * 0.76, w2, d - 1);
+    }
+    gal(400, 525, -Math.PI / 2, 150, 40, 4);
+    F.forEach(function (q, i) { A.push([[1, 2, 3, 8][i % 4], '<circle cx="' + f1(q[0]) + '" cy="' + f1(q[1]) + '" r="30"/>', f1(q[0]), f1(q[1])]); });
+    A.forEach(function (a) { a[2] = a[2] === undefined ? a[2] : +a[2]; a[3] = a[3] === undefined ? a[3] : +a[3]; });
+    return { id: 'arvorefractal', a: A, d: [] };
+  }
+  function girassol() {
+    var A = [[10, '<rect x="0" y="0" width="800" height="600"/>', 70, 60]], i, n = 55, c = 190 / Math.sqrt(n), G = 2.399963;
+    for (i = 0; i < 13; i++) { var an = i * 2 * Math.PI / 13; A.push([3, '<ellipse cx="' + f1(400 + 232 * Math.cos(an)) + '" cy="' + f1(300 + 232 * Math.sin(an)) + '" rx="52" ry="24" transform="rotate(' + f1(an * 180 / Math.PI) + ' ' + f1(400 + 232 * Math.cos(an)) + ' ' + f1(300 + 232 * Math.sin(an)) + ')"/>', f1(400 + 232 * Math.cos(an)), f1(300 + 232 * Math.sin(an))]); }
+    for (i = 1; i <= n; i++) { var r = c * Math.sqrt(i), a2 = i * G, x = 400 + r * Math.cos(a2), y = 300 + r * Math.sin(a2); A.push([[9, 1, 2, 8][i % 4], '<circle cx="' + f1(x) + '" cy="' + f1(y) + '" r="' + f1(Math.max(9, c * 0.46 * Math.sqrt(Math.min(i, 9) / 9 + 0.55))) + '"/>', f1(x), f1(y)]); }
+    A.forEach(function (a) { if (typeof a[2] === 'string') a[2] = +a[2]; if (typeof a[3] === 'string') a[3] = +a[3]; });
+    return { id: 'girassol', a: A, d: [] };
+  }
+  DES.push(sierpinski(), koch(), arvoreF(), girassol());
   var MSEED = 3;
   DES.push(gerarMandala(MSEED));
 
