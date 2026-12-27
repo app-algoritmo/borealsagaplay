@@ -1,6 +1,6 @@
 ---
 titulo: "Painting studio"
-resumo: "Paint with your finger, a pencil or a mouse: free painting, color by areas and paint by numbers. For Club members."
+resumo: "Have fun painting with your fingers, a pen or a mouse: choose between free painting, coloring by areas or painting by numbers."
 olho: "Boreal Club"
 template: atelie
 fundo: papiro

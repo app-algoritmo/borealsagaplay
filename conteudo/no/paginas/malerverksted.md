@@ -1,6 +1,6 @@
 ---
 titulo: "Malerverksted"
-resumo: "Mal med fingeren, en penn eller musen: fri maling, farg omr\u00e5der og mal etter tall. For medlemmer av klubben."
+resumo: "Ha det g\u00f8y med \u00e5 male med fingrene, en penn eller en mus: velg mellom fri maling, fargelegging etter omr\u00e5der eller male etter tall."
 olho: "Boreal-klubben"
 template: atelie
 fundo: papiro

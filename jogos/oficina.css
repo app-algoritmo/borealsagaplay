@@ -121,3 +121,6 @@
 .of-pin:hover .barco,.of-pin.on .barco{animation-duration:2s}
 .of-pin .nav{transition:transform .15s}
 @media (prefers-reduced-motion:reduce){.of-pin .barco{animation:none}}
+.bj-familia{box-sizing:border-box;max-width:760px;margin:0 auto 20px;text-align:center}
+.bj-familia a{display:inline-block;padding:10px 22px;border-radius:99px;background:#e0a03c;color:#2a1a08;font-weight:700;text-decoration:none;box-shadow:0 3px 0 #b97f1f}
+.bj-familia a:hover,.bj-familia a:focus-visible{background:#eab356}

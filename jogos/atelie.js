@@ -5,25 +5,25 @@
   var raiz = document.getElementById('atelie'); if (!raiz) return;
   var API = (raiz.getAttribute('data-api') || '').replace(/\/$/, ''), L = raiz.getAttribute('data-lang') || 'en', CLUBE = raiz.getAttribute('data-clube') || '/club/';
   var TXL = {
-    pt: { carregando: 'Carregando...', gt: 'Recurso do Clube Boreal', gp: 'Pinte com o dedo, a caneta ou o mouse no Clube Boreal Saga Play. Crie a sua conta e experimente 7 dias gr\u00e1tis.', gb: 'Conhecer o Clube',
+    pt: { carregando: 'Carregando...', gt: 'Recurso do Clube Boreal', gp: 'Pintar pelos n\u00fameros: treina o reconhecimento de padr\u00f5es.\nColorir por \u00e1reas: trabalha o planejamento espacial.\nPintura livre: estimula a criatividade.\nCrie a sua conta para acessar o clube Boreal Saga Play!', gb: 'Conhecer o Clube',
       modos: ['Pintar livre', 'Colorir por \u00e1reas', 'Pintar pelos n\u00fameros'], dicas: ['Escolha a cor e o pincel e pinte com o dedo, a caneta ou o mouse.', 'Escolha uma cor e toque numa \u00e1rea para preench\u00ea-la.', 'Escolha um n\u00famero e toque nas \u00e1reas com o mesmo n\u00famero.'],
       desenho: 'Desenho', cores: 'Cores', pincel: ['Fino', 'M\u00e9dio', 'Grosso'], borracha: 'Borracha', desfazer: 'Desfazer', limpar: 'Limpar', certeza: 'Limpar tudo?', salvar: 'Salvar imagem',
       errou: 'Essa \u00e1rea \u00e9 o n\u00famero {n}.', pronto: 'Pronto! Que obra de arte!', progresso: '{a} de {b} \u00e1reas',
       des: { navio: 'Navio viking', corvo: 'Corvo de Odin', runa: 'Pedra de runa', capacete: 'Capacete viking', arvore: '\u00c1rvore Yggdrasil', casa: 'Casa comprida na aurora' },
       cor: ['Vermelho', 'Laranja', 'Amarelo', 'Verde', 'Azul', 'Azul-claro', 'Roxo', 'Rosa', 'Marrom', 'Cinza', 'Creme', 'Azul-noite'], area: '\u00c1rea' },
-    en: { carregando: 'Loading...', gt: 'Boreal Club feature', gp: 'Paint with your finger, a pencil or a mouse in the Boreal Saga Play Club. Create your account and try it free for 7 days.', gb: 'See the Club',
+    en: { carregando: 'Loading...', gt: 'Boreal Club feature', gp: 'Paint by numbers: trains pattern recognition.\nColor by areas: works on spatial planning.\nFree painting: stimulates creativity.\nCreate your account to access the Boreal Saga Play Club!', gb: 'See the Club',
       modos: ['Free painting', 'Color by areas', 'Paint by numbers'], dicas: ['Pick a color and a brush, then paint with your finger, a pencil or a mouse.', 'Pick a color and tap an area to fill it.', 'Pick a number and tap the areas with the same number.'],
       desenho: 'Picture', cores: 'Colors', pincel: ['Thin', 'Medium', 'Thick'], borracha: 'Eraser', desfazer: 'Undo', limpar: 'Clear', certeza: 'Clear all?', salvar: 'Save image',
       errou: 'That area is number {n}.', pronto: 'Done! What a masterpiece!', progresso: '{a} of {b} areas',
       des: { navio: 'Viking ship', corvo: "Odin's raven", runa: 'Rune stone', capacete: 'Viking helmet', arvore: 'Yggdrasil tree', casa: 'Longhouse under the aurora' },
       cor: ['Red', 'Orange', 'Yellow', 'Green', 'Blue', 'Light blue', 'Purple', 'Pink', 'Brown', 'Gray', 'Cream', 'Night blue'], area: 'Area' },
-    no: { carregando: 'Laster...', gt: 'Funksjon i Boreal-klubben', gp: 'Mal med fingeren, en penn eller musen i Boreal Saga Play-klubben. Opprett konto og pr\u00f8v gratis i 7 dager.', gb: 'Se klubben',
+    no: { carregando: 'Laster...', gt: 'Funksjon i Boreal-klubben', gp: 'Male etter tall: trener m\u00f8nstergjenkjenning.\nFargelegge omr\u00e5der: trener romlig planlegging.\nFri maling: stimulerer kreativiteten.\nOpprett kontoen din for \u00e5 f\u00e5 tilgang til Boreal Saga Play-klubben!', gb: 'Se klubben',
       modos: ['Fri maling', 'Farg omr\u00e5der', 'Mal etter tall'], dicas: ['Velg farge og pensel, og mal med fingeren, en penn eller musen.', 'Velg en farge og trykk p\u00e5 et omr\u00e5de for \u00e5 fylle det.', 'Velg et tall og trykk p\u00e5 omr\u00e5dene med samme tall.'],
       desenho: 'Bilde', cores: 'Farger', pincel: ['Tynn', 'Middels', 'Tykk'], borracha: 'Viskel\u00e6r', desfazer: 'Angre', limpar: 'T\u00f8m', certeza: 'T\u00f8mme alt?', salvar: 'Lagre bilde',
       errou: 'Dette omr\u00e5det er tall {n}.', pronto: 'Ferdig! For et kunstverk!', progresso: '{a} av {b} omr\u00e5der',
       des: { navio: 'Vikingskip', corvo: 'Odins ravn', runa: 'Runestein', capacete: 'Vikinghjelm', arvore: 'Yggdrasil-treet', casa: 'Langhus under nordlyset' },
       cor: ['R\u00f8d', 'Oransje', 'Gul', 'Gr\u00f8nn', 'Bl\u00e5', 'Lyseblå', 'Lilla', 'Rosa', 'Brun', 'Gr\u00e5', 'Krem', 'Nattbl\u00e5'], area: 'Omr\u00e5de' },
-    es: { carregando: 'Cargando...', gt: 'Funci\u00f3n del Club Boreal', gp: 'Pinte con el dedo, un l\u00e1piz o el rat\u00f3n en el Club Boreal Saga Play. Cree su cuenta y pru\u00e9belo 7 d\u00edas gratis.', gb: 'Conocer el Club',
+    es: { carregando: 'Cargando...', gt: 'Funci\u00f3n del Club Boreal', gp: 'Pintar por n\u00fameros: entrena el reconocimiento de patrones.\nColorear por \u00e1reas: trabaja la planificaci\u00f3n espacial.\nPintura libre: estimula la creatividad.\n\u00a1Crea tu cuenta para acceder al Club Boreal Saga Play!', gb: 'Conocer el Club',
       modos: ['Pintar libre', 'Colorear por \u00e1reas', 'Pintar por n\u00fameros'], dicas: ['Elija el color y el pincel y pinte con el dedo, un l\u00e1piz o el rat\u00f3n.', 'Elija un color y toque un \u00e1rea para rellenarla.', 'Elija un n\u00famero y toque las \u00e1reas con el mismo n\u00famero.'],
       desenho: 'Dibujo', cores: 'Colores', pincel: ['Fino', 'Medio', 'Grueso'], borracha: 'Goma', desfazer: 'Deshacer', limpar: 'Borrar', certeza: '\u00bfBorrar todo?', salvar: 'Guardar imagen',
       errou: 'Esa \u00e1rea es el n\u00famero {n}.', pronto: '\u00a1Listo! \u00a1Qu\u00e9 obra de arte!', progresso: '{a} de {b} \u00e1reas',
@@ -141,8 +141,8 @@
   function trancado() {
     raiz.innerHTML = '';
     var b = el('div', 'at-gate'); b.appendChild(el('h2', '', '')); b.firstChild.textContent = T.gt;
-    var p = el('p'); p.textContent = T.gp; var a = el('a', 'at-btn at-ouro'); a.href = CLUBE; a.textContent = T.gb;
-    b.appendChild(p); b.appendChild(a); raiz.appendChild(b);
+    var a = el('a', 'at-btn at-ouro'); a.href = CLUBE; a.textContent = T.gb;
+    T.gp.split('\n').forEach(function (l) { var p = el('p'); p.textContent = l; b.appendChild(p); }); b.appendChild(a); raiz.appendChild(b);
   }
 
   /* ---------- o atelie ---------- */

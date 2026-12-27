@@ -1,6 +1,6 @@
 ---
 titulo: "Ateli\u00ea de pintura"
-resumo: "Pinte com o dedo, a caneta ou o mouse: pintura livre, colorir por \u00e1reas e pintar pelos n\u00fameros. Para membros do Clube."
+resumo: "Divirta-se pintando com os dedos, com caneta ou mouse: Escolha entre pintura livre, colorir por \u00e1reas ou pintar por n\u00fameros."
 olho: "Clube Boreal"
 template: atelie
 fundo: papiro

@@ -1,6 +1,6 @@
 ---
 titulo: "Taller de pintura"
-resumo: "Pinte con el dedo, un l\u00e1piz o el rat\u00f3n: pintura libre, colorear por \u00e1reas y pintar por n\u00fameros. Para miembros del Club."
+resumo: "Divi\u00e9rtete pintando con los dedos, con un l\u00e1piz o con el rat\u00f3n: elige entre pintura libre, colorear por \u00e1reas o pintar por n\u00fameros."
 olho: "Club Boreal"
 template: atelie
 fundo: papiro
