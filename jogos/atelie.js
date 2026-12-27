@@ -33,10 +33,10 @@
   var T = TXL[L] || TXL.en;
 
   var TXF = {
-    pt: { foto: 'Esta hist\u00f3ria', niveis: ['Calmo', 'F\u00e1cil', 'M\u00e9dio', 'Dif\u00edcil'], nivel: 'N\u00edvel', preparando: 'Preparando o desenho...', fotoerro: 'N\u00e3o consegui abrir a imagem desta hist\u00f3ria.', cn: 'Cor', resp: 'Respirar', rt: ['Inspire devagar','Segure','Solte o ar devagar'], volt: 'Voltar a pintar', pals: ['Vivas','Aurora','Fiorde','Entardecer'], hq: 'Como voc\u00ea se sente agora?', hs: 'Opcional. Fica s\u00f3 neste aparelho.', hd: 'E agora, como voc\u00ea se sente?', ho: 'Obrigado por contar.', ha: 'Apagar meu registro', gal: 'Minhas pinturas', gv: 'Suas pinturas salvas aparecem aqui e ficam na sua conta do Clube.', bx: 'Baixar', ex: 'Excluir', rp: 'Pausa para respirar' },
-    en: { foto: 'This story', niveis: ['Calm', 'Easy', 'Medium', 'Hard'], nivel: 'Level', preparando: 'Preparing the picture...', fotoerro: 'I could not open this story\u2019s picture.', cn: 'Color', resp: 'Breathe', rt: ['Breathe in slowly','Hold','Breathe out slowly'], volt: 'Back to painting', pals: ['Bright','Aurora','Fjord','Dusk'], hq: 'How do you feel right now?', hs: 'Optional. Stays only on this device.', hd: 'And now, how do you feel?', ho: 'Thank you for sharing.', ha: 'Delete my log', gal: 'My paintings', gv: 'Your saved paintings appear here and stay in your Club account.', bx: 'Download', ex: 'Delete', rp: 'A pause to breathe' },
-    no: { foto: 'Denne historien', niveis: ['Rolig', 'Lett', 'Middels', 'Vanskelig'], nivel: 'Niv\u00e5', preparando: 'Klargj\u00f8r bildet...', fotoerro: 'Jeg kunne ikke \u00e5pne bildet til denne historien.', cn: 'Farge', resp: 'Pust', rt: ['Pust sakte inn','Hold','Pust sakte ut'], volt: 'Tilbake til maling', pals: ['Livlige','Nordlys','Fjord','Skumring'], hq: 'Hvordan har du det n\u00e5?', hs: 'Valgfritt. Blir kun p\u00e5 denne enheten.', hd: 'Og n\u00e5, hvordan har du det?', ho: 'Takk for at du delte.', ha: 'Slett loggen min', gal: 'Mine malerier', gv: 'Lagrede malerier vises her og ligger i klubbkontoen din.', bx: 'Last ned', ex: 'Slett', rp: 'En pause for \u00e5 puste' },
-    es: { foto: 'Esta historia', niveis: ['Calmo', 'F\u00e1cil', 'Medio', 'Dif\u00edcil'], nivel: 'Nivel', preparando: 'Preparando el dibujo...', fotoerro: 'No pude abrir la imagen de esta historia.', cn: 'Color', resp: 'Respirar', rt: ['Inspira despacio','Sost\u00e9n','Suelta el aire despacio'], volt: 'Volver a pintar', pals: ['Vivas','Aurora','Fiordo','Atardecer'], hq: '\u00bfC\u00f3mo te sientes ahora?', hs: 'Opcional. Se queda solo en este dispositivo.', hd: 'Y ahora, \u00bfc\u00f3mo te sientes?', ho: 'Gracias por contarlo.', ha: 'Borrar mi registro', gal: 'Mis pinturas', gv: 'Tus pinturas guardadas aparecen aqu\u00ed y quedan en tu cuenta del Club.', bx: 'Descargar', ex: 'Eliminar', rp: 'Una pausa para respirar' }
+    pt: { foto: 'Esta hist\u00f3ria', niveis: ['Calmo', 'F\u00e1cil', 'M\u00e9dio', 'Dif\u00edcil'], nivel: 'N\u00edvel', preparando: 'Preparando o desenho...', fotoerro: 'N\u00e3o consegui abrir a imagem desta hist\u00f3ria.', cn: 'Cor', resp: 'Respirar', rt: ['Inspire devagar','Segure','Solte o ar devagar'], volt: 'Voltar a pintar', pals: ['Vivas','Aurora','Fiorde','Entardecer'], hq: 'Como voc\u00ea se sente agora?', hs: 'Opcional. Fica s\u00f3 neste aparelho.', hd: 'E agora, como voc\u00ea se sente?', ho: 'Obrigado por contar.', ha: 'Apagar meu registro', gal: 'Minhas pinturas', gv: 'Suas pinturas salvas aparecem aqui e ficam na sua conta do Clube.', bx: 'Baixar', ex: 'Excluir', rp: 'Pausa para respirar', ver: 'Ver ilustra\u00e7\u00e3o', verp: 'Ver minha pintura' },
+    en: { foto: 'This story', niveis: ['Calm', 'Easy', 'Medium', 'Hard'], nivel: 'Level', preparando: 'Preparing the picture...', fotoerro: 'I could not open this story\u2019s picture.', cn: 'Color', resp: 'Breathe', rt: ['Breathe in slowly','Hold','Breathe out slowly'], volt: 'Back to painting', pals: ['Bright','Aurora','Fjord','Dusk'], hq: 'How do you feel right now?', hs: 'Optional. Stays only on this device.', hd: 'And now, how do you feel?', ho: 'Thank you for sharing.', ha: 'Delete my log', gal: 'My paintings', gv: 'Your saved paintings appear here and stay in your Club account.', bx: 'Download', ex: 'Delete', rp: 'A pause to breathe', ver: 'View illustration', verp: 'View my painting' },
+    no: { foto: 'Denne historien', niveis: ['Rolig', 'Lett', 'Middels', 'Vanskelig'], nivel: 'Niv\u00e5', preparando: 'Klargj\u00f8r bildet...', fotoerro: 'Jeg kunne ikke \u00e5pne bildet til denne historien.', cn: 'Farge', resp: 'Pust', rt: ['Pust sakte inn','Hold','Pust sakte ut'], volt: 'Tilbake til maling', pals: ['Livlige','Nordlys','Fjord','Skumring'], hq: 'Hvordan har du det n\u00e5?', hs: 'Valgfritt. Blir kun p\u00e5 denne enheten.', hd: 'Og n\u00e5, hvordan har du det?', ho: 'Takk for at du delte.', ha: 'Slett loggen min', gal: 'Mine malerier', gv: 'Lagrede malerier vises her og ligger i klubbkontoen din.', bx: 'Last ned', ex: 'Slett', rp: 'En pause for \u00e5 puste', ver: 'Se illustrasjonen', verp: 'Se maleriet mitt' },
+    es: { foto: 'Esta historia', niveis: ['Calmo', 'F\u00e1cil', 'Medio', 'Dif\u00edcil'], nivel: 'Nivel', preparando: 'Preparando el dibujo...', fotoerro: 'No pude abrir la imagen de esta historia.', cn: 'Color', resp: 'Respirar', rt: ['Inspira despacio','Sost\u00e9n','Suelta el aire despacio'], volt: 'Volver a pintar', pals: ['Vivas','Aurora','Fiordo','Atardecer'], hq: '\u00bfC\u00f3mo te sientes ahora?', hs: 'Opcional. Se queda solo en este dispositivo.', hd: 'Y ahora, \u00bfc\u00f3mo te sientes?', ho: 'Gracias por contarlo.', ha: 'Borrar mi registro', gal: 'Mis pinturas', gv: 'Tus pinturas guardadas aparecen aqu\u00ed y quedan en tu cuenta del Club.', bx: 'Descargar', ex: 'Eliminar', rp: 'Una pausa para respirar', ver: 'Ver ilustraci\u00f3n', verp: 'Ver mi pintura' }
   };
   (function () { var x = TXF[L] || TXF.en, k; for (k in x) T[k] = x[k]; })();
   var COR = ['#E53935', '#FB8C00', '#FDD835', '#43A047', '#1E88E5', '#4FC3F7', '#8E24AA', '#EC407A', '#8D5A3C', '#90A4AE', '#FFF3D6', '#2D2A6E'];
@@ -164,55 +164,86 @@
       FOTO = { url: a.href, nome: (q.get('n') || '').slice(0, 120), seg: {} }; did = -1;
     } catch (e) {}
   }
-  var NIV = [{ k: 5, min: 16000, rad: 4, esp: 1 }, { k: 7, min: 6500, rad: 3, esp: 1 }, { k: 10, min: 2800, rad: 2, esp: 1 }, { k: 14, min: 1100, rad: 2, esp: 0 }];
+  var NIV = [{ reg: 10, pk: 6, min: 2500, fk: 80, esp: 1 }, { reg: 22, pk: 8, min: 1500, fk: 60, esp: 1 }, { reg: 48, pk: 10, min: 700, fk: 40, esp: 1 }, { reg: 110, pk: 12, min: 300, fk: 30, esp: 0 }];
 
+  function alegra(c) {
+    var r = c[0] / 255, g = c[1] / 255, b = c[2] / 255, mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, h = 0, sa = 0, dl = mx - mn;
+    if (dl > 0.0001) { sa = l > 0.5 ? dl / (2 - mx - mn) : dl / (mx + mn); if (mx === r) h = ((g - b) / dl + (g < b ? 6 : 0)); else if (mx === g) h = (b - r) / dl + 2; else h = (r - g) / dl + 4; h /= 6; }
+    sa = Math.min(1, sa * 1.5 + 0.12); l = 0.2 + 0.68 * l;
+    function f(p, q, t) { if (t < 0) t += 1; if (t > 1) t -= 1; if (t < 1 / 6) return p + (q - p) * 6 * t; if (t < 1 / 2) return q; if (t < 2 / 3) return p + (q - p) * (2 / 3 - t) * 6; return p; }
+    var q = l < 0.5 ? l * (1 + sa) : l + sa - l * sa, p = 2 * l - q;
+    return [f(p, q, h + 1 / 3) * 255, f(p, q, h) * 255, f(p, q, h - 1 / 3) * 255];
+  }
   function segmenta(img, nv) {
-    var P = NIV[nv], W = 640, H = Math.max(160, Math.round(W * img.naturalHeight / img.naturalWidth)), n = W * H, k = P.k, i, j, it, x, y;
+    var P = NIV[nv], W = 640, H = Math.max(160, Math.round(W * img.naturalHeight / img.naturalWidth)), n = W * H, i, j, x, y, k, it;
     var c = document.createElement('canvas'); c.width = W; c.height = H; var g = c.getContext('2d'); g.drawImage(img, 0, 0, W, H);
     var d = g.getImageData(0, 0, W, H).data;
-    var amo = []; for (i = 0; i < n; i += 5) amo.push(i * 4);
-    var seed = 11; function rnd() { seed = (seed * 1103515245 + 12345) & 0x7fffffff; return seed / 0x7fffffff; }
-    var cen = [], dist = new Float64Array(amo.length), q = amo[Math.floor(rnd() * amo.length)];
-    cen.push([d[q], d[q + 1], d[q + 2]]); for (i = 0; i < amo.length; i++) dist[i] = Infinity;
-    while (cen.length < k) {
-      var c0 = cen[cen.length - 1], tot = 0;
-      for (i = 0; i < amo.length; i++) { var p = amo[i], dr = d[p] - c0[0], dg = d[p + 1] - c0[1], db = d[p + 2] - c0[2], dd = 2 * dr * dr + 4 * dg * dg + 3 * db * db; if (dd < dist[i]) dist[i] = dd; tot += dist[i]; }
-      var r = rnd() * tot, ac = 0; for (i = 0; i < amo.length - 1; i++) { ac += dist[i]; if (ac >= r) break; }
-      q = amo[i]; cen.push([d[q], d[q + 1], d[q + 2]]);
+    /* 1. suaviza a imagem (so para achar os contornos) */
+    function cx(a) {
+      var t = new Uint8Array(n), o = new Uint8Array(n), p, xx, yy;
+      for (yy = 0; yy < H; yy++) for (xx = 0; xx < W; xx++) { p = yy * W + xx; t[p] = ((a[xx > 0 ? p - 1 : p] + a[p] + a[xx < W - 1 ? p + 1 : p]) / 3) | 0; }
+      for (yy = 0; yy < H; yy++) for (xx = 0; xx < W; xx++) { p = yy * W + xx; o[p] = ((t[yy > 0 ? p - W : p] + t[p] + t[yy < H - 1 ? p + W : p]) / 3) | 0; }
+      return o;
     }
-    function melhor(r, gg, b) { var bi = 0, bd = Infinity, jj; for (jj = 0; jj < k; jj++) { var a = cen[jj], e = 2 * (r - a[0]) * (r - a[0]) + 4 * (gg - a[1]) * (gg - a[1]) + 3 * (b - a[2]) * (b - a[2]); if (e < bd) { bd = e; bi = jj; } } return bi; }
-    for (it = 0; it < 9; it++) {
-      var s = []; for (j = 0; j < k; j++) s.push([0, 0, 0, 0]);
-      for (i = 0; i < amo.length; i++) { var o = amo[i], bb = melhor(d[o], d[o + 1], d[o + 2]), t = s[bb]; t[0] += d[o]; t[1] += d[o + 1]; t[2] += d[o + 2]; t[3]++; }
-      for (j = 0; j < k; j++) if (s[j][3]) cen[j] = [s[j][0] / s[j][3], s[j][1] / s[j][3], s[j][2] / s[j][3]];
+    var sr = new Uint8Array(n), sg = new Uint8Array(n), sb = new Uint8Array(n);
+    for (i = 0; i < n; i++) { sr[i] = d[i * 4]; sg[i] = d[i * 4 + 1]; sb[i] = d[i * 4 + 2]; }
+    sr = cx(cx(sr)); sg = cx(cx(sg)); sb = cx(cx(sb));
+    /* 2. sobre-segmentacao que segue as bordas (grafo de vizinhos) */
+    var NE = 2 * n, eu = new Int32Array(NE), ev = new Int32Array(NE), ew = new Uint16Array(NE), ne = 0, p;
+    for (y = 0; y < H; y++) for (x = 0; x < W; x++) {
+      p = y * W + x;
+      if (x < W - 1) { eu[ne] = p; ev[ne] = p + 1; ew[ne++] = Math.round(Math.sqrt(Math.pow(sr[p] - sr[p + 1], 2) + Math.pow(sg[p] - sg[p + 1], 2) + Math.pow(sb[p] - sb[p + 1], 2))); }
+      if (y < H - 1) { eu[ne] = p; ev[ne] = p + W; ew[ne++] = Math.round(Math.sqrt(Math.pow(sr[p] - sr[p + W], 2) + Math.pow(sg[p] - sg[p + W], 2) + Math.pow(sb[p] - sb[p + W], 2))); }
     }
-    var l0 = new Uint8Array(n); for (i = 0; i < n; i++) l0[i] = melhor(d[i * 4], d[i * 4 + 1], d[i * 4 + 2]);
-    /* suaviza: cor mais comum na vizinhanca */
-    var l1 = new Uint8Array(n), cnt = new Uint16Array(k), R = P.rad, ps;
-    for (ps = 0; ps < 2; ps++) {
-      for (y = 0; y < H; y++) for (x = 0; x < W; x++) {
-        cnt.fill(0); var best = 0, bc = -1, yy, xx;
-        for (yy = Math.max(0, y - R); yy <= Math.min(H - 1, y + R); yy++) for (xx = Math.max(0, x - R); xx <= Math.min(W - 1, x + R); xx++) cnt[l0[yy * W + xx]]++;
-        for (j = 0; j < k; j++) if (cnt[j] > bc) { bc = cnt[j]; best = j; }
-        l1[y * W + x] = best;
-      }
-      var tmp = l0; l0 = l1; l1 = tmp;
+    var cw = new Int32Array(450), ord = new Int32Array(ne);
+    for (i = 0; i < ne; i++) cw[ew[i] + 1]++;
+    for (i = 1; i < 450; i++) cw[i] += cw[i - 1];
+    for (i = 0; i < ne; i++) ord[cw[ew[i]]++] = i;
+    var par = new Int32Array(n), sz = new Int32Array(n).fill(1), th = new Float32Array(n).fill(P.fk);
+    for (i = 0; i < n; i++) par[i] = i;
+    function ach(v) { while (par[v] !== v) { par[v] = par[par[v]]; v = par[v]; } return v; }
+    for (i = 0; i < ne; i++) {
+      var e = ord[i], a = ach(eu[e]), b = ach(ev[e]);
+      if (a !== b && ew[e] <= th[a] && ew[e] <= th[b]) { par[b] = a; sz[a] += sz[b]; th[a] = ew[e] + P.fk / sz[a]; }
     }
-    l1 = l0;
-    /* regioes conexas */
-    var reg = new Int32Array(n).fill(-1), area = [], cl = [], pilha = new Int32Array(n), nr = 0;
-    for (i = 0; i < n; i++) {
-      if (reg[i] >= 0) continue;
-      var sp = 0, a = 0, cc = l1[i]; pilha[sp++] = i; reg[i] = nr;
-      while (sp) {
-        var u = pilha[--sp]; a++; var ux = u % W;
-        if (ux > 0 && reg[u - 1] < 0 && l1[u - 1] === cc) { reg[u - 1] = nr; pilha[sp++] = u - 1; }
-        if (ux < W - 1 && reg[u + 1] < 0 && l1[u + 1] === cc) { reg[u + 1] = nr; pilha[sp++] = u + 1; }
-        if (u >= W && reg[u - W] < 0 && l1[u - W] === cc) { reg[u - W] = nr; pilha[sp++] = u - W; }
-        if (u < n - W && reg[u + W] < 0 && l1[u + W] === cc) { reg[u + W] = nr; pilha[sp++] = u + W; }
-      }
-      area.push(a); cl.push(cc); nr++;
+    for (i = 0; i < ne; i++) { var e2 = ord[i], a2 = ach(eu[e2]), b2 = ach(ev[e2]); if (a2 !== b2 && (sz[a2] < 30 || sz[b2] < 30)) { par[b2] = a2; sz[a2] += sz[b2]; } }
+    var reg = new Int32Array(n), mapa = new Int32Array(n).fill(-1), nr0 = 0;
+    for (i = 0; i < n; i++) { var rt = ach(i); if (mapa[rt] < 0) mapa[rt] = nr0++; reg[i] = mapa[rt]; }
+    /* 3. junta as areas mais parecidas ate chegar ao numero do nivel */
+    var cnt = new Float64Array(nr0), sR = new Float64Array(nr0), sG = new Float64Array(nr0), sB = new Float64Array(nr0), adj = new Array(nr0);
+    for (i = 0; i < nr0; i++) adj[i] = {};
+    for (i = 0; i < n; i++) { var rr = reg[i]; cnt[rr]++; sR[rr] += d[i * 4]; sG[rr] += d[i * 4 + 1]; sB[rr] += d[i * 4 + 2]; }
+    for (y = 0; y < H; y++) for (x = 0; x < W; x++) {
+      p = y * W + x; var q1 = reg[p], q2;
+      if (x < W - 1) { q2 = reg[p + 1]; if (q1 !== q2) { adj[q1][q2] = 1; adj[q2][q1] = 1; } }
+      if (y < H - 1) { q2 = reg[p + W]; if (q1 !== q2) { adj[q1][q2] = 1; adj[q2][q1] = 1; } }
     }
+    function custo(a, b) {
+      var dr = sR[a] / cnt[a] - sR[b] / cnt[b], dg = sG[a] / cnt[a] - sG[b] / cnt[b], db = sB[a] / cnt[a] - sB[b] / cnt[b];
+      return cnt[a] * cnt[b] / (cnt[a] + cnt[b]) * (2 * dr * dr + 4 * dg * dg + 3 * db * db);
+    }
+    var hp = [];
+    function hpush(v) { var m = hp.length, pp; hp.push(v); while (m > 0) { pp = (m - 1) >> 1; if (hp[pp][0] <= hp[m][0]) break; var t = hp[pp]; hp[pp] = hp[m]; hp[m] = t; m = pp; } }
+    function hpop() {
+      var top = hp[0], last = hp.pop(); if (hp.length) { hp[0] = last; var m = 0, L = hp.length, l, r2, s2, t2; for (;;) { l = 2 * m + 1; r2 = l + 1; s2 = m; if (l < L && hp[l][0] < hp[s2][0]) s2 = l; if (r2 < L && hp[r2][0] < hp[s2][0]) s2 = r2; if (s2 === m) break; t2 = hp[s2]; hp[s2] = hp[m]; hp[m] = t2; m = s2; } }
+      return top;
+    }
+    var vivo = new Uint8Array(nr0).fill(1), ver = new Int32Array(nr0), alvo0 = new Int32Array(nr0), vivos = nr0, ca;
+    for (i = 0; i < nr0; i++) { alvo0[i] = i; for (ca in adj[i]) { ca = +ca; if (ca > i) hpush([custo(i, ca), i, ca, 0, 0]); } }
+    while (vivos > P.reg && hp.length) {
+      var h = hpop(), ha = h[1], hb = h[2];
+      if (!vivo[ha] || !vivo[hb] || ver[ha] !== h[3] || ver[hb] !== h[4]) continue;
+      cnt[ha] += cnt[hb]; sR[ha] += sR[hb]; sG[ha] += sG[hb]; sB[ha] += sB[hb]; vivo[hb] = 0; alvo0[hb] = ha; ver[ha]++; vivos--;
+      delete adj[ha][hb];
+      for (ca in adj[hb]) { ca = +ca; if (ca === ha) continue; delete adj[ca][hb]; adj[ca][ha] = 1; adj[ha][ca] = 1; }
+      adj[hb] = null;
+      for (ca in adj[ha]) { ca = +ca; hpush([custo(ha, ca), ha, ca, ver[ha], ver[ca]]); }
+    }
+    function raiz2(v) { while (alvo0[v] !== v) v = alvo0[v]; return v; }
+    var novo = new Int32Array(nr0).fill(-1), area = [], cl = [], m0 = 0;
+    for (i = 0; i < nr0; i++) { if (vivo[i]) { novo[i] = m0++; area.push(cnt[i]); cl.push(0); } }
+    for (i = 0; i < nr0; i++) if (!vivo[i]) novo[i] = novo[raiz2(i)];
+    for (i = 0; i < n; i++) reg[i] = novo[reg[i]];
     /* junta as regioes pequenas a vizinha com mais fronteira */
     for (var passo = 0; passo < 10; passo++) {
       var Rn = area.length, peq = [], sm = new Uint8Array(Rn), viz = {};
@@ -240,11 +271,32 @@
       area = na; cl = nc;
     }
     var NR = area.length;
+    /* 4. paleta: cores reais das areas, agrupadas em poucas cores numeradas */
+    var mr = [], mg = [], mb = [], ar2 = new Float64Array(NR); for (i = 0; i < NR; i++) { mr.push(0); mg.push(0); mb.push(0); }
+    for (i = 0; i < n; i++) { var r4 = reg[i]; mr[r4] += d[i * 4]; mg[r4] += d[i * 4 + 1]; mb[r4] += d[i * 4 + 2]; ar2[r4]++; }
+    for (i = 0; i < NR; i++) { mr[i] /= ar2[i]; mg[i] /= ar2[i]; mb[i] /= ar2[i]; }
+    k = Math.min(P.pk, NR);
+    function dc(i2, C) { return 2 * (mr[i2] - C[0]) * (mr[i2] - C[0]) + 4 * (mg[i2] - C[1]) * (mg[i2] - C[1]) + 3 * (mb[i2] - C[2]) * (mb[i2] - C[2]); }
+    var cen = [], seed = 7; function rnd() { seed = (seed * 1103515245 + 12345) & 0x7fffffff; return seed / 0x7fffffff; }
+    var big = 0; for (i = 1; i < NR; i++) if (ar2[i] > ar2[big]) big = i;
+    cen.push([mr[big], mg[big], mb[big]]);
+    var dmin = new Float64Array(NR).fill(Infinity);
+    while (cen.length < k) {
+      var lc = cen[cen.length - 1], tot = 0;
+      for (i = 0; i < NR; i++) { var dd = dc(i, lc); if (dd < dmin[i]) dmin[i] = dd; tot += dmin[i] * Math.sqrt(ar2[i]); }
+      var rs = rnd() * tot, acc = 0, pick = NR - 1; for (i = 0; i < NR; i++) { acc += dmin[i] * Math.sqrt(ar2[i]); if (acc >= rs) { pick = i; break; } }
+      cen.push([mr[pick], mg[pick], mb[pick]]);
+    }
+    for (it = 0; it < 12; it++) {
+      var S = []; for (j = 0; j < k; j++) S.push([0, 0, 0, 0]);
+      for (i = 0; i < NR; i++) { var bj = 0, bdv = Infinity; for (j = 0; j < k; j++) { var dv = dc(i, cen[j]); if (dv < bdv) { bdv = dv; bj = j; } } cl[i] = bj; var w2 = ar2[i]; S[bj][0] += mr[i] * w2; S[bj][1] += mg[i] * w2; S[bj][2] += mb[i] * w2; S[bj][3] += w2; }
+      for (j = 0; j < k; j++) if (S[j][3]) cen[j] = [S[j][0] / S[j][3], S[j][1] / S[j][3], S[j][2] / S[j][3]];
+    }
     /* numera as cores usadas (da mais escura para a mais clara) */
     var usada = {}, ord = []; for (i = 0; i < NR; i++) usada[cl[i]] = 1;
     for (j = 0; j < k; j++) if (usada[j]) ord.push(j);
     ord.sort(function (p1, p2) { var A = cen[p1], B = cen[p2]; return (A[0] * 3 + A[1] * 6 + A[2]) - (B[0] * 3 + B[1] * 6 + B[2]); });
-    var num = {}, pal = []; ord.forEach(function (cj, ix) { num[cj] = ix + 1; var A = cen[cj]; pal.push('#' + [0, 1, 2].map(function (z) { var h = Math.max(0, Math.min(255, Math.round(A[z]))).toString(16); return h.length < 2 ? '0' + h : h; }).join('')); });
+    var num = {}, pal = []; ord.forEach(function (cj, ix) { num[cj] = ix + 1; var A = alegra(cen[cj]); pal.push('#' + [0, 1, 2].map(function (z) { var h = Math.max(0, Math.min(255, Math.round(A[z]))).toString(16); return h.length < 2 ? '0' + h : h; }).join('')); });
     var rn = new Uint8Array(NR); for (i = 0; i < NR; i++) rn[i] = num[cl[i]];
     /* distancia ate a borda (para colocar os numeros) */
     var dt = new Uint16Array(n).fill(9999);
@@ -305,6 +357,7 @@
     var bd = el('button', 'at-btn'); bd.type = 'button'; bd.textContent = T.desfazer; bd.onclick = desfazer; acoes.appendChild(bd);
     var bl = el('button', 'at-btn at-limpar'); bl.type = 'button'; bl.textContent = T.limpar; bl.onclick = limpar; acoes.appendChild(bl);
     var bs = el('button', 'at-btn at-ouro at-salvar'); bs.type = 'button'; bs.textContent = T.salvar; bs.onclick = salvar; acoes.appendChild(bs);
+    var bm = el('button', 'at-btn at-mod'); bm.type = 'button'; bm.textContent = T.ver; bm.onclick = function () { var r = stage.querySelector('.at-rev'); if (r) revelar(!r.classList.contains('on')); }; acoes.appendChild(bm);
     var br = el('button', 'at-btn at-resp-b'); br.type = 'button'; br.textContent = T.resp; br.onclick = respirar; acoes.appendChild(br);
     var bg = el('button', 'at-btn at-gal-b'); bg.type = 'button'; bg.textContent = T.gal; bg.onclick = galeria; acoes.appendChild(bg);
     var gp = el('div', 'at-gal'); gp.hidden = true; raiz.appendChild(gp);
@@ -337,7 +390,7 @@
     $('.at-bor').setAttribute('aria-pressed', borracha ? 'true' : 'false');
     b = raiz.querySelectorAll('.at-th'); for (i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', (+b[i].getAttribute('data-d') === did) ? 'true' : 'false');
     b = raiz.querySelectorAll('.at-niv .at-btn'); for (i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', i === nivel ? 'true' : 'false');
-    $('.at-pin').hidden = modo !== 0; $('.at-niv').hidden = !foto(); $('.at-pals').hidden = (foto() && modo === 2);
+    $('.at-pin').hidden = modo !== 0; $('.at-niv').hidden = !foto(); $('.at-mod').hidden = !foto(); $('.at-pals').hidden = (foto() && modo === 2);
     b = raiz.querySelectorAll('.at-pals .at-btn'); for (i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', i === PAL ? 'true' : 'false');
     raiz.className = 'at at-modo' + modo;
   }
@@ -353,6 +406,7 @@
         var fa = el('canvas', 'at-fa'); fa.width = s.W; fa.height = s.H; stage.appendChild(fa); FA = fa.getContext('2d');
         cv = el('canvas', 'at-cv'); cv.width = CW; cv.height = CH; ctx = cv.getContext('2d'); stage.appendChild(cv);
         var fb = el('canvas', 'at-fb'); fb.width = s.W; fb.height = s.H; stage.appendChild(fb);
+        var rv = el('img', 'at-rev'); rv.alt = ''; rv.src = FOTO.url; stage.appendChild(rv); revBtn(false);
         var bx = fb.getContext('2d'), bd = bx.createImageData(s.W, s.H), i;
         for (i = 0; i < s.borda.length; i++) if (s.borda[i]) { bd.data[i * 4] = 45; bd.data[i * 4 + 1] = 42; bd.data[i * 4 + 2] = 110; bd.data[i * 4 + 3] = 255; }
         bx.putImageData(bd, 0, 0);
@@ -418,7 +472,7 @@
     if (modo !== 2) { progEl.textContent = ''; return; }
     var s = estado(), n = 0, k; for (k in s.f) { if (foto() && !SEG.rot[+k]) continue; n++; }
     progEl.textContent = T.progresso.replace('{a}', n).replace('{b}', total());
-    if (n === total()) { msg(T.pronto); humorDepois(); }
+    if (n === total()) { msg(T.pronto); humorDepois(); if (foto() && modo === 2) setTimeout(function () { revelar(true); }, 900); }
   }
   function dica(n) {
     if (foto()) {
@@ -497,6 +551,9 @@
     confLimpar = 0; b.textContent = T.limpar; delete S[chave()]; abrir();
   }
 
+
+  function revBtn(on) { var b = $('.at-mod'); if (b) b.textContent = on ? T.verp : T.ver; }
+  function revelar(on) { var r = stage.querySelector('.at-rev'); if (!r) return; r.classList.toggle('on', on); revBtn(on); }
 
   /* --- bem-estar: humor (so neste aparelho), respiracao, galeria --- */
   function ls2(k, v) { try { localStorage.setItem(k, String(v)); } catch (e) { } }
@@ -582,7 +639,7 @@
     bdb(function (db) {
       function servidor() {
         srv('pintura_lista').then(function (r) {
-          if (r && r.ok) r.itens.forEach(function (it) {
+          if (r && r.ok && r.itens) r.itens.forEach(function (it) {
             if (tem[it.id]) return;
             cartao(g, 'data:image/jpeg;base64,' + it.mini, new Date(it.criado_em.replace(' ', 'T') + 'Z').toLocaleDateString(L),
               function () { srv('pintura_ver', { id: it.id }).then(function (v) { if (v && v.ok) baixaUrl('data:image/jpeg;base64,' + v.img, (v.nome || 'boreal-pintura').replace(/\.png$/, '') + '.jpg'); }); },
